@@ -45,7 +45,8 @@
  pip install <パッケージ名> -t <インストール先ディレクトリ>
  pip install pandas -t . # カレントディレクトリにインストール
  pip install pandas -t ./lib # ./libディレクトリにインストール
-4. パッケージのアンインストール
+
+2. パッケージのアンインストール
  pip uninstall -y pandas
 ```
 
