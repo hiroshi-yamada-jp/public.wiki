@@ -1,6 +1,6 @@
-# Pycharmの設定
+# Pycharm設定
 
-## Pycharmのproxy設定を行う
+## Pycharmでproxy設定を行う
 ```
   1. 設定> 外観 > システム設定 > HTTPプロキシー を選択
   2. 手動プロキシー構成で上記設定を行う。
@@ -8,14 +8,14 @@
     PORT: xxxx
 ```
 
-## Proxy環境のPIP用の変数設定(DOS用)
+## Proxy環境のPIP用の変数設定(Windows用)
 ```cmd
 set HTTP_PROXY=proxy.xxx.com:8080
 set HTTPS_PROXY=proxy.xxx.com:8080
 ```
 
 ## エンコードタイプ(通常、UTF-8)の設定
-参考：PyCharm：[ファイル・エンコード](https://pleiades.io/help/pycharm/configuring-individual-file-encoding.html)
+参考PyCharm：[ファイル・エンコード](https://pleiades.io/help/pycharm/configuring-individual-file-encoding.html)
 
 ```
   1. 設定>　エディター> ファイル・エンコーディング を選択
@@ -35,16 +35,15 @@ set HTTPS_PROXY=proxy.xxx.com:8080
 ```
 
 ## 改行コードを一括変換する
-
 参考：[PhpStorm(IntelliJ IDEA)で簡単に全ファイルの改行コードを変換する方法](https://dev.macha795.com/phpstorm-break-lines-code-replace/)
+
 ```
   1. ファイル（またはフォルダー）を選択
   2. ファイル > ファイルプロパティ > 行セパレータ　を選択
   3. 変換したい改行コードを選択する
 ```
 
-## リモートサーバへのSSH接続　※　二段階認証は、非サポート
-
+## リモートサーバへのSSH接続　※　二段階認証は、非サポートらしい
 1. SSHサーバ設定：[SSH構成を作成する](https://pleiades.io/help/pycharm/create-ssh-configurations.html)
 ```
   1. ファイル > 設定 > ツール > SSH 設定を選択
@@ -74,8 +73,6 @@ set HTTPS_PROXY=proxy.xxx.com:8080
   6. 次のダイアログウィンドウで、目的の Python インタープリターへのパスを確認
   7. インタープリターの追加を完了するには、完了をクリック
 ```
-
-## Github/Gitlabとの連携
 
 
 ## Pipenv環境の構築
