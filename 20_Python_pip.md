@@ -1,10 +1,22 @@
-## pipコマンド
+# pipコマンド
 
 ## Reference:
 - 公式(英）：[pip documentation ](https://pip.pypa.io/en/stable/reference/)
 - [Pythonのpipコマンドの一覧と使い方](https://senablog.com/python-pip-command/)
 - GAMMASOFT:[Pythonライブラリのインストール － pipの使い方](https://gammasoft.jp/python/python-library-install/)
 - GAMMASOFT:[pip installでエラーになりインストールできない場合（Windows）](https://gammasoft.jp/support/pip-install-error/)
+
+## pipのインストール
+###Ubuntu環境
+```
+# pip3パッケージのインストール
+$ sudo apt update
+$ sudo apt install -y python3-pip
+# pip3自体の最新版への更新
+$ python3 -m pip install -U pip
+```
+
+
 
 ## パッケージのインストール/アンインストール
 ```
