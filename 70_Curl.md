@@ -24,8 +24,9 @@ $ curl -X POST -H 'Content-Type:application/json' -I -v localhost:5000/<endpoint
 > -V, --version       Show version number and quit
 > -X, --request <command=GET/POST/DELETE/PUT> Specify request command to use
 ```
-## Windows上での文字化け対策
+## 文字化け対策
 
+### Windows
 ```
 $ chcp 65001 : UTF-8 表示モードに変更
 $ chcp 932 : SJIS 表示モードに戻す
