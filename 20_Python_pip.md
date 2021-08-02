@@ -7,7 +7,7 @@
 - GAMMASOFT:[pip installでエラーになりインストールできない場合（Windows）](https://gammasoft.jp/support/pip-install-error/)
 
 ## pipのインストール
-###Ubuntu環境
+### Ubuntu環境
 ```
 # pip3パッケージのインストール
 $ sudo apt update
