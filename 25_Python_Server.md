@@ -1,4 +1,4 @@
-# Web　Server起動関連
+# Web Server関連
 
 ## 参考記事
 - [Python の http.server を使って簡単にWebサーバーを立てる](http://blog.serverworks.co.jp/tech/2020/02/11/python-http-server/)
