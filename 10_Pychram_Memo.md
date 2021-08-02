@@ -1,0 +1,90 @@
+# Pycharmの設定
+
+## Pycharmのproxy設定を行う
+```
+  1. 設定> 外観 > システム設定 > HTTPプロキシー を選択
+  2. 手動プロキシー構成で上記設定を行う。
+    HTTP: proxys.xxxx.jp
+    PORT: xxxx
+```
+
+## Proxy環境のPIP用の変数設定(DOS用)
+```cmd
+set HTTP_PROXY=proxy.xxx.com:8080
+set HTTPS_PROXY=proxy.xxx.com:8080
+```
+
+## エンコードタイプ(通常、UTF-8)の設定
+参考：PyCharm：[ファイル・エンコード](https://pleiades.io/help/pycharm/configuring-individual-file-encoding.html)
+
+```
+  1. 設定>　エディター> ファイル・エンコーディング を選択
+  2. エンコーディングを設定(通常は、UTF-8)
+```
+
+## タブの設定（スペース文字に設定）
+```
+  1. 設定>エディター> コードスタイル > Python を選択
+  2. タブとインデント欄でタブ　を選択
+```
+
+## 改行コード設定（複数OSでの動作環境ではLinux形式に統一する）
+```
+  1. 設定>エディター> コードスタイル を選択
+  2. 一般タブで行セパレータを設定する
+```
+
+## 改行コードを一括変換する
+
+参考：[PhpStorm(IntelliJ IDEA)で簡単に全ファイルの改行コードを変換する方法](https://dev.macha795.com/phpstorm-break-lines-code-replace/)
+```
+  1. ファイル（またはフォルダー）を選択
+  2. ファイル > ファイルプロパティ > 行セパレータ　を選択
+  3. 変換したい改行コードを選択する
+```
+
+## リモートサーバへのSSH接続　※　二段階認証は、非サポート
+
+1. SSHサーバ設定：[SSH構成を作成する](https://pleiades.io/help/pycharm/create-ssh-configurations.html)
+```
+  1. ファイル > 設定 > ツール > SSH 設定を選択
+  2. +クリックで設定を新規作成
+  3. 接続パラメータを設定
+    ホスト名：IP address
+    ユーザ名：ログインアカウント名
+    認証方法：キーペア　※　秘密鍵を設定
+  4. 接続テストを実行し、接続設定を確認  
+```
+
+2. SSHサーバの接続：[SSH ターミナルを実行](https://pleiades.io/help/pycharm/running-ssh-terminal.html)
+```
+  1. ツール > SSHセッションの開始を選択
+  2. 接続先のサーバを選択する
+  3. サーバに接続されたターミナルが表示される
+```
+
+## リモートサーバのPythonを利用してデバッグする　※　二段階認証は、非サポート
+1. 初期設定：[SSH を使用してインタープリターを構成する](https://pleiades.io/help/pycharm/configuring-remote-interpreters-via-ssh.html)
+```
+  1. ファイル > 設定 > プロジェクト > Python インタープリター を選択
+  2. 次に、歯車アイコンをクリックして、追加を選択
+  3. Python インタープリターの追加ダイアログの左側のペインで、SSH インタープリターをクリック
+  4. 既存サーバー構成を選択し、SSH接続設定したサーバを選択
+  5. ターゲットサーバーに接続するための認証の詳細を入力
+  6. 次のダイアログウィンドウで、目的の Python インタープリターへのパスを確認
+  7. インタープリターの追加を完了するには、完了をクリック
+```
+
+## Github/Gitlabとの連携
+
+
+## Pipenv環境の構築
+参考：
+- 公式：[Pipenv 環境を構成する](https://pleiades.io/help/pycharm/pipenv.html)
+- Qiita: [Windows環境でPycharmにPipenvをセットアップ](https://qiita.com/mairu/items/879ceaafcdce6e5e2e3e)
+```
+<要点>
+  1. Pipenvをインストールする。 (pip install pipenv)
+  2. Pipenvのパスを通す。
+  3. pycharmで新規プロジェクトダイアログでpipenv を設定する 
+```
