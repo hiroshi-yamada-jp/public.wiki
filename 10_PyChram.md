@@ -1,7 +1,7 @@
 # Pycharm設定
 
-## Pycharmでproxy設定を行う
-参考：[HTTP プロキシ](https://pleiades.io/help/pycharm/settings-http-proxy.html)
+## proxy設定
+参考:PyCharm：[HTTP プロキシ](https://pleiades.io/help/pycharm/settings-http-proxy.html)
 
 ```
   1. 設定> 外観 > システム設定 > HTTPプロキシー を選択
@@ -16,8 +16,8 @@ set HTTP_PROXY=proxy.xxx.com:8080
 set HTTPS_PROXY=proxy.xxx.com:8080
 ```
 
-## エンコードタイプ(通常、UTF-8)の設定
-参考PyCharm：[ファイル・エンコード](https://pleiades.io/help/pycharm/configuring-individual-file-encoding.html)
+## エンコードタイプ設定
+設定方法：[ファイル・エンコード](https://pleiades.io/help/pycharm/configuring-individual-file-encoding.html)
 
 ```
   1. 設定>　エディター> ファイル・エンコーディング を選択
@@ -45,7 +45,7 @@ set HTTPS_PROXY=proxy.xxx.com:8080
   3. 変換したい改行コードを選択する
 ```
 
-## リモートサーバへのSSH接続　※　二段階認証は、非サポートらしい
+## リモートサーバへのSSH接続　※　二段階認証は、非サポート
 1. SSHサーバ設定：[SSH構成を作成する](https://pleiades.io/help/pycharm/create-ssh-configurations.html)
 ```
   1. ファイル > 設定 > ツール > SSH 設定を選択
