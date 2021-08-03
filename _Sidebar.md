@@ -1,3 +1,4 @@
+## 技術メモ
 * Python
    * [[20_PyCharm]]
    * [[20_Python pip]]
