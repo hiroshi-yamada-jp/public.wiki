@@ -1,3 +1,3 @@
 * Python
-      * [[20_PyCharm]]
+   * [[20_PyCharm]]
 * OS
