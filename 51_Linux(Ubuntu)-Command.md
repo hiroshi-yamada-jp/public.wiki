@@ -1,4 +1,4 @@
-# Linux(Ubuntu)コマンド
+# Linux(Ubuntu) Command
 
 ## 参考
 ### Linuxコマンド一覧
