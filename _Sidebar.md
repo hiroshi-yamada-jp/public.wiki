@@ -6,5 +6,5 @@
    * [[20_PyCharm]]
 * OS
    * [[50_Curl]]
-   * [[51_Linux(Ubuntu) Command]]
-   * [[55_Windows Command]]
+   * [[51_Linux_Command]]
+   * [[55_Windows_Command]]
