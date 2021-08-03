@@ -1,6 +1,8 @@
 # Pycharm設定
 
 ## Pycharmでproxy設定を行う
+参考：[HTTP プロキシ](https://pleiades.io/help/pycharm/settings-http-proxy.html)
+
 ```
   1. 設定> 外観 > システム設定 > HTTPプロキシー を選択
   2. 手動プロキシー構成で上記設定を行う。
