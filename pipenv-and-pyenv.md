@@ -50,20 +50,20 @@ $ pyenv  versions
 ```
 
 3. pipenv環境構築
-    ```
-    $ python3 -m pip install pipenv
-    ```
+```
+$ python3 -m pip install pipenv
+```
 
 4. python実行環境を設定
-    ```
-    $ mkdir [xxxxxx]
-    $ cd [xxxxxx]
-    # pipenv環境の設定
-    $ pipenv shell
+```
+$ mkdir [xxxxxx]
+$ cd [xxxxxx]
+# pipenv環境の設定
+$ pipenv shell
 
-    # python環境の設定 ※ 指定のpythonバージョンがない場合、インストール
-    $ pipenv --python 3.8
-    ```
+# python環境の設定 ※ 指定のpythonバージョンがない場合、インストール
+$ pipenv --python 3.8
+```
 
 
 ## pipenv主要コマンド一覧
