@@ -1,4 +1,3 @@
-* [[home]]
-  * [[Python]]
+* Python
       * [[20_PyCharm]]
-  * [[OS]]
+* OS
