@@ -8,5 +8,5 @@
    * [[51_Linux_Command]]
    * [[55_Windows_Command]]
 * Tools
-   * [[65_CurlForWindows]]
-   * [[65_DockerForWindows]]
+   * [[60_Curl]]
+   * [[60_Docker]]
