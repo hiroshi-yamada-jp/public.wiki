@@ -110,6 +110,6 @@ Collecting urllib3!=1.25.0,!=1.25.1,<1.26,>=1.21.1
 
 ## Proxy環境の変数設定
 ```cmd
-set HTTP_PROXY=proxy.xxx.com:8080
-set HTTPS_PROXY=proxy.xxx.com:8080
+set HTTP_PROXY=http://proxy.xxx.com:8080
+set HTTPS_PROXY=https://proxy.xxx.com:8080
 ```
