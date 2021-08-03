@@ -20,7 +20,12 @@
 
 
 ## OS情報確認
+1. uname コマンド
 ```
+$ uname -a
+Linux vdi-win10-3-494 4.4.0-19041-Microsoft #488-Microsoft Mon Sep 01 13:43:00 PST 2020 x86_64 x86_64 x86_64 GNU/Linux
+
+# 利用方法
 uname --help
 Usage: uname [OPTION]...
 Print certain system information.  With no OPTION, same as -s.
@@ -38,6 +43,18 @@ Print certain system information.  With no OPTION, same as -s.
       --help     display this help and exit
       --version  output version information and exit
 ```
+
+2. /etc下の情報を確認し、指定情報の中身を確認する。
+```
+$ cd /etc
+$ ls *rel*
+os-release
+$ cat os-release
+NAME="Ubuntu"
+VERSION="18.04.5 LTS (Bionic Beaver)"
+(以下略)
+```
+
 
 ## ユーザ管理
 
