@@ -21,16 +21,16 @@ $ python3 -m pip install -U pip
 ## パッケージのインストール/アンインストール
 ```
 1. パッケージをインストール
- # Proxyを使う場合
- pip --proxy=<proxy.url> install <パッケージ名==バージョン指定>
- # Proxy不要の場合
  pip install <パッケージ名==バージョン指定>
- pip install pandas==0.16.2  ※　バージョン指定も可能
+ # Proxyを使う場合
+ pip install --proxy="http://proxy.com:8080"  pandas
+ # バージョン指定の場合
+ pip install pandas==0.16.2
 
 2. パッケージを再インストール
  pip install -I [xxxxx]
 
-3. パッケージのアップグレード
+3. パッケージの最新版更新
  pip install -U [xxxxx]
 
 4. パッケージのアンインストール
@@ -42,7 +42,7 @@ $ python3 -m pip install -U pip
 1. パッケージ一式をインストール
  pip install -r "requirements.txt"
  pip install -r -y "requirements.txt"      # インタラクティブモードをオフする。
- pip --proxy=<proxy.url> install -r "requirements.txt"
+ pip install -r "requirements.txt" --proxy="http://proxy.com:8080"
 
 2. パッケージ一式をアンインストール
  pip uninstall -y -r "requirements.txt"      # インタラクティブモードをオフする。
