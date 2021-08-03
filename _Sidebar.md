@@ -5,7 +5,7 @@
    * [[20_Python_Server]]
    * [[20_TBD]]
 * OS/Cloud
-   * [[51_Linux_Command]]
+   * [[50_Linux_Command]]
    * [[55_Windows_Command]]
 * Tools
    * [[60_Curl]]
