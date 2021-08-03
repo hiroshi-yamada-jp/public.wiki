@@ -4,7 +4,8 @@
    * [[20_Python pipenv and pyenv]]
    * [[20_Python_Server]]
    * [[20_PyCharm]]
-* OS
+* OS/仮想環境
    * [[50_Curl]]
    * [[51_Linux_Command]]
    * [[55_Windows_Command]]
+* Tools
