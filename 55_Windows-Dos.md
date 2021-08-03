@@ -1,0 +1,32 @@
+# DOSコマンド
+
+## 参考
+-[基本コマンドプロンプト25選！逆引きコマンド一覧](https://proengineer.internous.co.jp/content/columnfeature/5007)
+-Programming Field:[DOS コマンド一覧](https://www.pg-fl.jp/program/dos/doscmd/)
+-[コマンドプロンプト](https://www.k-tanaka.net/cmd/)
+
+
+## Proxy環境のPIP用の変数設定
+```cmd
+set HTTP_PROXY=proxy.xxx.com:8080
+set HTTPS_PROXY=proxy.xxx.com:8080
+```
+
+## Windows上での文字化け対策
+
+```cmd
+chcp 65001  // UTF8 表示モードに変更
+chcp 932    //  SJIS 表示モードに戻す
+```
+
+## ドライブ変更
+
+```cmd
+cd /d d:¥www  //  Dドライブの\wwwに変更する
+d:            // Dドライブに変更する
+```
+
+## フォルダ構造の図式表示
+```cmd
+tree 
+```
