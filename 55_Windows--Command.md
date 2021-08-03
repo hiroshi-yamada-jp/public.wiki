@@ -6,7 +6,7 @@
 - Programming Field:[DOS コマンド一覧](https://www.pg-fl.jp/program/dos/doscmd/)
 
 
-## Proxy環境のPIP用の変数設定
+## Proxy環境の変数設定
 ```cmd
 set HTTP_PROXY=proxy.xxx.com:8080
 set HTTPS_PROXY=proxy.xxx.com:8080
