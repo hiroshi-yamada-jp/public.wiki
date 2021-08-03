@@ -177,21 +177,3 @@ docker cp OSTest reverent_shaw:/home/runner/
 > docker cp <コピー元> <コンテナID>:<コピー先のフルパス>
 ```
 
-# Linux OS情報の確認
-
-```
-1. uname コマンドを使う
-# uname -a
-Linux c9a7bb46181f 4.19.76-linuxkit #1 SMP Tue May 26 11:42:35 UTC 2020 x86_64 GNU/Linux
-
-2. /etc下の情報を確認するversionを含むファイルor os-を含むファイルの中身をみる
-# ls *version*
-debian_version
-
-# ls *rel*
-os-release
-# cat os-release
-PRETTY_NAME="Debian GNU/Linux 10 (buster)"
-NAME="Debian GNU/Linux"
-VERSION_ID="10"
- ....
