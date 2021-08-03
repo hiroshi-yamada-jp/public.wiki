@@ -3,10 +3,10 @@
 ## Curl参考情報
 - [逆引きcurlコマンドのオプション一覧](https://www.setouchino.cloud/blogs/99)
 - [Windows 環境における curl コマンド利用のまとめ](https://qiita.com/yamachan360/items/8c928738289cd518eec8)
-- windows　DOS: [基本コマンドプロンプト25選！逆引きコマンド一覧](https://proengineer.internous.co.jp/content/columnfeature/5007)
 
 ## Curl利用方法
 
+### Windows
 ```
 $ curl localhost:8080 -I -v
 $ curl localhost:5000
