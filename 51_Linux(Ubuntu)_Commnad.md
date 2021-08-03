@@ -1,4 +1,23 @@
-# Linux(Ubuntu)管理コマンド
+# Linux(Ubuntu)コマンド
+
+## 参考
+### Linuxコマンド一覧
+- UNIX入門:[Linuxコマンド一覧](http://taku.adachi-navi.com/sankou/RedHat/command_linux/~mms/unix/linux_com/index.html)
+- Qiita:[Linux コマンド一覧表](https://qiita.com/savaniased/items/d2c5c699188a0f1623ef)
+- LinuxMaster.JP:[Linuxコマンド一覧](https://www.linuxmaster.jp/linux_skill/2009/12/linux-5.html) ※　広告がうざい
+
+### Linuxコマンド備忘録
+- Qiita:[ubuntu rpm,yumコマンド対応表](https://qiita.com/yasu26@github/items/d0713afe15727ac807c1)
+- Qiita:[Linux圧縮/解凍コマンド](https://qiita.com/t-kubo0325/items/158e02aa6b8e62b76242)
+- Qiita:[Ubuntuでユーザーの確認・追加・削除・sudoに追加](https://qiita.com/RYOSKATE/items/81b564b2ab281ec7f27d)
+- [Ubuntu 18.04 LTS に Docker をインストールする](https://www.softek.co.jp/SID/support/sidfmvm/guide/install-docker-ubuntu1804.html) :未検証
+
+### SSH
+- [RLoginで踏み台経由でログインする](https://nekodeki.com/rlogin%E3%81%A7%E8%B8%8F%E3%81%BF%E5%8F%B0%E7%B5%8C%E7%94%B1%E3%81%A7%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%99%E3%82%8B/)
+- [WindowsからSSHでサーバに接続する方法(RLogin利用)](https://blog.proglus.jp/520/)
+- [pemファイルとppkファイルの相互変換](https://ryoheihey.com/pem-ppk-2/525/)
+- Qiita:[ssh公開鍵認証設定まとめ](https://qiita.com/ir-yk/items/af8550fea92b5c5f7fca)
+
 
 ## OS情報確認
 ```
