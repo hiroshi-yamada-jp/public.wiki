@@ -79,7 +79,7 @@ set HTTPS_PROXY=proxy.xxx.com:8080
 
 ## Pipenv環境の構築
 参考：
-- 公式：[Pipenv 環境を構成する](https://pleiades.io/help/pycharm/pipenv.html)
+- pycharm:[Pipenv 環境を構成する](https://pleiades.io/help/pycharm/pipenv.html)
 - Qiita: [Windows環境でPycharmにPipenvをセットアップ](https://qiita.com/mairu/items/879ceaafcdce6e5e2e3e)
 ```
 <要点>
