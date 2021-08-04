@@ -56,5 +56,5 @@ git branch
 git branch -r
 
 # ブランチを変更する
-git checkout xxx 
+
 ```
