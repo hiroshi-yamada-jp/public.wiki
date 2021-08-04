@@ -9,6 +9,7 @@ TBA
 git config --global user.name <Name>
 git config --global user.email <E-mail>
 git remote add origin http://<URL>
+# 設定状態を確認する
 git config --global -l
 ```
 
