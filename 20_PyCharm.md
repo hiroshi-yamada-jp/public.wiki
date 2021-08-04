@@ -1,4 +1,6 @@
-## 公式サイト
+## 関連サイト
+- 公式：[PyCharm](https://www.jetbrains.com/ja-jp/pycharm/)
+    - [ダウンロード](https://www.jetbrains.com/ja-jp/pycharm/download/)
 
 ----------------------------------------
 ## 設定
