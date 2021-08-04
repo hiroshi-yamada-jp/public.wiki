@@ -10,21 +10,21 @@ git remote add origin http://<URL>
 git config --global -l
 
 #　リポジトリ関連のコマンド
-# git clone -b <ブランチ名> <リモートURL>
+$ git clone -b <ブランチ名> <リモートURL>
 
-# git clone: リポジトリのdevブランチをクローンする
+$ git clone: リポジトリのdevブランチをクローンする
 C:\source>cd c:\source
 C:\source>git clone -b dev http://<URL>		# リポジトリのdevブランチをクローンする
 
 
-# git fetch: リモートリポジトリの最新状態をローカルブランチにダウンロードする
+$ git fetch: リモートリポジトリの最新状態をローカルブランチにダウンロードする
 C:\source>cd c:\source
 C:\source>git fetch	
 
-# git pull: ローカルブランチを最新化する
-C:\source>cd c:\source
-C:\source>git checkout dev
-C:\source>git pull
+$ git pull: ローカルブランチを最新化する
+$ cd xxxx
+$ git checkout xxxx
+$ git pull
 
 # リモートリポジトリへpushする。
 
