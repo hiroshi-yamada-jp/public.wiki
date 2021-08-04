@@ -1,6 +1,7 @@
 ## 関連サイト
 - 公式：[PyCharm](https://www.jetbrains.com/ja-jp/pycharm/)
     - [ダウンロード](https://www.jetbrains.com/ja-jp/pycharm/download/)
+    - [ガイド](https://pleiades.io/help/pycharm/quick-start-guide.html)
 
 ----------------------------------------
 ## 設定
