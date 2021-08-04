@@ -9,7 +9,7 @@
     - [Gitコマンド一覧](https://qiita.com/fukumone/items/73e1a9a62c5e4454263b)
 
 ### TortoiseGit
--[TortoiseGit の基礎勉強 〜TortoiseGit によるバージョン管理を使う〜](https://tracpath.com/bootcamp/learning_tortoisegit.html)
+- [TortoiseGit の基礎勉強 〜TortoiseGit によるバージョン管理を使う〜](https://tracpath.com/bootcamp/learning_tortoisegit.html)
 
 
 ## Git基本コマンド
