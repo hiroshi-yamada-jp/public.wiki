@@ -1,6 +1,4 @@
-# よく使う無償ツール
-
-## Windows
+## Tool (Windows環境)
 | 分類 | 名称 | 用途 |備考 |
 |:---|:---|:---|:---|
 | IDE| PyCharm  | Python|略 |
