@@ -9,6 +9,11 @@
 | 開発Tool | curl | Web Test |[[60_Curl]] |
 | 仮想環境 | Docker Desktop |Docker tool |[[60_Docker]] |
 
+## OS/Cloud
+| 分類 | 名称 | 用途 |詳細 |
+|:---|:---|:---|:---|
+| OS| Windows | -|[[50_Windows]] |
+| OS| Linux | Ubuntu |[[50_Linux]] |
 
 
 # 備忘録
