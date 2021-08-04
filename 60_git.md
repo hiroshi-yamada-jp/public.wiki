@@ -1,48 +1,39 @@
-# Git基本コマンド
 
 ## 参考資料 
 TBA
 
-## 初期設定
+## Git基本コマンド
+
+### 初期設定
+```
 git config --global user.name <Name>
 git config --global user.email <E-mail>
 git remote add origin http://<URL>
 git config --global -l
+```
 
-#　リポジトリ関連のコマンド
-$ git clone -b <ブランチ名> <リモートURL>
+### リポジトリ操作
+- リモート・リポジトリのクローン
+```
+git clone -b <ブランチ名> <リモートURL>
 
-$ git clone: リポジトリのdevブランチをクローンする
-C:\source>cd c:\source
-C:\source>git clone -b dev http://<URL>		# リポジトリのdevブランチをクローンする
+# リモート・リポジトリのdevブランチをクローンする
+$ git clone -b dev http://localhost:8008/xxxx
+```
 
+- リモートリポジトリの最新状態をローカルブランチにダウンロード
+```
+git fetch: リモートリポジトリの最新状態をローカルブランチにダウンロードする
+```
 
-$ git fetch: リモートリポジトリの最新状態をローカルブランチにダウンロードする
-C:\source>cd c:\source
-C:\source>git fetch	
+- リモートリポジトリへpush
 
-$ git pull: ローカルブランチを最新化する
-$ cd xxxx
-$ git checkout xxxx
-$ git pull
-
-# リモートリポジトリへpushする。
-
-# 状態確認コマンド
-C:\source>git status	# ファイルの更新状況を確認する
-On branch dev
-Changes to be committed:
-
-C:\source>git log	# コミット履歴を確認する
+### 状態確認コマンド
+git status	# ファイルの更新状況を確認する
+git log	        # コミット履歴を確認する
 
 
-# ブランチ関連コマンド
-C:\source>git branch // ローカルブランチを確認する
-* dev
-  master
-
-C:\source>git branch -r// リモートブランチを確認する
-  origin/dev
-  origin/master
-
-C:\source>git checkout dev // ブランチを変更する
+### ブランチ関連コマンド
+git branch        # ローカルブランチを確認する
+git branch -r     # リモートブランチを確認する
+git checkout xxx  # ブランチを変更する
