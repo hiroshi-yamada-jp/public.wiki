@@ -1,5 +1,5 @@
 ## Tool (Windows環境)
-| 分類 | 名称 | 用途 |備考 |
+| 分類 | 名称 | 用途 |詳細 |
 |:---|:---|:---|:---|
 | IDE| PyCharm  | Python|[[20_PyCharm]] |
 | IDE(Editor)| VSCode |MD/PlantUML/json/OpenAPI |略 |
