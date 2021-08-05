@@ -19,9 +19,11 @@
 ## 言語/フォーマット
 | 分類 | 名称 | 内容 |詳細 |
 |:---|:---|:---|:---|
-| OS| python | |[[20_Python]] |
-| OS| Linux | Ubuntuコマンド |[[50_Linux]] |
-| Cloud| AWS | AWS各種サービス|[[50_AWS]] |
+| Language| python pip | パッケージ管理|[[20_Python_pip]] |
+| Language| python pipenv&pyenv | 仮想環境を使ったパッケージ管理|[[20_Python_pipenv&pyenv]] |
+| Language| python　各種 | サーバ起動など　|[[20_Python_Misc_tips]] |
+| Language| SQL | SQL構文　|[[25_SQL]] |
+
 
 # 備忘録
 ## 番号メモ
