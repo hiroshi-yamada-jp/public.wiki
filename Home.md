@@ -10,7 +10,7 @@
 |:---|:---|:---|:---|
 | IDE| PyCharm  |Python|[[60_PyCharm]] |
 | IDE(Editor)| VSCode |MD/PlantUML/json/OpenAPI |[[60_VSCode]] |
-| 開発Tool | TortoiseGit & Git | Git Client|[[60_git]] |
+| 開発Tool | TortoiseGit & Git | Git Client|[[60_Git]] |
 | 開発Tool | Rlogin |複数VMのSSH接続 |[[60_SSH]] |
 | 開発Tool | WinMerge |ファイル比較ツール |[[60_WinTool]] |
 | 開発Tool | curl | Web Test |[[60_Curl]] |
