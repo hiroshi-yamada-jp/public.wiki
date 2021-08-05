@@ -1,6 +1,6 @@
 # Amazon AWS
 
-## API Gateway
+# API Gateway
 
 < AWS 公式資料>
 - [API Gateway Top](https://aws.amazon.com/jp/api-gateway/)
@@ -9,17 +9,20 @@
 
 ### 1. API設定から検証までの流れ
 
-管理者が事前準備する情報
+<事前準備情報>
+
 - Lambdaへの登録プログラム一式（API処理用）
 - APIスキーマ情報(OpenAPI 3.0) JSONファイル
 - 実行制御情報
 
+<実施手順>
 1. Lambdaへ作成したプログラムを登録する
 2. API G/WでAPIを作成する
 3. API G/WでAPIメソッドとLamdaプログラムの関連付を行う。
 
 ### 2. API G/Wにおける`Lambda統合プロキシ`の意味について
-- 参考 
+
+<参考>
   - Qiita: [API Gateway + Lambda プロキシ結合の使用有無による違い](https://qiita.com/yuuwatanabe/items/a3bd65e709f20574b6db)
 
 <要点> 
@@ -86,7 +89,7 @@ def lambda_handler(event, context):
 6. Lambda関数でimportした関数の動作確認を行う。
 
 
-## AWS Cloud9
+# AWS Cloud9
 ブラウザでコードを記述、実行、デバッグできるクラウドベースの統合開発環境 (IDE)で、JavaScript、Python等の言語に対応しています。
 
 ## セットアップ手順
