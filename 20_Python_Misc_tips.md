@@ -1,9 +1,11 @@
-# Web Server関連
+# Python Tips各種
 
-## 参考記事
+## Web Server(http.server)
+
+### 参考記事
 - [Python の http.server を使って簡単にWebサーバーを立てる](http://blog.serverworks.co.jp/tech/2020/02/11/python-http-server/)
 
-# Python 組み込みwebサーバの起動方法
+### Python 組み込みwebサーバの起動方法
 
 1. Web Serverを起動
 ```
