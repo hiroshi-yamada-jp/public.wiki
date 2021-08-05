@@ -16,6 +16,12 @@
 | 開発Tool | curl | Web Test |[[60_Curl]] |
 | 仮想環境 | Docker Desktop |Docker tool |[[60_Docker]] |
 
+## 言語/フォーマット
+| 分類 | 名称 | 内容 |詳細 |
+|:---|:---|:---|:---|
+| OS| python | |[[20_Python]] |
+| OS| Linux | Ubuntuコマンド |[[50_Linux]] |
+| Cloud| AWS | AWS各種サービス|[[50_AWS]] |
 
 # 備忘録
 ## 番号メモ
