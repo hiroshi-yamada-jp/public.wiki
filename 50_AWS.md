@@ -95,3 +95,24 @@ def lambda_handler(event, context):
 ## セットアップ手順
 - 資料1: [AWS Cloud9の使い方を解説](https://nullpo-dev.net/aws/cloud9/)
 - 資料2: [cloud9でpython学習とpipインストールについて](https://www.acrovision.jp/service/aws/?p=2972)
+
+# Amazon Athena
+Amazon S3上のデータに対して標準SQLを使用してデータ分析を簡易化するインタラクティブなクエリサービス。
+
+<概要資料>
+- AWS: [Amazon Athena](https://aws.amazon.com/jp/athena/)
+- AWS: [Amazon Athena のよくある質問](https://aws.amazon.com/jp/athena/faqs/)：　概要がわかりやすい
+- AWS：[AWS Black Belt Online Seminar： Amazon Athena 資料](https://aws.amazon.com/jp/blogs/news/webinar-bb-amazon-athena-2020/)　：　全容把握に最適
+- [AWS のデータ分析⼊⾨](https://d0.awsstatic.com/events/jp/2017/summit/slide/D4T3-2.pdf) : AWSデータ分析用資料
+
+<利用方法の資料>
+- [AWSサービス「Amazon Athena」とは？](https://www.fenet.jp/aws/column/aws-beginner/301/) : よくまとまっている
+- [Amazon AthenaでS3上のファイルにSQLアクセスしてみる](https://www.tdi.co.jp/miso/amazon-athena-s3-sql) - 図が使える
+- Qiita:[入門 Amazon Athena](https://qiita.com/simonritchie/items/069c75059af3ba2ba914) : AWSコンソールの使い方の参考
+- Qiita:[AWS Athena で CREATE TABLE する](https://qiita.com/yoshiyama_hana/items/3d532c7ecc5f08c0d040) : データごとのデータ定義が参考になりそう
+
+# Amazon Glue
+<概要資料>
+- [AWS Black Belt Online Seminar：AWS Glue](https://www.youtube.com/watch?v=px96mjFoZwM)
+- [AWS Glueを使ってRDSから S3+Athena環境を作ってみよう](https://www.youtube.com/watch?v=sR3vbH1G-tU) : わかりやすく、glue/athenaの実践で使える
+  - 13:40: S3からGlueクローラを作成
