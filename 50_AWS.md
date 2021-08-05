@@ -60,7 +60,7 @@ def lambda_handler(event, context):
     }
 ```
 
-## Amazon Lambda
+# Amazon Lambda
 
 ### 外部ライブラリの利用方法
 #### Layerへのライブラリの登録方法#1
