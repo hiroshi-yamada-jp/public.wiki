@@ -60,16 +60,20 @@ set HTTPS_PROXY=proxy.xxx.com:8080
 ## リモート環境のPythonインタプリタを使ってデバッグする方法
 以下に概略手順を示す。
 
-
 1. リモートサーバのSSH接続設定：　リモートサーバとSSH接続を有効にする設定を行う
 2. リモートサーバのpythonインタプリタを設定する：　リモートサーバ上のPythonインタプリタを利用する設定を行う
 3. リモートサーバへローカル環境のファイルを転送する：　リモートサーバにローカル環境と同じディレクトリ構成になる様にファイル転送する
 4. 任意ファイルのデバッグを行う
 5. バグが出たら、ローカルファイルを修正し、再度3～4を繰り返す。
 
+<注意>
+- 現時点では、SSHサーバを設定する際に、二段階認証は、正規サポートしていない。（裏技はありそう）
 
-### 1. リモートサーバへのSSH接続設定[ファイル > 設定 > ツール > SSH 設定]　※　二段階認証は、非サポート
-1-1. SSHサーバ設定：[SSH構成を作成する](https://pleiades.io/help/pycharm/create-ssh-configurations.html)
+
+### 1. リモートサーバへのSSH接続設定[ファイル > 設定 > ツール > SSH 設定]　
+
+1-1. SSHサーバ設定
+- 参考：[SSH構成を作成する](https://pleiades.io/help/pycharm/create-ssh-configurations.html)
 ```
   1. ファイル > 設定 > ツール > SSH 設定を選択
   2. +クリックで設定を新規作成
@@ -80,7 +84,9 @@ set HTTPS_PROXY=proxy.xxx.com:8080
   4. 接続テストを実行し、接続設定を確認  
 ```
 
-1-2. SSHサーバの接続：[SSH ターミナルを実行](https://pleiades.io/help/pycharm/running-ssh-terminal.html)
+1-2. SSHサーバの接続
+- 参考：[SSH ターミナルを実行](https://pleiades.io/help/pycharm/running-ssh-terminal.html)
+
 ```
   1. ツール > SSHセッションの開始を選択
   2. 接続先のサーバを選択する
