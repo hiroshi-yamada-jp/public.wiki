@@ -57,8 +57,14 @@ set HTTPS_PROXY=proxy.xxx.com:8080
   3. 変換したい改行コードを選択する
 ```
 
-### リモートサーバへのSSH接続[ファイル > 設定 > ツール > SSH 設定]　※　二段階認証は、非サポート
-1. SSHサーバ設定：[SSH構成を作成する](https://pleiades.io/help/pycharm/create-ssh-configurations.html)
+## リモート環境のデバッグ方法
+1. リモートサーバのSSH接続設定
+2. リモートサーバへローカル環境のファイルを転送する
+3. リモートサーバのpythonインタプリタを設定する
+4. 任意ファイルのデバッグを行う
+
+### 1. リモートサーバへのSSH接続設定[ファイル > 設定 > ツール > SSH 設定]　※　二段階認証は、非サポート
+1-1. SSHサーバ設定：[SSH構成を作成する](https://pleiades.io/help/pycharm/create-ssh-configurations.html)
 ```
   1. ファイル > 設定 > ツール > SSH 設定を選択
   2. +クリックで設定を新規作成
@@ -69,14 +75,14 @@ set HTTPS_PROXY=proxy.xxx.com:8080
   4. 接続テストを実行し、接続設定を確認  
 ```
 
-2. SSHサーバの接続：[SSH ターミナルを実行](https://pleiades.io/help/pycharm/running-ssh-terminal.html)
+1-2. SSHサーバの接続：[SSH ターミナルを実行](https://pleiades.io/help/pycharm/running-ssh-terminal.html)
 ```
   1. ツール > SSHセッションの開始を選択
   2. 接続先のサーバを選択する
   3. サーバに接続されたターミナルが表示される
 ```
 
-### リモートサーバのPythonを利用してデバッグする　※　二段階認証は、非サポート
+### リモートサーバのPythonインタプリタを設定する
 1. 初期設定：[SSH を使用してインタープリターを構成する](https://pleiades.io/help/pycharm/configuring-remote-interpreters-via-ssh.html)
 ```
   1. ファイル > 設定 > プロジェクト > Python インタープリター を選択
@@ -89,7 +95,7 @@ set HTTPS_PROXY=proxy.xxx.com:8080
 ```
 
 
-### Pipenv環境の構築
+## Pipenv環境の構築
 参考：
 - pycharm:[Pipenv 環境を構成する](https://pleiades.io/help/pycharm/pipenv.html)
 - Qiita: [Windows環境でPycharmにPipenvをセットアップ](https://qiita.com/mairu/items/879ceaafcdce6e5e2e3e)
