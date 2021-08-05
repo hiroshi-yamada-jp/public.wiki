@@ -3,11 +3,12 @@
 |:---|:---|:---|:---|
 | OS| Windows | DOSコマンド|[[50_Windows]] |
 | OS| Linux | Ubuntuコマンド |[[50_Linux]] |
+| Cloud| AWS | AWS各種サービス|[[50_AWS]] |
 
 ## Tool
 | 分類 | 名称 | 用途 |詳細 |
 |:---|:---|:---|:---|
-| IDE| PyCharm  |Python|[[20_PyCharm]] |
+| IDE| PyCharm  |Python|[[60_PyCharm]] |
 | IDE(Editor)| VSCode |MD/PlantUML/json/OpenAPI |[[60_VSCode]] |
 | 開発Tool | TortoiseGit & Git | Git Client|[[60_git]] |
 | 開発Tool | Rlogin |複数VMのSSH接続 |[[60_SSH]] |
