@@ -56,28 +56,45 @@ VERSION="18.04.5 LTS (Bionic Beaver)"
 (以下略)
 ```
 
-### ネットワーク情報
+### ホスト管理
+
+1. hostnameコマンド
+```
+$ hostname -h
+Usage: hostname [-b] {hostname|-F file}         set host name (from file)
+       hostname [-a|-A|-d|-f|-i|-I|-s|-y]       display formatted name
+       hostname                                 display host name
+       {yp,nis,}domainname {nisdomain|-F file}  set NIS domain name (from file)
+       {yp,nis,}domainname                      display NIS domain name
+       dnsdomainname                            display dns domain name
+       hostname -V|--version|-h|--help          print info and exit
+
+Program options:
+    -a, --alias            alias names
+    -A, --all-fqdns        all long host names (FQDNs)
+    -b, --boot             set default hostname if none available
+    -d, --domain           DNS domain name
+    -f, --fqdn, --long     long host name (FQDN)
+    -F, --file             read host name or NIS domain name from given file
+    -i, --ip-address       addresses for the host name
+    -I, --all-ip-addresses all addresses for the host
+    -s, --short            short host name
+    -y, --yp, --nis        NIS/YP domain name
+```
+
+
+### ネットワーク管理
 
 1. nmapコマンド（ポートチェック）
 ```
+### 必要に応じてnmapをインストール
 $ sudo apt update
-# nmapパッケージのインストール
 $ sudo apt install -y nmap
 # 自ホストの利用ポート一覧の表示
 $ sudo nmap -sTU localhost
 ```
 
-
-### ネットワーク情報
-
-1. nmapコマンド（ポートチェック）
-```
-$ sudo apt update
-# nmapパッケージのインストール
-$ sudo apt install -y nmap
-# 自ホストの利用ポート一覧の表示
-$ sudo nmap -sTU localhost
-```
+2. ifconfigコマンド
 
 ## ユーザ管理
 
@@ -155,8 +172,6 @@ sudo apt full-upgrade
 # 他パッケージ削除で不要となったパッケージを削除
 sudo apt autoremove
 ```
-
-
 
 ---------------------
 ## WSL編
