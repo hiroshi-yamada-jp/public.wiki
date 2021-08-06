@@ -6,6 +6,12 @@
 - GAMMASOFT:[Pythonライブラリのインストール － pipの使い方](https://gammasoft.jp/python/python-library-install/)
 - GAMMASOFT:[pip installでエラーになりインストールできない場合（Windows）](https://gammasoft.jp/support/pip-install-error/)
 
+## Proxy環境の変数設定(Win環境)
+```cmd
+set HTTP_PROXY=http://proxy.xxx.com:8080
+set HTTPS_PROXY=https://proxy.xxx.com:8080
+```
+
 ## pipのインストール 
 ### Linux(Ubuntu)環境
 ```
@@ -108,8 +114,63 @@ Collecting urllib3!=1.25.0,!=1.25.1,<1.26,>=1.21.1
   pip check
 ```
 
-## Proxy環境の変数設定
-```cmd
-set HTTP_PROXY=http://proxy.xxx.com:8080
-set HTTPS_PROXY=https://proxy.xxx.com:8080
+------------------------
+# Offline環境でインストール
+
+## Linux
+
+```shell
+#!/bin/sh
+# +--------------------------------------------------------------------+
+# | DESCRIPTION: | Offline installer by pip command on linux/Unix
+# +--------------+-----------------------------------------------------+ 
+
+python3 -V
+pip3 uninstall -y -r "requirements.txt"
+pip3 list
+
+sleep 1s
+echo "=== Install package for requests"
+pip3 install --no-deps requests-2.24.0-py2.py3-none-any.whl
+pip3 install --no-deps urllib3-1.25.10-py2.py3-none-any.whl
+pip3 install --no-deps certifi-2020.6.20-py2.py3-none-any.whl
+pip3 install --no-deps idna-2.10-py2.py3-none-any.whl
+pip3 install --no-deps chardet-3.0.4-py2.py3-none-any.whl
+sleep 1s
+pip3 list
+echo "=== Check results of pip check (No broken requirements found.)"
+pip3 check
 ```
+
+## Windows環境
+
+```
+@ECHO OFF
+REM +--------------------------------------------------------------------+
+REM | DESCRIPTION: | Offline installer by pip command on windows x64(x86)
+REM +--------------+-----------------------------------------------------+ 
+ 
+cd /d %~dp0
+pushd %~dp0
+
+py -V
+timeout /t 1 && echo "Start to install library by pip"
+pip uninstall -y -r "requirements.txt"
+pip list
+
+timeout /t 3 && echo "=== Install package for requests"
+pip install --no-deps requests-2.24.0-py2.py3-none-any.whl
+pip install --no-deps urllib3-1.25.10-py2.py3-none-any.whl
+pip install --no-deps certifi-2020.6.20-py2.py3-none-any.whl
+pip install --no-deps idna-2.10-py2.py3-none-any.whl
+pip install --no-deps chardet-3.0.4-py2.py3-none-any.whl
+
+timeout /t 1 && echo "Finish to install library"
+pip list
+echo "Check results of pip check (No broken requirements found.)"
+pip check
+```
+
+
+
+
