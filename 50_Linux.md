@@ -18,18 +18,19 @@
 - [pemファイルとppkファイルの相互変換](https://ryoheihey.com/pem-ppk-2/525/)
 - Qiita:[ssh公開鍵認証設定まとめ](https://qiita.com/ir-yk/items/af8550fea92b5c5f7fca)
 
+------------------------------------
+## マシン管理
 
-## OS情報確認
+### OS情報
 1. uname コマンド
 ```
+## 実行例
 $ uname -a
 Linux vdi-win10-3-494 4.4.0-19041-Microsoft #488-Microsoft Mon Sep 01 13:43:00 PST 2020 x86_64 x86_64 x86_64 GNU/Linux
 
-# 利用方法
-uname --help
+## オプション
+$ uname --help
 Usage: uname [OPTION]...
-Print certain system information.  With no OPTION, same as -s.
-
   -a, --all                print all information, in the following order,
                              except omit -p and -i if unknown:
   -s, --kernel-name        print the kernel name
@@ -55,6 +56,28 @@ VERSION="18.04.5 LTS (Bionic Beaver)"
 (以下略)
 ```
 
+### ネットワーク情報
+
+1. nmapコマンド（ポートチェック）
+```
+$ sudo apt update
+# nmapパッケージのインストール
+$ sudo apt install -y nmap
+# 自ホストの利用ポート一覧の表示
+$ sudo nmap -sTU localhost
+```
+
+
+### ネットワーク情報
+
+1. nmapコマンド（ポートチェック）
+```
+$ sudo apt update
+# nmapパッケージのインストール
+$ sudo apt install -y nmap
+# 自ホストの利用ポート一覧の表示
+$ sudo nmap -sTU localhost
+```
 
 ## ユーザ管理
 
@@ -63,7 +86,6 @@ VERSION="18.04.5 LTS (Bionic Beaver)"
 - Qiita:[Ubuntuでユーザーの確認・追加・削除・sudoに追加](https://qiita.com/RYOSKATE/items/81b564b2ab281ec7f27d)
 
 1. 新規ユーザ作成
-
 ```
 形式：adduser <user_name>
 
@@ -134,17 +156,7 @@ sudo apt full-upgrade
 sudo apt autoremove
 ```
 
---------------------------
-## Network管理
 
-### nmapコマンド（ポートチェック）
-```
-$ sudo apt update
-# nmapパッケージのインストール
-$ sudo apt install -y nmap
-# 自ホストの利用ポート一覧の表示
-$ sudo nmap -sTU localhost
-```
 
 ---------------------
 ## WSL編
