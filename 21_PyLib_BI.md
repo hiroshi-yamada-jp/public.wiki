@@ -1,6 +1,5 @@
 ## SciPy
 - 公式(英文）:[[SciPy.org]](https://www.scipy.org/)
-  - [[SciPy library]](https://www.scipy.org/scipylib/index.html)
 
 ## NumPy
 - 公式(英文）:[[NumPy]](http://www.numpy.org/)
