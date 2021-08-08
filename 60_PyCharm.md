@@ -58,8 +58,8 @@ set HTTPS_PROXY=proxy.xxx.com:8080
 ```
 
 ## Git連携
-
-
+- [[Git リポジトリをセットアップする]](https://pleiades.io/help/pycharm/set-up-a-git-repository.html)
+- [[GitHub でホストされているプロジェクトを管理する]](https://pleiades.io/help/pycharm/manage-projects-hosted-on-github.html)
 
 
 ## リモートサーバの設定
