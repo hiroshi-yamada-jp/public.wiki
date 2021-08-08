@@ -61,31 +61,19 @@ Pythonモジュールから自動的にドキュメント(docstringを抽出）�
     return True
 ```
 
-
 ## 変数のスコープ
-### 注意点
-- Global変数とLocal変数に同じ名前を使う場合に注意が必要。
-特にif __name__ == "__main__":　以下の変数を定義すると、グローバル変数定義となり、モジュール内ではちゃんと動作するが、モジュール外から呼ぶと変数がみつからずエラーとなる場合がある。
-これを防ぐには if __name__ == "__main__":　以下には、特別な変数名(main_xx等）を使うか、または関数定義を別に行い、これをコールすればグローバル変数は汚染されずらくなる。
 
 -参考記事
---[[Python: 関数のスコープは3層入れ子構造（ネスト）の具体例で理解しよう>https://snowtree-injune.com/2018/07/28/post-662/]]
---[[Pythonのスコープ（グローバル変数とローカル変数）のルール>https://www.headboost.jp/python-scope-global-local-variables/]]
+  - [[Python: 関数のスコープは3層入れ子構造（ネスト）の具体例で理解しよう]](https://snowtree-injune.com/2018/07/28/post-662/)
+  - [[Pythonのスコープ（グローバル変数とローカル変数）のルール]](https://www.headboost.jp/python-scope-global-local-variables/)
+  - [[if __name__ == '__main__' の下にコードをダラダラと書く人、挙手しなさい]](https://qiita.com/pashango2/items/57d8a08e53a4548fb5a)
 
---[[if __name__ == '__main__' の下にコードをダラダラと書く人、挙手しなさい>https://qiita.com/pashango2/items/57d8a08e53a4548fb5ad]]
-
----要点：　if __name__ == '__main__'下はグローバルスコープであり、そこで定義された変数は、すべてグローバル変数になる
-
+-要点
+  - if __name__ == '__main__'下はグローバルスコープであり、そこで定義された変数は、すべてグローバル変数になる
 
 ## ロギング
 
 - Qiita:[[Pythonでロギングをきちんと]](https://qiita.com/ryskiwt/items/3fe59abd1c92eaf5f85d)
 - Qiita:[[ログ出力のための print と import logging はやめてほしい]](https://qiita.com/amedama/items/b856b2f30c2f38665701)
-
-
-
-
-
-
 
 
