@@ -32,7 +32,6 @@
   - [[3.2. Sympy : Python での代数計算]](http://www.turbare.net/transl/scipy-lecture-notes/packages/sympy.html)
   - [[3.5. Mayavi による 3D プロット]](http://www.turbare.net/transl/scipy-lecture-notes/packages/3d_plotting/index.html)
 
-
 ### note.nkmk.me
--[[Python, SymPyの使い方（因数分解、方程式、微分積分など）]](https://note.nkmk.me/python-sympy-factorization-solve-equation/)
--[[Python, NumPyで行列の演算（逆行列、行列式、固有値など）]](https://note.nkmk.me/python-numpy-matrix/)
+- [[Python, SymPyの使い方（因数分解、方程式、微分積分など）]](https://note.nkmk.me/python-sympy-factorization-solve-equation/)
+- [[Python, NumPyで行列の演算（逆行列、行列式、固有値など）]](https://note.nkmk.me/python-numpy-matrix/)
