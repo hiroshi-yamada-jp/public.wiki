@@ -28,8 +28,7 @@
 - Qiita:[[Python 3でのファイルのimportのしかたまとめ]](https://qiita.com/karadaharu/items/37403e6e82ae4417d1b3)
 
 ## PyDoc
--pydocとは？
-python標準で付随するドキュメンテーションツールです。
+python標準で付随するドキュメンテーションツール。
 Pythonモジュールから自動的にドキュメント(docstringを抽出）を生成します。生成されたドキュメントをテキスト形式でコンソールに表示したり、 Web ブラウザにサーバとして提供したり、HTMLファイルとして保存したりできます。
 
 - [[pydoc公式]](https://docs.python.org/ja/3.7/library/pydoc.html)
