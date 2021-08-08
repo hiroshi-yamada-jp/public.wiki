@@ -1,5 +1,3 @@
-#contents
-
 # pipコマンド
 
 ## Reference:
