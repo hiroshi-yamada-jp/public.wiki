@@ -11,12 +11,12 @@
 
 ## 一般サイト
 - note.nkmk.me:[[Top]](https://note.nkmk.me/python/)
--- 対象：中上級者向け Python専門サイト
--- 評価：　★★★　リファレンスとして役に立つ使い方が色々記載されており、内容も奥が深く使える
+    - 対象：中上級者向け Python専門サイト
+    - 評価：　★★★　リファレンスとして役に立つ使い方が色々記載されており、内容も奥が深く使える
 
-- 自調自考の旅: [[サイトマップ>https://own-search-and-study.xyz/%E3%82%B5%E3%82%A4%E3%83%88%E3%83%9E%E3%83%83%E3%83%97/]]
--- 対象：中上級者向け Python専門サイト
--- 評価：　★★☆　内容が深いので実装時に参考になる。特にPandasは使える。
+- 自調自考の旅: [[サイトマップ]](https://own-search-and-study.xyz/%E3%82%B5%E3%82%A4%E3%83%88%E3%83%9E%E3%83%83%E3%83%97/)
+    - 対象：中上級者向け Python専門サイト
+    - 評価：　★★☆　内容が深いので実装時に参考になる。特にPandasは使える。
 
 -[[Python ヒッチハイク・ガイド>http://python-guideja.readthedocs.io/ja/latest/index.html]] 
 -- 対象：中上級者向け Python専門サイト
