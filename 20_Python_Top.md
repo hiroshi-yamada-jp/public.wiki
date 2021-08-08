@@ -6,9 +6,7 @@
 
 ## Anaconda Python
 - Anaconda Python公式（英）:[[Top]](https://www.anaconda.com/)
-
-日本語参考文献
--[[https://www.python.jp/install/anaconda/index.html]]
+- [[日本語参考文献]](https://www.python.jp/install/anaconda/index.html)
 
 # 技術情報
 
