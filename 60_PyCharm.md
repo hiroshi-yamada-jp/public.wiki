@@ -22,7 +22,7 @@
     PORT: xxxx
 ```
 
-### Proxy環境のPIP用の変数設定(Windows用)
+### Proxy環境のPIP用の環境変数設定(Windows用)
 ```cmd
 set HTTP_PROXY=proxy.xxx.com:8080
 set HTTPS_PROXY=proxy.xxx.com:8080
