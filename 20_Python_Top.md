@@ -20,7 +20,7 @@
  | [[入門編]](http://www.python.ambitious-engineer.com/introduction-index)
  | [[応用編]](http://www.python.ambitious-engineer.com/application)
 
-- とほほのWWW入門:[[Top]](http://tohoho-web.com/www.htm) | [[Python]](http://tohoho-web.com/python/index.html
+- とほほのWWW入門:[[Top]](http://tohoho-web.com/www.htm) | [[Python]](http://tohoho-web.com/python/index.html)
 
 ## ユーザ定義モジュールのパッケージ化
 -HatenaBlog:Python入門[[モジュールとパッケージ]](http://python-works.hatenablog.com/entry/2017/01/23/022416)
