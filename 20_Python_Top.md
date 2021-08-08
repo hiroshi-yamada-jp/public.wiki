@@ -3,11 +3,9 @@
 
 日本語ドキュメント
 - [[Python Japan]](https://www.python.jp/index.html)
--[[Python ドキュメント>https://docs.python.jp/3/index.html]]
--[[総合目次>https://docs.python.jp/3/library/index.html]] 
--[[ABC索引>https://docs.python.jp/3/genindex.html]]
--[[プログラミング FAQ>https://docs.python.jp/3.3/faq/programming.html#id1]]
--[[ライブラリリファレンス>https://docs.python.jp/3/library/index.html]]
+  - [[Python ドキュメント]](https://docs.python.jp/3/index.html)
+  - [[総合目次]](https://docs.python.jp/3/library/index.html)
+  - [[ライブラリリファレンス]](https://docs.python.jp/3/library/index.html)
 
 ## Anaconda Python
 -Anaconda Python公式（英）:[[Top>https://www.anaconda.com/]]
