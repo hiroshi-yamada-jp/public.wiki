@@ -19,26 +19,21 @@
 - [[Python ヒッチハイク・ガイド]](http://python-guideja.readthedocs.io/ja/latest/index.html)
     -- 内容的に高度でかなり使える。　(ライブラリ選定・開発環境・パッケージ等）
 
--Python-izm: [[Top]](https://www.python-izm.com/introduction/)
--- 対象：初～中級者向け Python専門サイト
--- 評価：　★☆　内容全般を網羅しており、初学段階では使いやすい
+- Python-izm: [[Top]](https://www.python-izm.com/introduction/)
+    - 内容全般を網羅しており、初学段階では使いやすい
 
--[[Python学習講座>http://www.python.ambitious-engineer.com/]]
---[[入門編>http://www.python.ambitious-engineer.com/introduction-index]]
---[[応用編>http://www.python.ambitious-engineer.com/application]]
--- 対象：中上級者向け Python専門サイト
--- 部分的に役に立ちそう
+- [[Python学習講座]](http://www.python.ambitious-engineer.com/)
+  - [[入門編]](http://www.python.ambitious-engineer.com/introduction-index)
+  - [[応用編]](http://www.python.ambitious-engineer.com/application)
 
-- とほほのWWW入門:[[Top>http://tohoho-web.com/www.htm]]
---[[Python>http://tohoho-web.com/python/index.html]]
--- JS/JAVA/PHP等の総合サイト
+- とほほのWWW入門:[[Top]](http://tohoho-web.com/www.htm)
+  - [[Python]](http://tohoho-web.com/python/index.html
 
-# ユーザ定義モジュールのパッケージ化
-## 参考情報
--HatenaBlog:[[Python入門 - モジュールとパッケージ>http://python-works.hatenablog.com/entry/2017/01/23/022416]] ＠2017-01-23
+## ユーザ定義モジュールのパッケージ化
+-HatenaBlog:[[Python入門 - モジュールとパッケージ>http://python-works.hatenablog.com/entry/2017/01/23/022416]]
 
-# Pythonで実行ファイル形式を作成する方法 [#ie9893ef]
--実施手順
+# Pythonで実行ファイル形式を作成する方法 
+- 実施手順
 
 + Pyinstallerパッケージをインストール
 + exeファイルへ変換する
