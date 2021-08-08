@@ -34,13 +34,11 @@
 ```
 
 - 参考記事
-  - [[pythonをwindows環境で動作するexeファイルにする]](https://www.sejuku.net/blog/65881)
   - [[pythonスクリプトをexeに変換する（つまづきポイントまとめ）]](https://qiita.com/pocket_kyoto/items/80a1ac0e46819d90737f)
 
 
 ## Web Server(http.server)
 
-### 参考記事
 - [Python の http.server を使って簡単にWebサーバーを立てる](http://blog.serverworks.co.jp/tech/2020/02/11/python-http-server/)
 
 ### Python 組み込みwebサーバの起動方法
