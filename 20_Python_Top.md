@@ -17,10 +17,10 @@
 - [[Python ヒッチハイク・ガイド]](http://python-guideja.readthedocs.io/ja/latest/index.html)
     -- 内容的に使える。　(ライブラリ選定・開発環境・パッケージ等）
 - [[Python学習講座]](http://www.python.ambitious-engineer.com/)
-  [[入門編]](http://www.python.ambitious-engineer.com/introduction-index)
-  [[応用編]](http://www.python.ambitious-engineer.com/application)
+ | [[入門編]](http://www.python.ambitious-engineer.com/introduction-index)
+ | [[応用編]](http://www.python.ambitious-engineer.com/application)
 
-- とほほのWWW入門:[[Top]](http://tohoho-web.com/www.htm) |  [[Python]](http://tohoho-web.com/python/index.html
+- とほほのWWW入門:[[Top]](http://tohoho-web.com/www.htm) | [[Python]](http://tohoho-web.com/python/index.html
 
 ## ユーザ定義モジュールのパッケージ化
 -HatenaBlog:[[Python入門 - モジュールとパッケージ>http://python-works.hatenablog.com/entry/2017/01/23/022416]]
