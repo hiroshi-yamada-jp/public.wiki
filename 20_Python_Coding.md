@@ -40,10 +40,11 @@ Pythonモジュールから自動的にドキュメント(docstringを抽出）�
 - [[GoogleスタイルのPython Docstringsの例]](http://www.sphinx-doc.org/ja/stable/ext/example_google.html)
 
 - [[NumPy および Google スタイルの docstring をドキュメントに取り込む]](http://www.sphinx-doc.org/ja/stable/ext/napoleon.html)
-
+- [[Example NumPy Style Python Docstrings]](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_numpy.html#example-numpy)
 
 - Googleスタイルの記載例
 
+```
  def func(arg1, arg2):
     """Summary line.
  
@@ -58,12 +59,7 @@ Pythonモジュールから自動的にドキュメント(docstringを抽出）�
  
     """
     return True
-
-
-
-**NumPyスタイルの書き方 [#sf5ba8e5]
--英語：[[Example NumPy Style Python Docstrings>https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_numpy.html#example-numpy]]
-
+```
 
 
 ## 変数のスコープ
