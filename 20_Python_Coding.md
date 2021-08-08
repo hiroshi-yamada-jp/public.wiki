@@ -1,6 +1,4 @@
 ## PEP8:コーディングスタイル
--PEP8とは：　Pythonのコーディング規約
-
 - PEP8スタイルガイド :[[日本語訳]](http://pep8-ja.readthedocs.io/ja/latest)
   - [[コメント]](https://pep8-ja.readthedocs.io/ja/latest/#id19)
   - [[命名規約]](https://pep8-ja.readthedocs.io/ja/latest/#id23)
@@ -12,24 +10,20 @@
 
 
 ## シェバング（shebang）：コードの先頭に記載する [#u644bb59]
+- 利用方法
+  - 作成ファイルはシェバン行の後に、以下のようにコメント行を記載する。
+  - Python3ではエンコーディング指定がなくても、デフォルトでUTF-8とみなされる
 
--Shebang（シバンまたはシェバン）とは？
-実行時にインタプリタを指定するもの
-
-
--利用方法
-作成ファイルはシェバン行の後に、以下のようにコメント行を記載する。
-Python3ではエンコーディング指定がなくても、デフォルトでUTF-8とみなされる。
-
+```
  #!/usr/bin/env python     <-- シェバング行
  # -*- coding: utf-8 -*-   <-- コーディングをutf-8で行う事を明示的に通知
- 
+```
 
 - 参考記事
---[[Pythonプログラムの先頭行の #! シバン（Shebang）について>https://gammasoft.jp/python/python-shebang/]]
+  - [[Pythonプログラムの先頭行の #! シバン（Shebang）について]](https://gammasoft.jp/python/python-shebang/)
 
 
-* import文の書き方 [#d1d45b71]
+## import文の書き方
 -一般的なimport文の参考
 --[[Python from・importの基本的な使い方>https://pg-chain.com/python-from-import]] 
 
@@ -54,7 +48,7 @@ Python3ではエンコーディング指定がなくても、デフォルトでU
 
 
 
-* PyDoc[#g07285ae]
+## PyDoc
 -pydocとは？
 python標準で付随するドキュメンテーションツールです。
 Pythonモジュールから自動的にドキュメント(docstringを抽出）を生成します。生成されたドキュメントをテキスト形式でコンソールに表示したり、 Web ブラウザにサーバとして提供したり、HTMLファイルとして保存したりできます。
