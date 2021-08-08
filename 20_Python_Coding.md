@@ -23,28 +23,21 @@
   - [[Pythonプログラムの先頭行の #! シバン（Shebang）について]](https://gammasoft.jp/python/python-shebang/)
 
 
-## import文の書き方
--一般的なimport文の参考
---[[Python from・importの基本的な使い方>https://pg-chain.com/python-from-import]] 
-
--自己モジュールをimportする際の参考
---Qiita:[[Python 3でのファイルのimportのしかたまとめ>https://qiita.com/karadaharu/items/37403e6e82ae4417d1b3]] 
+## import文
+- [[Python from・importの基本的な使い方]](https://pg-chain.com/python-from-import) 
+- Qiita:[[Python 3でのファイルのimportのしかたまとめ]](https://qiita.com/karadaharu/items/37403e6e82ae4417d1b3)
 
 例1. 同じディレクトリにあるファイル名(module)のインポート
- import module         #　
+ import module 
  
  module.func()         # モジュールの機能呼び出し
 
 例2. 下位ディレクトリ(=dir1)にあるファイル名(=module)のインポート
--良い例1
  form dir1 import module
- 
- module.func()         # モジュールの機能(=func())呼び出し
+ module.func()
 
--良い例2
  import dir.module
- 
- dir.module.func()     # モジュールの機能(=func())呼び出し
+ dir.module.func()
 
 
 
