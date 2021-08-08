@@ -1,3 +1,4 @@
+# 技術情報
 ## PSF Python
 - PSF Python公式（英):[[Top]](https://www.python.org/)
 - [[Python Japan]](https://www.python.jp/index.html)
@@ -8,11 +9,8 @@
 - Anaconda Python公式（英）:[[Top]](https://www.anaconda.com/)
 - [[日本語参考文献]](https://www.python.jp/install/anaconda/index.html)
 
-# 技術情報
-
-## Python技術情報
-
-- note.nkmk.me:[[Top>https://note.nkmk.me/python/]]
+## 一般サイト
+- note.nkmk.me:[[Top]](https://note.nkmk.me/python/)
 -- 対象：中上級者向け Python専門サイト
 -- 評価：　★★★　リファレンスとして役に立つ使い方が色々記載されており、内容も奥が深く使える
 
