@@ -1,7 +1,5 @@
 ## PSF Python
--PSF Python公式（英）：[[Top>https://www.python.org/]]
-
-日本語ドキュメント
+- [[PSF Python公式（英）]](https://www.python.org/)
 - [[Python Japan]](https://www.python.jp/index.html)
   - [[Python ドキュメント]](https://docs.python.jp/3/index.html)
   - [[総合目次]](https://docs.python.jp/3/library/index.html)
