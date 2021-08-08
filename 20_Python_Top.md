@@ -25,26 +25,18 @@
 ## ユーザ定義モジュールのパッケージ化
 -HatenaBlog:Python入門[[モジュールとパッケージ]](http://python-works.hatenablog.com/entry/2017/01/23/022416)
 
-# Pythonで実行ファイル形式を作成する方法 
-- 実施手順
-
-+ Pyinstallerパッケージをインストール
-+ exeファイルへ変換する
+##  Pythonで実行ファイル形式を作成する方法 
+1. Pyinstallerパッケージをインストール
+2. exeファイルへ変換する
+```
  pyinstaller file-name.py  --onefile
- 
  --onefile: exeを一つのファイルにまとめるオプション
+```
 
--注意事項
---変換したexeファイルの起動が遅い場合
-> PyInstallerでexe化する場合、実行環境にインストールされている外部モジュールが全て取り込まれてしまう。　このため、exe化する際には本当に必要な外部むジュールのみインストールした環境でexe化を行うと、ファイルサイズも小さくなり、起動も多少は早くなる。
- 
 - 参考記事
---[[pythonをwindows環境で動作するexeファイルにする>https://www.sejuku.net/blog/65881]]
+  - [[pythonをwindows環境で動作するexeファイルにする]](https://www.sejuku.net/blog/65881)
+  - [[pythonスクリプトをexeに変換する（つまづきポイントまとめ）]](https://qiita.com/pocket_kyoto/items/80a1ac0e46819d90737f)
 
---[[pythonスクリプトをexeに変換する（つまづきポイントまとめ）>https://qiita.com/pocket_kyoto/items/80a1ac0e46819d90737f]]
-
-
-# Python Tips各種
 
 ## Web Server(http.server)
 
@@ -66,4 +58,3 @@ python -m json.tool --help
  or 
 echo '{"key": "value"}' | python -m json.tool
 ```
-
