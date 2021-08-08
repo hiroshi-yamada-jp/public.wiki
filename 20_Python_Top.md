@@ -25,7 +25,7 @@
 ## ユーザ定義モジュールのパッケージ化
 -HatenaBlog:Python入門[[モジュールとパッケージ]](http://python-works.hatenablog.com/entry/2017/01/23/022416)
 
-##  Pythonで実行ファイル形式を作成する方法 
+##  PythonでWindows実行ファイルを作成する方法 
 1. Pyinstallerパッケージをインストール
 2. exeファイルへ変換する
 ```
