@@ -23,7 +23,7 @@
 - とほほのWWW入門:[[Top]](http://tohoho-web.com/www.htm) | [[Python]](http://tohoho-web.com/python/index.html
 
 ## ユーザ定義モジュールのパッケージ化
--HatenaBlog:[[Python入門 - モジュールとパッケージ>http://python-works.hatenablog.com/entry/2017/01/23/022416]]
+-HatenaBlog:Python入門[[モジュールとパッケージ]](http://python-works.hatenablog.com/entry/2017/01/23/022416)
 
 # Pythonで実行ファイル形式を作成する方法 
 - 実施手順
