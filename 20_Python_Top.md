@@ -2,7 +2,7 @@
 -PSF Python公式（英）：[[Top>https://www.python.org/]]
 
 日本語ドキュメント
--[[Python Japan>https://www.python.jp/index.html]]
+- [[Python Japan]](https://www.python.jp/index.html)
 -[[Python ドキュメント>https://docs.python.jp/3/index.html]]
 -[[総合目次>https://docs.python.jp/3/library/index.html]] 
 -[[ABC索引>https://docs.python.jp/3/genindex.html]]
