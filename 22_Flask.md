@@ -74,7 +74,7 @@ Qiita:
 - 比較的シンプルなChatアプリ。作者は以下と同じ。少し古いが参考にはなる。
 
 ### Github:[miguelgrinberg/Flask-SocketIO](https://github.com/miguelgrinberg/Flask-SocketIO)
-- この内容が正しく理解できれば、応用プログラムがかけそう。簡単に動作させらるがライブラリを色々使っており、奥が深い。
+- 内容が正しく理解できれば、応用プログラムがかけそう。簡単に動作可能だが色々なライブラリを使っており、参考になる
 - Qiita:[Flask-SocketIOでWebSocketアプリケーション](https://qiita.com/nanakenashi/items/6497caf1c56c36f47be9)
   上記プロプログラムをネタにした日本語記事。コードの解釈部分が参考になるかも。
 
