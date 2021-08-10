@@ -27,7 +27,7 @@
   - [Quickstart](https://flask-restful.readthedocs.io/en/latest/quickstart.html)
   - github:[flask-restful](https://github.com/flask-restful/flask-restful)
 
-[Flask-SocketIO公式(英)](https://flask-socketio.readthedocs.io/)
+- [Flask-SocketIO公式(英)](https://flask-socketio.readthedocs.io/)
 : FlaskでsocketIOをより簡単に利用可能にするライブラリ
   - github:[Flask-SocketIO](https://github.com/miguelgrinberg/Flask-SocketIO)
   - [python-socketio](https://python-socketio.readthedocs.io/) : python-socketio本体
