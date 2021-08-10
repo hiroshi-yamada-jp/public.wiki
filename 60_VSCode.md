@@ -7,9 +7,6 @@
 - Qiita:[[VSCode に必ず入れておきたい拡張機能]](https://qiita.com/ucan-lab/items/e85931bf8276da43cc97)
 - Qiita:[[VS CodeでDocker開発コンテナを便利に使おう]](https://qiita.com/Yuki_Oshima/items/d3b52c553387685460b0)
 
-- Zenn:[[VSCodeでSwaggerViewerを導入する]](https://zenn.dev/nekoniki/articles/acd946cc349d1e)
-- Zenn:[[VScodeでOpenAPIを書くために便利なプラグイン一覧]](https://zenn.dev/s_t_pool/articles/954dfe51b950c18d08e9)
-
 
 -------------------------
 # VSCodeでPlantUMLを利用
@@ -89,13 +86,15 @@ Foo -> Foo7: To queue
 
 ---------------------------------------------
 
-# VSCodeでSwaggerを利用する
+# VSCodeでSwaggerを利用
 
 ### 参考情報
 - 公式：[Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer)
 - 公式：[OpenAPI (Swagger) Editor](https://omathin.com/2020/08/01/visualstudiocode-swagge-viewer/) 
  : Swagger viewer類似ツールとして、同様な機能を持つ
 - [Visual Studio CodeでSwagger viewerを導入する方法](https://qiita.com/ogomr/items/0b5c4de7f38fd1482a48)
+- Zenn:[[VSCodeでSwaggerViewerを導入する]](https://zenn.dev/nekoniki/articles/acd946cc349d1e)
+- Zenn:[[VScodeでOpenAPIを書くために便利なプラグイン一覧]](https://zenn.dev/s_t_pool/articles/954dfe51b950c18d08e9)
 
 <特徴>
 - VSCodeのプラグインだけで利用可能で導入が簡単
