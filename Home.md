@@ -26,9 +26,7 @@
 | Language| python pipenv&pyenv | 仮想環境を使ったパッケージ管理| [[20_Python_pipenv_and_pyenv]] |
 | Language| Python Library | BI/AI関連ライブラリ| [[21_PyLib_BI]] |
 | Language| Flask | Web FlameWork| [[22_Flask]] |
-| Language| Flask-restx | RestAPI FlameWork| [[22_Flask-restx]] |
-| Language| Fast-api | RestAPI FlameWork| [[22_Fastapi]] |
-
+| Language| Python RestAPI | RestAPI FlameWork（RestX/FastAPI等)| [[22_RestAPI]] |
 | Language| SQL | SQL構文　| [[30_SQL]] |
 | Format| Markdown | MarkDown全般　| [[30_Markdown]] |
 
