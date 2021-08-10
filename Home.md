@@ -4,7 +4,7 @@
 | OS| Windows | DOSコマンド|[[50_Windows]] |
 | OS| Linux | Ubuntuコマンド |[[50_Linux]] |
 | Cloud| AWS | AWS各種サービス|[[51_AWS]] |
-| Cloud| AZure | AWS各種サービス|[[51_AZure]] |
+| Cloud| Azure | AWS各種サービス|[[51_Azure]] |
 | 仮想環境| Docker | |[[55_Docker]] |
 
 ## Tool
