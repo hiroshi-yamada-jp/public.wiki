@@ -12,15 +12,16 @@
 
 
 -------------------------
-# VSCodeでPlantUMLを利用する
+# VSCodeでPlantUMLを利用
 
 ### 参考情報
-- 公式：[PlantUML 概要](https://plantuml.com/ja/)：　各種チャートの記述例を含む
+- 公式：[PlantUML概要](https://plantuml.com/ja/)：　各種チャートの記述例を含む
+
 - Qiita: [PlantUML Cheat Sheet](https://qiita.com/ogomr/items/0b5c4de7f38fd1482a48)
 - Qiita:[Visual Studio CodeでPlantUMLを使うメモ (Windows編)](https://gist.github.com/yoggy/bd68b3f1f55dbd742bea71424ca66564)
 
 
-### 概要
+## 概要
 テキストベースの独自記述言語でUML図等を記述可能。 設計文書ツールとして必須レベルの完成度
 
 [UML図]
@@ -45,21 +46,15 @@
 - 表示結果をHTML/PDF等にも出力可能：
 　画像表示した画面でマウスを右クリックするとメニューが表示されPDFや画像生成が可能
 
-
-------------------------
-
-### VSCへのPlantUMLセットアップ
-1. VSCode のインストール
-　[Download](https://code.visualstudio.com/)
-1. Java(Adopt OpenJDK Ver8)のインストール: Graphvizの動作に必要
-　[Download](https://adoptopenjdk.net/) 
-　※ Open Javaサイトよりjava jdk 8をダウンロード、Oracle Java でも動作可能
-1. GraphVizのインストール
-　[Download](https://graphviz.org/download/)　※　stable版を利用
-1. VSCに以下のアドオンを追加
-    - Markdown Preview Enhanced
-    - PlantUML: PlantUML形式の表示　※すばらしい
-    - OpenAPI (Swagger) Editor : yaml形式のOpenAPIの表示　※すばらしい
+### PlantUMLセットアップ
+1. VSCode のインストール: [Download](https://code.visualstudio.com/)
+2. Java(Adopt OpenJDK Ver8)のインストール: [Download](https://adoptopenjdk.net/) 
+　※ Open Javaサイトよりjava jdk 8をダウンロード、Oracle Java でもおそらく動作可能
+3. GraphVizのインストール: [Download](https://graphviz.org/download/)　※　stable版を利用
+4. VSCに以下のアドオンを追加
+  - Markdown Preview Enhanced
+  - PlantUML: PlantUML形式の表示
+  - OpenAPI (Swagger) Editor : yaml形式のOpenAPIの表示
 
 
 ## PlanetUML記述例
