@@ -1,21 +1,21 @@
 # Flask公式サイト一覧
 - [Flask公式(日)](https://a2c.bitbucket.io/flask/): Flask本体
 - [Jinja2公式(英)](https://jinja.palletsprojects.com/): Flaskのテンプレートライブラリ
-- [Template Designer Documentation](https://jinja.palletsprojects.com/en/2.11.x/templates/#list-of-control-structures)
+  - [Template Designer Documentation](https://jinja.palletsprojects.com/en/2.11.x/templates/#list-of-control-structures)
 : jinja2のhtml基本構文を掲載
-- github:[jinja](https://github.com/pallets/jinja/)
+  - github:[jinja](https://github.com/pallets/jinja/)
 
 - [Flask-SQLAlchemy(英)](https://flask-sqlalchemy.palletsprojects.com/)
 : FlaskからSQLAlchemyをより簡単に利用するためのラッパー ※ DBアクセスをORMで簡単にでき、DBを使う場合、必須
-- [Quickstart](https://flask-sqlalchemy.palletsprojects.com/en/2.x/quickstart/)
-- github:[flask-sqlalchemy](https://github.com/pallets/flask-sqlalchemy/)
-- [SQLAlchemy(英)](https://www.sqlalchemy.org/): SQLAlchemy本体
+  - [Quickstart](https://flask-sqlalchemy.palletsprojects.com/en/2.x/quickstart/)
+  - github:[flask-sqlalchemy](https://github.com/pallets/flask-sqlalchemy/)
+  - [SQLAlchemy(英)](https://www.sqlalchemy.org/): SQLAlchemy本体
  
 - [Flask-WTF(英)](https://flask-wtf.readthedocs.io/)
 : FlaskからWTFormsをより簡単に利用するためのラッパー。 ※ Formバリデーションや作成がより簡単。フォームを使う場合は必須
-- [Quickstart](https://flask-wtf.readthedocs.io/en/stable/quickstart.html)
-- github:[flask-wtf](https://github.com/lepture/flask-wtf)
-- [WTForms(英)](https://wtforms.readthedocs.io/): WTForms本体
+  - [Quickstart](https://flask-wtf.readthedocs.io/en/stable/quickstart.html)
+  - github:[flask-wtf](https://github.com/lepture/flask-wtf)
+  - [WTForms(英)](https://wtforms.readthedocs.io/): WTForms本体
 
 [Flask-Bootstrap(英)](https://pythonhosted.org/Flask-Bootstrap/)
 : FlaskでBootstrapをより簡単に利用可能にするライブラリ　<br>
