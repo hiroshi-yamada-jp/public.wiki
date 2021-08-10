@@ -22,7 +22,7 @@
 | 分類 | 名称 | 内容 |詳細 |
 |:---|:---|:---|:---|
 | Language| python | Python全般| [[20_Python]] |
-| Language| python | コーディング| [[20_Python_Codeing]] |
+| Language| python | コーディング| [[20_Python_Coding]] |
 | Language| python pip | パッケージ管理| [[20_Python_pip]] |
 | Language| python pipenv&pyenv | 仮想環境を使ったパッケージ管理| [[20_Python_pipenv_and_pyenv]] |
 | Language| SQL | SQL構文　| [[30_SQL]] |
