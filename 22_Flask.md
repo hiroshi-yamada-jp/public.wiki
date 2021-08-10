@@ -59,7 +59,6 @@ Qiita:
 
 ## Flask参考情報(英語)
 ### The Flask Mega-Tutorial (英)
-Flask全般理解にかなり使えそうな雰囲気
 - [The Flask Mega-Tutorial Index](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world)
 - [Easy WebSockets with Flask and Gevent](https://blog.miguelgrinberg.com/post/easy-websockets-with-flask-and-gevent)
 : Flask-SocketIOのTutrial。
@@ -67,7 +66,6 @@ Flask全般理解にかなり使えそうな雰囲気
 ### [GeeksforGeeks (英)](https://www.geeksforgeeks.org/)
 - [Python Programming](https://www.geeksforgeeks.org/python-programming-language/)
 
-# Flask-SocketIOのChatサンプルプログラム
 
 ### [Building your first Chat Application using Flask in 7 minutes (英)](https://codeburst.io/building-your-first-chat-application-using-flask-in-7-minutes-f98de4adfa5d)
 - Flask-SocketIOを利用した簡易チャットの簡単なTutrial。基本機能が比較的わかりすく、コードもコピペ可能なのでChatアプリ入門には最適かも
@@ -80,15 +78,12 @@ Flask全般理解にかなり使えそうな雰囲気
 - Qiita:[Flask-SocketIOでWebSocketアプリケーション](https://qiita.com/nanakenashi/items/6497caf1c56c36f47be9)
   上記プロプログラムをネタにした日本語記事。コードの解釈部分が参考になるかも。
 
-### Qiita:[Python - Flaskにおける基本的なフォームの使い方と、WebsocketIOを使ったリアルタイム通信のいちばんやさしいメモ](https://qiita.com/hitoribucho/items/9f5dd087b3d784af6b73)
-- 初心者が書いたメモ。　コードはいまいちだが、最初の理解にはわかりやすいかも。
-
-# Flask Folder構成
--[Explore Flask(英)](https://exploreflask.com/en/latest/index.html)
+## Flask Folder構成
+- [Explore Flask(英)](https://exploreflask.com/en/latest/index.html)
  - [Organizing your project](https://exploreflask.com/en/latest/organizing.html)
 : 全般的に役に立ちそうな情報
 
--[Structure of a Flask Project](https://lepture.com/en/2018/structure-of-a-flask-project)
+- [Structure of a Flask Project](https://lepture.com/en/2018/structure-of-a-flask-project)
 : Functional Based Structure / App Based Structureの2パターンを記載
 
 # Flask利用方法の簡易メモ
