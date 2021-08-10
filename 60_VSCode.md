@@ -52,9 +52,9 @@
 　※ Open Javaサイトよりjava jdk 8をダウンロード、Oracle Java でもおそらく動作可能
 3. GraphVizのインストール: [Download](https://graphviz.org/download/)　※　stable版を利用
 4. VSCに以下のアドオンを追加
-  - Markdown Preview Enhanced
-  - PlantUML: PlantUML形式の表示
-  - OpenAPI (Swagger) Editor : yaml形式のOpenAPIの表示
+    - Markdown Preview Enhanced
+    - PlantUML: PlantUML形式の表示
+    - OpenAPI (Swagger) Editor : yaml形式のOpenAPIの表示
 
 
 ## PlanetUML記述例
