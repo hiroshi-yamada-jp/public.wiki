@@ -30,6 +30,7 @@
 ## 番号メモ
 - 10番台：Reserved
 - 20番台：Python
-- 30-40番台：Reserved
-- 50番台：OS
+- 30番台：Other Language
+- 40番台：Reserved
+- 50番台：OS/Cloud PF
 - 60番台：Tool
