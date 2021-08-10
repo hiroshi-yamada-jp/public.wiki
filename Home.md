@@ -12,9 +12,8 @@
 |:---|:---|:---|:---|
 | IDE| PyCharm  |Python|[[60_PyCharm]] |
 | IDE(Editor)| VSCode |MD/PlantUML/json/OpenAPI |[[60_VSCode]] |
-| 開発Tool | TortoiseGit & Git | Git Client|[[60_Git]] |
-| 開発Tool | Rlogin |複数VMのSSH接続 |[[60_SSH]] |
-| 開発Tool | WinMerge |ファイル比較ツール |[[60_WinTool]] |
+| 開発Tool | Git & GitHub| Git Client & Repository|[[60_Git]] |
+| 開発Tool | Win Tool |WinMerge/rlogin等のTool |[[60_WinTool]] |
 | 開発Tool | curl | Web Test |[[60_Curl]] |
 
 
@@ -26,6 +25,7 @@
 | Language| python pip | パッケージ管理| [[20_Python_pip]] |
 | Language| python pipenv&pyenv | 仮想環境を使ったパッケージ管理| [[20_Python_pipenv_and_pyenv]] |
 | Language| SQL | SQL構文　| [[30_SQL]] |
+| Format| Markdown | MarkDown全般　| [[30_Markdown]] |
 
 ## AI・機械学習
 | 分類 | 名称 | 内容 |詳細 |
