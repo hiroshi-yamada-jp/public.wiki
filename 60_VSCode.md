@@ -14,6 +14,10 @@
 -------------------------
 ## VSCodeでPlantUMLを利用する
 
+### 参考情報
+- 公式：[PlantUML 概要](https://plantuml.com/ja/)
+- Qiita: [PlantUML Cheat Sheet](https://qiita.com/ogomr/items/0b5c4de7f38fd1482a48)
+
 テキストベースの独自記述言語で各種UML図等を記述可能なツール。
 
 [UML図]
@@ -37,10 +41,6 @@
 - VSCodeのプラグインとして利用可能
 - 表示結果をHTML/PDF等にも出力可能：
 　画像表示した画面でマウスを右クリックするとメニューが表示されPDFや画像生成が可能
-
-<参考資料>
-- 公式：[PlantUML 概要](https://plantuml.com/ja/)
-- Qiita: [PlantUML Cheat Sheet](https://qiita.com/ogomr/items/0b5c4de7f38fd1482a48)
 
 <備考>
 - 設計ドキュメントツールとして必須レベルの完成度
