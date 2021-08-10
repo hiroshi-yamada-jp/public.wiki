@@ -103,10 +103,9 @@ Foo -> Foo7: To queue
 
 ### VSCへのSwagger Viewerセットアップ
 1. VSCode をインストール
-1. VSCodeに以下のアドオンを追加
-    - Swagger Viewer : yaml形式のOpenAPIの表示
+1. VSCodeにSwagger Viewerアドオンを追加
 1. VSCodeを再起動
-1. yamlファイルでopen APIを作成する
-1. yamlファイルをSwagger Viewerで表示する。
+1. yamlファイルでopen APIを作成
+1. yamlファイルをSwagger Viewerで表示
 　※　表示 > コマンドパレットを開き、"Preview Swagger"を入力する。
 　※　または、ショートカットキー(Shift＋Alt+P)でも実行可能
