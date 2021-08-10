@@ -14,7 +14,7 @@
 ### 参考情報
 - 公式：[PlantUML概要](https://plantuml.com/ja/)：　各種チャートの記述例を含む
 
-- Qiita: [PlantUML Cheat Sheet](https://qiita.com/ogomr/items/0b5c4de7f38fd1482a48)
+- Qiita:[PlantUML Cheat Sheet](https://qiita.com/ogomr/items/0b5c4de7f38fd1482a48)
 - Qiita:[Visual Studio CodeでPlantUMLを使うメモ (Windows編)](https://gist.github.com/yoggy/bd68b3f1f55dbd742bea71424ca66564)
 
 
