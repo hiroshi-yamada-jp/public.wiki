@@ -1,4 +1,4 @@
-## SSH　Tool
+# SSH Tool
 - [[RLogin]](https://kmiya-culti.github.io/RLogin/)
 
 ### 参考資料
@@ -8,7 +8,7 @@
 - Qiita:[ssh公開鍵認証設定まとめ](https://qiita.com/ir-yk/items/af8550fea92b5c5f7fca)
 
 
-## ファイル比較ツール
+# ファイル比較ツール
 - [[WinMerge 日本語版]](https://winmergejp.bitbucket.io/)
 
 ### 参考資料
