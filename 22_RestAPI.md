@@ -45,6 +45,6 @@
   - スネークケース:	http://api.example.com/v1/users/00001/profile
   - キャメルケース:	http://api.example.com/v1/users/00001/profile
 
-## JSON定義
+### JSON定義
 - [RFC 8259 - The JavaScript Object Notation (JSON) Data Interchange Format 日本語訳](https://tex2e.github.io/rfc-translater/html/rfc8259.html)
 
