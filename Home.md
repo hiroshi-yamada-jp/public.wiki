@@ -32,5 +32,5 @@
 - 20番台：Python
 - 30番台：Other Language
 - 40番台：Reserved
-- 50番台：OS/Cloud PF
+- 50番台：OS/Cloud/仮想環境
 - 60番台：Tool
