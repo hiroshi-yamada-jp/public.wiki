@@ -12,12 +12,15 @@
 
 
 -------------------------
-## VSCodeでPlantUMLを利用する
+# VSCodeでPlantUMLを利用する
 
 ### 参考情報
-- 公式：[PlantUML 概要](https://plantuml.com/ja/)
+- 公式：[PlantUML 概要](https://plantuml.com/ja/)：　各種チャートの記述例を含む
 - Qiita: [PlantUML Cheat Sheet](https://qiita.com/ogomr/items/0b5c4de7f38fd1482a48)
+- Qiita:[Visual Studio CodeでPlantUMLを使うメモ (Windows編)](https://gist.github.com/yoggy/bd68b3f1f55dbd742bea71424ca66564)
 
+
+### 概要
 テキストベースの独自記述言語で各種UML図等を記述可能なツール。
 
 [UML図]
@@ -44,7 +47,7 @@
 
 <備考>
 - 設計ドキュメントツールとして必須レベルの完成度
-- 各種チャートの記述例は、公式ドキュメント(https://plantuml.com/ja/)を参照
+
 
 
 ### VSCへのPlantUMLセットアップ
@@ -59,10 +62,6 @@
     - Markdown Preview Enhanced
     - PlantUML: PlantUML形式の表示　※すばらしい
     - OpenAPI (Swagger) Editor : yaml形式のOpenAPIの表示　※すばらしい
-
-
-<参考資料>
-- Qiita:[Visual Studio CodeでPlantUMLを使うメモ (Windows編)](https://gist.github.com/yoggy/bd68b3f1f55dbd742bea71424ca66564)
 
 
 ## PlanetUML記述例
@@ -97,19 +96,17 @@ Foo -> Foo7: To queue
 
 ---------------------------------------------
 
-## VSCodeでSwaggerを利用する
+# VSCodeでSwaggerを利用する
+
+### 参考情報
+- 公式：[Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer)
+- 公式：[OpenAPI (Swagger) Editor](https://omathin.com/2020/08/01/visualstudiocode-swagge-viewer/) 
+ : Swagger viewer類似ツールとして、同様な機能を持つ
+- [Visual Studio CodeでSwagger viewerを導入する方法](https://qiita.com/ogomr/items/0b5c4de7f38fd1482a48)
 
 <特徴>
 - VSCodeのプラグインだけで利用可能で導入が簡単
 - yamlファイルで記述されたOpenAPI文書をSwaggerドキュメントの表示・実行が可能　※　表示形式が素晴らしい
-
-
-<参考資料>
-- 公式：[Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer)
-- [Visual Studio CodeでSwagger viewerを導入する方法](https://qiita.com/ogomr/items/0b5c4de7f38fd1482a48)
-
-<備考>　Swagger viewer類似ツールとして、以下も同様な機能を持つ
-- 公式：[OpenAPI (Swagger) Editor](https://omathin.com/2020/08/01/visualstudiocode-swagge-viewer/)
 
 ### VSCへのSwagger Viewerセットアップ
 1. VSCode をインストール
