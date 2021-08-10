@@ -7,13 +7,11 @@
 
 - [Flask-SQLAlchemy(英)](https://flask-sqlalchemy.palletsprojects.com/)
 : FlaskからSQLAlchemyをより簡単に利用するためのラッパー ※ DBアクセスをORMで簡単にでき、DBを使う場合、必須
-  - [Quickstart](https://flask-sqlalchemy.palletsprojects.com/en/2.x/quickstart/)
   - github:[flask-sqlalchemy](https://github.com/pallets/flask-sqlalchemy/)
   - [SQLAlchemy(英)](https://www.sqlalchemy.org/): SQLAlchemy本体
  
 - [Flask-WTF(英)](https://flask-wtf.readthedocs.io/)
 : FlaskからWTFormsをより簡単に利用するためのラッパー。 ※ Formバリデーションや作成がより簡単。フォームを使う場合は必須
-  - [Quickstart](https://flask-wtf.readthedocs.io/en/stable/quickstart.html)
   - github:[flask-wtf](https://github.com/lepture/flask-wtf)
   - [WTForms(英)](https://wtforms.readthedocs.io/): WTForms本体
 
