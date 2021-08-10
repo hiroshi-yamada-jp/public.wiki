@@ -107,8 +107,7 @@ Foo -> Foo7: To queue
 3. VSCodeを再起動
 4. yamlファイルでopen APIを作成
 5. yamlファイルをSwagger Viewerで表示
-```
-  表示 > コマンドパレットを開き、"Preview Swagger"を入力.
-  または、ショートカットキー(Shift＋Alt+P)でも実行可能
-```
+    - 表示 > コマンドパレットを開き、"Preview Swagger"を入力.
+    - または、ショートカットキー(Shift＋Alt+P)でも実行可能
+
 
