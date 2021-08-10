@@ -1,9 +1,8 @@
 # Rest API 参考記事
 
 - Qiita: [翻訳: WebAPI 設計のベストプラクティス](https://qiita.com/mserizawa/items/b833e407d89abd21ee72)
-
+: 「Best Practices for Designing a Pragmatic RESTful API」を、翻訳したもの
 ```
-「Best Practices for Designing a Pragmatic RESTful API」を、翻訳したもの
   - API 設計の勘所
   - できる限り Web の標準に従うこと
   - 開発者に親切な作りにすること。また、ブラウザのアドレスバーから叩けるようにすること
@@ -32,18 +31,14 @@
   - 利用する単語に気をつける
   - スペースやエンコードを必要とする文字を使わない
   - 単語をつなげる必要がある場合、ハイフンを利用する
-
-公開APIを見てもバラつきがあり、一般的にコレといったものが存在しない。
-URI中のドメイン名はアンダースコアは使えないため、迷ったらドメイン名と同じルールでURI全体を統一するためハイフンでつなげるのが望ましい。
-
+  - URI中のドメイン名はアンダースコアは使えないため、迷ったらドメイン名と同じルールでURI全体を統一するためハイフンが望ましい。
 ※　最も良いのは単語のつなぎ合わせを極力避け、users/profileのように区切る方が望ましい(URIとして見やすいので)
 ```
 
 - [REST APIとは？ – API設計のポイント！](https://wp.tech-style.info/archives/683)
-※　IT素人向けにわかりや概念説明が記載されている
 
 
-その他）表記法
+### 表記法
   - スパイナルケース: http://api.example.com/v1/users/00001/profile
   - スネークケース:	http://api.example.com/v1/users/00001/profile
   - キャメルケース:	http://api.example.com/v1/users/00001/profile
