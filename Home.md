@@ -3,7 +3,9 @@
 |:---|:---|:---|:---|
 | OS| Windows | DOSコマンド|[[50_Windows]] |
 | OS| Linux | Ubuntuコマンド |[[50_Linux]] |
-| Cloud| AWS | AWS各種サービス|[[50_AWS]] |
+| Cloud| AWS | AWS各種サービス|[[51_AWS]] |
+| Cloud| AZure | AWS各種サービス|[[51_AZure]] |
+| 仮想環境| Docker | |[[55_Docker]] |
 
 ## Tool
 | 分類 | 名称 | 用途 |詳細 |
@@ -14,7 +16,7 @@
 | 開発Tool | Rlogin |複数VMのSSH接続 |[[60_SSH]] |
 | 開発Tool | WinMerge |ファイル比較ツール |[[60_WinTool]] |
 | 開発Tool | curl | Web Test |[[60_Curl]] |
-| 仮想環境 | Docker Desktop |Docker tool |[[60_Docker]] |
+
 
 ## 言語/フォーマット
 | 分類 | 名称 | 内容 |詳細 |
@@ -23,7 +25,7 @@
 | Language| python | コーディング| [[20_Python_Codeing]] |
 | Language| python pip | パッケージ管理| [[20_Python_pip]] |
 | Language| python pipenv&pyenv | 仮想環境を使ったパッケージ管理| [[20_Python_pipenv_and_pyenv]] |
-| Language| SQL | SQL構文　| [[25_SQL]] |
+| Language| SQL | SQL構文　| [[30_SQL]] |
 
 
 # 備忘録
