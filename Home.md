@@ -27,6 +27,9 @@
 | Language| python pipenv&pyenv | 仮想環境を使ったパッケージ管理| [[20_Python_pipenv_and_pyenv]] |
 | Language| SQL | SQL構文　| [[30_SQL]] |
 
+## AI・機械学習
+|機械学習|機械学習 | 機械学習全般|[[70_AI_General]] |
+
 
 # 備忘録
 ## 番号メモ
