@@ -1,4 +1,6 @@
-# Rest API 参考記事
+# Rest API Rule
+
+### 参考記事
 
 - Qiita: [翻訳: WebAPI 設計のベストプラクティス](https://qiita.com/mserizawa/items/b833e407d89abd21ee72)
 : 「Best Practices for Designing a Pragmatic RESTful API」を、翻訳したもの
