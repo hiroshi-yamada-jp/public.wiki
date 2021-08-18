@@ -28,7 +28,6 @@
     - PlantUML: PlantUML形式の表示　※すばらしい
     - OpenAPI (Swagger) Editor : yaml形式のOpenAPIの表示　※すばらしい
 
-
 ## PlanetUML記述例
 
 ### シーケンス図
