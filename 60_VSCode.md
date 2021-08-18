@@ -39,8 +39,8 @@
     - PlantUML: PlantUML形式の表示：　PlantUMLサポート
     - OpenAPI (Swagger) Editor : yaml形式のOpenAPIの表示
 
-
 ## PlanetUML記述例
+[[]]参照
 
 
 ---------------------------------------------
