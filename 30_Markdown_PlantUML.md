@@ -34,6 +34,7 @@
 
 ### シーケンス図
 
+<pre>
 ```plantuml
 @startuml
 /' タイトル定義 '/
@@ -59,3 +60,4 @@ Foo -> Foo6 : To collections
 Foo -> Foo7: To queue
 @enduml
 ```
+</pre>
