@@ -3,7 +3,9 @@
 - [markdown-cheatsheet.md](https://gist.github.com/mignonstyle/083c9e1651d7734f84c99b8cf49d57fa)
 - Qiita:[Markdown記法 サンプル集](https://qiita.com/tbpgr/items/989c6badefff69377da7) 
 
-## 記載例（表)
+## 記載例
+
+### 表 
 | 左揃え | 中央揃え | 右揃え |
 |:---|:---:|---:|
 | This       | This        | This         |
