@@ -40,11 +40,11 @@ def is_match(s: str, reg_ptn: str) -> bool:
 ```
 
 ```json
-# json形式
 {
+  "Description": "json形式"
   "user_info": {
-    "user_id": "A1234567",
-    "user_name": "Yamada Taro"
+    "user_id": "ID0001",
+    "name": "XXXXX"
   }
 }
 ```
