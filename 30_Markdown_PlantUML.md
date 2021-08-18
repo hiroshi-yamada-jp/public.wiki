@@ -1,5 +1,4 @@
-## 参考
-- 公式：[PlantUML 概要](https://plantuml.com/ja/) ※　各種チャートの記載例もあり
+- 公式：[PlantUML 概要](https://plantuml.com/ja/)  ※　詳細はこちらを参照
 - Qiita: [PlantUML Cheat Sheet](https://qiita.com/ogomr/items/0b5c4de7f38fd1482a48)
 
 ## 概要
