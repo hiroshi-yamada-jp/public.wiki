@@ -8,16 +8,13 @@
 - ファイル形式：JSON、YAML等
 - その他：Network diagram、ワイヤーフレーム、仕様及び記述言語 (SDL)、ガントチャート、マインドマップ等
  
-
 <特徴>
 - VSCodeのプラグインとして利用可能
 - 表示結果をHTML/PDF等にも出力可能：
 　画像表示した画面でマウスを右クリックするとメニューが表示されPDFや画像生成が可能
 
-
 ## VSCへのPlantUMLセットアップ方法
-<参考資料>
-- Qiita:[Visual Studio CodeでPlantUMLを使うメモ (Windows編)](https://gist.github.com/yoggy/bd68b3f1f55dbd742bea71424ca66564)
+- 参考資料：Qiita:[Visual Studio CodeでPlantUMLを使うメモ (Windows編)](https://gist.github.com/yoggy/bd68b3f1f55dbd742bea71424ca66564)
 
 1. VSCode のインストール
 　[Download](https://code.visualstudio.com/)
@@ -30,8 +27,6 @@
     - Markdown Preview Enhanced
     - PlantUML: PlantUML形式の表示　※すばらしい
     - OpenAPI (Swagger) Editor : yaml形式のOpenAPIの表示　※すばらしい
-
-
 
 
 ## PlanetUML記述例
