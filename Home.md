@@ -3,8 +3,8 @@
 |:---|:---|:---|:---|
 | OS| Windows | DOSコマンド|[[50_Windows]] |
 | OS| Linux | Ubuntuコマンド |[[50_Linux]] |
-| Cloud| AWS | AWS各種サービス|[[51_AWS]] |
-| Cloud| Azure | AWS各種サービス|[[51_Azure]] |
+| Cloud| AWS | Amazon AWS各種サービス|[[51_AWS]] |
+| Cloud| Azure | Microsoft Azure各種サービス|[[51_Azure]] |
 | 仮想環境| Docker | |[[55_Docker]] |
 
 ## Tool
@@ -29,6 +29,7 @@
 | Language| Python RestAPI | RestAPI FlameWork（RestX/FastAPI等)| [[22_RestAPI]] |
 | Language| SQL | SQL構文　| [[30_SQL]] |
 | Format| Markdown | GitHub MarkDown　| [[30_Markdown_GitHub]] |
+| Format| Markdown | MarkDown PlantUML　| [[30_Markdown_PlantUML]] |
 
 ## AI・機械学習
 | 分類 | 名称 | 内容 |詳細 |
