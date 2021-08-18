@@ -2,15 +2,14 @@
 - Qiita: [PlantUML Cheat Sheet](https://qiita.com/ogomr/items/0b5c4de7f38fd1482a48)
 
 ## 概要
-テキストベースの独自記述言語で各種記法（下記参照）を記述可能なツール。
+テキストベースの独自記述言語で各種記法（下記例）を記述可能なツール。
 - UML:シーケンス図、状態遷移図、ユースケース図、クラス図、アクティビティ図、コンポーネント図等
 - ファイル形式：JSON、YAML等
 - その他：Network diagram、ワイヤーフレーム、仕様及び記述言語 (SDL)、ガントチャート、マインドマップ等
  
 <特徴>
 - VSCodeのプラグインとして利用可能
-- 表示結果をHTML/PDF等にも出力可能：
-　画像表示した画面でマウスを右クリックするとメニューが表示されPDFや画像生成が可能
+- 表示結果をHTML/PDF等にも出力可能：画像表示画面でマウスを右クリックするとメニューが表示されPDFや画像生成が可能
 
 ## VSCへのPlantUMLセットアップ方法
 - 参考資料：Qiita:[Visual Studio CodeでPlantUMLを使うメモ (Windows編)](https://gist.github.com/yoggy/bd68b3f1f55dbd742bea71424ca66564)
@@ -24,12 +23,11 @@
 　[Download](https://graphviz.org/download/)　※　stable版を利用
 1. VSCに以下のアドオンを追加
     - Markdown Preview Enhanced
-    - PlantUML: PlantUML形式の表示　※すばらしい
-    - OpenAPI (Swagger) Editor : yaml形式のOpenAPIの表示　※すばらしい
+    - PlantUML: PlantUML形式の表示　※　これがPlantUML
+    - OpenAPI (Swagger) Editor : yaml形式のOpenAPIの表示　※ これは別ツールだが併せてインストールすると便利
 
 ## PlanetUML記述例
-記載例は[PlantUML公式サイト](https://plantuml.com/ja/) を参照。
-以下に、一例を示す。
+[PlantUML公式サイト](https://plantuml.com/ja/) を参照。以下に、一例を示す。
 
 ### シーケンス図
 
@@ -58,5 +56,80 @@ Foo -> Foo5 : To database
 Foo -> Foo6 : To collections
 Foo -> Foo7: To queue
 @enduml
+```
+</pre>
+
+### 状態遷移図
+
+<pre>
+```plantuml
+@startuml
+/' タイトル定義 '/
+title 状態遷移図#1
+
+hide empty description
+/' 状態定義 '/
+Idle : Idle状態
+Ready : Ready状態
+Run : Run状態
+
+/' 状態遷移 '/
+[*] --> Idle
+Idle -> Idle
+Idle -> Ready
+Ready -> Run
+Run -> Ready
+Ready --> [*]
+
+@enduml
+```
+</pre>
+
+### タイミングチャート
+<pre>
+```plantuml
+@startuml
+/' タイトル定義 '/
+title タイミングチャート#1
+
+robust "ウェブブラウザ" as WB
+concise "ユーザ" as WU
+
+@0
+WU is アイドル
+WB is アイドル
+
+@100
+WU -> WB : URL
+WU is 要求中
+WB is 処理中
+
+@300
+WB -> WU : 結果
+WB is 待機
+WU is 処理中
+
+@600
+WU is 完了
+
+@enduml
+```
+</pre>
+
+### json
+<pre>
+```plantuml
+@startjson
+#highlight "any_list"
+
+{
+"Numeric": 123,
+"String ": "abc",
+"Bool": false,
+"String_list": ["v1a", "v2b", "v3c"],
+"Bool_list": [true, false, true],
+"any_list": ["string",10.53,true,null,["ABC",20]]
+}
+@endjson
 ```
 </pre>
