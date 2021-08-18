@@ -17,7 +17,7 @@
 > 引用文
 >> 多重引用文
 
-### Pre(整形済テキスト)
+### Pre記法（pre tag利用)
 <pre>
 こちらの文は整形済テキスト
 　　　改行無しでも改行可能
@@ -26,21 +26,14 @@
   2.1 XXX
 </pre>
 
-### GFM:pre記法(バッククォート×3)
+### GFM:pre記法(バッククォート利用＆言語指定)
 ```python
 def is_match(s: str, reg_ptn: str) -> bool:
     """　文字列が所定の正規表現にマッチングするかの確認
-
-    Args:
-        s (str): 検査対象の文字列
-        reg_ptn (str): 検査用のpython正規表現文字列 (Ex = r'^X[a-zA-Z]{1}[0-9]{4}$')
-
     Returns:
         bool: True: match / False: not match
     """
-
-    reg = re.compile(reg_ptn)
+    reg = re.compile(reg_ptn)  # コメント
     result = reg.match(s) is not None
-    # print (f"is_match(s={s},reg_ptn= {reg_ptn}),Result={result},type(reg_ptn)={type(reg)}")
     return result
 ```
