@@ -26,8 +26,8 @@
     - PlantUML: PlantUML形式の表示　※　これがPlantUML
     - OpenAPI (Swagger) Editor : yaml形式のOpenAPIの表示　※ これは別ツールだが併せてインストールすると便利
 
-## PlanetUML記述例
-[PlantUML公式サイト](https://plantuml.com/ja/) を参照。以下に、一例を示す。
+## PlanetUML利用方法
+[PlantUML公式サイト](https://plantuml.com/ja/) を参照。以下に、記述例の一例を示す。
 
 ### シーケンス図
 
@@ -133,3 +133,24 @@ WU is 完了
 @endjson
 ```
 </pre>
+
+## ファイルのインポート
+<pre>
+1. CSVファイルのインポート
+@import "dir1/file1.csv"
+
+2. yamlファイルのインポート
+@import "dir1/swagger.yaml"
+</pre>
+
+## MarkDownファイルにStyleシートを適用する場合
+ファイルの先頭に以下を記述する。xxx_style.lessは、自分で定義する。
+<pre>
+id: "xxx_style"
+puppeteer:
+  format: "A4"
+---
+@import "xxx_style.less"
+</pre>
+
+
