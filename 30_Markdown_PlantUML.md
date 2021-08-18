@@ -143,7 +143,8 @@ WU is 完了
 @import "dir1/swagger.yaml"
 </pre>
 
-## MarkDownファイルにStyleシートを適用
+## Tips
+### MarkDownファイルにStyleシートを適用
 
 参考：[VSCodeのMarkdownPreviewEnhancedでPuppeteerを利用してPDF出力するとき用紙設定を行う方法](https://www.exceedsystem.net/2020/11/13/how-to-configure-pdf-export-options-in-mce-extension-of-vscode/)
 
