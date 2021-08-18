@@ -29,6 +29,8 @@
     - OpenAPI (Swagger) Editor : yaml形式のOpenAPIの表示　※すばらしい
 
 ## PlanetUML記述例
+記載例は[PlantUML公式サイト](https://plantuml.com/ja/) を参照。
+以下に、一例を示す。
 
 ### シーケンス図
 
