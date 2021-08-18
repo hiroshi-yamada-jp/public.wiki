@@ -11,7 +11,7 @@
 | 分類 | 名称 | 用途 |詳細 |
 |:---|:---|:---|:---|
 | IDE| PyCharm  |Python|[[60_PyCharm]] |
-| IDE(Editor)| VSCode |Markdown/PlantUML/json/OpenAPI |[[60_VSCode]] [[60_Markdown_PlantUML]] [[60_Markdown_GitHub]]|
+| IDE(Editor)| VSCode |Markdown/PlantUML/json/OpenAPI |[[60_VSCode]]<br>[[60_Markdown_PlantUML]]<br>[[60_Markdown_GitHub]]|
 | 開発Tool | Git & GitHub| Git Client & Repository|[[60_Git]] |
 | 開発Tool | Win Tool |WinMerge/rlogin等のTool |[[60_WinTool]] |
 | 開発Tool | curl | Web Test |[[60_Curl]] |
