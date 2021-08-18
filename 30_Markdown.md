@@ -27,7 +27,7 @@
 </pre>
 
 ### GFM:pre記法(バッククォート×3)
-```
+```python
 def is_match(s: str, reg_ptn: str) -> bool:
     """　文字列が所定の正規表現にマッチングするかの確認
 
