@@ -11,7 +11,7 @@
 | 分類 | 名称 | 用途 |詳細 |
 |:---|:---|:---|:---|
 | IDE| PyCharm  |Python|[[60_PyCharm]] |
-| IDE(Editor)| VSCode |MD/PlantUML/json/OpenAPI |[[60_VSCode]] |
+| IDE(Editor)| VSCode |Markdown/PlantUML/json/OpenAPI |[[60_VSCode]] [[60_Markdown_PlantUML]] [[60_Markdown_GitHub]]|
 | 開発Tool | Git & GitHub| Git Client & Repository|[[60_Git]] |
 | 開発Tool | Win Tool |WinMerge/rlogin等のTool |[[60_WinTool]] |
 | 開発Tool | curl | Web Test |[[60_Curl]] |
@@ -29,7 +29,7 @@
 | Language| Python RestAPI | RestAPI FlameWork（RestX/FastAPI等)| [[22_RestAPI]] |
 | Language| SQL | SQL構文　| [[30_SQL]] |
 | Format| Markdown | GitHub MarkDown　| [[30_Markdown_GitHub]] |
-| Format| Markdown | MarkDown PlantUML　| [[30_Markdown_PlantUML]] |
+
 
 ## AI・機械学習
 | 分類 | 名称 | 内容 |詳細 |
