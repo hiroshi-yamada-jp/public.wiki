@@ -28,7 +28,7 @@
 | Language| Flask | Web FlameWork| [[22_Flask]] |
 | Language| Python RestAPI | RestAPI FlameWork（RestX/FastAPI等)| [[22_RestAPI]] |
 | Language| SQL | SQL構文　| [[30_SQL]] |
-| Format| Markdown | GitHub MarkDown　| [[30_Markdown_GitHub]] |
+
 
 
 ## AI・機械学習
