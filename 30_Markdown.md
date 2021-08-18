@@ -28,9 +28,19 @@
 
 ### GFM:pre記法(バッククォート×3)
 ```
-　class Hoge
-　  def hoge
-　    print 'hoge'
-　  end
-　end
+def is_match(s: str, reg_ptn: str) -> bool:
+    """　文字列が所定の正規表現にマッチングするかの確認
+
+    Args:
+        s (str): 検査対象の文字列
+        reg_ptn (str): 検査用のpython正規表現文字列 (Ex = r'^X[a-zA-Z]{1}[0-9]{4}$')
+
+    Returns:
+        bool: True: match / False: not match
+    """
+
+    reg = re.compile(reg_ptn)
+    result = reg.match(s) is not None
+    # print (f"is_match(s={s},reg_ptn= {reg_ptn}),Result={result},type(reg_ptn)={type(reg)}")
+    return result
 ```
