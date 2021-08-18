@@ -28,7 +28,7 @@
 
 ### GFM:pre記法(バッククォート利用＆言語指定)
 ```python
-# Python言語のPre記法確認
+# Python言語
 def is_match(s: str, reg_ptn: str) -> bool:
     """　文字列が所定の正規表現にマッチングするかの確認
     Returns:
@@ -39,8 +39,18 @@ def is_match(s: str, reg_ptn: str) -> bool:
     return result
 ```
 
+```json
+# json形式
+{
+  "user_info": {
+    "user_id": "A1234567",
+    "user_name": "Yamada Taro"
+  }
+}
+```
+
 ```yaml
-# yaml形式のPre記法確認
+# yaml形式
 openapi: "3.0.0"
 info:
   version: 1.0.0
