@@ -40,7 +40,7 @@ def is_match(s: str, reg_ptn: str) -> bool:
 ```
 
 ```yaml
-# Python言語のPre記法確認
+# yaml形式のPre記法確認
 openapi: "3.0.0"
 info:
   version: 1.0.0
