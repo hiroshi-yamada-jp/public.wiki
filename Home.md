@@ -26,7 +26,7 @@
 | Language| python pipenv&pyenv | 仮想環境を使ったパッケージ管理| [[20_Python_pipenv_and_pyenv]] |
 | Language| Python Library | BI/AI関連ライブラリ| [[21_PyLib_BI]] |
 | Language| Flask | Web FlameWork| [[22_Flask]] |
-| Language| Python RestAPI | RestAPI FlameWork（RestX/FastAPI等)| [[22_RestAPI]] |
+| Language| Python RestAPI | RestAPI FlameWork（RestX/FastAPI等)| [[22_Python_API_FrameWork]] |
 | Language| SQL | SQL構文　| [[30_SQL]] |
 
 
