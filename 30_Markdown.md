@@ -28,6 +28,7 @@
 
 ### GFM:pre記法(バッククォート利用＆言語指定)
 ```python
+# Python言語のPre記法確認
 def is_match(s: str, reg_ptn: str) -> bool:
     """　文字列が所定の正規表現にマッチングするかの確認
     Returns:
@@ -36,4 +37,31 @@ def is_match(s: str, reg_ptn: str) -> bool:
     reg = re.compile(reg_ptn)  # コメント
     result = reg.match(s) is not None
     return result
+```
+
+```yaml
+# Python言語のPre記法確認
+openapi: "3.0.0"
+info:
+  version: 1.0.0
+  title: Swagger Petstore
+  license:
+    name: MIT
+servers:
+  - url: http://petstore.swagger.io/v1
+paths:
+  /pets:
+    get:
+      summary: List all pets
+      operationId: listPets
+      tags:
+        - pets
+      parameters:
+        - name: limit
+          in: query
+          description: How many items to return at one time (max 100)
+          required: false
+          schema:
+            type: integer
+            format: int32
 ```
