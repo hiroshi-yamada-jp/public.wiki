@@ -40,7 +40,7 @@
     - OpenAPI (Swagger) Editor : yaml形式のOpenAPIの表示
 
 ## PlanetUML記述例
-[[]]参照
+[[60_Markdown_PlantUML]]参照
 
 
 ---------------------------------------------
