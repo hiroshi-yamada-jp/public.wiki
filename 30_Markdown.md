@@ -25,3 +25,12 @@
 2. XXXX
   2.1 XXX
 </pre>
+
+### GFM:pre記法(バッククォート×3)
+```
+　class Hoge
+　  def hoge
+　    print 'hoge'
+　  end
+　end
+```
