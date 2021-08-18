@@ -41,7 +41,7 @@ def is_match(s: str, reg_ptn: str) -> bool:
 
 ```json
 {
-  "Description": "json形式"
+  "Description": "json形式",
   "user_info": {
     "user_id": "ID0001",
     "name": "XXXXX"
@@ -55,8 +55,7 @@ openapi: "3.0.0"
 info:
   version: 1.0.0
   title: Swagger Petstore
-  license:
-    name: MIT
+
 servers:
   - url: http://petstore.swagger.io/v1
 paths:
