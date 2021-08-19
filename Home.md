@@ -7,7 +7,7 @@
 | Cloud| Azure | Microsoft Azure各種サービス|[[51_Azure]] |
 | 仮想環境| Docker | |[[55_Docker]] |
 
-## Tool
+## Tool/Format
 | 分類 | 名称 | 用途 |詳細 |
 |:---|:---|:---|:---|
 | IDE| PyCharm  |Python|[[60_PyCharm]] |
@@ -15,9 +15,9 @@
 | 開発Tool | Git & GitHub| Git Client & Repository|[[60_Git]] |
 | 開発Tool | Win Tool |WinMerge/rlogin等のTool |[[60_WinTool]] |
 | 開発Tool | curl | Web Test |[[60_Curl]] |
+| Format  | Markdown|Markdown/PlantUML|[[60_MarkdownSyntax]]<br>[[60_MarkdownPlantUML]]|
 
-
-## 言語/フォーマット
+## 言語
 | 分類 | 名称 | 内容 |詳細 |
 |:---|:---|:---|:---|
 | Language| python | Python全般| [[20_Python]] |
@@ -28,9 +28,7 @@
 | Language| Flask | Web FlameWork| [[22_Flask]] |
 | Language| Python RestAPI | RestAPI FlameWork（RestX/FastAPI等)| [[22_Python_API_FrameWork]] |
 | Language| SQL | SQL構文　| [[30_SQL]] |
-| Format  | Markdown|Markdown/PlantUML|[[60_MarkdownSyntax]]<br>[[60_MarkdownPlantUML]]|
-
-
+| Language| HTML/CSS | HTML/CSS構文　| [[30_HTML/CSS]] |
 
 ## AI・機械学習
 | 分類 | 名称 | 内容 |詳細 |
