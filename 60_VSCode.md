@@ -12,11 +12,14 @@
 # Markdown拡張
 
 ## よく使うプラグイン
-- [Markdown All in One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one)
 - [Markdown Preview Enhanced](https://marketplace.visualstudio.com/items?itemName=shd101wyy.markdown-preview-enhanced)
-- [Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer): 下記参照
-- [PlantUML](https://marketplace.visualstudio.com/items?itemName=jebbs.plantuml): 下記参照
-
+：評価：★★★　必須。
+- [PlantUML](https://marketplace.visualstudio.com/items?itemName=jebbs.plantuml)
+：評価：★★★　必須。詳細は下記参照
+- [Markdown All in One](https://shd101wyy.github.io/markdown-preview-enhanced/#/ja-jp/)
+：評価：★ TBD
+- [markdownlint](xxx)
+：評価：★ TBD. Markdown文書の構文チェックやスタイルチェック
 
 ## PlantUML
 テキストベースの独自記述言語で各種記法（下記例）を記述可能なツール。
