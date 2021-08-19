@@ -1,3 +1,4 @@
+## 記述例
 - 公式：[PlantUML 概要](https://plantuml.com/ja/)  ※　詳細はこちらを参照
 
 ### シーケンス図
