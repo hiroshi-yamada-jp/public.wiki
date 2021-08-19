@@ -16,8 +16,7 @@
 ：評価：★★★　必須。詳細は下記参照
 
 - [Markdown Extension Pack](https://marketplace.visualstudio.com/items?itemName=bat67.markdown-extension-pack)
-以下のパッケージ(一部略）を含むAll-In-Pack
-：評価：TBD。主要Addonが全部インストールされるので便利そう
+下記パッケージ(一部省略）を含むAll-In-Pack ：評価：★★(TBD)。主要Addonが全部インストールされるので便利
   - Markdown All in One:All you need for Markdown (keyboard shortcuts, table of contents, auto preview and more).
   - markdownlint:  Markdown/CommonMark linting and style checking
   - Excel to Markdown table: [ExcelやGoogleスプレッドシートをMarkdown出力するVS Codeの拡張機能「Excel to Markdown table」](https://dev.classmethod.jp/articles/excel-to-markdown-table/)参照
