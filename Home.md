@@ -43,5 +43,5 @@
 - 30番台：Other Language
 - 40番台：Reserved
 - 50番台：OS/Cloud/仮想環境
-- 60番台：Tool
+- 60番台：Tool/Format
 - 70番台：AI・機械学習
