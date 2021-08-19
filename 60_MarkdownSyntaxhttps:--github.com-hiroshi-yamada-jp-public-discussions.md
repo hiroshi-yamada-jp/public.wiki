@@ -3,7 +3,6 @@
   - [GitHub Flavored Markdown Spec (英文)](https://github.github.com/gfm/)
   - [ emoji-cheat-sheet/README.md ](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md)
   - [基本的な書き方とフォーマットの構文](https://docs.github.com/ja/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
-- [markdown-cheatsheet.md](https://gist.github.com/mignonstyle/083c9e1651d7734f84c99b8cf49d57fa)
 - Qiita:[Markdown記法サンプル集](https://qiita.com/tbpgr/items/989c6badefff69377da7) 
 
 
