@@ -3,6 +3,8 @@
 
 ### Git
 - [サル先生のGit入門](https://backlog.com/ja/git-tutorial/)
+- @IT:[【 git push 】コマンド（基礎編）](https://atmarkit.itmedia.co.jp/ait/articles/2005/21/news023.html)
+: サブコマンドの一覧表がわかりやすい
 - [Gitコマンドの使い方を体系的に覚える【一覧あり】](https://kitsune.blog/git-command)
 - Qiita:
     - [Gitでよく使うコマンド一覧](https://qiita.com/uhooi/items/c26c7c1beb5b36e7418e)
@@ -16,11 +18,19 @@
 
 ### 初期設定
 ```
+# ディレクトリを作成し、gitを初期化する。
+mkdir git_top
+cd git_top
+git init
+
+# 初期設定を行う
 git config --global user.name <Name>
 git config --global user.email <E-mail>
 git remote add origin http://<URL>
 # 設定状態を確認する
 git config --global -l
+
+
 ```
 
 ### 状態確認
