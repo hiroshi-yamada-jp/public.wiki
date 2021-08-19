@@ -44,17 +44,20 @@
 ### PlanetUML記述例
 [[60_Markdown_PlantUML]]参照
 
-## Swagger
+-------------------------
+# Swagger拡張
+
+## よく使うプラグイン
+- [Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer)
+- [OpenAPI (Swagger) Editor](https://omathin.com/2020/08/01/visualstudiocode-swagge-viewer/) 
+
+## Swagger Viewer
 yamlファイルで記述されたOpenAPIをSwagger形式で表示・実行可能なツール。
 
 ### 参考情報
-- 公式：[Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer)
-- 公式：[OpenAPI (Swagger) Editor](https://omathin.com/2020/08/01/visualstudiocode-swagge-viewer/) 
- : Swagger viewer類似ツールとして、同様な機能を持つ
 - [Visual Studio CodeでSwagger viewerを導入する方法](https://qiita.com/ogomr/items/0b5c4de7f38fd1482a48)
 - Zenn:[[VSCodeでSwaggerViewerを導入する]](https://zenn.dev/nekoniki/articles/acd946cc349d1e)
 - Zenn:[[VScodeでOpenAPIを書くために便利なプラグイン一覧]](https://zenn.dev/s_t_pool/articles/954dfe51b950c18d08e9)
-
 
 ### Swagger Viewerセットアップ
 1. VSCode のインストール
@@ -64,5 +67,3 @@ yamlファイルで記述されたOpenAPIをSwagger形式で表示・実行可�
 5. yamlファイルをSwagger Viewerで表示
     - 表示 > コマンドパレットを開き、"Preview Swagger"を入力.
     - または、ショートカットキー(Shift＋Alt+P)でも実行可能
-
-
