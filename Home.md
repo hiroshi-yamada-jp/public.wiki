@@ -15,7 +15,7 @@
 | 開発Tool | Git & GitHub| Git Client & Repository|[[60_Git]] |
 | 開発Tool | Win Tool |WinMerge/rlogin等のTool |[[60_WinTool]] |
 | 開発Tool | curl | Web Test |[[60_Curl]] |
-| Format  | Markdown|Markdown/PlantUML|[[60_MarkdownSyntax]]<br>[[60_MarkdownPlantUML]]|
+| Format  | Markdown|GiHubMarkdownと拡張記法|[[60_MarkdownSyntax]]<br>[[60_MarkdownPlantUML]]|
 
 ## 言語
 | 分類 | 名称 | 内容 |詳細 |
