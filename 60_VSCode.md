@@ -16,14 +16,17 @@
 ：評価：★★★　必須。詳細は下記参照
 
 - [Markdown Extension Pack](https://marketplace.visualstudio.com/items?itemName=bat67.markdown-extension-pack)
-下記パッケージ(一部省略）を含むAll-In-Pack ：評価：★★(TBD)。主要Addonが全部インストールされるので便利
+評価：★★(TBD)。主要Addonが一括インストールされるので便利
   - Markdown All in One:All you need for Markdown (keyboard shortcuts, table of contents, auto preview and more).
   - markdownlint:  Markdown/CommonMark linting and style checking
+：評価：★★★　必須。
   - Excel to Markdown table: [ExcelやGoogleスプレッドシートをMarkdown出力するVS Codeの拡張機能「Excel to Markdown table」](https://dev.classmethod.jp/articles/excel-to-markdown-table/)参照
   - Markdown PDF: Convert Markdown file to pdf, html, png or jpeg file.
+：評価：★★★　必須。
   - [Markdown Preview Enhanced](https://marketplace.visualstudio.com/items?itemName=shd101wyy.markdown-preview-enhanced)
 ：評価：★★★　必須。
   - Markdown TOC: Generate TOC (table of contents) of headlines from parsed markdown file.
+：評価：★★★　必須。
   - Markdown Table Prettifier: Makes tables more readable for humans.
   - Markdown Emoji: Adds :emoji: syntax support to VS Code's built-in Markdown preview.
   - Markdown Checkboxes - Adds support for Github's - [ ] and - [x] checkbox syntax to VS Code's built-in markdown preview.
