@@ -7,7 +7,6 @@
 - Qiita:[[VSCode に必ず入れておきたい拡張機能]](https://qiita.com/ucan-lab/items/e85931bf8276da43cc97)
 - Qiita:[[VS CodeでDocker開発コンテナを便利に使おう]](https://qiita.com/Yuki_Oshima/items/d3b52c553387685460b0)
 
-
 -------------------------
 # Markdown拡張
 
@@ -52,9 +51,8 @@
     - Markdown Preview Enhanced
     - PlantUML: PlantUML形式の表示：　PlantUMLサポート
 
-
 ### PlanetUML記述例
-    [[60_Markdown_PlantUML]]参照
+- [[60_Markdown_PlantUML]]参照
 
 -------------------------
 # Swagger拡張
