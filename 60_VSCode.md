@@ -10,28 +10,29 @@
 
 -------------------------
 # Markdown拡張
+
+## よく使うプラグイン
+- [Markdown All in One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one)
+- [Markdown Preview Enhanced](https://marketplace.visualstudio.com/items?itemName=shd101wyy.markdown-preview-enhanced)
+- [Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer): 下記参照
+- [PlantUML](https://marketplace.visualstudio.com/items?itemName=jebbs.plantuml): 下記参照
+
+
 ## PlantUML
-
-### 参考情報
-- 公式：[PlantUML概要](https://plantuml.com/ja/)：　各種チャートの記述例を含む
-
-- Qiita:[PlantUML Cheat Sheet](https://qiita.com/ogomr/items/0b5c4de7f38fd1482a48)
-- Qiita:[Visual Studio CodeでPlantUMLを使うメモ (Windows編)](https://gist.github.com/yoggy/bd68b3f1f55dbd742bea71424ca66564)
-: インストール方法も記載
-
-### 概要
 テキストベースの独自記述言語で各種記法（下記例）を記述可能なツール。
+また、表示結果をHTML/PDF等に出力可能(画像表示画面でマウスを右クリックするとメニュー表示される）
 - UML:シーケンス図、状態遷移図、ユースケース図、クラス図、アクティビティ図、コンポーネント図等
 - ファイル形式：JSON、YAML等
 - その他：Network diagram、ワイヤーフレーム、仕様及び記述言語 (SDL)、ガントチャート、マインドマップ等
+
+### 参考情報
+- 公式：[PlantUML概要](https://plantuml.com/ja/)：　各種チャートの記述例を含む
+- Qiita:[PlantUML Cheat Sheet](https://qiita.com/ogomr/items/0b5c4de7f38fd1482a48)
+- Qiita:[Visual Studio CodeでPlantUMLを使うメモ (Windows編)](https://gist.github.com/yoggy/bd68b3f1f55dbd742bea71424ca66564)
+: インストール方法も記載
  
-<特徴>
-- VSCodeのプラグインとして利用可能
-- 表示結果をHTML/PDF等にも出力可能：画像表示画面でマウスを右クリックするとメニューが表示されPDFや画像生成が可能
-
-
-### VSCへのPlantUMLセットアップ方法
-1. VSCode のインストール: [Download](https://code.visualstudio.com/)
+### PlantUMLセットアップ方法
+1. VSCode のインストール
 2. Java(Adopt OpenJDK Ver8)のインストール: [Download](https://adoptopenjdk.net/) 
 　※ Open Javaサイトよりjava jdk 8をダウンロード、Oracle Java でもおそらく動作可能
 3. GraphVizのインストール: [Download](https://graphviz.org/download/)　※　stable版を利用
@@ -44,6 +45,7 @@
 [[60_Markdown_PlantUML]]参照
 
 ## Swagger
+yamlファイルで記述されたOpenAPIをSwagger形式で表示・実行可能なツール。
 
 ### 参考情報
 - 公式：[Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer)
@@ -53,13 +55,9 @@
 - Zenn:[[VSCodeでSwaggerViewerを導入する]](https://zenn.dev/nekoniki/articles/acd946cc349d1e)
 - Zenn:[[VScodeでOpenAPIを書くために便利なプラグイン一覧]](https://zenn.dev/s_t_pool/articles/954dfe51b950c18d08e9)
 
-### 概要
-<特徴>
-- VSCodeのプラグインだけで利用可能で導入が簡単
-- yamlファイルで記述されたOpenAPI文書をSwaggerドキュメントの表示・実行が可能　※　表示形式が素晴らしい
 
-### VSCへのSwagger Viewerセットアップ
-1. VSCode をインストール
+### Swagger Viewerセットアップ
+1. VSCode のインストール
 2. VSCodeにSwagger Viewerアドオンを追加
 3. VSCodeを再起動
 4. yamlファイルでopen APIを作成
