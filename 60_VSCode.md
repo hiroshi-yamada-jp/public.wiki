@@ -40,6 +40,7 @@
 ### 参考情報
 - 公式：[PlantUML概要](https://plantuml.com/ja/)：　各種チャートの記述例を含む
 - Qiita:[PlantUML Cheat Sheet](https://qiita.com/ogomr/items/0b5c4de7f38fd1482a48)
+- PlanetUML記述例: [[60_MarkdownPlantUML]]参照
  
 ### PlantUMLセットアップ方法
 参考：[[Windows] PlantUMLの環境を設定する](https://qiita.com/koara-local/items/e7a7a7d68a4f99a91ab1)を少し応用
@@ -51,8 +52,6 @@
     - Markdown Preview Enhanced
     - PlantUML: PlantUML形式の表示：　PlantUMLサポート
 
-### PlanetUML記述例
-- [[60_MarkdownPlantUML]]参照
 
 -------------------------
 # Swagger拡張
