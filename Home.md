@@ -11,7 +11,7 @@
 | 分類 | 名称 | 用途 |詳細 |
 |:---|:---|:---|:---|
 | IDE| PyCharm  |Python|[[60_PyCharm]] |
-| IDE(Editor)| VSCode |Markdown/PlantUML/json/OpenAPI |[[60_VSCode]]<br>[[60_Markdown_PlantUML]]<br>[[60_Markdown_GitHub]]|
+| IDE(Editor)| VSCode |Markdown/PlantUML/json/OpenAPI |[[60_VSCode]]|
 | 開発Tool | Git & GitHub| Git Client & Repository|[[60_Git]] |
 | 開発Tool | Win Tool |WinMerge/rlogin等のTool |[[60_WinTool]] |
 | 開発Tool | curl | Web Test |[[60_Curl]] |
@@ -28,6 +28,7 @@
 | Language| Flask | Web FlameWork| [[22_Flask]] |
 | Language| Python RestAPI | RestAPI FlameWork（RestX/FastAPI等)| [[22_Python_API_FrameWork]] |
 | Language| SQL | SQL構文　| [[30_SQL]] |
+| Format  | Markdown|Markdown/PlantUML|[[60_MarkdownSyntax]]<br>[[60_MarkdownPlantUML]]|
 
 
 
