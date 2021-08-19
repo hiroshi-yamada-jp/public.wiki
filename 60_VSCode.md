@@ -16,7 +16,7 @@
 ：評価：★★★　必須。詳細は下記参照
 
 - [Markdown Extension Pack](https://marketplace.visualstudio.com/items?itemName=bat67.markdown-extension-pack)
-評価：★★(TBD)。主要Addonが一括インストールされるので便利
+評価：★★(TBD)。下記パッケージ（一部省略）が一括インストールされ便利
   - Markdown All in One:All you need for Markdown (keyboard shortcuts, table of contents, auto preview and more).
   - markdownlint:  Markdown/CommonMark linting and style checking
 ：評価：★★★　必須。
