@@ -53,7 +53,7 @@
 4. VSCに以下のアドオンを追加
     - Markdown Preview Enhanced
     - PlantUML: PlantUML形式の表示：　PlantUMLサポート
-    - OpenAPI (Swagger) Editor : yaml形式のOpenAPIの表示
+
 
 ### PlanetUML記述例
 [[60_Markdown_PlantUML]]参照
