@@ -52,7 +52,7 @@
     - PlantUML: PlantUML形式の表示：　PlantUMLサポート
 
 ### PlanetUML記述例
-- [[60_Markdown_PlantUML]]参照
+- [[60_MarkdownPlantUML]]参照
 
 -------------------------
 # Swagger拡張
