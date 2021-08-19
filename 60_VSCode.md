@@ -47,7 +47,7 @@
 参考：[[Windows] PlantUMLの環境を設定する](https://qiita.com/koara-local/items/e7a7a7d68a4f99a91ab1)を少し応用
 1. VSCode のインストール
 2. Java(Adopt OpenJDK Ver8)のインストール: [Download](https://adoptopenjdk.net/) 
-　※ Open Javaサイトよりjava jdk 8をダウンロード、Oracle Java 8 でもおそらく動作可能
+<br>　※ Open Javaサイトよりjava jdk 8をダウンロード、Oracle Java 8 でもおそらく動作可能
 3. GraphVizのインストール: [Download](https://graphviz.org/download/)　※　Windows 10用のstable版を利用
 4. VSCに以下のアドオンを追加
     - Markdown Preview Enhanced
