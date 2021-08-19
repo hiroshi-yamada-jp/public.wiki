@@ -21,7 +21,7 @@
 - [markdownlint](xxx)
 ：評価：★ TBD. Markdown文書の構文チェックやスタイルチェック
 - [Excel to Markdown table](xxx)
-：評価：★ TBD. Markdown文書のテーブル作成をExcelデータから行うことができるツール。詳細は下記参照。
+：評価：★ TBD. Markdownのテーブル作成をExcelか変換で行う。詳細は下記参照。
     - [ExcelやGoogleスプレッドシートをMarkdown出力するVS Codeの拡張機能「Excel to Markdown table」](https://dev.classmethod.jp/articles/excel-to-markdown-table/)
 
 ## PlantUML
