@@ -16,13 +16,19 @@
 ：評価：★★★　必須。
 - [PlantUML](https://marketplace.visualstudio.com/items?itemName=jebbs.plantuml)
 ：評価：★★★　必須。詳細は下記参照
-- [Markdown All in One](https://shd101wyy.github.io/markdown-preview-enhanced/#/ja-jp/)
-：評価：★ TBD
-- [markdownlint](xxx)
-：評価：★ TBD. Markdown文書の構文チェックやスタイルチェック
-- [Excel to Markdown table](xxx)
-：評価：★ TBD. Markdownのテーブル作成をExcelか変換で行う。詳細は下記参照。
-    - [ExcelやGoogleスプレッドシートをMarkdown出力するVS Codeの拡張機能「Excel to Markdown table」](https://dev.classmethod.jp/articles/excel-to-markdown-table/)
+- [Markdown Extension Pack](https://marketplace.visualstudio.com/items?itemName=bat67.markdown-extension-pack)
+以下のパッケージ(一部略）を含むAll-In-Pack
+：評価：TBD。これだけで主要機能は全てインストールされるので便利そう
+  - Markdown All in One:All you need for Markdown (keyboard shortcuts, table of contents, auto preview and more).
+  - markdownlint:  Markdown/CommonMark linting and style checking
+  - Excel to Markdown table: [ExcelやGoogleスプレッドシートをMarkdown出力するVS Codeの拡張機能「Excel to Markdown table」](https://dev.classmethod.jp/articles/excel-to-markdown-table/)参照
+  - Markdown PDF: Convert Markdown file to pdf, html, png or jpeg file.
+  - Markdown Preview Enhanced: 下記参照
+  - Markdown TOC: Generate TOC (table of contents) of headlines from parsed markdown file.
+  - Markdown Table Prettifier: Makes tables more readable for humans.
+  - Markdown Emoji: Adds :emoji: syntax support to VS Code's built-in Markdown preview.
+  - Markdown Checkboxes - Adds support for Github's - [ ] and - [x] checkbox syntax to VS Code's built-in markdown preview.
+
 
 ## PlantUML
 テキストベースの独自記述言語で各種記法（下記例）を記述可能なツール。
