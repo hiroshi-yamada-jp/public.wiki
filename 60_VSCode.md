@@ -42,14 +42,13 @@
 ### 参考情報
 - 公式：[PlantUML概要](https://plantuml.com/ja/)：　各種チャートの記述例を含む
 - Qiita:[PlantUML Cheat Sheet](https://qiita.com/ogomr/items/0b5c4de7f38fd1482a48)
-- Qiita:[Visual Studio CodeでPlantUMLを使うメモ (Windows編)](https://gist.github.com/yoggy/bd68b3f1f55dbd742bea71424ca66564)
-: インストール方法も記載
  
 ### PlantUMLセットアップ方法
+参考：[[Windows] PlantUMLの環境を設定する](https://qiita.com/koara-local/items/e7a7a7d68a4f99a91ab1)を少し応用
 1. VSCode のインストール
 2. Java(Adopt OpenJDK Ver8)のインストール: [Download](https://adoptopenjdk.net/) 
-　※ Open Javaサイトよりjava jdk 8をダウンロード、Oracle Java でもおそらく動作可能
-3. GraphVizのインストール: [Download](https://graphviz.org/download/)　※　stable版を利用
+　※ Open Javaサイトよりjava jdk 8をダウンロード、Oracle Java 8 でもおそらく動作可能
+3. GraphVizのインストール: [Download](https://graphviz.org/download/)　※　Windows 10用のstable版を利用
 4. VSCに以下のアドオンを追加
     - Markdown Preview Enhanced
     - PlantUML: PlantUML形式の表示：　PlantUMLサポート
@@ -73,6 +72,7 @@ yamlファイルで記述されたOpenAPIをSwagger形式で表示・実行可�
 - Zenn:[[VScodeでOpenAPIを書くために便利なプラグイン一覧]](https://zenn.dev/s_t_pool/articles/954dfe51b950c18d08e9)
 
 ### Swagger Viewerセットアップ
+参考：　Zenn:[[VSCodeでSwaggerViewerを導入する]](https://zenn.dev/nekoniki/articles/acd946cc349d1e)
 1. VSCode のインストール
 2. VSCodeにSwagger Viewerアドオンを追加
 3. VSCodeを再起動
