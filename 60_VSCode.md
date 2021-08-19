@@ -31,7 +31,6 @@
   - Markdown Emoji: Adds :emoji: syntax support to VS Code's built-in Markdown preview.
   - Markdown Checkboxes - Adds support for Github's - [ ] and - [x] checkbox syntax to VS Code's built-in markdown preview.
 
-
 ## PlantUML
 テキストベースの独自記述言語で各種記法（下記例）を記述可能なツール。
 また、表示結果をHTML/PDF等に出力可能(画像表示画面でマウスを右クリックするとメニュー表示される）
@@ -55,7 +54,7 @@
 
 
 ### PlanetUML記述例
-[[60_Markdown_PlantUML]]参照
+    [[60_Markdown_PlantUML]]参照
 
 -------------------------
 # Swagger拡張
