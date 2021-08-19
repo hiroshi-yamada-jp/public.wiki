@@ -59,7 +59,8 @@ $ git clone -b dev http://localhost:8008/xxxx
 # リモートリポジトリの最新状態をローカルブランチにダウンロード
 git fetch
 
-# リモートリポジトリへpush
+# リモートリポジトリへpush：ローカルブランチ「master」を、リモートリポジトリ「origin」上の同名ブランチに反映する
+git push origin master
 
 ```
 
@@ -87,6 +88,4 @@ git checkout [ブランチ名]
 # ブランチのマージ（ブランチの変更をマスターブランチに反映する）
 git merge [マスターブランチ名]
 
-# ブランチのプッシュ：ローカルブランチ「master」を、リモートレポジトリ「origin」上の同名ブランチに反映する
-git push origin master
 ```
