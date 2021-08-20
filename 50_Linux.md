@@ -90,6 +90,19 @@ $ sudo nmap -sTU localhost
 
 2. ifconfigコマンド
 
+## 時刻同期(NTP)
+```
+## 状態確認#1
+$ systemctl -l status systemd-timesyncd
+## 時間同期の確認
+$ timedatectl
+       System clock synchronized: yes
+systemd-timesyncd.service active: yes
+                 RTC in local TZ: no
+## 状態確認#3
+$ ntpq -p
+```
+
 ## ユーザ管理
 
 ### 参考
