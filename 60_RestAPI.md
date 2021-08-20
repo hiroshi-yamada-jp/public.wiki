@@ -3,10 +3,14 @@
 - Qiita: [RESTful APIのURI設計(エンドポイント設計)](https://qiita.com/NagaokaKenichi/items/6298eb8960570c7ad2e9): 下記要約参照
 - Qiita: [Rest APIで使われるHTTPメソッドとURL設計](https://qiita.com/sfp_waterwalker/items/765abc2b53cc11d5e367)：メソッド定義が参考になる
 
-### 表記法の参考
-  - スパイナルケース: http://api.example.com/v1/users/00001/profile
-  - スネークケース:	http://api.example.com/v1/users/00001/profile
-  - キャメルケース:	http://api.example.com/v1/users/00001/profile
+### 命名法の参考
+  - キャメルケース:単語の先頭を大文字にする命名規則　　　 表記例：`camelCaseExpression`
+  - スネークケース:単語の間をアンダーバーでつなぐ命名規則 表記例：`snake_case_expression`
+  - ケバブケース:単語の間をハイフンでつなぐ命名規則　　　 表記例：`kebab-case-expression`
+
+
+
+
 
 ### JSON定義
 - [RFC 8259 - The JavaScript Object Notation (JSON) Data Interchange Format 日本語訳](https://tex2e.github.io/rfc-translater/html/rfc8259.html)
