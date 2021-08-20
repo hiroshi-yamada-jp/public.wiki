@@ -1,11 +1,9 @@
 ## RestAPI設計の参考記事
-- Qiita: [翻訳: WebAPI 設計のベストプラクティス](https://qiita.com/mserizawa/items/b833e407d89abd21ee72): 「Best Practices for Designing a Pragmatic RESTful API」の要約版
-- Qiita: [RESTful APIのURI設計(エンドポイント設計)](https://qiita.com/NagaokaKenichi/items/6298eb8960570c7ad2e9)
+- Qiita: [翻訳: WebAPI 設計のベストプラクティス](https://qiita.com/mserizawa/items/b833e407d89abd21ee72): 下記要約参照
+- Qiita: [RESTful APIのURI設計(エンドポイント設計)](https://qiita.com/NagaokaKenichi/items/6298eb8960570c7ad2e9): 下記要約参照
+- Qiita: [Rest APIで使われるHTTPメソッドとURL設計](https://qiita.com/sfp_waterwalker/items/765abc2b53cc11d5e367)：メソッド定義が参考になる
 
-- [REST APIとは？ – API設計のポイント！](https://wp.tech-style.info/archives/683)
-
-
-### 表記法
+### 表記法の参考
   - スパイナルケース: http://api.example.com/v1/users/00001/profile
   - スネークケース:	http://api.example.com/v1/users/00001/profile
   - キャメルケース:	http://api.example.com/v1/users/00001/profile
@@ -18,6 +16,7 @@
 
 - 「翻訳: WebAPI 設計のベストプラクティス」記事の要約
 ```
+ 「Best Practices for Designing a Pragmatic RESTful API」の要約版
   - API 設計の勘所
   - できる限り Web の標準に従うこと
   - 開発者に親切な作りにすること。また、ブラウザのアドレスバーから叩けるようにすること
