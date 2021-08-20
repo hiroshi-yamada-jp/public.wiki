@@ -79,7 +79,7 @@ Program options:
 
 ### ネットワーク管理
 
-1. nmapコマンド（ポートチェック）
+nmapコマンド（ポートチェック）
 ```
 ### 必要に応じてnmapをインストール
 $ sudo apt update
@@ -88,9 +88,9 @@ $ sudo apt install -y nmap
 $ sudo nmap -sTU localhost
 ```
 
-2. ifconfigコマンド
+ifconfigコマンド
 
-## 時刻同期(NTP)
+時刻同期(NTP設定の確認)
 ```
 ## 状態確認#1
 $ systemctl -l status systemd-timesyncd
