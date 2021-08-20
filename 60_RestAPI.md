@@ -1,7 +1,22 @@
 ## RestAPI設計の参考記事
+- Qiita: [翻訳: WebAPI 設計のベストプラクティス](https://qiita.com/mserizawa/items/b833e407d89abd21ee72): 「Best Practices for Designing a Pragmatic RESTful API」の要約版
+- Qiita: [RESTful APIのURI設計(エンドポイント設計)](https://qiita.com/NagaokaKenichi/items/6298eb8960570c7ad2e9)
 
-- Qiita: [翻訳: WebAPI 設計のベストプラクティス](https://qiita.com/mserizawa/items/b833e407d89abd21ee72)
-: 「Best Practices for Designing a Pragmatic RESTful API」を、翻訳したもの
+- [REST APIとは？ – API設計のポイント！](https://wp.tech-style.info/archives/683)
+
+
+### 表記法
+  - スパイナルケース: http://api.example.com/v1/users/00001/profile
+  - スネークケース:	http://api.example.com/v1/users/00001/profile
+  - キャメルケース:	http://api.example.com/v1/users/00001/profile
+
+### JSON定義
+- [RFC 8259 - The JavaScript Object Notation (JSON) Data Interchange Format 日本語訳](https://tex2e.github.io/rfc-translater/html/rfc8259.html)
+
+
+## API設計ガイド
+
+- 「翻訳: WebAPI 設計のベストプラクティス」記事の要約
 ```
   - API 設計の勘所
   - できる限り Web の標準に従うこと
@@ -15,7 +30,7 @@
   - フィールドの命名規則を考えよう
 ```
 
-- Qiita: [RESTful APIのURI設計(エンドポイント設計)](https://qiita.com/NagaokaKenichi/items/6298eb8960570c7ad2e9)
+- 「RESTful APIのURI設計(エンドポイント設計)」記事の要約
 ```
  良いURI設計で重要な原則は、覚えやすく、どんな機能を持つURIかがひと目でわかるということ
   - 一般的に良いとされるURIの重要な事項
@@ -33,15 +48,4 @@
   - URI中のドメイン名はアンダースコアは使えないため、迷ったらドメイン名と同じルールでURI全体を統一するためハイフンが望ましい。
 ※　最も良いのは単語のつなぎ合わせを極力避け、users/profileのように区切る方が望ましい(URIとして見やすいので)
 ```
-
-- [REST APIとは？ – API設計のポイント！](https://wp.tech-style.info/archives/683)
-
-
-### 表記法
-  - スパイナルケース: http://api.example.com/v1/users/00001/profile
-  - スネークケース:	http://api.example.com/v1/users/00001/profile
-  - キャメルケース:	http://api.example.com/v1/users/00001/profile
-
-### JSON定義
-- [RFC 8259 - The JavaScript Object Notation (JSON) Data Interchange Format 日本語訳](https://tex2e.github.io/rfc-translater/html/rfc8259.html)
 
