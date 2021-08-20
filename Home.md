@@ -16,6 +16,8 @@
 | 開発Tool | Win Tool |WinMerge/rlogin等のTool |[[60_WinTool]] |
 | 開発Tool | curl | Web Test |[[60_Curl]] |
 | Format  | Markdown|GiHubMarkdownと拡張記法|[[60_MarkdownSyntax]]<br>[[60_MarkdownPlantUML]]|
+| Format  | json/yaml|GiHubMarkdownと拡張記法|[[60_MarkdownSyntax]]<br>[[60_MarkdownPlantUML]]|
+| 設計ガイド  | RestAPI|RestAPI設計ルール|[[60_MarkdownSyntax]]<br>[[60_MarkdownPlantUML]]|
 
 ## 言語
 | 分類 | 名称 | 内容 |詳細 |
@@ -43,5 +45,5 @@
 - 30番台：Other Language
 - 40番台：Reserved
 - 50番台：OS/Cloud/仮想環境
-- 60番台：Tool/Format
+- 60番台：Tool/Format/設計ガイド
 - 70番台：AI・機械学習
