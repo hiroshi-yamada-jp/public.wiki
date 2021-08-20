@@ -7,7 +7,7 @@
 | Cloud| Azure | Microsoft Azure各種サービス|[[51_Azure]] |
 | 仮想環境| Docker | |[[55_Docker]] |
 
-## Tool/Format
+## Tool/設計ガイド
 | 分類 | 名称 | 用途 |詳細 |
 |:---|:---|:---|:---|
 | IDE| PyCharm  |Python|[[60_PyCharm]] |
@@ -15,11 +15,9 @@
 | 開発Tool | Git & GitHub| Git Client & Repository|[[60_Git]] |
 | 開発Tool | Win Tool |WinMerge/rlogin等のTool |[[60_WinTool]] |
 | 開発Tool | curl | Web Test |[[60_Curl]] |
-| Format  | Markdown|GiHubMarkdownと拡張記法|[[60_MarkdownSyntax]]<br>[[60_MarkdownPlantUML]]|
-| Format  | json/yaml|GiHubMarkdownと拡張記法|[[60_MarkdownSyntax]]<br>[[60_MarkdownPlantUML]]|
-| 設計ガイド  | RestAPI|RestAPI設計ルール|[[60_MarkdownSyntax]]<br>[[60_MarkdownPlantUML]]|
+| 設計ガイド  | RestAPI|RestAPI設計ルール|[[60_RestAPI]]|
 
-## 言語
+## 言語・フォーマット
 | 分類 | 名称 | 内容 |詳細 |
 |:---|:---|:---|:---|
 | Language| python | Python全般| [[20_Python]] |
@@ -31,6 +29,8 @@
 | Language| Python RestAPI | RestAPI FlameWork（RestX/FastAPI等)| [[22_Python_API_FrameWork]] |
 | Language| SQL | SQL構文　| [[30_SQL]] |
 | Language| HTML/CSS | HTML/CSS構文　| [[30_HTML/CSS]] |
+| Format  | json/yaml|Json/yaml|[[30_json_yaml]]|
+| Format  | Markdown|GiHubMarkdownと拡張記法|[[30_MarkdownSyntax]]<br>[[30_MarkdownPlantUML]]|
 
 ## AI・機械学習
 | 分類 | 名称 | 内容 |詳細 |
