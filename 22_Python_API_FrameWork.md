@@ -16,7 +16,7 @@
 : APIドキュメント定義が参考になる
 - Qiita:[[[FastAPI] Python製のASGI Web フレームワーク FastAPIに入門する]](https://qiita.com/bee2/items/75d9c0d7ba20e7a4a0e9)
 
-# Rest API Rule
+# Rest API 設計
 
 ### 参考記事
 
