@@ -143,6 +143,9 @@ Retype new UNIX password: xxxxxx
 passwd: password updated successfully
 ```
 
+## SSH設定(Linux Server)
+- [[Ubuntu server 18.04 SSH]](http://www.yamamo10.jp/yamamoto/comp/home_server/WEB_server3/ssh/index.php)
+
 --------------------------
 ## パッケージ管理
 
