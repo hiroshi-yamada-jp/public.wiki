@@ -17,7 +17,7 @@ set HTTPS_PROXY=proxy.xxx.com:8080
 
 ```cmd
 chcp 65001  // UTF8 表示モードに変更
-chcp 932    //  SJIS 表示モードに戻す
+chcp 932    //  Shift-JIS 表示モードに戻す
 ```
 
 ## ドライブの変更
