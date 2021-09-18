@@ -170,28 +170,29 @@ pip check
 - Qiita:[Pipenvを使ったPython開発まとめ](https://qiita.com/y-tsutsu/items/54c10e0b2c6b565c887a) : pyenv+pipenvの環境設定
 
 
-## pipenv主要コマンド一覧
+## pipenv主要コマンド
 ```
-# 仮想環境で利用するPythonバージョンを指定する
-$ pipenv --three            # python3系を利用するアバウトな指定
+# 仮想環境で利用するPythonバージョンを指定
+# pyenvがインストール済の場合、Pythonインストールも併せて実行される模様
+$ pipenv --python 3.8 
 
-# 使用バージョンを厳密に指定する。
-# pyenvがインストール済の場合、Pythonインストールも併せて実行可能
-$ pipenv --python 3.7     # 
-
-# 指定パッケージをインストールする
+# 指定パッケージをインストール
 $ pipenv install [pkg-name]
+
 # Pipfile.lockから環境再現
 $ pipenv sync
 
+# Pipfileファイルから環境再現
+$ pipenv install
 
 # 仮想環境を有効/無効にする
 $ pipenv shell
 $ exit      # 仮想環境に入った状態で実施
 
+# 仮想環境のパスが知りたい場合
+$ pipenv --venv
+
 ```
-- 仮想環境のパスが知りたい場合:	pipenv --venv
-- Pipfileファイルから環境再現：　$ pipenv install
 
 
 
