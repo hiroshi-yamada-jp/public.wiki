@@ -52,3 +52,13 @@ python -m json.tool --help
  or 
 echo '{"key": "value"}' | python -m json.tool
 ```
+
+### Linux(Ubuntu)環境でのPython3環境構築
+- 参考：[](http://blog.serverworks.co.jp/tech/2020/02/11/python-http-server/)
+
+```
+python -m http.server 8080 (port番号は空いていれば任意)
+ or 
+py -m http.server 8080
+```
+
