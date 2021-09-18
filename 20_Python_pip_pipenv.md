@@ -34,25 +34,34 @@ set HTTPS_PROXY=https://proxy.xxx.com:8080
 ```
 
 ## パッケージのインストール/アンインストール
-```
-1. パッケージをインストール
+```bash
+1. パッケージのインストール
  pip install <パッケージ名==バージョン指定>
  # Proxyを使う場合
  pip install --proxy="http://proxy.com:8080"  pandas
  # バージョン指定の場合
  pip install pandas==0.16.2
 
-2. パッケージを再インストール
+2. パッケージの再インストール
  pip install -I [xxxxx]
 
-3. パッケージの最新版更新
+3. パッケージの更新
  pip install -U [xxxxx]
 
 4. パッケージのアンインストール
  pip uninstall -y [xxxxx]
+
+5. パッケージのダウンロード
+  pip download -d <download先> <パッケージ名>
+  pip --proxy=<proxy.url> download -d <download先>　<パッケージ名>
+
+1-2. パッケージをローカルディレクトリにインストール
+ pip install <パッケージ名> -t <インストール先ディレクトリ>
+ pip install pandas -t . # カレントディレクトリにインストール
+ pip install pandas -t ./lib # ./libディレクトリにインストール
 ```
 
-## requirements.txtを使ってパッケージ一式をインストール/アンインストール
+## requirements.txtでパッケージ一式をインストール/アンインストール
 ```
 1. パッケージ一式をインストール
  pip install -r "requirements.txt"
@@ -64,25 +73,6 @@ set HTTPS_PROXY=https://proxy.xxx.com:8080
 
 3.　requirements.txtの作成
  pip freeze > requirements.txt
-```
-
-## パッケージをローカルディレクトリにインストール
-```
-1. パッケージをローカルディレクトリにインストール
- pip install <パッケージ名> -t <インストール先ディレクトリ>
- pip install pandas -t . # カレントディレクトリにインストール
- pip install pandas -t ./lib # ./libディレクトリにインストール
-
-2. パッケージのアンインストール
- pip uninstall -y pandas
-```
-
-## パッケージのダウンロード
-```
-1.　パッケージのダウンロード
-  pip download -d <download先> <パッケージ名>
-  pip --proxy=<proxy.url> download -d <download先>　<パッケージ名>
-
 ```
 
 ## パッケージの状態表示
@@ -108,34 +98,30 @@ set HTTPS_PROXY=https://proxy.xxx.com:8080
 ```
 
 ## オフライン環境のインストール
-あらかじめ指定ライブラリをローカルにダウンロードし、以下のコマンド実行
 
-```
-pip install --no-deps requests-2.24.0-py2.py3-none-any.whl
-  
-<実行例> 以下の様に必要ファイル一式(xxx.whl)が一括ダウンロードされる。
-> pip download requests
+``` 
+# 実行例: 以下の様に必要ファイル一式(xxx.whl)が一括ダウンロードされる。
+$ pip download requests
 Collecting requests
   Using cached requests-2.24.0-py2.py3-none-any.whl (61 kB)
   Saved d:\programdata\py_dl\requests-2.24.0-py2.py3-none-any.whl
-　(途中、略）
+　(中略）
 Collecting urllib3!=1.25.0,!=1.25.1,<1.26,>=1.21.1
   Using cached urllib3-1.25.10-py2.py3-none-any.whl (127 kB)
   Saved d:\programdata\py_dl\urllib3-1.25.10-py2.py3-none-any.whl
-> pip install --no-deps requests-2.24.0-py2.py3-none-any.whl
-> pip install --no-deps urllib3-1.25.10-py2.py3-none-any.whl
-スクリプト例：事前にパッケージをダウンロードしておくこと
-
+$ pip install --no-deps requests-2.24.0-py2.py3-none-any.whl
+$ pip install --no-deps urllib3-1.25.10-py2.py3-none-any.whl
 ```
 
-```shell
+### Linux環境のスクリプト例：事前にパッケージをダウンロードしておくこと
+
+```bash
 #!/bin/sh
 # +--------------------------------------------------------------------+
 # | DESCRIPTION: | Offline installer by pip command on linux/Unix
 # +--------------+-----------------------------------------------------+ 
 
 python3 -V
-pip3 uninstall -y -r "requirements.txt"
 pip3 list
 
 sleep 1s
@@ -151,8 +137,7 @@ echo "=== Check results of pip check (No broken requirements found.)"
 pip3 check
 ```
 
-## Windows環境
-バッチ・スクリプト例：事前にパッケージをダウンロードしておくこと
+### Windows環境のバッチ・スクリプト例：事前にパッケージをダウンロードしておくこと
 
 ```
 @ECHO OFF
@@ -165,7 +150,6 @@ pushd %~dp0
 
 py -V
 timeout /t 1 && echo "Start to install library by pip"
-pip uninstall -y -r "requirements.txt"
 pip list
 
 timeout /t 3 && echo "=== Install package for requests"
@@ -174,7 +158,6 @@ pip install --no-deps urllib3-1.25.10-py2.py3-none-any.whl
 pip install --no-deps certifi-2020.6.20-py2.py3-none-any.whl
 pip install --no-deps idna-2.10-py2.py3-none-any.whl
 pip install --no-deps chardet-3.0.4-py2.py3-none-any.whl
-
 timeout /t 1 && echo "Finish to install library"
 pip list
 echo "Check results of pip check (No broken requirements found.)"
