@@ -17,7 +17,21 @@ sudo pip3 install pipenv
 pipenv -h
 which pipenv
 
+# pipenv環境を構築
+mkdir [xxxxx]
+cd [xxxxx]
+# 必要ライブラリを仮想環境にインストール
+pipenv install <package>
+ or
+pipenv install -r requirements.txt
 
+# すでにPipfileがある場合
+pipenv install
+
+
+# pipenvで作られた仮想環境シェルを有効化
+pipenv shell
+$ python --version
 ```
 
 # pip
