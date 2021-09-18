@@ -13,39 +13,43 @@
 pip3 install pycaret
 ```
 
-### 実行結果
+### 実行結果:OK
 ```python3
 # External library
-from sklearn import datasets
-from sklearn import model_selection
-from sklearn import metrics
-import autosklearn.classification
+from pycaret.datasets import get_data
+from pycaret.regression import *
+#　library
+import pprint
 
-# データ取得
-X, y = datasets.load_digits(return_X_y=True)
-# データを分割
-X_train, X_test, y_train, y_test = model_selection.train_test_split(X, y, random_state=1)
-print(F"X_train:{type(X_train)}\n{X_train}")
-print(F"X_test:{type(X_test)}\n{X_test}")
-# モデル構築
+# bostonのデータ取得
+data = get_data('boston')
+print(F"data:{type(data)}\n{data}")
 
-automl = autosklearn.classification.AutoSklearnClassifier()
-print(F"automl:{type(automl)}\n{automl}")
-"""実行結果
-automl:<class 'autosklearn.estimators.AutoSklearnClassifier'>
-AutoSklearnClassifier()
-"""
+# 前処理
+expression = setup(data, target='medv', silent=True)
+print(F"expression:{type(expression)}")
+pprint.pprint(expression)
 
-# **以下のコードで止まり、終了しない**
-automl.fit(X_train, y_train)
+#  モデルの比較
+best_model = compare_models()
+print(F"best_model:{type(best_model)}\n{best_model}")
 
-# 予測実施
-y_hat = automl.predict(X_test)
+# ベストモデルのハイパーパラメーターをチューニング
+model = create_model(best_model)
+tuned_model = tune_model(model)
+print(F"tuned_model:{type(tuned_model)}\n{tuned_model}")
 
-# 予測結果の評価
-score = metrics.accuracy_score(y_test, y_hat)
-print(F"Accuracy score:{score}\t{type(score)}")
+# 結果をグラフ表示: これは、動作できない
+# plot_model(tuned_model, plot = 'auc')
+# plot_model(tuned_model, plot='pr')
+#interpret_model(tuned_model)
 
+# 推論する
+test_pred = predict_model(tuned_model)
+print(F"test_pred:{type(test_pred)}\n{test_pred}")
+
+test_pred['type'] = 'single'
+print(test_pred[['type', 'medv', 'Label']].head(10))
 ```
 
 ## Auto-sklearn
