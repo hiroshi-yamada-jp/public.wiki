@@ -8,11 +8,11 @@
   - [[【Python】変数・関数・クラス・メソッドの命名規則（PEP-8）]](https://algorithm.joho.info/programming/python/naming-conventions-pep-8/)
   - [[Python:コーディング規約(PEP8)を学んで、Pythonらしいコードを書く]](https://www.yoheim.net/blog.php?q=20160612)
 
+## シェバング（shebang）：コードの先頭に記載
 
-## シェバング（shebang）：コードの先頭に記載する [#u644bb59]
-- 利用方法
-  - 作成ファイルはシェバン行の後に、以下のようにコメント行を記載する。
-  - Python3ではエンコーディング指定がなくても、デフォルトでUTF-8とみなされる
+利用方法
+- 作成ファイルはシェバン行の後に、以下のようにコメント行を記載する。
+- Python3ではエンコーディング指定がなくても、デフォルトでUTF-8とみなされる
 
 ```
  #!/usr/bin/env python     <-- シェバング行
@@ -24,12 +24,13 @@
 
 
 ## import文
+
 - [[Python from・importの基本的な使い方]](https://pg-chain.com/python-from-import) 
 - Qiita:[[Python 3でのファイルのimportのしかたまとめ]](https://qiita.com/karadaharu/items/37403e6e82ae4417d1b3)
 
 ## PyDoc
-python標準で付随するドキュメンテーションツール。
-Pythonモジュールから自動的にドキュメント(docstringを抽出）を生成します。生成されたドキュメントをテキスト形式でコンソールに表示したり、 Web ブラウザにサーバとして提供したり、HTMLファイルとして保存したりできます。
+Pythonモジュールから自動でドキュメント生成する(docstringを抽出）。
+生成ドキュメントをテキスト形式でコンソールに表示したり、 Webブラウザに提供したり、HTMLファイルとして保存したりできる。
 
 - [[pydoc公式]](https://docs.python.org/ja/3.7/library/pydoc.html)
 - 参考：[[Python_ドキュメント生成]](http://capm-network.com/?tag=Python_%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E7%94%9F%E6%88%90)
@@ -44,7 +45,7 @@ Pythonモジュールから自動的にドキュメント(docstringを抽出）�
 
 - Googleスタイルの記載例
 
-```
+```Python3
  def func(arg1, arg2):
     """Summary line.
  
@@ -58,7 +59,8 @@ Pythonモジュールから自動的にドキュメント(docstringを抽出）�
         bool: Description of return value
  
     """
-    return True
+    val = [1,2,3]
+    return val
 ```
 
 ## 変数のスコープ
