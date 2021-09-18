@@ -1,4 +1,3 @@
-
 ## 参考資料
 
 ### Git
@@ -16,7 +15,7 @@
 
 ## Git基本コマンド
 
-### 初期設定
+**初期設定**
 ```
 # ディレクトリを作成し、gitを初期化する。
 mkdir git_top
@@ -33,7 +32,7 @@ git config --global -l
 
 ```
 
-### 状態確認
+**状態確認**
 ```
 # gitリポジトリのディレクトリに移動
 cd <git_directory>
@@ -48,8 +47,7 @@ git log
 git config --global -l
 ```
 
-### リポジトリ操作
-
+**リポジトリ操作**
 ```
 # リモート・リポジトリのクローン
 形式：　git clone -b <ブランチ名> <リモートURL>
@@ -64,8 +62,7 @@ git push origin master
 
 ```
 
-
-### ブランチ関連
+**ブランチ関連**
 ```
 # gitリポジトリのディレクトリに移動
 cd <git_directory>
