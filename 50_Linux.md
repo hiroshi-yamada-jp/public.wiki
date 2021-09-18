@@ -49,11 +49,22 @@ NAME="Ubuntu"
 VERSION="18.04.5 LTS (Bionic Beaver)"
 (以下略)
 ```
+### システム管理
+- 参考
+
+```bash
+# サービス関連
+# 電源関連
+$ systemctl poweroff　　　# 電源オフ
+$ systemctl reboot　　　# 再起動
+$ systemctl poweroff　　　# 電源オフ
+```
 
 ### ホスト管理
 
 hostnameコマンド
-```
+
+```bash
 $ hostname -h
 Usage: hostname [-b] {hostname|-F file}         set host name (from file)
        hostname [-a|-A|-d|-f|-i|-I|-s|-y]       display formatted name
@@ -80,7 +91,7 @@ Program options:
 ### ネットワーク管理
 
 nmapコマンド（ポートチェック）
-```
+```bash
 ### 必要に応じてnmapをインストール
 $ sudo apt update
 $ sudo apt install -y nmap
@@ -91,7 +102,8 @@ $ sudo nmap -sTU localhost
 ifconfigコマンド
 
 時刻同期:NTP設定確認
-```
+
+```bash
 ## 状態確認
 $ systemctl -l status systemd-timesyncd
 　or
@@ -112,7 +124,8 @@ systemd-timesyncd.service active: yes
 - Qiita:[Ubuntuでユーザーの確認・追加・削除・sudoに追加](https://qiita.com/RYOSKATE/items/81b564b2ab281ec7f27d)
 
 1. 新規ユーザ作成
-```
+
+```bash
 形式：adduser <user_name>
 
 # 実行例
@@ -121,7 +134,8 @@ $ sudo adduser h-yamada
 ```
 
 2. 指定ユーザをsudoに追加
-```
+
+```bash
 形式：sudo gpasswd -a <user_name> sudo
 
 # 実行例
@@ -129,7 +143,8 @@ $ sudo gpasswd -a h-yamada sudo
 ```
 
 3. ユーザ削除
-```
+
+```bash
 形式：deluser <user_name>
 
 # 実行例(ホームディレクトリも併せて削除する)
@@ -137,7 +152,8 @@ $ sudo deluser --remove-home xxxxx
 ```
 
 4. 現ユーザのパスワード更新
-```
+
+```bash
 # 実行例
 $ sudo passwd
 Enter new UNIX password: xxxxxx
@@ -155,7 +171,8 @@ passwd: password updated successfully
 - [「apt-get」はもう古い？新しい「apt」コマンドを使ったUbuntuのパッケージ管理](https://linuxfan.info/package-management-ubuntu)
 
 1. パッケージの更新確認
-```
+
+```bash
 # 更新可能なパッケージ一覧の表示
 sudo apt list --upgradable | grep  [xxx]
 
@@ -164,7 +181,8 @@ sudo apt list [xxxxx]
 ```
 
 2. パッケージインストール
-```
+
+```bash
 # 指定パッケージの更新(更新済の場合、更新されない)
 sudo apt install [xxx]
    or
@@ -172,7 +190,8 @@ sudo apt-get install --only-upgrade [xxx]
 ```
 
 3. パッケージの全更新
-```
+
+```bash
 sudo update
 sudo apt list --upgradable
 
