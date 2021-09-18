@@ -31,10 +31,9 @@ $ echo $LANG
 $ locale -a
 # 言語環境のインストール
 $ sudo apt install language-pack-ja
-$ LANG=ja_JP.UTF8
+$ LANG=C.UTF8
 $ locale -a
-# デフォルトの言語を設定変更
-$ sudo update-locale LANG=ja_JP.UTF8
+
 ```
 
 2. localeコマンド
