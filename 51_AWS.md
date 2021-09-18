@@ -1,5 +1,12 @@
 # Amazon AWS
 
+# EC2
+
+## 初期設定
+- [AWS EC2 AmazonLinux2 の初期設定はこれぐらいやっとけばいいかな](https://qiita.com/t_murotani/items/4ae1b7d09d1f22a56340)
+- [【AWS】AmazonLinux2の初期設定リスト～これだけはやっとく～](https://pig-log.com/aws-initialsetting-amazonlinux2/)
+
+
 # API Gateway
 
 < AWS 公式資料>
