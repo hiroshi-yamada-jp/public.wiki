@@ -28,11 +28,18 @@
 - 参考：[Python 3をインストールしUbuntu 20.04サーバーにプログラミング環境を設定する方法](https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-programming-environment-on-an-ubuntu-20-04-server-ja)
 
 ```bash
-# 現在のバージョン確認
+# バージョン確認。3.8がインストールされているので、通常は更新不要
+which python3
 python3 -V
+
 #　pipと必要モジュールをインストール
+sudo apt update
 sudo apt install -y python3-pip
+pip -V
 pip3 install <package_name>
+
+# 以下pipenv環境のインストール ※個人環境では不要かも？
+sudo apt install git gcc make zlib1g-dev libffi-dev libbz2-dev libssl-dev libreadline-dev libsqlite3-dev python3-tk tk-dev
 ```
 
 # Python Tips
