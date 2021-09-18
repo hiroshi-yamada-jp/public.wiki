@@ -57,9 +57,9 @@ Pythonのオープンソース機械学習ライブラリ。様々な分類、�
 ### 予測モデルの作成と評価:変換データを使って予測モデルを作成し、どのモデルが最適か評価する
 - sklearnモジュール：3. Model selection and evaluation
 - 使い方:下記参照
-  - []()
-  - [scikit-learn でクラス分類結果を評価する](https://pythondatascience.plavox.info/scikit-learn/%E5%88%86%E9%A1%9E%E7%B5%90%E6%9E%9C%E3%81%AE%E3%83%A2%E3%83%87%E3%83%AB%E8%A9%95%E4%BE%A1)
-
+  - [特徴量選択（feature selection）方法３選]()
+　- [第３回「モデル選択と評価」](https://kakedashi-engineer.appspot.com/2020/03/04/scikit-learn-3/)
+  - [scikit-learn でクラス分類結果を評価する](https://pythondatascience.plavox.info/scikit-learn/%E5%88%86%E9%A1%9E%E7%B5%90%E6%9E%9C%E3%81%AE%E3%83%A2%E3%83%87%E3%83%AB%E8%A9%95%E4%BE%A1)　: クラス分類結果の評価指標の使い方
 
 ### 実データを使って予測実施
 
