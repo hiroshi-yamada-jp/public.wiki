@@ -1,7 +1,6 @@
 # 環境構築
--対象OS: Ubuntu20.4の例
+- 対象OS: Ubuntu20.4の例
 
-1.
 ```bash
 # バージョン確認。3.8がインストールされているので、通常は更新不要
 which python3
@@ -17,6 +16,8 @@ pip3 -V
 sudo pip3 install pipenv
 pipenv -h
 which pipenv
+
+
 ```
 
 # pip
