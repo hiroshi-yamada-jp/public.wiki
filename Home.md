@@ -1,5 +1,5 @@
 ## OS/Cloud
-| 分類 | 名称 | 内容 |詳細 |
+| 大分類 | 分類 | 内容 | リンク |
 |:---|:---|:---|:---|
 | OS| Windows | DOSコマンド|[[50_Windows]] |
 | OS| Linux | Ubuntuコマンド |[[50_Linux]] |
@@ -8,17 +8,17 @@
 | 仮想環境| Docker | |[[55_Docker]] |
 
 ## Tool/設計ガイド
-| 分類 | 名称 | 用途 |詳細 |
+| 大分類 | 分類 | 概要 | リンク |
 |:---|:---|:---|:---|
-| IDE| PyCharm  |Python|[[60_PyCharm]] |
+| IDE| PyCharm  |PyCharm設定|[[60_PyCharm]] |
 | IDE(Editor)| VSCode |Markdown/PlantUML/json/OpenAPI |[[60_VSCode]]|
 | 開発Tool | Git & GitHub| Git Client & Repository|[[60_Git]] |
-| 開発Tool | Win Tool |WinMerge/rlogin等のTool |[[60_WinTool]] |
+| 開発Tool | Win Tool |WinMerge/rlogin等 |[[60_WinTool]] |
 | 開発Tool | curl | Web Test |[[60_Curl]] |
-| 設計ガイド  | RestAPI|RestAPI設計ルール|[[60_RestAPI]]|
+| 設計ガイド | RestAPI　|　RestAPIルール|[[60_RestAPI]]|
 
 ## 言語・フォーマット
-| 分類 | 名称 | 内容 |詳細 |
+| 大分類 | 分類 | 概要 | リンク |
 |:---|:---|:---|:---|
 | Language| python | Python全般| [[20_Python]] |
 | Language| python | コーディング| [[20_Python_Coding]] |
@@ -33,9 +33,11 @@
 | Format  | Markdown|GiHubMarkdownと拡張記法|[[30_MarkdownSyntax]]<br>[[30_MarkdownPlantUML]]|
 
 ## AI・機械学習
-| 分類 | 名称 | 内容 |詳細 |
+| 大分類 | 分類 | 概要 | リンク |
 |:---|:---|:---|:---|
 |機械学習|機械学習 | 機械学習全般|[[70_AI_General]] |
+|機械学習|Scikitlearn | 概要|[[70_Scikitlearn]] |
+|機械学習|AutoML | OSS AUtoML |[[70_TBD]] |
 
 
 # 備忘録
