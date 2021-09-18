@@ -32,13 +32,14 @@ Pythonのオープンソース機械学習ライブラリ。様々な分類、�
 
 ## 主要機能
 
-### データ前処理:preprocessingモジュール
+### データ前処理:preprocessing
 
 機械学習が正しく実行されるためのデータの数値変換処理。
 適切な前処理により、特定の特徴量が学習結果に過大な影響を与えることなどを防ぐことが可能。
 詳細は、下記記事参照
   - [scikit-learn数値系特徴量の前処理まとめ](https://qiita.com/FukuharaYohei/items/7508f2146c63ffe16b1e)
-
+  - VG: 自調自考の旅:[Sklearnのpreprocessingの全メソッドを解説](https://own-search-and-study.xyz/2016/11/23/sklearn%E3%81%AEpreprocessing%E3%81%AE%E5%85%A8%E3%83%A1%E3%82%BD%E3%83%83%E3%83%89%E3%82%92%E8%A7%A3%E8%AA%AC/)  
+ 
 ### モデルの評価と選択:モジュール
 モデルを正しく評価して、どのモデルを使うのか選択する必要がある。
 scikit-learnには、各種評価指標を簡単に算出したり、ハイパーパラメータをチューニングするための機能が備わっています
