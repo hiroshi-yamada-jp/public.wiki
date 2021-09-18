@@ -59,8 +59,6 @@ py -m http.server 8080
 
 2. Browserでlocalhost:8080にアクセスする
 ```
-python -m json.tool --help
- or 
 echo '{"key": "value"}' | python -m json.tool
 ```
 
