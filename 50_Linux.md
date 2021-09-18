@@ -13,6 +13,28 @@
 - [Ubuntu 18.04 LTS に Docker をインストールする](https://www.softek.co.jp/SID/support/sidfmvm/guide/install-docker-ubuntu1804.html) :未検証
 
 ------------------------------------
+## 日本語環境
+
+1. 日本語環境の設定
+```bash
+# 日本語環境の確認
+$ echo $LANG
+$ LANG=ja_JP.UTF8
+$ locale -a
+# 言語環境のインストール
+$ sudo apt install language-pack-ja
+$ locale -a
+# デフォルトの言語を設定変更
+$ sudo update-locale LANG=ja_JP.UTF8
+```
+
+2. localeコマンド
+```
+locale   # 現在のロケール一覧表示
+locale -a # 使用可能なロケールを一覧表示
+locale language   # 言語名を表示
+```
+
 ## マシン管理
 
 ### OS情報
