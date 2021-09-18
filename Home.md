@@ -36,7 +36,7 @@
 |:---|:---|:---|:---|
 |機械学習|機械学習 | 機械学習全般|[[70_AI_General]] |
 |機械学習|Scikitlearn | 概要|[[70_Scikitlearn]] |
-|機械学習|AutoML | OSS AUtoML |[[70_TBD]] |
+|機械学習|AutoML | OSS AutoML |[[70_AutoML ]] |
 
 
 # 備忘録
