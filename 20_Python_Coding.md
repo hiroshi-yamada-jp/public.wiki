@@ -26,25 +26,27 @@
 
 ## import文
 
+**参考記事**
 - [[Python from・importの基本的な使い方]](https://pg-chain.com/python-from-import) 
 - Qiita:[[Python 3でのファイルのimportのしかたまとめ]](https://qiita.com/karadaharu/items/37403e6e82ae4417d1b3)
 
 ## PyDoc
 Pythonモジュールから自動でドキュメント生成する(docstringを抽出）。
-生成ドキュメントをテキスト形式でコンソールに表示したり、 Webブラウザに提供したり、HTMLファイルとして保存したりできる。
 
+
+**参考記事**
 - [[pydoc公式]](https://docs.python.org/ja/3.7/library/pydoc.html)
 - 参考：[[Python_ドキュメント生成]](http://capm-network.com/?tag=Python_%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E7%94%9F%E6%88%90)
 - 参考：[[Pythonでdocstringにテストコードを記述するdoctestの書き方、使い方]](https://note.nkmk.me/python-doctest-example/)
 
-### 書き方
+**書き方**
 - [[Example Google Style Python Docstrings]](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html)
 - [[GoogleスタイルのPython Docstringsの例]](http://www.sphinx-doc.org/ja/stable/ext/example_google.html)
 
 - [[NumPy および Google スタイルの docstring をドキュメントに取り込む]](http://www.sphinx-doc.org/ja/stable/ext/napoleon.html)
 - [[Example NumPy Style Python Docstrings]](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_numpy.html#example-numpy)
 
-- Googleスタイルの記載例
+**Googleスタイルの記載例**
 
 ```Python3
  def func(arg1, arg2):
@@ -66,16 +68,17 @@ Pythonモジュールから自動でドキュメント生成する(docstringを�
 
 ## 変数のスコープ
 
--参考記事
-  - [[Python: 関数のスコープは3層入れ子構造（ネスト）の具体例で理解しよう]](https://snowtree-injune.com/2018/07/28/post-662/)
-  - [[Pythonのスコープ（グローバル変数とローカル変数）のルール]](https://www.headboost.jp/python-scope-global-local-variables/)
-  - [[if __name__ == '__main__' の下にコードをダラダラと書く人、挙手しなさい]](https://qiita.com/pashango2/items/57d8a08e53a4548fb5a)
+**参考記事**
+- [[Python: 関数のスコープは3層入れ子構造（ネスト）の具体例で理解しよう]](https://snowtree-injune.com/2018/07/28/post-662/)
+- [[Pythonのスコープ（グローバル変数とローカル変数）のルール]](https://www.headboost.jp/python-scope-global-local-variables/)
+- [[if __name__ == '__main__' の下にコードをダラダラと書く人、挙手しなさい]](https://qiita.com/pashango2/items/57d8a08e53a4548fb5a)
 
--要点
-  - if __name__ == '__main__'下はグローバルスコープであり、そこで定義された変数は、すべてグローバル変数になる
+**要点**
+- if __name__ == '__main__'下はグローバルスコープであり、そこで定義された変数は、すべてグローバル変数になる
 
 ## ロギング
 
+**参考記事**
 - Qiita:[[Pythonでロギングをきちんと]](https://qiita.com/ryskiwt/items/3fe59abd1c92eaf5f85d)
 - Qiita:[[ログ出力のための print と import logging はやめてほしい]](https://qiita.com/amedama/items/b856b2f30c2f38665701)
 
