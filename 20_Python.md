@@ -32,14 +32,16 @@
 which python3
 python3 -V
 
-#　pipと必要モジュールをインストール
+#　pip3をインストール
 sudo apt update
 sudo apt install -y python3-pip
-pip -V
-pip3 install <package_name>
+whick pip3
+pip3 -V
 
-# 以下pipenv環境のインストール ※個人環境では不要かも？
-sudo apt install git gcc make zlib1g-dev libffi-dev libbz2-dev libssl-dev libreadline-dev libsqlite3-dev python3-tk tk-dev
+# pipenvを共通環境にインストール
+sudo pip3 install pipenv
+pipenv -h
+which pipenv
 ```
 
 # Python Tips
