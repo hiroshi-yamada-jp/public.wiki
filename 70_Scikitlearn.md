@@ -47,7 +47,7 @@ Pythonのオープンソース機械学習ライブラリ。様々な分類、�
 - 使い方:下記参照
   - note.nkmk.me:[scikit-learnのサンプルデータセットの一覧と使い方](https://note.nkmk.me/python-sklearn-datasets-load-fetch/)
 
-### データの前処理:機械学習が正しく実行されるためのデータ変換処理。
+### データの前処理:機械学習が正しく実行されるためのデータ変換処理
 - sklearnモジュール：6. Dataset transformations　6.3 preprocessing他
 - 使い方:下記参照
   - [scikit-learn数値系特徴量の前処理まとめ](https://qiita.com/FukuharaYohei/items/7508f2146c63ffe16b1e)
