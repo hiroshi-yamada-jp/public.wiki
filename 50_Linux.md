@@ -52,7 +52,7 @@ VERSION="18.04.5 LTS (Bionic Beaver)"
 
 ### ホスト管理
 
-1. hostnameコマンド
+hostnameコマンド
 ```
 $ hostname -h
 Usage: hostname [-b] {hostname|-F file}         set host name (from file)
