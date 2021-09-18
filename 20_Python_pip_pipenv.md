@@ -1,3 +1,24 @@
+# 環境構築
+-対象OS: Ubuntu20.4の例
+
+1.
+```bash
+# バージョン確認。3.8がインストールされているので、通常は更新不要
+which python3
+python3 -V
+
+#　pip3をインストール
+sudo apt update
+sudo apt install -y python3-pip
+whick pip3
+pip3 -V
+
+# pipenvを共通環境にインストール
+sudo pip3 install pipenv
+pipenv -h
+which pipenv
+```
+
 # pipコマンド
 
 ## Reference:
