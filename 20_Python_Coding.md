@@ -10,7 +10,7 @@
 
 ## シェバング（shebang）：コードの先頭に記載
 
-利用方法
+**利用方法**
 
 - 作成ファイルはシェバン行の後に、以下のようにコメント行を記載する。
 - Python3ではエンコーディング指定がなくても、デフォルトでUTF-8とみなされる
@@ -20,8 +20,8 @@
  # -*- coding: utf-8 -*-   <-- コーディングをutf-8で行う事を明示的に通知
 ```
 
-- 参考記事
-  - [[Pythonプログラムの先頭行の #! シバン（Shebang）について]](https://gammasoft.jp/python/python-shebang/)
+**参考記事**
+- [[Pythonプログラムの先頭行の #! シバン（Shebang）について]](https://gammasoft.jp/python/python-shebang/)
 
 
 ## import文
