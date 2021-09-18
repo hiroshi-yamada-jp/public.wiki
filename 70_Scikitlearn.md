@@ -1,7 +1,9 @@
 # 関連リンク
-- [scikit-learn公式]()
+-　公式（英): [scikit-learn](https://scikit-learn.org)
 
-codExa: scikit-learn 入門：6つの機能と分類・回帰の実装方法を徹底解説
+- Wikipedia:[scikit-learn](https://ja.wikipedia.org/wiki/Scikit-learn)
+
+-bcodExa: scikit-learn 入門：6つの機能と分類・回帰の実装方法を徹底解説
 機械学習	チートシート	
 公式：　Choosing the right estimator
 一般記事
