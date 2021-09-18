@@ -4,7 +4,7 @@
   | [User Guide](https://scikit-learn.org/stable/user_guide.html)
   - [Choosing the right estimator](https://scikit-learn.org/stable/tutorial/machine_learning_map/)
 
-- Github: [scikit-learn]https://github.com/scikit-learn/scikit-learn)
+- Github: [scikit-learn](https://github.com/scikit-learn/scikit-learn)
 
 # 概要
 
