@@ -6,10 +6,12 @@
 
 - Github: [scikit-learn](https://github.com/scikit-learn/scikit-learn)
 
+- Wikipedia: [scikit-learn](https://ja.wikipedia.org/wiki/Scikit-learn)
+
 ### 参考記事
 
 - codExa: [scikit-learn 入門：6つの機能と分類・回帰の実装方法を徹底解説](https://www.codexa.net/scikit-learn-intro/)
-- Wikipedia: [scikit-learn](https://ja.wikipedia.org/wiki/Scikit-learn)
+
 - [機械学習のライブラリ！scikit-learnとは](https://techacademy.jp/magazine/17375)
 
 # 概要
