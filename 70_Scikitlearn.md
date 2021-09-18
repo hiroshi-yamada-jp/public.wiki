@@ -14,6 +14,9 @@
 
 - [機械学習のライブラリ！scikit-learnとは](https://techacademy.jp/magazine/17375)
 
+### 実装に役立つリンク
+- VG: 自調自考の旅:[サイトマップ](https://own-search-and-study.xyz/%e3%82%b5%e3%82%a4%e3%83%88%e3%83%9e%e3%83%83%e3%83%97/)
+
 # 概要
 
 **概要**
