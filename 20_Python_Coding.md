@@ -1,8 +1,8 @@
 ## PEP8:コーディングスタイル
 - PEP8スタイルガイド :[[日本語訳]](http://pep8-ja.readthedocs.io/ja/latest)
-  - [[コメント]](https://pep8-ja.readthedocs.io/ja/latest/#id19)
-  - [[命名規約]](https://pep8-ja.readthedocs.io/ja/latest/#id23)
-  - [[プログラミングに関する推奨事項]](https://pep8-ja.readthedocs.io/ja/latest/#id41)
+  | [[コメント]](https://pep8-ja.readthedocs.io/ja/latest/#id19)
+  | [[命名規約]](https://pep8-ja.readthedocs.io/ja/latest/#id23)
+  | [[プログラミングに関する推奨事項]](https://pep8-ja.readthedocs.io/ja/latest/#id41)
 
 - 参考記事
   - [[【Python】変数・関数・クラス・メソッドの命名規則（PEP-8）]](https://algorithm.joho.info/programming/python/naming-conventions-pep-8/)
