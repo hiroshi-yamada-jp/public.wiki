@@ -45,12 +45,12 @@ Pythonのオープンソース機械学習ライブラリ。様々な分類、�
 
 ### データの準備
 
-- sklearnモジュール：Dataset loading utilities
+- sklearnモジュール：7. Dataset loading utilities
 - 使い方:下記参照
   - note.nkmk.me:[scikit-learnのサンプルデータセットの一覧と使い方](https://note.nkmk.me/python-sklearn-datasets-load-fetch/)
 
 ### データの前処理:
-- sklearnモジュール：preprocessingモジュール:
+- sklearnモジュール：6. Dataset transformations　6.3 preprocessing他
 機械学習が正しく実行されるためのデータの数値変換処理。
 適切な前処理により、特定の特徴量が学習結果に過大な影響を与えることなどを防ぐことが可能。
 詳細は、下記記事参照
