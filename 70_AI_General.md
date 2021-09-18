@@ -1,19 +1,24 @@
 # 用語解説・概要理解
 - ＠IT:[AI・機械学習の用語辞典](https://atmarkit.itmedia.co.jp/ait/subtop/features/di/mlglossary_index.html)
 - Qiita:[機械学習の用語集](https://qiita.com/daikikatsuragawa/items/dad446105bfd11ff995b)
+- Wikipedia:[機械学習](https://ja.wikipedia.org/wiki/%E6%A9%9F%E6%A2%B0%E5%AD%A6%E7%BF%92)
 
-- [codExa](https://www.codexa.net/)
+# 役に立つサイト
+- codExa:[Top](https://www.codexa.net/): 役に立ちそうな記事名
   - 機械学習の評価指標 分類編：適合率や再現率、AUC（ROC曲線、PR曲線）を解説 
   - ハイパーパラメータとは？チューニングの手法を徹底解説（XGBoost編）
   - 欠損値とは？Pythonを使って欠損値の処理方法と実装を徹底解説【機械学習 入門編】
 
-- Wikipedia:[機械学習](https://ja.wikipedia.org/wiki/%E6%A9%9F%E6%A2%B0%E5%AD%A6%E7%BF%92)
+- DeepAge:[Top](https://deepage.net/)
+　| [機械学習](https://deepage.net/categories/machine_learning/)
+
+
+
 
 # 概要(Wikipediaより要約)
 - 教師あり学習: 教師あり学習は、目的変数(X)に対する正解(y)が与えられているモデル。以下が代表的タスク
   - 回帰(Regression)：入力(X)に対し、目的値(y)を予測する事
   - 分類(Classification)：入力(X)に対し、目的値(y)がどのクラスに属するか予測する事
-
 
 - 教師なし学習：教師あり学習と違い、目的変数yが存在しないか、あっても知る事ができないモデル。具体例は以下の通り。　
   - [クラスター分析]()
@@ -44,13 +49,3 @@
   - ベイジアンネットワーク：　確率変数群とそれらの条件付き独立性を有向非巡回グラフ (DAG) で表した確率論的グラフィカルモデル。
 例えば、病気と症状の関係を確率的に表すことができ、そのネットワークに症状を入力すれば、考えられる病気の一覧を確率付きで出力できる。
 これを使って推論と学習を行う効率的アルゴリズムが存在する。
-
-
-
-
-
-
-
-
-
-
