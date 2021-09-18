@@ -41,10 +41,16 @@ Pythonのオープンソース機械学習ライブラリ。様々な分類、�
 詳細は、下記記事参照
 - [scikit-learnの使い方【基礎から全て解説】](https://obgynai.com/machine-learning-scikit-learn/)
 
-## 主要機能
+### 各ステップの実装方法
 
-### データ前処理:preprocessing
+### データの準備
 
+- sklearnモジュール：Dataset loading utilities
+- 使い方:下記参照
+  - note.nkmk.me:[scikit-learnのサンプルデータセットの一覧と使い方](https://note.nkmk.me/python-sklearn-datasets-load-fetch/)
+
+### データの前処理:
+- sklearnモジュール：preprocessingモジュール:
 機械学習が正しく実行されるためのデータの数値変換処理。
 適切な前処理により、特定の特徴量が学習結果に過大な影響を与えることなどを防ぐことが可能。
 詳細は、下記記事参照
