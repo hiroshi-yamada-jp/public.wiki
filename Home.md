@@ -22,7 +22,7 @@
 |:---|:---|:---|:---|
 | Language| python | Python全般| [[20_Python]] |
 | Language| python | コーディング| [[20_Python_Coding]] |
-| Language| python pip | パッケージ管理| [[20_Python_pip]] |
+| Language| python pip | パッケージ管理&pipenv| [[20_Python_pip&pipenv]] |
 | Language| python pipenv&pyenv | 仮想環境を使ったパッケージ管理| [[20_Python_pipenv]] |
 | Language| Python Library | BI/AI関連ライブラリ| [[21_PyLib_BI]] |
 | Language| Flask | Web FlameWork| [[22_Flask]] |
