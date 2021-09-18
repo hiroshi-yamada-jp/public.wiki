@@ -57,15 +57,13 @@ Pythonのオープンソース機械学習ライブラリ。様々な分類、�
 
 
 ### 予測モデルの作成と評価:変換データを使って予測モデルを作成し、どのモデルが最適か評価する
-- sklearnモジュール：6. Dataset transformations　6.3 preprocessing他
+- sklearnモジュール：3. Model selection and evaluation
 - 使い方:下記参照
-  - [scikit-learn数値系特徴量の前処理まとめ](https://qiita.com/FukuharaYohei/items/7508f2146c63ffe16b1e)
-  - VG: 自調自考の旅:[Sklearnのpreprocessingの全メソッドを解説](https://own-search-and-study.xyz/2016/11/23/sklearn%E3%81%AEpreprocessing%E3%81%AE%E5%85%A8%E3%83%A1%E3%82%BD%E3%83%83%E3%83%89%E3%82%92%E8%A7%A3%E8%AA%AC/)  
+  - TBD
 
 
-### モデルを評価：予測モデルを使ってモデルを評価
-モデルを正しく評価して、どのモデルを使うのか選択する必要がある。
-scikit-learnには、各種評価指標を簡単に算出したり、ハイパーパラメータをチューニングするための機能が備わっています
+### 実データを使って予測実施
+
 
 
 
