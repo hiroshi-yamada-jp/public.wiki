@@ -19,7 +19,7 @@ pipenv -h
 which pipenv
 ```
 
-# pipコマンド
+# pip
 
 ## Reference:
 - 公式(英）：[pip documentation ](https://pip.pypa.io/en/stable/reference/)
@@ -31,18 +31,6 @@ which pipenv
 ```cmd
 set HTTP_PROXY=http://proxy.xxx.com:8080
 set HTTPS_PROXY=https://proxy.xxx.com:8080
-```
-
-## pipのインストール 
-### Linux(Ubuntu)環境
-```
-# Python3のインストール確認
-$ python3 -V
-# pip3パッケージのインストール
-$ sudo apt update
-$ sudo apt install -y python3-pip
-# pip3自体の最新版への更新
-$ python3 -m pip install -U pip
 ```
 
 ## パッケージのインストール/アンインストール
@@ -94,22 +82,6 @@ $ python3 -m pip install -U pip
 1.　パッケージのダウンロード
   pip download -d <download先> <パッケージ名>
   pip --proxy=<proxy.url> download -d <download先>　<パッケージ名>
-  
-2. オフライン環境のインストール
-  あらかじめ指定ライブラリをローカルにダウンロードし、以下のコマンド実行
-  pip install --no-deps requests-2.24.0-py2.py3-none-any.whl
-  
-<実行例> 以下の様に必要ファイル一式(xxx.whl)が一括ダウンロードされる。
-> pip download requests
-Collecting requests
-  Using cached requests-2.24.0-py2.py3-none-any.whl (61 kB)
-  Saved d:\programdata\py_dl\requests-2.24.0-py2.py3-none-any.whl
-　(途中、略）
-Collecting urllib3!=1.25.0,!=1.25.1,<1.26,>=1.21.1
-  Using cached urllib3-1.25.10-py2.py3-none-any.whl (127 kB)
-  Saved d:\programdata\py_dl\urllib3-1.25.10-py2.py3-none-any.whl
-> pip install --no-deps requests-2.24.0-py2.py3-none-any.whl
-> pip install --no-deps urllib3-1.25.10-py2.py3-none-any.whl
 
 ```
 
@@ -135,11 +107,26 @@ Collecting urllib3!=1.25.0,!=1.25.1,<1.26,>=1.21.1
   pip check
 ```
 
-------------------------
-# Offline環境でインストール
+## オフライン環境のインストール
+あらかじめ指定ライブラリをローカルにダウンロードし、以下のコマンド実行
 
-## Linux環境
+```
+pip install --no-deps requests-2.24.0-py2.py3-none-any.whl
+  
+<実行例> 以下の様に必要ファイル一式(xxx.whl)が一括ダウンロードされる。
+> pip download requests
+Collecting requests
+  Using cached requests-2.24.0-py2.py3-none-any.whl (61 kB)
+  Saved d:\programdata\py_dl\requests-2.24.0-py2.py3-none-any.whl
+　(途中、略）
+Collecting urllib3!=1.25.0,!=1.25.1,<1.26,>=1.21.1
+  Using cached urllib3-1.25.10-py2.py3-none-any.whl (127 kB)
+  Saved d:\programdata\py_dl\urllib3-1.25.10-py2.py3-none-any.whl
+> pip install --no-deps requests-2.24.0-py2.py3-none-any.whl
+> pip install --no-deps urllib3-1.25.10-py2.py3-none-any.whl
 スクリプト例：事前にパッケージをダウンロードしておくこと
+
+```
 
 ```shell
 #!/bin/sh
