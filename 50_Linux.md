@@ -90,17 +90,19 @@ $ sudo nmap -sTU localhost
 
 ifconfigコマンド
 
-時刻同期(NTP設定の確認)
+時刻同期:NTP設定確認
 ```
-## 状態確認#1
+## 状態確認
 $ systemctl -l status systemd-timesyncd
+　or
+$ ntpq -p
+
 ## 時間同期の確認
 $ timedatectl
        System clock synchronized: yes
 systemd-timesyncd.service active: yes
                  RTC in local TZ: no
-## 状態確認#3
-$ ntpq -p
+
 ```
 
 ## ユーザ管理
@@ -156,7 +158,7 @@ passwd: password updated successfully
 ```
 # 更新可能なパッケージ一覧の表示
 sudo apt list --upgradable | grep  [xxx]
- or
+
 # 指定パッケージの更新有無確認表示
 sudo apt list [xxxxx]
 ```
@@ -173,6 +175,7 @@ sudo apt-get install --only-upgrade [xxx]
 ```
 sudo update
 sudo apt list --upgradable
+
 # アップグレード可能な全パッケージの更新
 sudo apt upgrade
  or 
@@ -186,19 +189,12 @@ sudo apt autoremove
 ---------------------
 ## WSL編
 
-### Windows/WSL間でのファイルアクセス
+### Windows/WSL間のファイル・アクセス
 
 ```
-1. windowsからWSLファイルシステム: エクスプローラを開き、パスに下記を入力する
-
+1. windowsからWSL: エクスプローラで下記パスを入力
 \\wsl$`
 
-2. WSLからWindowsファイルシステム:  /mnt/{ドライブ名}でアクセス　
-
-/mnt/c　　　# cドライブの場合の例
+2. WSLからWindows:  /mnt/{ドライブ名}でアクセス　
+/mnt/c　　　# cドライブの例
 ```
-
-
-
-
-
