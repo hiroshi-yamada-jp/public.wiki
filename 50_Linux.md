@@ -50,14 +50,24 @@ VERSION="18.04.5 LTS (Bionic Beaver)"
 (以下略)
 ```
 ### システム管理
-- 参考
+- 参考: Qiita:[systemctl コマンド](https://qiita.com/sinsengumi/items/24d726ec6c761fc75cc9)
 
 ```bash
-# サービス関連
+# サービス起動・停止・状態表示
+$ systemctl start ${Unit}
+$ systemctl restart ${Unit}
+$ systemctl stop ${Unit}
+$ systemctl status ${Unit}
+
+# サービス自動起動の設定・停止・状態確認
+$ systemctl enable ${Unit}
+$ systemctl disable ${Unit}
+$ systemctl is-enabled ${Unit}
+
 # 電源関連
-$ systemctl poweroff　　　# 電源オフ
-$ systemctl reboot　　　# 再起動
-$ systemctl poweroff　　　# 電源オフ
+$ systemctl poweroff
+$ systemctl reboot
+
 ```
 
 ### ホスト管理
