@@ -4,7 +4,8 @@
 - Qiita:[Pipenvを使ったPython開発まとめ](https://qiita.com/y-tsutsu/items/54c10e0b2c6b565c887a) : pyenv+pipenvの環境設定
 
 
-## pipenv環境構築(Ubuntu)
+## 環境構築
+対象OS: Ubuntu20.4
 
 
 2. pip3のインストール
@@ -14,7 +15,6 @@ sudo apt install -y python3-pip
 # pip3を最新版へ更新
 python3 -m pip install -U pip
 ```
-
 
 3. pipenv環境構築
 ```
