@@ -5,12 +5,13 @@
   | [[プログラミングに関する推奨事項]](https://pep8-ja.readthedocs.io/ja/latest/#id41)
 
 - 参考記事
-  - [[【Python】変数・関数・クラス・メソッドの命名規則（PEP-8）]](https://algorithm.joho.info/programming/python/naming-conventions-pep-8/)
-  - [[Python:コーディング規約(PEP8)を学んで、Pythonらしいコードを書く]](https://www.yoheim.net/blog.php?q=20160612)
+  - [【Python】変数・関数・クラス・メソッドの命名規則（PEP-8）](https://algorithm.joho.info/programming/python/naming-conventions-pep-8/)
+  - [Python:コーディング規約(PEP8)を学んで、Pythonらしいコードを書く](https://www.yoheim.net/blog.php?q=20160612)
 
 ## シェバング（shebang）：コードの先頭に記載
 
 利用方法
+
 - 作成ファイルはシェバン行の後に、以下のようにコメント行を記載する。
 - Python3ではエンコーディング指定がなくても、デフォルトでUTF-8とみなされる
 
