@@ -27,10 +27,12 @@
 ### Ubuntu 20.04
 - 参考：[Python 3をインストールしUbuntu 20.04サーバーにプログラミング環境を設定する方法](https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-programming-environment-on-an-ubuntu-20-04-server-ja)
 
-```
-python -m http.server 8080 (port番号は空いていれば任意)
- or 
-py -m http.server 8080
+```bash
+# 現在のバージョン確認
+python3 -V
+#　pipと必要モジュールをインストール
+sudo apt install -y python3-pip
+pip3 install <package_name>
 ```
 
 # Python Tips
