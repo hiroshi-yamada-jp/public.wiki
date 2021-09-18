@@ -1,12 +1,17 @@
 # 参考リンク
 
 - 公式（英): [scikit-learn](https://scikit-learn.org)
+  | [User Guide](https://scikit-learn.org/stable/user_guide.html)
+  - [Choosing the right estimator](https://scikit-learn.org/stable/tutorial/machine_learning_map/)
+
 - Github: [scikit-learn]https://github.com/scikit-learn/scikit-learn)
+
 - Wikipedia:[scikit-learn](https://ja.wikipedia.org/wiki/Scikit-learn)
 
 - [codExa](https://www.codexa.net/)
   - [scikit-learn 入門：6つの機能と分類・回帰の実装方法を徹底解説](https://www.codexa.net/scikit-learn-intro/)
-機械学習	チートシート	
+
+- 機械学習	チートシート	
 公式：　Choosing the right estimator
 一般記事
 Front: Scikit-Learn のチート・シートに沿って機械学習
