@@ -41,8 +41,6 @@ Pythonのオープンソース機械学習ライブラリ。様々な分類、�
 詳細は、下記記事を参照
 - [scikit-learnの使い方【基礎から全て解説】](https://obgynai.com/machine-learning-scikit-learn/)
 
-### 各ステップの実装方法
-
 ### データの準備
 
 - sklearnモジュール：7. Dataset loading utilities
