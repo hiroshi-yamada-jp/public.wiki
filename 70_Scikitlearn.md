@@ -1,10 +1,11 @@
-# 関連リンク
+# 参考リンク
 
 - 公式（英): [scikit-learn](https://scikit-learn.org)
 - Github: [scikit-learn]https://github.com/scikit-learn/scikit-learn)
 - Wikipedia:[scikit-learn](https://ja.wikipedia.org/wiki/Scikit-learn)
 
-- codExa: scikit-learn 入門：6つの機能と分類・回帰の実装方法を徹底解説
+- [codExa](https://www.codexa.net/)
+  - [scikit-learn 入門：6つの機能と分類・回帰の実装方法を徹底解説](https://www.codexa.net/scikit-learn-intro/)
 機械学習	チートシート	
 公式：　Choosing the right estimator
 一般記事
@@ -13,7 +14,7 @@ Front: Scikit-Learn のチート・シートに沿って機械学習
 Qiita:【機械学習初心者向け】scikit-learn「アルゴリズム・チートシート」の全手法を実装・解説してみた
 
 
-## 概要
+# 概要
 
 Pythonのオープンソース機械学習ライブラリ。
 サポートベクターマシン(SVM)、ランダムフォレスト(RandomForest)、Gradient Boosting、k近傍法、DBSCAN等の様々な分類、回帰、クラスタリングのアルゴリズムを備えており、Python数値計算ライブラリのNumPyとSciPyとやり取りするよう設計されている。
