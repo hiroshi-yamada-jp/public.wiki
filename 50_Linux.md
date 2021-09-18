@@ -16,7 +16,7 @@
 ## 日本語環境
 
 1. 日本語環境の設定
-```bash
+```shell
 # 日本語環境の確認
 $ echo $LANG
 $ LANG=ja_JP.UTF8
