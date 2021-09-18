@@ -9,8 +9,8 @@
 # 概要
 
 ### 参考記事
-- codExa:[scikit-learn 入門：6つの機能と分類・回帰の実装方法を徹底解説](https://www.codexa.net/scikit-learn-intro/)
-- Wikipedia:[scikit-learn](https://ja.wikipedia.org/wiki/Scikit-learn)
+- codExa: [scikit-learn 入門：6つの機能と分類・回帰の実装方法を徹底解説](https://www.codexa.net/scikit-learn-intro/)
+- Wikipedia: [scikit-learn](https://ja.wikipedia.org/wiki/Scikit-learn)
 
 **概要**
 Pythonのオープンソース機械学習ライブラリ。様々な分類、回帰、クラスタリングのアルゴリズムを備えており、Python数値計算ライブラリのNumPyとSciPyとやり取りするよう設計されている。
