@@ -6,18 +6,16 @@
 ## Auto-sklearn
 - 公式(英語：[Auto-Sklearn](https://www.automl.org/automl/auto-sklearn/)
 - Github:[auto-sklearn](https://automl.github.io/auto-sklearn/master/)
-
 - Note: Windows環境では動作しない
 
 ### Ubuntu WSL2 Install
-```
+```bash
 pip3 install auto-sklearn
 # Ubuntuの場合
 sudo apt-get install build-essential swig python3-dev
 ```
 
 ### お試し結果
-
 ```python3
 # External library
 from sklearn import datasets
@@ -40,7 +38,7 @@ automl:<class 'autosklearn.estimators.AutoSklearnClassifier'>
 AutoSklearnClassifier()
 """
 
-# 以下のコードで止まり、終了しない
+# **以下のコードで止まり、終了しない**
 automl.fit(X_train, y_train)
 
 # 予測実施
