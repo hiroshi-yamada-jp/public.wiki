@@ -2,7 +2,7 @@
 - 公式：[[Visual Studio Code]](https://azure.microsoft.com/ja-jp/products/visual-studio-code/)
   - Microsoft:Learn:[[Visual Studio Code を使用して Docker コンテナーを開発環境として使用する]](https://docs.microsoft.com/ja-jp/learn/modules/use-docker-container-dev-env-vs-code/)
 
-### 参考情報
+## 参考情報
 - Qiita:[[Visual Studio Code(VSCode)の初期設定]](https://qiita.com/ucan-lab/items/daba38a597ab9c982de2)
 - Qiita:[[VSCode に必ず入れておきたい拡張機能]](https://qiita.com/ucan-lab/items/e85931bf8276da43cc97)
 - Qiita:[[VS CodeでDocker開発コンテナを便利に使おう]](https://qiita.com/Yuki_Oshima/items/d3b52c553387685460b0)
@@ -15,8 +15,9 @@
 ：評価：★★★　必須。詳細は下記参照
 
 - [Markdown Extension Pack](https://marketplace.visualstudio.com/items?itemName=bat67.markdown-extension-pack)
-評価：★★(TBD)。下記パッケージ（一部省略）が一括インストールされ便利
-  - Markdown All in One:All you need for Markdown (keyboard shortcuts, table of contents, auto preview and more).
+：評価：★★(TBD)。下記パッケージ（一部省略）が一括インストールされ便利
+  - Markdown All in One:All you need for Markdown (keyboard shortcuts, table of contents, auto preview and more)
+
   - markdownlint:  Markdown/CommonMark linting and style checking
 ：評価：★★★　必須。
   - Excel to Markdown table: [ExcelやGoogleスプレッドシートをMarkdown出力するVS Codeの拡張機能「Excel to Markdown table」](https://dev.classmethod.jp/articles/excel-to-markdown-table/)参照
@@ -43,6 +44,7 @@
 - PlanetUML記述例: [[30_MarkdownPlantUML]]参照
  
 ### PlantUMLセットアップ方法
+
 参考：[[Windows] PlantUMLの環境を設定する](https://qiita.com/koara-local/items/e7a7a7d68a4f99a91ab1)を少し応用
 1. VSCode のインストール
 2. Java(Adopt OpenJDK Ver8)のインストール: [Download](https://adoptopenjdk.net/) 
@@ -52,7 +54,6 @@
     - Markdown Preview Enhanced
     - PlantUML: PlantUML形式の表示：　PlantUMLサポート
 
-
 -------------------------
 # Swagger拡張
 
@@ -61,11 +62,9 @@
 - [OpenAPI (Swagger) Editor](https://omathin.com/2020/08/01/visualstudiocode-swagge-viewer/) 
 
 ## Swagger Viewer
-
 yamlファイルで記述されたOpenAPIをSwagger形式で表示・実行可能なツール。
 
 ### 参考情報
-
 - Zenn:[[VSCodeでSwaggerViewerを導入する]](https://zenn.dev/nekoniki/articles/acd946cc349d1e)
 - Zenn:[[VScodeでOpenAPIを書くために便利なプラグイン一覧]](https://zenn.dev/s_t_pool/articles/954dfe51b950c18d08e9)
 
