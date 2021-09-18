@@ -12,7 +12,7 @@
   2. 検索窓で'japanese'を入力し、'japanese Language Pack'をインストールする。
 ```
 
-### proxy設定[設定> 外観 > システム設定]
+### Proxy設定[設定> 外観 > システム設定]
 参考:PyCharm：[HTTP プロキシ](https://pleiades.io/help/pycharm/settings-http-proxy.html)
 
 ```
@@ -42,7 +42,7 @@ set HTTPS_PROXY=proxy.xxx.com:8080
   2. タブとインデント欄でタブ　を選択
 ```
 
-### 改行コード設定（複数OSでの動作環境ではLinux形式に統一する）[設定 > エディター]
+### 改行コード設定（複数OS動作環境ではLinux形式に統一する）[設定 > エディター]
 ```
   1. 設定>エディター> コードスタイル を選択
   2. 一般タブで行セパレータを設定する
