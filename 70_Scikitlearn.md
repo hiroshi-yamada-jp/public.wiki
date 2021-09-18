@@ -11,18 +11,21 @@
 - [codExa](https://www.codexa.net/)
   - [scikit-learn 入門：6つの機能と分類・回帰の実装方法を徹底解説](https://www.codexa.net/scikit-learn-intro/)
 
-- 機械学習	チートシート	
-公式：　Choosing the right estimator
-一般記事
-Front: Scikit-Learn のチート・シートに沿って機械学習
+### アルゴリズム選択
+- Qiita:[scikit-learn「アルゴリズム・チートシート」の全手法を実装・解説してみた]()
 
-Qiita:【機械学習初心者向け】scikit-learn「アルゴリズム・チートシート」の全手法を実装・解説してみた
-
+- Front: Scikit-Learn のチート・シートに沿って機械学習
 
 # 概要
 
-Pythonのオープンソース機械学習ライブラリ。
-サポートベクターマシン(SVM)、ランダムフォレスト(RandomForest)、Gradient Boosting、k近傍法、DBSCAN等の様々な分類、回帰、クラスタリングのアルゴリズムを備えており、Python数値計算ライブラリのNumPyとSciPyとやり取りするよう設計されている。
+Pythonのオープンソース機械学習ライブラリ。様々な分類、回帰、クラスタリングのアルゴリズムを備えており、Python数値計算ライブラリのNumPyとSciPyとやり取りするよう設計されている。
+
+**主要アルゴリズム**
+- サポートベクターマシン(SVM)
+- ランダムフォレスト(RandomForest)
+- Gradient Boosting
+- k近傍法
+- DBSCAN等
 
 **特徴**
 
