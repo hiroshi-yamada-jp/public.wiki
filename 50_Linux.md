@@ -256,7 +256,7 @@ sudo apt autoremove
 
 ```
 1. windowsからWSL: エクスプローラで下記パスを入力
-\\wsl$`
+\\wsl$
 
 2. WSLからWindows:  /mnt/{ドライブ名}でアクセス　
 /mnt/c　　　# cドライブの例
