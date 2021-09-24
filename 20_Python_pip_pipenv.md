@@ -1,5 +1,6 @@
 # 環境構築
 - 対象OS: Ubuntu20.4の例
+- 参考:[最低限のpipenvの使い方](https://takake-blog.com/pipenv-how-to-use/)
 
 ```bash
 # バージョン確認。3.8がインストールされているので、通常は更新不要
@@ -20,6 +21,9 @@ which pipenv
 # pipenv環境を構築
 mkdir [xxxxx]
 cd [xxxxx]
+
+# 仮想環境の作成（3.8の環境を作成する場合）
+pipenv --python 3.8
 
 # pipenvで作られた仮想環境シェルを有効化
 pipenv shell
