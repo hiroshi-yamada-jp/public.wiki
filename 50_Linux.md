@@ -232,7 +232,7 @@ sudo apt-get install --only-upgrade [xxx]
 3. パッケージの全更新
 
 ```bash
-sudo update
+sudo apt update
 sudo apt list --upgradable
 
 # アップグレード可能な全パッケージの更新
