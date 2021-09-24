@@ -1,6 +1,8 @@
 # 環境構築
 - 対象OS: Ubuntu20.4の例
-- 参考:[最低限のpipenvの使い方](https://takake-blog.com/pipenv-how-to-use/)
+- 参考
+  - ゼロから学ぶPython [pipenv](https://rinatz.github.io/python-book/ch04-05-pipenv/)
+  - [最低限のpipenvの使い方](https://takake-blog.com/pipenv-how-to-use/)
 
 ```bash
 # バージョン確認。3.8がインストールされているので、通常は更新不要
