@@ -1,8 +1,5 @@
-# 環境構築
+# pip&pipenvの環境構築
 - 対象OS: Ubuntu20.4の例
-- 参考
-  - ゼロから学ぶPython [pipenv](https://rinatz.github.io/python-book/ch04-05-pipenv/)
-  - [最低限のpipenvの使い方](https://takake-blog.com/pipenv-how-to-use/)
 
 ```bash
 # バージョン確認。3.8がインストールされているので、通常は更新不要
@@ -191,7 +188,9 @@ pip check
 - Qiita:[Pipenvを使ったPython開発まとめ](https://qiita.com/y-tsutsu/items/54c10e0b2c6b565c887a) : pyenv+pipenvの環境設定
 
 
+
 ## pipenv主要コマンド
+
 ```
 # 仮想環境で利用するPythonバージョンを指定
 # pyenvがインストール済の場合、Pythonインストールも併せて実行される模様
