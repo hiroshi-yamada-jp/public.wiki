@@ -2,15 +2,23 @@
 - 公式：[[Visual Studio Code]](https://azure.microsoft.com/ja-jp/products/visual-studio-code/)
   - Microsoft:Learn:[[Visual Studio Code を使用して Docker コンテナーを開発環境として使用する]](https://docs.microsoft.com/ja-jp/learn/modules/use-docker-container-dev-env-vs-code/)
 
+# 初期設定関連
+
+### 日本語化設定
+
+
+### UTF-8文字コードの文字化け対策（エンコード自動認識の設定)
+1. ファイル　＞　ユーザ設定　＞　設定　をクリック
+2. テキストボックスに「files」を入力
+3. 「Files: Auto Guess Encoding」項目のOnにする
+
 ## 参考情報
 - Qiita:[[Visual Studio Code(VSCode)の初期設定]](https://qiita.com/ucan-lab/items/daba38a597ab9c982de2)
 - Qiita:[[VSCode に必ず入れておきたい拡張機能]](https://qiita.com/ucan-lab/items/e85931bf8276da43cc97)
-- Qiita:[[VS CodeでDocker開発コンテナを便利に使おう]](https://qiita.com/Yuki_Oshima/items/d3b52c553387685460b0)
+
 
 -------------------------
-# Markdown拡張
-
-## よく使うプラグイン
+## Markdown系プラグイン
 - [PlantUML](https://marketplace.visualstudio.com/items?itemName=jebbs.plantuml)
 ：評価：★★★　必須。詳細は下記参照
 
