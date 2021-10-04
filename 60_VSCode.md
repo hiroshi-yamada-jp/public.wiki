@@ -7,10 +7,18 @@
 ### 日本語化設定
 
 
+1. メニューバーから view > command palette を選択
+2. configure display languageを入力
+3. install additional laugageを選択
+4. Japanese Language Pack for Visual Studio Codeをインストール
+5. VScodeを再起動する
+
+
 ### UTF-8文字コードの文字化け対策（エンコード自動認識の設定)
 1. ファイル　＞　ユーザ設定　＞　設定　をクリック
 2. テキストボックスに「files」を入力
 3. 「Files: Auto Guess Encoding」項目のOnにする
+4.   VScodeを再起動し、ファイルを読み込む
 
 ### 参考情報
 - Qiita:[[Visual Studio Code(VSCode)の初期設定]](https://qiita.com/ucan-lab/items/daba38a597ab9c982de2)
