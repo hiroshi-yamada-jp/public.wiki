@@ -70,3 +70,12 @@
 ### note.nkmk.me
 - [[Python, SymPyの使い方（因数分解、方程式、微分積分など）]](https://note.nkmk.me/python-sympy-factorization-solve-equation/)
 - [[Python, NumPyで行列の演算（逆行列、行列式、固有値など）]](https://note.nkmk.me/python-numpy-matrix/)
+
+## 各種Tips
+
+### Jupyter Notebook(matplotlib)で日本語フォントの文字化け対応方法
+-参考:[1分で簡単！Matplotlibの日本語対応を徹底解説](https://ai-inter1.com/matplotlib-japanize/)
+  - 
+1. japanize_matplotlibをインストールする
+- 注意：　anaconda環境では、conda installで対応不可なので、pip installでanaconda環境にライブラリインストールする対応が必要
+
