@@ -76,8 +76,8 @@
 ### Jupyter Notebook(matplotlib)で日本語フォントの文字化け対応方法
 
 -参考： [1分で簡単！Matplotlibの日本語対応を徹底解説](https://ai-inter1.com/matplotlib-japanize/)
+- : [【Seaborn】日本語を表示する (フォントを変更する)](https://qiita.com/keisuke-nakata/items/2309764d21438645f6b9)
 
-方法1. japanize_matplotlibをインストールする
+方法1. japanize_matplotlibをインストールする ※　anaconda環境では、conda install不可なので、pip installでanaconda環境にインストールが必要
 
-- 注意：　anaconda環境では、conda installで対応不可なので、pip installでanaconda環境にライブラリインストールする対応が必要
 
