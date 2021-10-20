@@ -1,6 +1,8 @@
 ## 参考資料
 
 ### Git
+- [公式](https://docs.github.com/ja)
+  - [Git を使用する](https://docs.github.com/ja/get-started/using-git)
 - [サル先生のGit入門](https://backlog.com/ja/git-tutorial/)
 - @IT:[【 git push 】コマンド（基礎編）](https://atmarkit.itmedia.co.jp/ait/articles/2005/21/news023.html)
 : サブコマンドの一覧表がわかりやすい
@@ -11,7 +13,6 @@
 
 ### TortoiseGit
 - [TortoiseGit の基礎勉強 〜TortoiseGit によるバージョン管理を使う〜](https://tracpath.com/bootcamp/learning_tortoisegit.html)
-
 
 ## Git基本コマンド
 
@@ -28,7 +29,6 @@ git config --global user.email <E-mail>
 git remote add origin http://<URL>
 # 設定状態を確認する
 git config --global -l
-
 
 ```
 
