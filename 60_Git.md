@@ -1,8 +1,10 @@
 ## 参考資料
 
 ### Git
-- [公式](https://docs.github.com/ja)
+- [GitHub公式](https://docs.github.com/ja)
   - [Git を使用する](https://docs.github.com/ja/get-started/using-git)
+  - [Git Cheet Sheet](https://training.github.com/downloads/ja/github-git-cheat-sheet/)
+
 - [サル先生のGit入門](https://backlog.com/ja/git-tutorial/)
 - @IT:[【 git push 】コマンド（基礎編）](https://atmarkit.itmedia.co.jp/ait/articles/2005/21/news023.html)
 : サブコマンドの一覧表がわかりやすい
