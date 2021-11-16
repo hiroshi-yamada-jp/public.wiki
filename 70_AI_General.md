@@ -3,7 +3,7 @@
 - Qiita:[機械学習の用語集](https://qiita.com/daikikatsuragawa/items/dad446105bfd11ff995b)
 - Wikipedia:[機械学習](https://ja.wikipedia.org/wiki/%E6%A9%9F%E6%A2%B0%E5%AD%A6%E7%BF%92)
 
-# 役に立つサイト
+# 便利サイト
 - codExa:[Top](https://www.codexa.net/): 役に立ちそうな記事名
   - 機械学習の評価指標 分類編：適合率や再現率、AUC（ROC曲線、PR曲線）を解説 
   - ハイパーパラメータとは？チューニングの手法を徹底解説（XGBoost編）
@@ -11,6 +11,11 @@
 
 - DeepAge:[Top](https://deepage.net/)
   - [機械学習](https://deepage.net/categories/machine_learning/)
+
+## データ分析の便利ツール
+
+### pandas_profiling: データ可視化を超簡単に行うツール
+-参考情報：[pandas_profilingという罪](https://dragstar.hatenablog.com/entry/2019/05/08/115626)
 
 
 # 概要(Wikipediaより要約)
