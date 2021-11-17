@@ -48,10 +48,13 @@
 - 公式(英文）:[[Matplotlib]](https://matplotlib.org/)
 
 ## seaborn
+
 - 公式(英文）:[[seaborn]](https://pypi.python.org/pypi/seaborn)
 
 ## Mayabi
-- 概要：Pythonでの3次元科学データの可視化とプロット用ライブラリ
+
+概要：Pythonでの3次元科学データの可視化とプロット用ライブラリ
+
 - 公式(英文）:[[Mayabi]](https://docs.enthought.com/mayavi/mayavi/)
 | [[Example gallery]](https://docs.enthought.com/mayavi/mayavi/auto/examples.html?highlight=sample)
 - 日本語版:[[Mayabi]](https://mayavi.readthedocs.io/ja/latest/overview.html#)
