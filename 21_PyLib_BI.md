@@ -25,7 +25,6 @@
 - note.nkmk.me:[[pandasでExcelファイル（xlsx, xls）の読み込み（read_excel）]](https://note.nkmk.me/python-pandas-read-csv-tsv/)
 - note.nkmk.me:[[pandasでExcelファイル（xlsx, xls）の書き込み（to_excel）]](https://note.nkmk.me/python-pandas-to-excel/)
 
-
 ### df.pivot_table(): ピポットテーブの機能 
 
 - 自調自考の旅:[[Pandasのpivot_tableの全引数を解説]](https://own-search-and-study.xyz/2018/10/14/pandas%e3%81%aepivot_table%e3%81%ae%e5%85%a8%e5%bc%95%e6%95%b0%e3%82%92%e8%a7%a3%e8%aa%ac/)
@@ -40,21 +39,20 @@
 ## NumPy
 - 公式(英文）:[[NumPy]](http://www.numpy.org/)
 
-## SymPy
+## SymPy：Pythonで記号計算を行うためのライブラリ
 - 公式(英文）:[[SymPy]](https://docs.sympy.org/)
-- 概要：Pythonで記号計算を行うためのライブラリ
 
-## Matplotlib
+## pandas_profiling: データ可視化を超簡単に行うEDAツール
+- 公式(英文）:[[Pandas Profiling]](https://pandas-profiling.github.io/pandas-profiling)
+-参考情報：[pandas_profilingという罪](https://dragstar.hatenablog.com/entry/2019/05/08/115626)
+
+## Matplotlib：グラフ表示用ライブラリ
 - 公式(英文）:[[Matplotlib]](https://matplotlib.org/)
 
-## seaborn
-
+## seaborn：グラフ表示用ライブラリ
 - 公式(英文）:[[seaborn]](https://pypi.python.org/pypi/seaborn)
 
-## Mayabi
-
-概要：Pythonでの3次元科学データの可視化とプロット用ライブラリ
-
+## Mayabi：3次元科学データの可視化とプロット用ライブラリ
 - 公式(英文）:[[Mayabi]](https://docs.enthought.com/mayavi/mayavi/)
 | [[Example gallery]](https://docs.enthought.com/mayavi/mayavi/auto/examples.html?highlight=sample)
 - 日本語版:[[Mayabi]](https://mayavi.readthedocs.io/ja/latest/overview.html#)
