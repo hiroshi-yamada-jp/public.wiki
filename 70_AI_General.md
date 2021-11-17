@@ -12,12 +12,6 @@
 - DeepAge:[Top](https://deepage.net/)
   - [機械学習](https://deepage.net/categories/machine_learning/)
 
-## データ分析の便利ツール
-
-### pandas_profiling: データ可視化を超簡単に行うツール
--参考情報：[pandas_profilingという罪](https://dragstar.hatenablog.com/entry/2019/05/08/115626)
-
-
 # 概要(Wikipediaより要約)
 
 - 教師あり学習: 教師あり学習は、目的変数(X)に対する正解(y)が与えられているモデル。以下が代表的タスク
