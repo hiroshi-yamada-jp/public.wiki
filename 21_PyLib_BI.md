@@ -44,7 +44,7 @@
 
 ## pandas_profiling: データ可視化を超簡単に行うEDAツール
 - 公式(英文）:[[Pandas Profiling]](https://pandas-profiling.github.io/pandas-profiling)
--参考情報：[pandas_profilingという罪](https://dragstar.hatenablog.com/entry/2019/05/08/115626)
+- 参考情報：[pandas_profilingという罪](https://dragstar.hatenablog.com/entry/2019/05/08/115626)
 
 ## Matplotlib：グラフ表示用ライブラリ
 - 公式(英文）:[[Matplotlib]](https://matplotlib.org/)
@@ -56,7 +56,6 @@
 - 公式(英文）:[[Mayabi]](https://docs.enthought.com/mayavi/mayavi/)
 | [[Example gallery]](https://docs.enthought.com/mayavi/mayavi/auto/examples.html?highlight=sample)
 - 日本語版:[[Mayabi]](https://mayavi.readthedocs.io/ja/latest/overview.html#)
-
 
 ## 総合サイト
 -[[Scipy Lecture Notes]](http://www.turbare.net/transl/scipy-lecture-notes/)
