@@ -62,14 +62,13 @@ set HTTPS_PROXY=proxy.xxx.com:8080
   3. 変換したい改行コードを選択する
 ```
 
-## Git連携
+# Git連携
 - [[Git リポジトリをセットアップする]](https://pleiades.io/help/pycharm/set-up-a-git-repository.html)
 - [[GitHub でホストされているプロジェクトを管理する]](https://pleiades.io/help/pycharm/manage-projects-hosted-on-github.html)
 
-
 ## リモートサーバの設定
 ### リモート環境のPythonインタプリタを使ってデバッグする方法
-概略手順 ※ Pro版でのみ利用可能
+概略手順 ※ Pro版のみ利用可能
 
 1. リモートサーバのSSH接続設定：　リモートサーバとSSH接続を有効にする設定を行う
 2. リモートサーバのpythonインタプリタを設定する：　リモートサーバ上のPythonインタプリタを利用する設定を行う
@@ -79,7 +78,6 @@ set HTTPS_PROXY=proxy.xxx.com:8080
 
 <注意>
 - 現時点では、SSHサーバを設定する際に、二段階認証は、正規サポートしていない。（裏技はありそう）
-
 
 ### 1. リモートサーバへのSSH接続設定[ファイル > 設定 > ツール > SSH 設定]　
 
