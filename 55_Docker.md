@@ -25,8 +25,7 @@
 
 ### Linux環境でのセットアップ
 
-1. docker インストール
-- 参考資料：https://docs.docker.com/engine/install/ubuntu/
+1. docker インストール 参考資料：https://docs.docker.com/engine/install/ubuntu/
 - 実施例
    ```
    sudo -s
@@ -40,6 +39,14 @@
    apt-get update
    apt-get install docker-ce docker-ce-cli containerd.io
    ```
+2. docker-compose インストール 参考資料：https://docs.docker.com/compose/install/
+- 実施例
+
+```shell
+   sudo -s
+   curl -L "https://github.com/docker/compose/releases/download/1.26.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+   chmod +x /usr/local/bin/docker-compose
+```
 
 ## Docker 管理コマンド
 ```
