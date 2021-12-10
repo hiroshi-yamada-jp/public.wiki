@@ -10,7 +10,11 @@
 - [docker execコマンドの使い方](https://www.memotansu.jp/docker/591/)
 
 ## Docker セットアップ
-- Proxy環境での利用：Docker Desktopの場合
+
+### Windows上でのDocker Desktop
+- Docker Desktopをダウンロードしてインストールする。
+
+- Proxy環境での利用の場合
   - タスクトレイのDockerアイコンからsettiongsをクリックし起動する。
   - Resources > PROXIESの画面を選択
   - Manual Proxy configurationを有効にして、proxyの設定を行う
@@ -18,6 +22,24 @@
   
 - Qiita: [Proxy環境下のためのDockerの設定](https://qiita.com/homines22/items/00eebe3c36a9591c3803)
 - Qiita: [【入門】はじめての Docker Desktop for Windows のインストールと CentOS の仮想環境構築のセットアップ](https://qiita.com/gahoh/items/7b21377b5c9e3ffddf4a)
+
+### Linux環境でのセットアップ
+
+1. docker インストール
+- 参考資料：https://docs.docker.com/engine/install/ubuntu/
+- 実施例
+   ```
+   sudo -s
+   apt-get update
+   apt-get remove docker docker-engine docker.io containerd runc
+   apt-get install     apt-transport-https     ca-certificates     curl     gnupg-agent     software-properties-common
+   curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+   add-apt-repository    "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
+      $(lsb_release -cs) \
+      stable"
+   apt-get update
+   apt-get install docker-ce docker-ce-cli containerd.io
+   ```
 
 ## Docker 管理コマンド
 ```
