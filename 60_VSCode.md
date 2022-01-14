@@ -74,7 +74,6 @@
 -------------------------
 ## Swagger
 - [Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer)
-- [OpenAPI (Swagger) Editor](https://omathin.com/2020/08/01/visualstudiocode-swagge-viewer/) 
 
 ## Swagger Viewer
 yamlファイルで記述されたOpenAPIをSwagger形式で表示・実行可能なツール。
