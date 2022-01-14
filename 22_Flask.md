@@ -20,13 +20,6 @@
   - [Basic usage](https://pythonhosted.org/Flask-Bootstrap/basic-usage.html)
   - github:[flask-bootstrap](https://github.com/mbr/flask-bootstrap)
 
-- [Flask-RESTful公式(英)](https://flask-restful.readthedocs.io/)
-: FlaskでRestAPIをより簡単に実装可能にするライブラリ
-<br> ※ クラス化以外のメリット不明。シンプルなRestAPIでは、あえて使うメリットはないかもしれない。
-<br> 対象リソースが多数あり、それぞれに対してCRUD(GET/POST/PUT/DELETE)操作が必要な場合、効力を発揮しそうな感じ。
-  - [Quickstart](https://flask-restful.readthedocs.io/en/latest/quickstart.html)
-  - github:[flask-restful](https://github.com/flask-restful/flask-restful)
-
 - [Flask-SocketIO公式(英)](https://flask-socketio.readthedocs.io/)
 : FlaskでsocketIOをより簡単に利用可能にするライブラリ
   - github:[Flask-SocketIO](https://github.com/miguelgrinberg/Flask-SocketIO)
