@@ -9,7 +9,7 @@
 ### 日本語化[設定 > プラグイン] 
 ```
   1. 設定 > プラグイン を選択
-  2. 検索窓で'japanese'を入力し、'japanese Language Pack'をインストールする。
+  2. 検索窓で'japan'を入力し、'japanease Language Pack'をインストールする。
 ```
 
 ### Proxy設定[設定> 外観 > システム設定]
