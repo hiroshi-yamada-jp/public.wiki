@@ -250,9 +250,18 @@ sudo apt full-upgrade
 sudo apt autoremove
 ```
 
-# vim/vi
+## Editor:vim/vi
 - 参考
   - Qiita:[Vim初心者に捧ぐ実践的入門](https://qiita.com/okamos/items/c97970ab34ff55ff3167)
+
+## Edotor:VScode (WSL2の場合)
+```cmd
+1. VSCodeの起動
+$ code
+
+2. VSCodeで任意ファイルを編集
+$ code <file>
+```
 
 ---------------------
 ## WSL
