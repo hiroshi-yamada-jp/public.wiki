@@ -11,7 +11,7 @@
 | 大分類 | 分類 | 概要 | リンク |
 |:---|:---|:---|:---|
 | IDE| PyCharm  |PyCharm設定|[[60_PyCharm]] |
-| IDE(Editor)| VSCode |Markdown/PlantUML/json/OpenAPI |[[60_VSCode]]|
+| IDE(Editor)| VSCode |Markdown/PlantUML/OpenAPI表示 |[[60_VSCode]]|
 | 開発Tool | Git & GitHub|Git Client & Repository|[[60_Git]] |
 | 開発Tool | Win Tool |WinMerge/rlogin等 |[[60_WinTool]] |
 | 開発Tool | curl |Web Test |[[60_Curl]] |
