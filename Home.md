@@ -2,7 +2,7 @@
 | 大分類 | 分類 | 内容 | リンク |
 |:---|:---|:---|:---|
 | OS| Windows | DOSコマンド|[[50_Windows]] |
-| OS| Linux | Ubuntuコマンド |[[50_Linux]] |
+| OS| Linux | Ubuntu/WSL |[[50_Linux]] |
 | Cloud| AWS | Amazon AWS各種サービス|[[51_AWS]] |
 | Cloud| Azure | Microsoft Azure各種サービス|[[51_Azure]] |
 | 仮想環境| Docker | |[[55_Docker]] |
