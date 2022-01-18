@@ -238,8 +238,8 @@ sudo apt update
 sudo apt list --upgradable
 
 # アップグレード可能な全パッケージの更新
-sudo apt upgrade
- or 
+sudo apt -y upgrade
+
 # パッケージの削除を伴う更新を行う場合に実行する
 sudo apt full-upgrade
 
