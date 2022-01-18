@@ -259,7 +259,8 @@ sudo apt autoremove
 - 参考：英語版：[How to install wsl2 offline](https://ripon-banik.medium.com/how-to-install-wsl2-offline-b470ab6eaf0e)
 
 ### WSL2の初期設定
-- []()
+- [Ubuntu 20.04LTSのWSL2上へのインストールと初期設定](https://www.aise.ics.saitama-u.ac.jp/~gotoh/HowToInstallUbuntu2004OnWSL2.html)
+- [Ubuntu 20.04LTSのWSL2上へのインストールと初期設定](https://www.aise.ics.saitama-u.ac.jp/~gotoh/HowToInstallUbuntu2004OnWSL2.html)
 
 ### Linuxコマンドをコマンドプロンプトから利用する
 ```bash
