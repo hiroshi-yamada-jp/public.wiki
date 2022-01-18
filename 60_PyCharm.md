@@ -22,7 +22,7 @@
     PORT: xxxx
 ```
 
-### Proxy環境のPIP用の環境変数設定(上記Proxyを設定してもうまく動作しない場合、試す価値あり)
+### Proxy環境のPIP用の環境変数設定(上記Proxy設定しても動作しない場合、試す価値あり)
 ```cmd
 set HTTP_PROXY=proxy.xxx.com:8080
 set HTTPS_PROXY=proxy.xxx.com:8080
