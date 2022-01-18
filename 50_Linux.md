@@ -71,6 +71,8 @@ Usage: uname [OPTION]...
 
 2. /etc下の情報を確認し、指定情報の中身を確認する。
 ```
+$ cat /etc/os-release
+ or
 $ cd /etc
 $ ls *rel*
 os-release
