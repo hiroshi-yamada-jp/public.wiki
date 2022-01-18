@@ -1,33 +1,34 @@
-# DOSコマンド
+# Windows
 
-## 参考
+## DOSコマンド
+
+### 参考
 - [コマンドプロンプト](https://www.k-tanaka.net/cmd/) ※　便利そう
 - [基本コマンドプロンプト25選！逆引きコマンド一覧](https://proengineer.internous.co.jp/content/columnfeature/5007)
 - Programming Field:[DOS コマンド一覧](https://www.pg-fl.jp/program/dos/doscmd/)
 - [[管理者必見！ ネットワーク・コマンド集]](https://xtech.nikkei.com/it/article/COLUMN/20060224/230618/)
 
-
-## Proxy環境の変数設定
+### Proxy環境の変数設定
 ```cmd
 set HTTP_PROXY=proxy.xxx.com:8080
 set HTTPS_PROXY=proxy.xxx.com:8080
 ```
 
-## Windows上での文字化け対策
+### 文字化け対策のエンコード設定
 
 ```cmd
 chcp 65001  // UTF8 表示モードに変更
 chcp 932    //  Shift-JIS 表示モードに戻す
 ```
 
-## ドライブの変更
+### ドライブの変更
 
 ```cmd
 cd /d d:¥www  //  Dドライブの\wwwに変更する
 d:            // Dドライブに変更する
 ```
 
-## フォルダ構造の図式表示
+### フォルダ構造の図式表示
 ```cmd
 形式：tree[/A] [/F] [<directory>]
 tree 
