@@ -258,12 +258,26 @@ sudo apt autoremove
 - オフライン環境でのインストール:[WSL2のインストールと更新方法](https://codeaid.jp/blog/wsl2%e3%81%ae%e3%82%a4%e3%83%b3%e3%82%b9%e3%83%88%e3%83%bc%e3%83%ab%e3%81%a8%e6%9b%b4%e6%96%b0%e6%96%b9%e6%b3%95/)
 - 参考：英語版：[How to install wsl2 offline](https://ripon-banik.medium.com/how-to-install-wsl2-offline-b470ab6eaf0e)
 
+### WSL2の初期設定
+- []()
+
+### Linuxコマンドをコマンドプロンプトから利用する
+```
+1. bashの起動/終了
+wsl　　# bashを起動して、以降Linuxコマンドを利用可能にする
+pwd   # Linuxコマンドを利用する
+exit   # bashを終了する
+
+2. Linuxコマンドを直接実行する
+wsl <command>
+```
+
 ### Windows/WSL間のファイル・アクセス
 
 ```
 1. windowsからWSL: エクスプローラで下記パスを入力
 \\wsl$
 
-2. WSLからWindows:  /mnt/{ドライブ名}でアクセス　
+2. WSLからWindows:  /mnt/{ドライブ名}でアクセス
 /mnt/c　　　# cドライブの例
 ```
