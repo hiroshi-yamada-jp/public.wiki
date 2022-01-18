@@ -1,7 +1,7 @@
 ## OS/Cloud
 | 大分類 | 分類 | 内容 | リンク |
 |:---|:---|:---|:---|
-| OS| Windows | DOSコマンド|[[50_Windows]] |
+| OS| Windows | DOSコマンド/WSL設定|[[50_Windows]] |
 | OS| Linux | Ubuntuコマンド |[[50_Linux]] |
 | Cloud| AWS | Amazon AWS各種サービス|[[51_AWS]] |
 | Cloud| Azure | Microsoft Azure各種サービス|[[51_Azure]] |
