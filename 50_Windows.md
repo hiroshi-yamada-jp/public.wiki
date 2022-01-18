@@ -1,6 +1,6 @@
-# Windows
+# Windows　DOSコマンド
 
-## DOSコマンド
+## 参考
 - [コマンドプロンプト](https://www.k-tanaka.net/cmd/) ※　便利そう
 - [基本コマンドプロンプト25選！逆引きコマンド一覧](https://proengineer.internous.co.jp/content/columnfeature/5007)
 - Programming Field:[DOS コマンド一覧](https://www.pg-fl.jp/program/dos/doscmd/)
@@ -31,8 +31,3 @@ d:            // Dドライブに変更する
 形式：tree[/A] [/F] [<directory>]
 tree 
 ```
-
-## WSL設定
-- オフライン環境でのインストール方法
-  - [WSL2のインストールと更新方法](https://codeaid.jp/blog/wsl2%e3%81%ae%e3%82%a4%e3%83%b3%e3%82%b9%e3%83%88%e3%83%bc%e3%83%ab%e3%81%a8%e6%9b%b4%e6%96%b0%e6%96%b9%e6%b3%95/)
-  - 参考：英語版：[How to install wsl2 offline](https://ripon-banik.medium.com/how-to-install-wsl2-offline-b470ab6eaf0e)
