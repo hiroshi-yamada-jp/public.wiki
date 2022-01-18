@@ -13,12 +13,15 @@
 - [Ubuntu 18.04 LTS に Docker をインストールする](https://www.softek.co.jp/SID/support/sidfmvm/guide/install-docker-ubuntu1804.html) :未検証
 
 ------------------------------------
-## AWS EC2でUbuntuでログインしたらとりあえずやるべきこと
+### 初期設定
+- [WSL2上のUbuntuで最初にする作業まとめ](https://qiita.com/nab/items/18b5b6092ae0fc31a457)
+- [Ubuntu 20.04LTSのWSL2上へのインストールと初期設定](https://www.aise.ics.saitama-u.ac.jp/~gotoh/HowToInstallUbuntu2004OnWSL2.html)
+- [WSL2上のUbuntuで最初にする作業まとめ](https://qiita.com/nab/items/18b5b6092ae0fc31a457)
+
 ```
-$ sudo apt update
-$ sudo apt upgrade
-# locale -a
-# LANG=C.UTF8
+$ Proxyの設定
+$ sudo apt update && sudo apt upgrade -y  # パッケージの更新
+$ locale -a　# ロケールの確認
 
 ```
 
@@ -266,10 +269,6 @@ Invoke-WebRequest -Uri https://aka.ms/wslubuntu2004 -OutFile Ubuntu.appx -UseBas
 5. ダウンロードしたファイルをインストールする
 Add-AppxPackage .\Ubuntu.appx # 一般系：Add-AppxPackage .\<app_name>.appx
 ```
-
-### WSL2の初期設定
-- [WSL2上のUbuntuで最初にする作業まとめ](https://qiita.com/nab/items/18b5b6092ae0fc31a457)
-- [Ubuntu 20.04LTSのWSL2上へのインストールと初期設定](https://www.aise.ics.saitama-u.ac.jp/~gotoh/HowToInstallUbuntu2004OnWSL2.html)
 
 ### Linuxコマンドをコマンドプロンプトから利用する
 ```bash
