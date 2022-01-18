@@ -262,11 +262,11 @@ sudo apt autoremove
 - []()
 
 ### Linuxコマンドをコマンドプロンプトから利用する
-```
-1. bashの起動/終了
-wsl　　# bashを起動して、以降Linuxコマンドを利用可能にする
-pwd   # Linuxコマンドを利用する
-exit   # bashを終了する
+```bash
+1. bashを起動して、以降Linuxコマンドを利用可能にする
+wsl　　# bash起動
+pwd   # Linuxコマンドの実行
+exit   # bash終了
 
 2. Linuxコマンドを直接実行する
 wsl <command>
