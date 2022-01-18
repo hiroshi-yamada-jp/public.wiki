@@ -268,6 +268,7 @@ Add-AppxPackage .\Ubuntu.appx # 一般系：Add-AppxPackage .\<app_name>.appx
 ```
 
 ### WSL2の初期設定
+- [WSL2上のUbuntuで最初にする作業まとめ](https://qiita.com/nab/items/18b5b6092ae0fc31a457)
 - [Ubuntu 20.04LTSのWSL2上へのインストールと初期設定](https://www.aise.ics.saitama-u.ac.jp/~gotoh/HowToInstallUbuntu2004OnWSL2.html)
 
 ### Linuxコマンドをコマンドプロンプトから利用する
