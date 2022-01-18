@@ -237,8 +237,8 @@ sudo apt-get install --only-upgrade [xxx]
 sudo apt update
 sudo apt list --upgradable
 
-# アップグレード可能な全パッケージの更新
-sudo apt -y upgrade
+# アップグレード可能な全パッケージの一括更新
+sudo apt update && sudo apt upgrade -y
 
 # パッケージの削除を伴う更新を行う場合に実行する
 sudo apt full-upgrade
