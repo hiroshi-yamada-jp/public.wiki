@@ -28,7 +28,9 @@ git init
 # 初期設定を行う
 git config --global user.name <Name>
 git config --global user.email <E-mail>
-git remote add origin http://<URL>
+# proxy設定が必要な場合、以下を実行する
+git config --global http.proxy http://proxy.com:8080
+git config --global https.proxy http://proxy.com:8080
 # 設定状態を確認する
 git config --global -l
 
@@ -54,14 +56,13 @@ git config --global -l
 # リモート・リポジトリのクローン
 形式：　git clone -b <ブランチ名> <リモートURL>
 # 例：リモート・リポジトリのdevブランチをクローン
-$ git clone -b dev http://localhost:8008/xxxx
+$ git clone -b dev https://url/xxx/xxx.git
 
-# リモートリポジトリの最新状態をローカルブランチにダウンロード
+# リモートリポジトリのフェッチ：最新状態をローカルブランチにダウンロード
 git fetch
 
-# リモートリポジトリへpush：ローカルブランチ「master」を、リモートリポジトリ「origin」上の同名ブランチに反映する
-git push origin master
-
+# リモートリポジトリへpush：ローカルブランチ「local」を、リモートリポジトリ「origin」以下の同名ブランチに反映する
+git push origin local
 ```
 
 **ブランチ関連**
