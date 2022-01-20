@@ -47,6 +47,12 @@
   - Markdown Emoji: Adds :emoji: syntax support to VS Code's built-in Markdown preview.
   - Markdown Checkboxes - Adds support for Github's - [ ] and - [x] checkbox syntax to VS Code's built-in markdown preview.
 
+### Markdown PDFがProxy環境要因（chroniumがダウンロードエラー）で正常動作しない場合
+- setting.jsonにproxyの設定を追加する
+```
+    "http.proxy": "http://user:passwd@proxyserver:8080"
+```
+
 -------------------------
 ## PlantUML
 テキストベースの独自記述言語で各種記法（下記例）を記述可能なツール。
