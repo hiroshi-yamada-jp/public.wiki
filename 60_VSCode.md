@@ -34,10 +34,9 @@
 - [Visual Studio CodeでProxy(認証あり)を設定する方法](https://yun-craft.com/software-crafts/vscode/02)
 
 -------------------------
-## 拡張機能
+## VSCode拡張機能
 
-## Markdown拡張
-
+### Markdown拡張
 - [Markdown Extension Pack](https://marketplace.visualstudio.com/items?itemName=bat67.markdown-extension-pack)
 ：評価：★★★　必須。下記パッケージ（一部省略）が一括インストールされ便利
   - Markdown All in One:All you need for Markdown (keyboard shortcuts, table of contents, auto preview and more)
@@ -55,17 +54,17 @@
   - Markdown Emoji: Adds :emoji: syntax support to VS Code's built-in Markdown preview.
   - Markdown Checkboxes - Adds support for Github's - [ ] and - [x] checkbox syntax to VS Code's built-in markdown preview.
 
+-------------------------
 
 ## PlantUML（Markdown拡張)
 
-テキストベースの独自記述言語でUML他の各種記法を記述可能なツール。
-また、表示結果をHTML/PDF等に出力可能(画像表示画面でマウスを右クリックすると出力メニューが表示される）
+UML各種記法等をテキストベースの独自記述形式で記述可能にするツール。
+表示結果をHTML/PDF等に出力することも可能(画像表示画面でマウスを右クリックすると出力メニューが表示される）
 - UML:シーケンス図、状態遷移図、ユースケース図、クラス図、アクティビティ図、コンポーネント図等
 - ファイル形式：JSON、YAML等
 - その他：Network diagram、ワイヤーフレーム、仕様及び記述言語 (SDL)、ガントチャート、マインドマップ等
 
 ### 参考
-
 - 公式：[PlantUML概要](https://plantuml.com/ja/)：　各種チャートの記述例を含む
 - Qiita:[PlantUML Cheat Sheet](https://qiita.com/ogomr/items/0b5c4de7f38fd1482a48)
 - PlanetUML記述例: [[30_MarkdownPlantUML]]参照
@@ -84,14 +83,21 @@
 -------------------------
 
 ### Swagger Viewer
-yamlファイルで記述されたOpenAPIをSwagger形式で表示するツール。
+
 - [Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer)
+yaml形式で記述されたOpenAPIをSwagger形式で表示するツール
+- [Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer)
+yaml形式で記述されたOpenAPIをSwagger形式で表示するツール
+
+
 
 #### 参考情報
-- Zenn:[[VSCodeでSwaggerViewerを導入する]](https://zenn.dev/nekoniki/articles/acd946cc349d1e)
+- Zenn:[VSCodeでSwaggerViewerを導入する](https://zenn.dev/nekoniki/articles/acd946cc349d1e)
 - Zenn:[[VScodeでOpenAPIを書くために便利なプラグイン一覧]](https://zenn.dev/s_t_pool/articles/954dfe51b950c18d08e9)
+- Zenn:[YAML⇔JSON形式への相互変換が出来るVisual Studio Codeの便利なプラグインのご紹介](https://zenn.dev/s_t_pool/articles/954dfe51b950c18d08e9)
 
-#### Swagger Viewerセットアップ
+
+#### Swagger Viewer利用方法
 参考：　Zenn:[[VSCodeでSwaggerViewerを導入する]](https://zenn.dev/nekoniki/articles/acd946cc349d1e)
 1. VSCode のインストール
 2. VSCodeにSwagger Viewerアドオンを追加
