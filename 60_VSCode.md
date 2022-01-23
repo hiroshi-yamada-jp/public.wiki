@@ -3,9 +3,9 @@
 - 公式：[[Visual Studio Code]](https://azure.microsoft.com/ja-jp/products/visual-studio-code/)
   - Microsoft:Learn:[[Visual Studio Code を使用して Docker コンテナーを開発環境として使用する]](https://docs.microsoft.com/ja-jp/learn/modules/use-docker-container-dev-env-vs-code/)
 
-## 初期設定関連
+## 初期設定
 
-### 日本語化設定
+### 日本語化
 
 1. メニューバーから view > command palette を選択
 2. configure display languageを入力
@@ -34,12 +34,12 @@
 - [Visual Studio CodeでProxy(認証あり)を設定する方法](https://yun-craft.com/software-crafts/vscode/02)
 
 -------------------------
-## Markdown
-- [PlantUML](https://marketplace.visualstudio.com/items?itemName=jebbs.plantuml)
-：評価：★★★　必須。詳細は下記参照
+## 拡張機能
+
+## Markdown拡張
 
 - [Markdown Extension Pack](https://marketplace.visualstudio.com/items?itemName=bat67.markdown-extension-pack)
-：評価：★★(TBD)。下記パッケージ（一部省略）が一括インストールされ便利
+：評価：★★★　必須。下記パッケージ（一部省略）が一括インストールされ便利
   - Markdown All in One:All you need for Markdown (keyboard shortcuts, table of contents, auto preview and more)
   - markdownlint:  Markdown/CommonMark linting and style checking
 
@@ -55,20 +55,21 @@
   - Markdown Emoji: Adds :emoji: syntax support to VS Code's built-in Markdown preview.
   - Markdown Checkboxes - Adds support for Github's - [ ] and - [x] checkbox syntax to VS Code's built-in markdown preview.
 
--------------------------
-## PlantUML
+
+## PlantUML（Markdown拡張)
 テキストベースの独自記述言語で各種記法（下記例）を記述可能なツール。
-また、表示結果をHTML/PDF等に出力可能(画像表示画面でマウスを右クリックするとメニュー表示される）
+また、表示結果をHTML/PDF等に出力可能(画像表示画面でマウスを右クリックすると出力メニューが表示される）
 - UML:シーケンス図、状態遷移図、ユースケース図、クラス図、アクティビティ図、コンポーネント図等
 - ファイル形式：JSON、YAML等
 - その他：Network diagram、ワイヤーフレーム、仕様及び記述言語 (SDL)、ガントチャート、マインドマップ等
 
 ### 参考
+
 - 公式：[PlantUML概要](https://plantuml.com/ja/)：　各種チャートの記述例を含む
 - Qiita:[PlantUML Cheat Sheet](https://qiita.com/ogomr/items/0b5c4de7f38fd1482a48)
 - PlanetUML記述例: [[30_MarkdownPlantUML]]参照
  
-### セットアップ
+### PlantUMLセットアップ
 
 参考：[[Windows] PlantUMLの環境を設定する](https://qiita.com/koara-local/items/e7a7a7d68a4f99a91ab1)を少し応用
 1. VSCode のインストール
@@ -80,17 +81,16 @@
     - PlantUML: PlantUML形式の表示：　PlantUMLサポート
 
 -------------------------
-## Swagger
+
+### Swagger Viewer
+yamlファイルで記述されたOpenAPIをSwagger形式で表示するツール。
 - [Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer)
 
-## Swagger Viewer
-yamlファイルで記述されたOpenAPIをSwagger形式で表示・実行可能なツール。
-
-### 参考情報
+#### 参考情報
 - Zenn:[[VSCodeでSwaggerViewerを導入する]](https://zenn.dev/nekoniki/articles/acd946cc349d1e)
 - Zenn:[[VScodeでOpenAPIを書くために便利なプラグイン一覧]](https://zenn.dev/s_t_pool/articles/954dfe51b950c18d08e9)
 
-### Swagger Viewerセットアップ
+#### Swagger Viewerセットアップ
 参考：　Zenn:[[VSCodeでSwaggerViewerを導入する]](https://zenn.dev/nekoniki/articles/acd946cc349d1e)
 1. VSCode のインストール
 2. VSCodeにSwagger Viewerアドオンを追加
