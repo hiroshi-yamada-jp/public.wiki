@@ -82,15 +82,12 @@ UML各種記法等をテキストベースの独自記述形式で記述可能�
 
 -------------------------
 
-### Swagger Viewer
-
-- [Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer)
+### [Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer)
 yaml形式で記述されたOpenAPIをSwagger形式で表示するツール
 
 <参考情報>
 - Zenn: [VSCodeでSwaggerViewerを導入する](https://zenn.dev/nekoniki/articles/acd946cc349d1e)
 - Zenn: [VScodeでOpenAPIを書くために便利なプラグイン一覧](https://zenn.dev/s_t_pool/articles/954dfe51b950c18d08e9)
-- Zenn: [YAML⇔JSON形式への相互変換が出来るVisual Studio Codeの便利なプラグインのご紹介](https://bsblog.casareal.co.jp/archives/4936)
 
 #### Swagger Viewer利用方法
 参考：　Zenn:[[VSCodeでSwaggerViewerを導入する]](https://zenn.dev/nekoniki/articles/acd946cc349d1e)
@@ -101,3 +98,14 @@ yaml形式で記述されたOpenAPIをSwagger形式で表示するツール
 5. yamlファイルをSwagger Viewerで表示
     - 表示 > コマンドパレットを開き、"Preview Swagger"を入力.
     - または、ショートカットキー(Shift＋Alt+P)でも実行可能
+
+### YAML to JSON
+YAML⇔JSON形式への相互変換を可能とするプラグイン
+
+<参考情報>
+- Zenn: [YAML⇔JSON形式への相互変換が出来るVisual Studio Codeの便利なプラグインのご紹介](https://bsblog.casareal.co.jp/archives/4936)
+
+### [Rest Client](https://marketplace.visualstudio.com/items?itemName=humao.rest-client)
+
+<参考情報>
+- Qiita: [VSCodeでRESTクライアントを使って効率的にAPIを呼び出す](https://qiita.com/kawasukeeee/items/7bc5d948e3029c8a3a23)
