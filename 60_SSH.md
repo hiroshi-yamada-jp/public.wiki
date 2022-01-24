@@ -2,15 +2,42 @@
 
 ## WindowsからSSH接続
 
-### sshコマンド
-```
-# ユーザー名とパスワードを使用して接続
-> ssh user-name@host-address
- or
-> ssh host-address -l user-name
+### 接続手順
 
-# キーペアを使用して接続
-> ssh -i /.ssh/id_rsa user-name@host-address
+```cmd
+# Step1. 踏み台への接続確認
+> ssh {踏み台サーバのアドレス} -l {踏み台のログインユーザ名}　　# user/password認証の場合
+> ssh -i /.ssh/id_rsa {ログインユーザ名}@h{踏み台サーバのアドレス} 　　# RSAキーペア認証の場合
+# Step2. ターゲットホストへの接続確認　※　上記踏み台ログインした状態から実行
+> ssh {サーバのアドレス} -l {サーバのログインユーザ名}　　# user/password認証の場合
+```
+
+```cmd
+# Step3. 接続確認出来たら、~/.ssh/configに以下を設定する
+
+# 踏み台のホスト名(任意名)
+Host bastion
+  # 踏み台サーバのパブリックIP
+  HostName xxx.xxx.xxx.xxx
+  # sshポート番号(省略可能)
+  Port 22
+  # 踏み台サーバのログインユーザ名
+  User user1
+  # ローカル端末に保存した、踏み台サーバの秘密鍵の保管場所
+  IdentityFile ~/.ssh/id_rsa
+
+# 接続先のホスト名(任意名)
+Host private
+  # 接続先ホストのプライベートIP
+  HostName xxx.xxx.xxx.xxx
+  # sshポート番号(省略可能)
+  Port 22
+  # 接続先ホストのログインユーザ名
+  User user2
+  # 踏み台サーバ経由のログイン設定
+  ProxyCommand ssh bastion -W %h:%p
+  # ローカル端末に保存した、踏み台サーバの秘密鍵の保管場所
+  IdentityFile ~/.ssh/id_rsa
 ```
 
 ### 参考情報
