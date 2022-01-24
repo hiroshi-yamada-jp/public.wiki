@@ -13,7 +13,7 @@
 ```
 
 ```cmd
-# Step3. 接続確認出来たら、~/.ssh/configに以下を設定する
+# Step3. 接続確認出来たら、~/.ssh/configファイルに以下を設定（新規作成）する
 
 # 踏み台のホスト名(任意名)
 Host bastion
@@ -27,7 +27,7 @@ Host bastion
   IdentityFile ~/.ssh/id_rsa
 
 # 接続先のホスト名(任意名)
-Host private
+Host svr1
   # 接続先ホストのプライベートIP
   HostName xxx.xxx.xxx.xxx
   # sshポート番号(省略可能)
@@ -38,6 +38,9 @@ Host private
   ProxyCommand ssh bastion -W %h:%p
   # ローカル端末に保存した、踏み台サーバの秘密鍵の保管場所
   IdentityFile ~/.ssh/id_rsa
+
+# Step4. サーバへ接続する
+> ssh svr1
 ```
 
 ### 参考情報
