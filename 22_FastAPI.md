@@ -26,4 +26,7 @@
 - Qiita: [FastAPI 色々なレスポンスまとめ](https://qiita.com/aKuad/items/d213dc1f7075ab2dd69a)
  : FastAPIで各種レスポンスを返す時に参考なる文書
 
+- [FastAPIチュートリアル: toDoアプリを作ってみる](https://rightcode.co.jp/blog/information-technology/fastapi-tutorial-todo-apps-environment)
+: Jinja2のテンプレートエンジンを使った実装を記載
+
 
