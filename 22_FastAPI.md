@@ -1,6 +1,16 @@
 # FastAPI
-- [FastAPI(公式）](https://fastapi.tiangolo.com/ja/)
+- 公式：[FastAPI](https://fastapi.tiangolo.com/ja/)
 - gitihub:[[fastapi]](https://github.com/tiangolo/fastapi)
+
+- 公式：[pydantic](https://pydantic-docs.helpmanual.io/)
+ : 英文。FastAPIの主要コンポーネント。Pythonの型ヒントを利用して動的なデータ型検証/serializationなどに利用
+
+- 公式：[Starlette](https://www.starlette.io/)
+ : 英文。FastAPIの主要コンポーネント。ASGI Framework/toolkitの役目をもつ
+
+- 公式：[Uvicorn](https://www.uvicorn.org/)
+ : 英文。PythonのWeb Server Gateway Interface（WSGI）を実装するHTTPサーバー
+  - 用語の参考:[FastAPI、uvicorn + gunicorn で デーモン化したWebサーバーの起動、確認、停止方法](https://qiita.com/hachicomb/items/39c83252c10b05a421f1)
 
 ## 参考記事
 
