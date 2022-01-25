@@ -5,6 +5,7 @@
 | OS| Linux | Ubuntu/WSL |[[50_Linux]] |
 | Cloud| AWS | Amazon AWS各種サービス|[[51_AWS]] |
 | Cloud| Azure | Microsoft Azure各種サービス|[[51_Azure]] |
+| Cloud| GCP | Google Cloud各種サービス|[[51_GCP]] |
 | 仮想環境| Docker | |[[55_Docker]] |
 
 ## Tool/設計ガイド
@@ -13,9 +14,9 @@
 | IDE| PyCharm  |PyCharm設定|[[60_PyCharm]] |
 | IDE(Editor)| VSCode |Markdown/PlantUML/OpenAPI表示 |[[60_VSCode]]|
 | 開発Tool | Git & GitHub|Git Client & Repository|[[60_Git]] |
+| 開発Tool | SSH | ssh接続|[[60_SSH]] |
 | 開発Tool | Win Tool |WinMerge/rlogin等 |[[60_WinTool]] |
 | 開発Tool | curl |Web Test |[[60_Curl]] |
-| 開発Tool | SSH | ssh接続|[[60_SSH]] |
 | 設計ガイド | RestAPI　|RestAPIルール|[[60_RestAPI]]|
 
 ## 言語・フォーマット
@@ -26,7 +27,7 @@
 | Language| python pip | パッケージ管理&仮想環境(pipenv)| [[20_Python_pip_pipenv]] |
 | Language| Python Library | BI/AI関連ライブラリ| [[21_PyLib_BI]] |
 | Language| Flask | Web FlameWork| [[22_Flask]] |
-| Language| API FlameWork | Flask-RestX他| [[22_Flask_API_FrameWork]] |
+| Language| API FlameWork | Flask-RestX| [[22_Flask_API_FrameWork]] |
 | Language| API FlameWork | FastAPI| [[22_FastAPI]] |
 | Language| SQL | SQL構文　| [[30_SQL]] |
 | Language| HTML/CSS | HTML/CSS構文　| [[30_HTML/CSS]] |
