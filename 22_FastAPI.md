@@ -2,6 +2,7 @@
 - 公式：[FastAPI](https://fastapi.tiangolo.com/ja/)
 - gitihub:[[fastapi]](https://github.com/tiangolo/fastapi)
 
+## 関連コンポーネント
 - 公式：[pydantic](https://pydantic-docs.helpmanual.io/)
  : 英文。FastAPIの主要コンポーネント。Pythonの型ヒントを利用して動的なデータ型検証/serializationなどに利用
 
