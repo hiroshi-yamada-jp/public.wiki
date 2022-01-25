@@ -80,6 +80,10 @@ UML各種記法等をテキストベースの独自記述形式で記述可能�
     - Markdown Preview Enhanced
     - PlantUML: PlantUML形式の表示：　PlantUMLサポート
 
+### 表示結果の印刷方法
+1. PlantUMLを表示させる
+2. 表示画面上で右クリックし、出力形式を選択する
+
 -------------------------
 
 ### [Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer)
