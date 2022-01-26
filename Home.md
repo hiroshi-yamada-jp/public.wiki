@@ -9,7 +9,7 @@
 | Language| Flask | Web FlameWork| [[22_Flask]] |
 | Language| RestAPI FlameWork | Flask-RestX| [[22_Flask_API_FrameWork]] |
 | Language| RestAPI FlameWork | FastAPI| [[22_FastAPI]] |
-| 設計ガイド | RestAPI ガイド　|RestAPI_rule|[[30_RestAPI_rule]]|
+| 設計ガイド | RestAPI ガイド　|RestAPI_rule|[[30_RestAPI_Rule]]|
 | Language| SQL | SQL構文　| [[30_SQL]] |
 | Language| HTML/CSS | HTML/CSS構文　| [[30_HTML/CSS]] |
 | Format  | json/yaml|Json/yaml|[[30_json_yaml]]|
