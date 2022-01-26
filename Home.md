@@ -9,11 +9,10 @@
 | Language| Flask | Web FlameWork| [[22_Flask]] |
 | Language| RestAPI FlameWork | Flask-RestX| [[22_Flask_API_FrameWork]] |
 | Language| RestAPI FlameWork | FastAPI| [[22_FastAPI]] |
-| 設計ガイド | RestAPI ガイド　|RestAPI_rule|[[30_RestAPI_Rule]]|
 | Language| SQL | SQL構文　| [[30_SQL]] |
-| Language| JS/HTML/CSS | JS/HTML/CSS　| [[30_JS/HTML/CSS]] |
-| Format  | json/yaml|Json/yaml|[[30_Json_Yaml]]|
+| Language| JS/HTML/CSS | JS/HTML/CSS/Json　| [[30_JS/HTML/CSS]] |
 | Format  | Markdown|GiHubMarkdownと拡張記法|[[30_MarkdownSyntax]]<br>[[30_MarkdownPlantUML]]|
+| ガイド | RestAPI ガイド　|RestAPI_rule|[[30_RestAPI_Rule]]|
 
 ## 50番台：OS/Cloud/仮想環境
 | 大分類 | 分類 | 内容 | リンク |
