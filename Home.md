@@ -41,6 +41,8 @@
 | 開発ツール | SSH | ssh接続|[[60_SSH]] |
 | 開発ツール| Win Tool |WinMerge/rlogin等 |[[60_WinTool]] |
 | 開発ツール | curl |Web Test |[[60_Curl]] |
+| チャット |Slack |Slack |[[65_Slack]] |
+| チャット |Teams |Teams |[[65_Teams]] |
 
 # 備忘録
 ## 番号メモ
