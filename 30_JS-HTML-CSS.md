@@ -1,5 +1,6 @@
-# 参考文献
--MDM:[Top](https://developer.mozilla.org/ja/)
+# 総合サイト
+- MDM:[Top](https://developer.mozilla.org/ja/)
+- [とほほのWWW入門](https://www.tohoho-web.com/www.htm)
 
 ## HTML/CSS
 - MDN:[HTML](https://developer.mozilla.org/ja/docs/Web/HTML)
@@ -8,7 +9,8 @@
 ## JavaScript/JSON
 - MDN:[JavaScript](https://developer.mozilla.org/ja/docs/Web/JavaScript)
 - MDN:[JSON](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/JSON)
+- とほほ:[JSON入門](https://www.tohoho-web.com/ex/json.html)
 
 ## HTTP
 - MDN:[HTTP](https://developer.mozilla.org/ja/docs/Web/HTTP)
-  -MDN:[HTTP レスポンスステータスコード](https://developer.mozilla.org/ja/docs/Web/HTTP/Status)
+- MDN:[HTTP レスポンスステータスコード](https://developer.mozilla.org/ja/docs/Web/HTTP/Status)
