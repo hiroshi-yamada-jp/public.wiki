@@ -28,7 +28,7 @@
 | 大分類 | 分類 | 概要 | リンク |
 |:---|:---|:---|:---|
 | IDE| PyCharm  |PyCharm設定|[[60_PyCharm]] |
-| IDE(Editor)| VSCode |Markdown/PlantUML/OpenAPI表示 |[[60_VSCode]]|
+| IDE| VSCode |Markdown/PlantUML/OpenAPI表示 |[[60_VSCode]]|
 | 開発Tool | Git & GitHub|Git Client & Repository|[[60_Git]] |
 | 開発Tool | SSH | ssh接続|[[60_SSH]] |
 | 開発Tool | Win Tool |WinMerge/rlogin等 |[[60_WinTool]] |
@@ -49,5 +49,5 @@
 - 30番台：Other Language/Format/設計ガイド
 - 40番台：Reserved
 - 50番台：OS/Cloud/仮想環境
-- 60番台：Tool
+- 60番台：開発用Tool
 - 70番台：AI・機械学習
