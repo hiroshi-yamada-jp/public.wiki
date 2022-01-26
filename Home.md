@@ -11,8 +11,8 @@
 | Language| RestAPI FlameWork | FastAPI| [[22_FastAPI]] |
 | 設計ガイド | RestAPI ガイド　|RestAPI_rule|[[30_RestAPI_Rule]]|
 | Language| SQL | SQL構文　| [[30_SQL]] |
-| Language| HTML/CSS | HTML/CSS構文　| [[30_HTML/CSS]] |
-| Format  | json/yaml|Json/yaml|[[30_json_yaml]]|
+| Language| JS/HTML/CSS | JS/HTML/CSS　| [[30_JS/HTML/CSS]] |
+| Format  | json/yaml|Json/yaml|[[30_Json_Yaml]]|
 | Format  | Markdown|GiHubMarkdownと拡張記法|[[30_MarkdownSyntax]]<br>[[30_MarkdownPlantUML]]|
 
 ## 50番台：OS/Cloud/仮想環境
