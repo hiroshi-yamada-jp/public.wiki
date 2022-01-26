@@ -8,7 +8,7 @@
 | Cloud| GCP | Google Cloud各種サービス|[[51_GCP]] |
 | 仮想環境| Docker | |[[55_Docker]] |
 
-## Tool/設計ガイド
+## Tool
 | 大分類 | 分類 | 概要 | リンク |
 |:---|:---|:---|:---|
 | IDE| PyCharm  |PyCharm設定|[[60_PyCharm]] |
@@ -17,7 +17,6 @@
 | 開発Tool | SSH | ssh接続|[[60_SSH]] |
 | 開発Tool | Win Tool |WinMerge/rlogin等 |[[60_WinTool]] |
 | 開発Tool | curl |Web Test |[[60_Curl]] |
-| 設計ガイド | RestAPI　|RestAPIルール|[[60_RestAPI]]|
 
 ## 言語・フォーマット
 | 大分類 | 分類 | 概要 | リンク |
@@ -27,8 +26,9 @@
 | Language| python pip | パッケージ管理&仮想環境(pipenv)| [[20_Python_pip_pipenv]] |
 | Language| Python Library | BI/AI関連ライブラリ| [[21_PyLib_BI]] |
 | Language| Flask | Web FlameWork| [[22_Flask]] |
-| Language| API FlameWork | Flask-RestX| [[22_Flask_API_FrameWork]] |
-| Language| API FlameWork | FastAPI| [[22_FastAPI]] |
+| Language| RestAPI FlameWork | Flask-RestX| [[22_Flask_API_FrameWork]] |
+| Language| RestAPI FlameWork | FastAPI| [[22_FastAPI]] |
+| 設計ガイド | RestAPI ガイド　|RestAPI_rule|[[30_RestAPI_rule]]|
 | Language| SQL | SQL構文　| [[30_SQL]] |
 | Language| HTML/CSS | HTML/CSS構文　| [[30_HTML/CSS]] |
 | Format  | json/yaml|Json/yaml|[[30_json_yaml]]|
@@ -46,8 +46,8 @@
 ## 番号メモ
 - 10番台：Reserved
 - 20番台：Python
-- 30番台：Other Language
+- 30番台：Other Language/Format/設計ガイド
 - 40番台：Reserved
 - 50番台：OS/Cloud/仮想環境
-- 60番台：Tool/Format/設計ガイド
+- 60番台：Tool
 - 70番台：AI・機械学習
