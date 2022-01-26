@@ -8,13 +8,8 @@
   - スネークケース:単語の間をアンダーバーでつなぐ命名規則 表記例：`snake_case_expression`
   - ケバブケース:単語の間をハイフンでつなぐ命名規則　　　 表記例：`kebab-case-expression`
 
-
-
-
-
 ### JSON定義
 - [RFC 8259 - The JavaScript Object Notation (JSON) Data Interchange Format 日本語訳](https://tex2e.github.io/rfc-translater/html/rfc8259.html)
-
 
 ## API設計ガイド
 
