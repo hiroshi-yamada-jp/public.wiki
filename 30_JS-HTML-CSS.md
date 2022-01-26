@@ -1,13 +1,12 @@
 # 総合サイト
 - MDM:[Top](https://developer.mozilla.org/ja/)
 - [とほほのWWW入門](https://www.tohoho-web.com/www.htm)
+- [HTMLクイックリファレンス](http://www.htmq.com/) : HTML/CSS総合サイト
 
 ## HTML/CSS
 - MDN:[HTML](https://developer.mozilla.org/ja/docs/Web/HTML)
 - MDN:[CSS](https://developer.mozilla.org/ja/docs/Web/CSS)
 
-- [HTMLクイックリファレンス](http://www.htmq.com/)
-: 使いやすい
 
 ## JavaScript/JSON
 - MDN:[JavaScript](https://developer.mozilla.org/ja/docs/Web/JavaScript)
