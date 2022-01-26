@@ -6,10 +6,14 @@
 - MDN:[HTML](https://developer.mozilla.org/ja/docs/Web/HTML)
 - MDN:[CSS](https://developer.mozilla.org/ja/docs/Web/CSS)
 
+- [HTMLクイックリファレンス](http://www.htmq.com/)
+: 使いやすい
+
 ## JavaScript/JSON
 - MDN:[JavaScript](https://developer.mozilla.org/ja/docs/Web/JavaScript)
 - MDN:[JSON](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/JSON)
 - とほほ:[JSON入門](https://www.tohoho-web.com/ex/json.html)
+：　わかりやすい
 
 ## HTTP
 - MDN:[HTTP](https://developer.mozilla.org/ja/docs/Web/HTTP)
