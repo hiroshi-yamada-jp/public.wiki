@@ -1,24 +1,5 @@
-## OS/Cloud
-| 大分類 | 分類 | 内容 | リンク |
-|:---|:---|:---|:---|
-| OS| Windows | DOSコマンド|[[50_Windows]] |
-| OS| Linux | Ubuntu/WSL |[[50_Linux]] |
-| Cloud| AWS | Amazon AWS各種サービス|[[51_AWS]] |
-| Cloud| Azure | Microsoft Azure各種サービス|[[51_Azure]] |
-| Cloud| GCP | Google Cloud各種サービス|[[51_GCP]] |
-| 仮想環境| Docker | |[[55_Docker]] |
 
-## Tool
-| 大分類 | 分類 | 概要 | リンク |
-|:---|:---|:---|:---|
-| IDE| PyCharm  |PyCharm設定|[[60_PyCharm]] |
-| IDE(Editor)| VSCode |Markdown/PlantUML/OpenAPI表示 |[[60_VSCode]]|
-| 開発Tool | Git & GitHub|Git Client & Repository|[[60_Git]] |
-| 開発Tool | SSH | ssh接続|[[60_SSH]] |
-| 開発Tool | Win Tool |WinMerge/rlogin等 |[[60_WinTool]] |
-| 開発Tool | curl |Web Test |[[60_Curl]] |
-
-## 言語・フォーマット
+## 20番台：Python & 30番台：Other Language/Format/設計ガイド
 | 大分類 | 分類 | 概要 | リンク |
 |:---|:---|:---|:---|
 | Language| python | Python全般| [[20_Python]] |
@@ -34,7 +15,27 @@
 | Format  | json/yaml|Json/yaml|[[30_json_yaml]]|
 | Format  | Markdown|GiHubMarkdownと拡張記法|[[30_MarkdownSyntax]]<br>[[30_MarkdownPlantUML]]|
 
-## AI・機械学習
+## 50番台：OS/Cloud/仮想環境
+| 大分類 | 分類 | 内容 | リンク |
+|:---|:---|:---|:---|
+| OS| Windows | DOSコマンド|[[50_Windows]] |
+| OS| Linux | Ubuntu/WSL |[[50_Linux]] |
+| Cloud| AWS | Amazon AWS各種サービス|[[51_AWS]] |
+| Cloud| Azure | Microsoft Azure各種サービス|[[51_Azure]] |
+| Cloud| GCP | Google Cloud各種サービス|[[51_GCP]] |
+| 仮想環境| Docker | |[[55_Docker]] |
+
+## 60番台：Tool
+| 大分類 | 分類 | 概要 | リンク |
+|:---|:---|:---|:---|
+| IDE| PyCharm  |PyCharm設定|[[60_PyCharm]] |
+| IDE(Editor)| VSCode |Markdown/PlantUML/OpenAPI表示 |[[60_VSCode]]|
+| 開発Tool | Git & GitHub|Git Client & Repository|[[60_Git]] |
+| 開発Tool | SSH | ssh接続|[[60_SSH]] |
+| 開発Tool | Win Tool |WinMerge/rlogin等 |[[60_WinTool]] |
+| 開発Tool | curl |Web Test |[[60_Curl]] |
+
+## 70番台：AI・機械学習
 | 大分類 | 分類 | 概要 | リンク |
 |:---|:---|:---|:---|
 |機械学習|機械学習 | 機械学習全般|[[70_AI_General]] |
