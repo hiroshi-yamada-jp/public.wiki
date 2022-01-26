@@ -14,6 +14,13 @@
 | Format  | Markdown|GiHubMarkdownと拡張記法|[[30_MarkdownSyntax]]<br>[[30_MarkdownPlantUML]]|
 | ガイド | RestAPI ガイド　|RestAPI_rule|[[30_RestAPI_Rule]]|
 
+## 40番台：AI・機械学習
+| 大分類 | 分類 | 概要 | リンク |
+|:---|:---|:---|:---|
+|機械学習|機械学習 | 機械学習全般|[[40_AI_General]] |
+|機械学習|AutoML | OSS AutoML |[[40_AutoML ]] |
+|機械学習|Scikitlearn | 概要|[[40_Scikitlearn]] |
+
 ## 50番台：OS/Cloud/仮想環境
 | 大分類 | 分類 | 内容 | リンク |
 |:---|:---|:---|:---|
@@ -24,30 +31,21 @@
 | Cloud| GCP | Google Cloud各種サービス|[[51_GCP]] |
 | 仮想環境| Docker | |[[55_Docker]] |
 
-## 60番台：Tool
+## 60番台：開発ツール・コミュニケーションツール
 | 大分類 | 分類 | 概要 | リンク |
 |:---|:---|:---|:---|
-| IDE| PyCharm  |PyCharm設定|[[60_PyCharm]] |
-| IDE| VSCode |Markdown/PlantUML/OpenAPI表示 |[[60_VSCode]]|
-| 開発Tool | Git & GitHub|Git Client & Repository|[[60_Git]] |
-| 開発Tool | SSH | ssh接続|[[60_SSH]] |
-| 開発Tool | Win Tool |WinMerge/rlogin等 |[[60_WinTool]] |
-| 開発Tool | curl |Web Test |[[60_Curl]] |
-
-## 70番台：AI・機械学習
-| 大分類 | 分類 | 概要 | リンク |
-|:---|:---|:---|:---|
-|機械学習|機械学習 | 機械学習全般|[[70_AI_General]] |
-|機械学習|Scikitlearn | 概要|[[70_Scikitlearn]] |
-|機械学習|AutoML | OSS AutoML |[[70_AutoML ]] |
-
+| 開発ツール| PyCharm  |PyCharm設定|[[60_PyCharm]] |
+| 開発ツール| VSCode |Markdown/PlantUML/OpenAPI表示 |[[60_VSCode]]|
+| 開発ツール | Git & GitHub|Git Client & Repository|[[60_Git]] |
+| 開発ツール | SSH | ssh接続|[[60_SSH]] |
+| 開発ツール| Win Tool |WinMerge/rlogin等 |[[60_WinTool]] |
+| 開発ツール | curl |Web Test |[[60_Curl]] |
 
 # 備忘録
 ## 番号メモ
 - 10番台：Reserved
 - 20番台：Python
 - 30番台：Other Language/Format/設計ガイド
-- 40番台：Reserved
+- 40番台：AI・機械学習
 - 50番台：OS/Cloud/仮想環境
-- 60番台：開発用Tool
-- 70番台：AI・機械学習
+- 60番台：開発Tool・コミュニケーションツール
