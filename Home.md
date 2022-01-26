@@ -17,9 +17,10 @@
 ## 40番台：AI・機械学習
 | 大分類 | 分類 | 概要 | リンク |
 |:---|:---|:---|:---|
-|機械学習|機械学習 | 機械学習全般|[[40_AI_General]] |
-|機械学習|AutoML | OSS AutoML |[[40_AutoML ]] |
-|機械学習|Scikitlearn | 概要|[[40_Scikitlearn]] |
+|ML|機械学習 | 機械学習全般|[[40_AI_General]] |
+|ML|機械学習 | AutoML |[[40_AutoML ]] |
+|ML|機械学習 | Scikitlearn|[[40_Scikitlearn]] |
+|DL|DeelLearning| Kears&TesorFlow|[[40_Kears_TesorFlow]] |
 
 ## 50番台：OS/Cloud/仮想環境
 | 大分類 | 分類 | 内容 | リンク |
