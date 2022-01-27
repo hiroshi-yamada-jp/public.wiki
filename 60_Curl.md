@@ -1,8 +1,8 @@
 ## 参考情報
-- [逆引きcurlコマンドのオプション一覧](https://www.setouchino.cloud/blogs/99)
-: 用途に応じたオプション説明。わかりやすい
 - [curlコマンドの使い方(HTTPリクエスト)](https://www.wakuwakubank.com/posts/800-linux-network-curl/)
-: HTTPリクエスト系のcurl利用方法を網羅。わかりやすい
+: 評価：★★★ HTTPリクエスト系のcurl利用方法を網羅
+- [逆引きcurlコマンドのオプション一覧](https://www.setouchino.cloud/blogs/99)
+: 評価：★★★ 用途に応じたオプション説明。わかりやすい
 - [curlコマンド](http://unix.oskp.net/linux_command/curl.html)
 
 ## Curl利用方法
