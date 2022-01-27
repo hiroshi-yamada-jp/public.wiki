@@ -22,6 +22,10 @@
  : APIドキュメント定義が参考になる
 - Qiita:[[FastAPI] Python製のASGI Web フレームワーク FastAPIに入門する](https://qiita.com/bee2/items/75d9c0d7ba20e7a4a0e9)
 
+### CRUDサンプルコード
+- Zenn:[[Python]Fast APIでTodoリストをつくってみた](https://zenn.dev/naoya_kuma/articles/788e83666a4034)
+  - Git:[バックエンド](https://github.com/momonoki1990/fastapi-todo-list-api)
+
 ### 応用編
 - Qiita: [FastAPI 色々なレスポンスまとめ](https://qiita.com/aKuad/items/d213dc1f7075ab2dd69a)
  : FastAPIで各種レスポンスを返す時に参考なる文書
