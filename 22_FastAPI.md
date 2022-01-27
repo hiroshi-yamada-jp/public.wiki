@@ -29,4 +29,7 @@
 - [FastAPIチュートリアル: toDoアプリを作ってみる](https://rightcode.co.jp/blog/information-technology/fastapi-tutorial-todo-apps-environment)
 : Jinja2のテンプレートエンジンを使った実装を記載
 
+- [How to Save Uploaded Files in FastAPI](https://levelup.gitconnected.com/how-to-save-uploaded-files-in-fastapi-90786851f1d3)
+: Fileアップロードのサンプルを記載
+
 
