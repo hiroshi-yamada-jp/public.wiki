@@ -32,14 +32,14 @@
 - Zenn:[[Python]Fast APIでTodoリストをつくってみた](https://zenn.dev/naoya_kuma/articles/788e83666a4034)
   - Git:[バックエンド](https://github.com/momonoki1990/fastapi-todo-list-api)
 
-#### 応用編
-- Qiita: [FastAPI 色々なレスポンスまとめ](https://qiita.com/aKuad/items/d213dc1f7075ab2dd69a)
- : FastAPIで各種レスポンスを返す時に参考なる文書
-
 - [FastAPIチュートリアル: toDoアプリを作ってみる](https://rightcode.co.jp/blog/information-technology/fastapi-tutorial-todo-apps-environment)
 : Jinja2のテンプレートエンジンを使った実装を記載
 
+#### 応用編
+- Qiita: [FastAPI 色々なレスポンスまとめ](https://qiita.com/aKuad/items/d213dc1f7075ab2dd69a)
+ : FastAPIで各種(Json/HTMLText等)のレスポンスを返す時に参考なる文書
+
 - [How to Save Uploaded Files in FastAPI](https://levelup.gitconnected.com/how-to-save-uploaded-files-in-fastapi-90786851f1d3)
-: Fileアップロードのサンプルを記載
+: Fileアップロードのサンプル部分が参考になる
 
 
