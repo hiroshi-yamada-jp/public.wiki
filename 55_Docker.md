@@ -21,7 +21,7 @@
 3. 動作確認
 ```
 > docker -v   # バージョンの確認
-> ocker run hello-worl # コンテナアクセスの確認
+> docker run hello-world # コンテナアクセスの確認
 ```
   
 ### Linux環境でのセットアップ
