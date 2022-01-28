@@ -23,6 +23,12 @@
 - Qiita:[[FastAPI] Python製のASGI Web フレームワーク FastAPIに入門する](https://qiita.com/bee2/items/75d9c0d7ba20e7a4a0e9)
 
 ### CRUDサンプルコード
+- Qiita:[FastAPI｜DB接続してCRUDするPython製APIサーバーを構築](https://qiita.com/mtitg/items/47770e9a562dd150631d)
+: 動作確認結果：未定。　シンプルなVRUDサンプル。　
+
+- Qiita:[FastAPIを使ってCRUD APIを作成する](https://qiita.com/t-iguchi/items/d01b24fed05db43fd0b8)
+: 動作確認結果：未定。　それなりに詳しそう
+
 - Zenn:[[Python]Fast APIでTodoリストをつくってみた](https://zenn.dev/naoya_kuma/articles/788e83666a4034)
   - Git:[バックエンド](https://github.com/momonoki1990/fastapi-todo-list-api)
 
