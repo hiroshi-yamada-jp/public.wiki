@@ -2,11 +2,12 @@
 ## 20番台：Python/設計ガイド
 | 大分類 | 分類 | 概要 | リンク |
 |:---|:---|:---|:---|
-| python| python | Python全般| [[20_Python]] |
-| python| python | コーディング| [[20_Python_Coding]] |
-| python| python pip | パッケージ管理&仮想環境(pipenv)| [[20_Python_pip_pipenv]] |
-| python| Python Library | BI/AI関連ライブラリ| [[21_PyLib_BI]] |
+| python| 全般 | Python全般| [[20_Python]] |
+| python| コーディング | コーディング| [[20_Python_Coding]] |
+| python| パッケージ管理&仮想環境 | pip/pipenv| [[20_Python_pip_pipenv]] |
+| python| Library | BI/AI関連| [[21_PyLib_BI]] |
 | python| Web FlameWork | Flask| [[22_Flask]] |
+| python| Web FlameWork | Flask| [[22_django]] |
 | python| API FlameWork | Flask-RestX| [[22_Flask_API_FrameWork]] |
 | python| API FlameWork | FastAPI| [[22_FastAPI]] |
 | ガイド | RestAPI　|RestAPI_rule|[[30_RestAPI_Rule]]|
