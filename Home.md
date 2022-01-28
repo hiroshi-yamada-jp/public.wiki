@@ -5,12 +5,13 @@
 | python| 全般 | Python全般| [[20_Python]] |
 | python| コーディング | コーディング| [[20_Python_Coding]] |
 | python| パッケージ管理&仮想環境 | pip/pipenv| [[20_Python_pip_pipenv]] |
-| python| Library | ライブラリ| [[21_Linrary]] |
+| python| Library | グラフ・Pandas| [[21_Linrary]] |
 | python| Web FlameWork | Flask| [[22_Flask]] |
 | python| Web FlameWork | Flask| [[22_django]] |
 | python| API FlameWork | Flask-RestX| [[22_Flask_API_FrameWork]] |
 | python| API FlameWork | FastAPI| [[22_FastAPI]] |
-| python| GUI | | [[25_]] |
+| python| GUI |JS不要のGUI | [[25_Streamlit]] |
+| python| GUI |Desktop GUI | [[25_PySimpleGUI]] |
 | ガイド | RestAPI　|RestAPI_rule|[[30_RestAPI_Rule]]|
 
 ## 40番台：AI・機械学習
