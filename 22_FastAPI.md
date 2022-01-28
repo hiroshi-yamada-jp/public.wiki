@@ -24,20 +24,20 @@
 
 #### CRUDサンプルコード
 - Qiita:[FastAPI｜DB接続してCRUDするPython製APIサーバーを構築](https://qiita.com/mtitg/items/47770e9a562dd150631d)
-<br>: 動作確認結果：未定。　シンプルなVRUDサンプル。　
+<br>動作結果：未定。　シンプルなVRUDサンプル。　
 
 - Qiita:[FastAPIを使ってCRUD APIを作成する](https://qiita.com/t-iguchi/items/d01b24fed05db43fd0b8)
-: 動作確認結果：未定。　それなりに詳しそう
+<br>動作結果：未定。　それなりに詳しそう
 
 - Zenn:[[Python]Fast APIでTodoリストをつくってみた](https://zenn.dev/naoya_kuma/articles/788e83666a4034)
-: 動作確認結果：未定。　それなりに詳しそう。Githubにコードあり
+<br>動作結果：未定。　それなりに詳しそう。Githubにコードあり
   - Gitコード:[バックエンド](https://github.com/momonoki1990/fastapi-todo-list-api)
 
 #### 応用編
 - Qiita: [FastAPI 色々なレスポンスまとめ](https://qiita.com/aKuad/items/d213dc1f7075ab2dd69a)
- : FastAPIで各種(Json/HTMLText等)のレスポンスを返す時に参考なる文書
+<br> FastAPIで各種(Json/HTMLText等)のレスポンスを返す時に参考なる文書
 
 - [How to Save Uploaded Files in FastAPI](https://levelup.gitconnected.com/how-to-save-uploaded-files-in-fastapi-90786851f1d3)
-: Fileアップロードのサンプル部分が参考になる
+<br> Fileアップロードのサンプル部分が参考になる
 
 
