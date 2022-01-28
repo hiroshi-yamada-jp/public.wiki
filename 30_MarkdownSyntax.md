@@ -14,7 +14,7 @@
 - 英文:[Markdown TOC](http://mmb.irbbarcelona.org/gitlab/help/markdown/markdown.md)
 <br>記法一覧のインデックスがわかり便利
 - 英文:[GitLab Flavored Markdown](https://docs.gitlab.com/ee/user/markdown.html)
--- 英文:[Mermaid diagrams](https://about.gitlab.com/handbook/tools-and-tips/mermaid/)
+- 英文:[Mermaid diagrams](https://about.gitlab.com/handbook/tools-and-tips/mermaid/)
 
 - Qiita:[Gitlab：10.3でサポートされたmermaidを使ってシーケンス図を書いてみる](https://qiita.com/k-shimoji/items/27ebf55975838379fa0c)
 
