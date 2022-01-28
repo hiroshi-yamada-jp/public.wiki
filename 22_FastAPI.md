@@ -34,9 +34,15 @@
 <br>動作結果：未定。　それなりに詳しそう。Githubにコードあり
   - Gitコード:[バックエンド](https://github.com/momonoki1990/fastapi-todo-list-api)
 
+- Qiita:[FastAPIでMongoDBを使用する](https://qiita.com/t-iguchi/items/d01b24fed05db43fd0b8)
+<br>動作結果：未定。　MongoDBと使ったCRUDサンプル。楽そう
+
+
 ### 利用シーン別参考記事
 - Qiita: [FastAPI 色々なレスポンスまとめ](https://qiita.com/aKuad/items/d213dc1f7075ab2dd69a)
 <br> 動作結果：OK。　FastAPIで各種(Json/HTMLText等)のレスポンスを返す書き方の参考
 
 - (英)：[How to Save Uploaded Files in FastAPI](https://levelup.gitconnected.com/how-to-save-uploaded-files-in-fastapi-90786851f1d3)
 <br>　動作結果：OK。　Fileアップロードの実装の参考
+
+- 
