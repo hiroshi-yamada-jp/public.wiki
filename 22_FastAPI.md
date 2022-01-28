@@ -35,9 +35,9 @@
 
 #### 応用編
 - Qiita: [FastAPI 色々なレスポンスまとめ](https://qiita.com/aKuad/items/d213dc1f7075ab2dd69a)
-<br> FastAPIで各種(Json/HTMLText等)のレスポンスを返す時に参考なる文書
+<br> FastAPIで各種(Json/HTMLText等)のレスポンスを返す時に参考になる
 
 - [How to Save Uploaded Files in FastAPI](https://levelup.gitconnected.com/how-to-save-uploaded-files-in-fastapi-90786851f1d3)
-<br> Fileアップロードのサンプル部分が参考になる
+<br> Fileアップロードのサンプル実装が参考になる
 
 
