@@ -3,15 +3,16 @@
 - gitihub:[[fastapi]](https://github.com/tiangolo/fastapi)
 
 ## 関連コンポーネント
-- 公式：[pydantic](https://pydantic-docs.helpmanual.io/)
-<br>　英文。FastAPIの主要コンポーネント。Pythonの型ヒントを利用して動的なデータ型検証/serializationなどに利用
+- 公式(英)：[pydantic](https://pydantic-docs.helpmanual.io/)
+<br>FastAPIの主要コンポーネント。Pythonの型ヒントを利用して動的なデータ型検証/serializationなどに利用
 
-- 公式：[Starlette](https://www.starlette.io/)
-<br>　英文。FastAPIの主要コンポーネント。ASGI Framework/toolkitの役目をもつ
+- 公式(英)：[Starlette](https://www.starlette.io/)
+<br>FastAPIの主要コンポーネント。ASGI Framework/toolkitの役目をもつ
 
-- 公式：[Uvicorn](https://www.uvicorn.org/)
-<br>　英文。PythonのWeb Server Gateway Interface（WSGI）を実装するHTTPサーバー
-  - 用語の参考:[FastAPI、uvicorn + gunicorn で デーモン化したWebサーバーの起動、確認、停止方法](https://qiita.com/hachicomb/items/39c83252c10b05a421f1)
+- 公式(英)：[Uvicorn](https://www.uvicorn.org/)
+<br>PythonのWeb Server Gateway Interface（WSGI）を実装するHTTPサーバー
+
+- 用語の参考:[FastAPI、uvicorn + gunicorn で デーモン化したWebサーバーの起動、確認、停止方法](https://qiita.com/hachicomb/items/39c83252c10b05a421f1)
 
 ## 参考記事
 
@@ -37,7 +38,7 @@
 - Qiita: [FastAPI 色々なレスポンスまとめ](https://qiita.com/aKuad/items/d213dc1f7075ab2dd69a)
 <br> FastAPIで各種(Json/HTMLText等)のレスポンスを返す時に参考になる
 
-- [How to Save Uploaded Files in FastAPI](https://levelup.gitconnected.com/how-to-save-uploaded-files-in-fastapi-90786851f1d3)
-<br>　英文。Fileアップロードの実装が参考になる
+- (英)：[How to Save Uploaded Files in FastAPI](https://levelup.gitconnected.com/how-to-save-uploaded-files-in-fastapi-90786851f1d3)
+<br>　Fileアップロードの実装が参考になる
 
 
