@@ -84,6 +84,19 @@ UML各種記法等をテキストベースの独自記述形式で記述可能�
 1. PlantUMLを表示させる
 2. 表示画面上で右クリックし、出力形式を選択する
 
+### MarkDownファイルにStyleシートを適用
+
+参考：[VSCodeのMarkdownPreviewEnhancedでPuppeteerを利用してPDF出力するとき用紙設定を行う方法](https://www.exceedsystem.net/2020/11/13/how-to-configure-pdf-export-options-in-mce-extension-of-vscode/)
+
+ファイルの先頭に以下を記述する。xxx_style.lessは、自分で定義する。
+<pre>
+id: "xxx_style"
+puppeteer:
+  format: "A4"
+---
+@import "xxx_style.less"
+</pre>
+
 -------------------------
 
 ### [Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer)
