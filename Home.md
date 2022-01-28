@@ -5,7 +5,7 @@
 | python| 全般 | Python全般| [[20_Python]] |
 | python| コーディング | コーディング| [[20_Python_Coding]] |
 | python| パッケージ管理&仮想環境 | pip/pipenv| [[20_Python_pip_pipenv]] |
-| python| Library | ライブラリ| [[21_PyLib_BI]] |
+| python| Library | ライブラリ| [[21_Linrary]] |
 | python| Web FlameWork | Flask| [[22_Flask]] |
 | python| Web FlameWork | Flask| [[22_django]] |
 | python| API FlameWork | Flask-RestX| [[22_Flask_API_FrameWork]] |
