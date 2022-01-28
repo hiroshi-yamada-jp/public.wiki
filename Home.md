@@ -10,6 +10,7 @@
 | python| Web FlameWork | Flask| [[22_django]] |
 | python| API FlameWork | Flask-RestX| [[22_Flask_API_FrameWork]] |
 | python| API FlameWork | FastAPI| [[22_FastAPI]] |
+| python| GUI | | [[25_]] |
 | ガイド | RestAPI　|RestAPI_rule|[[30_RestAPI_Rule]]|
 
 ## 40番台：AI・機械学習
