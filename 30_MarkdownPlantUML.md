@@ -1,3 +1,8 @@
+## 利用方法
+
+### 環境設定
+
+
 ## 記述例
 - 公式：[PlantUML 概要](https://plantuml.com/ja/)  ※　詳細はこちらを参照
 
@@ -113,18 +118,4 @@ WU is 完了
 
 2. yamlファイルのインポート
 @import "dir1/swagger.yaml"
-</pre>
-
-## Tips
-### MarkDownファイルにStyleシートを適用
-
-参考：[VSCodeのMarkdownPreviewEnhancedでPuppeteerを利用してPDF出力するとき用紙設定を行う方法](https://www.exceedsystem.net/2020/11/13/how-to-configure-pdf-export-options-in-mce-extension-of-vscode/)
-
-ファイルの先頭に以下を記述する。xxx_style.lessは、自分で定義する。
-<pre>
-id: "xxx_style"
-puppeteer:
-  format: "A4"
----
-@import "xxx_style.less"
 </pre>
