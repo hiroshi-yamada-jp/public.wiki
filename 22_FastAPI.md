@@ -23,7 +23,7 @@
 - Qiita:[[FastAPI] Python製のASGI Web フレームワーク FastAPIに入門する](https://qiita.com/bee2/items/75d9c0d7ba20e7a4a0e9)
 <br>一通りの使い方がかいてあり、参考になる
 
-#### CRUDサンプルコード
+### CRUDサンプルコード
 - Qiita:[FastAPI｜DB接続してCRUDするPython製APIサーバーを構築](https://qiita.com/mtitg/items/47770e9a562dd150631d)
 <br>動作結果：未定。　シンプルなVRUDサンプル。　
 
@@ -34,7 +34,7 @@
 <br>動作結果：未定。　それなりに詳しそう。Githubにコードあり
   - Gitコード:[バックエンド](https://github.com/momonoki1990/fastapi-todo-list-api)
 
-#### 応用編
+### 利用シーン別参考記事
 - Qiita: [FastAPI 色々なレスポンスまとめ](https://qiita.com/aKuad/items/d213dc1f7075ab2dd69a)
 <br> 動作結果：OK。　FastAPIで各種(Json/HTMLText等)のレスポンスを返す書き方の参考
 
