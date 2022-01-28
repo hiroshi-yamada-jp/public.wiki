@@ -15,14 +15,14 @@
 
 ## 参考記事
 
-### 入門
+### 総合的な使い方
 - Zenn:[FastAPI入門](https://zenn.dev/sh0nk/books/537bb028709ab9)
- : 入門書本のWeb版。CRUDサンプルを含め一通りの記載が詳しく書いてある。
+ : 入門本のWeb版。CRUDサンプルを含め一通りの記載が詳しく書いてある。
   - Zenn:[FastAPI を使い始める](https://buildersbox.corp-sansan.com/entry/2021/02/10/110000)
 - Qiita:[[FastAPI] Python製のASGI Web フレームワーク FastAPIに入門する](https://qiita.com/bee2/items/75d9c0d7ba20e7a4a0e9)
-:
+ : 一通りの使い方がかいてあり、参考になる
 
-### CRUDサンプルコード
+#### CRUDサンプルコード
 - Qiita:[FastAPI｜DB接続してCRUDするPython製APIサーバーを構築](https://qiita.com/mtitg/items/47770e9a562dd150631d)
 : 動作確認結果：未定。　シンプルなVRUDサンプル。　
 
@@ -32,7 +32,7 @@
 - Zenn:[[Python]Fast APIでTodoリストをつくってみた](https://zenn.dev/naoya_kuma/articles/788e83666a4034)
   - Git:[バックエンド](https://github.com/momonoki1990/fastapi-todo-list-api)
 
-### 応用編
+#### 応用編
 - Qiita: [FastAPI 色々なレスポンスまとめ](https://qiita.com/aKuad/items/d213dc1f7075ab2dd69a)
  : FastAPIで各種レスポンスを返す時に参考なる文書
 
