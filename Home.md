@@ -1,5 +1,5 @@
 
-## 20番台：Python & 30番台：Other Language/Format/設計ガイド
+## 20番台：Python/設計ガイド
 | 大分類 | 分類 | 概要 | リンク |
 |:---|:---|:---|:---|
 | Language| python | Python全般| [[20_Python]] |
@@ -9,10 +9,14 @@
 | Language| Flask | Web FlameWork| [[22_Flask]] |
 | Language| RestAPI FlameWork | Flask-RestX| [[22_Flask_API_FrameWork]] |
 | Language| RestAPI FlameWork | FastAPI| [[22_FastAPI]] |
+| ガイド | RestAPI ガイド　|RestAPI_rule|[[30_RestAPI_Rule]]|
+
+## 30番台：Other Language/Format
+| 大分類 | 分類 | 概要 | リンク |
+|:---|:---|:---|:---|
 | Language| SQL | SQL構文　| [[30_SQL]] |
 | Language| JS/HTML/CSS | JS/HTML/CSS/Json　| [[30_JS/HTML/CSS]] |
 | Format  | Markdown|GiHubMarkdownと拡張記法|[[30_MarkdownSyntax]]<br>[[30_MarkdownPlantUML]]|
-| ガイド | RestAPI ガイド　|RestAPI_rule|[[30_RestAPI_Rule]]|
 
 ## 40番台：AI・機械学習
 | 大分類 | 分類 | 概要 | リンク |
