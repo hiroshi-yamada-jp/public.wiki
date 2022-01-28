@@ -9,10 +9,11 @@
 
 ### GitLab Mark Down記法
 
-- 英文:[GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
-- [GitHub 上での執筆とフォーマットについて](https://docs.github.com/ja/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/about-writing-and-formatting-on-github)
-  - [基本的な書き方とフォーマットの構文](https://docs.github.com/ja/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
-
+- 英文:[Markdown TOC](http://mmb.irbbarcelona.org/gitlab/help/markdown/markdown.md)
+<br>記法一覧のインデックスがわかり便利
+- 英文:[GitLab Flavored Markdown](https://docs.gitlab.com/ee/user/markdown.html)
+- 英文:[Mermaid diagrams](https://about.gitlab.com/handbook/tools-and-tips/mermaid/)
+- Qiita:[Gitlab：10.3でサポートされたmermaidを使ってシーケンス図を書いてみる](https://qiita.com/k-shimoji/items/27ebf55975838379fa0c)
 
 ## 忘れがちな記述例
 - Qiita:[Markdown記法サンプル集](https://qiita.com/tbpgr/items/989c6badefff69377da7) 
