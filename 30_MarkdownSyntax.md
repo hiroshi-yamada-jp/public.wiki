@@ -1,15 +1,14 @@
 ## Mark Down記法
 
 - [ emoji-cheat-sheet/README.md ](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md)
-- [基本的な書き方とフォーマットの構文](https://docs.github.com/ja/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 - Qiita:[Markdown記法サンプル集](https://qiita.com/tbpgr/items/989c6badefff69377da7) 
-
 
 ### 参考
 
 ### GitHub　Mark Down記法
-
 - [GitHub Flavored Markdown Spec (英文)](https://github.github.com/gfm/)
+- [GitHub 上での執筆とフォーマットについて](https://docs.github.com/ja/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/about-writing-and-formatting-on-github)
+  - [基本的な書き方とフォーマットの構文](https://docs.github.com/ja/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
 
 ## 忘れがちな記述例
