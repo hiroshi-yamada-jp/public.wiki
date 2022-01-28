@@ -12,13 +12,17 @@
 - Qiita: [【入門】はじめての Docker Desktop for Windows のインストールと CentOS の仮想環境構築のセットアップ](https://qiita.com/gahoh/items/7b21377b5c9e3ffddf4a)
 
 ### Windows上でのDocker Desktop
-- Docker Desktopをダウンロードしてインストールする。
-
-- Proxy環境での利用の場合
+1. Docker Desktopをダウンロードしてインストール
+2. Proxy環境の場合、proxyサーバの設定を行う
   - タスクトレイのDockerアイコンからsettiongsをクリックし起動する。
   - Resources > PROXIESの画面を選択
   - Manual Proxy configurationを有効にして、proxyの設定を行う 例：http://proxy.com:8080
   - proxyを設定しないドメインを指定する　例；localhost
+3. 動作確認
+```
+> docker -v   # バージョンの確認
+> 
+```
   
 ### Linux環境でのセットアップ
 
