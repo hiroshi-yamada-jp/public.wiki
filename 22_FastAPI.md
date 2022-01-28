@@ -30,9 +30,8 @@
 : 動作確認結果：未定。　それなりに詳しそう
 
 - Zenn:[[Python]Fast APIでTodoリストをつくってみた](https://zenn.dev/naoya_kuma/articles/788e83666a4034)
-  - Git:[バックエンド](https://github.com/momonoki1990/fastapi-todo-list-api)
-: 動作確認結果：未定。　それなりに詳しそう
-
+: 動作確認結果：未定。　それなりに詳しそう。Githubにコードあり
+  - Gitコード:[バックエンド](https://github.com/momonoki1990/fastapi-todo-list-api)
 
 #### 応用編
 - Qiita: [FastAPI 色々なレスポンスまとめ](https://qiita.com/aKuad/items/d213dc1f7075ab2dd69a)
