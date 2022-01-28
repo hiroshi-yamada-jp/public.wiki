@@ -4,23 +4,23 @@
 
 ## 関連コンポーネント
 - 公式：[pydantic](https://pydantic-docs.helpmanual.io/)
- : 英文。FastAPIの主要コンポーネント。Pythonの型ヒントを利用して動的なデータ型検証/serializationなどに利用
+<br>　英文。FastAPIの主要コンポーネント。Pythonの型ヒントを利用して動的なデータ型検証/serializationなどに利用
 
 - 公式：[Starlette](https://www.starlette.io/)
- : 英文。FastAPIの主要コンポーネント。ASGI Framework/toolkitの役目をもつ
+<br>　英文。FastAPIの主要コンポーネント。ASGI Framework/toolkitの役目をもつ
 
 - 公式：[Uvicorn](https://www.uvicorn.org/)
- : 英文。PythonのWeb Server Gateway Interface（WSGI）を実装するHTTPサーバー
+<br>　英文。PythonのWeb Server Gateway Interface（WSGI）を実装するHTTPサーバー
   - 用語の参考:[FastAPI、uvicorn + gunicorn で デーモン化したWebサーバーの起動、確認、停止方法](https://qiita.com/hachicomb/items/39c83252c10b05a421f1)
 
 ## 参考記事
 
 ### 総合的な使い方
 - Zenn:[FastAPI入門](https://zenn.dev/sh0nk/books/537bb028709ab9)
- : 入門本のWeb版。CRUDサンプルを含め一通りの記載が詳しく書いてある。
+<br>入門本のWeb版。CRUDサンプルを含め一通りの記載が詳しく書いてある。
   - Zenn:[FastAPI を使い始める](https://buildersbox.corp-sansan.com/entry/2021/02/10/110000)
 - Qiita:[[FastAPI] Python製のASGI Web フレームワーク FastAPIに入門する](https://qiita.com/bee2/items/75d9c0d7ba20e7a4a0e9)
- : 一通りの使い方がかいてあり、参考になる
+<br>一通りの使い方がかいてあり、参考になる
 
 #### CRUDサンプルコード
 - Qiita:[FastAPI｜DB接続してCRUDするPython製APIサーバーを構築](https://qiita.com/mtitg/items/47770e9a562dd150631d)
@@ -38,6 +38,6 @@
 <br> FastAPIで各種(Json/HTMLText等)のレスポンスを返す時に参考になる
 
 - [How to Save Uploaded Files in FastAPI](https://levelup.gitconnected.com/how-to-save-uploaded-files-in-fastapi-90786851f1d3)
-<br> Fileアップロードのサンプル実装が参考になる
+<br>　英文。Fileアップロードの実装が参考になる
 
 
