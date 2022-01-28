@@ -3,7 +3,6 @@
 - 公式: [Docker ドキュメント日本語化プロジェクト](https://docs.docker.jp/)
   - [Docker ドキュメント逆引きガイド](https://docs.docker.jp/guide.html)
 
-
 - Qiita: [dockerコマンド一覧](https://qiita.com/suzukihi724/items/961112f6578a60dd6266)
 - [Docker](hhttps://www.memotansu.jp/category/docker/)
  ※　各コマンドの使い方が実例付きで掲載
@@ -20,8 +19,8 @@
   - Manual Proxy configurationを有効にして、proxyの設定を行う
   - proxyを設定しないドメインを指定する　例；localhost
   
-- Qiita: [Proxy環境下のためのDockerの設定](https://qiita.com/homines22/items/00eebe3c36a9591c3803)
-- Qiita: [【入門】はじめての Docker Desktop for Windows のインストールと CentOS の仮想環境構築のセットアップ](https://qiita.com/gahoh/items/7b21377b5c9e3ffddf4a)
+  - Qiita: [Proxy環境下のためのDockerの設定](https://qiita.com/homines22/items/00eebe3c36a9591c3803)
+  - Qiita: [【入門】はじめての Docker Desktop for Windows のインストールと CentOS の仮想環境構築のセットアップ](https://qiita.com/gahoh/items/7b21377b5c9e3ffddf4a)
 
 ### Linux環境でのセットアップ
 
