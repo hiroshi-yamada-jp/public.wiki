@@ -11,13 +11,6 @@
 | python| API FlameWork | FastAPI| [[22_FastAPI]] |
 | ガイド | RestAPI　|RestAPI_rule|[[30_RestAPI_Rule]]|
 
-## 30番台：Other Language/Format
-| 大分類 | 分類 | 概要 | リンク |
-|:---|:---|:---|:---|
-| Language| SQL | SQL構文　| [[30_SQL]] |
-| Language| JS/HTML/CSS | JS/HTML/CSS/Json　| [[30_JS/HTML/CSS]] |
-| Format  | Markdown|GiHubMarkdownと拡張記法|[[30_MarkdownSyntax]]<br>[[30_MarkdownPlantUML]]|
-
 ## 40番台：AI・機械学習
 | 大分類 | 分類 | 概要 | リンク |
 |:---|:---|:---|:---|
@@ -25,6 +18,13 @@
 |ML|機械学習 | AutoML |[[40_AutoML ]] |
 |ML|機械学習 | Scikitlearn|[[40_Scikitlearn]] |
 |DL|DeelLearning| Kears&TesorFlow|[[40_Kears_TesorFlow]] |
+
+## 30番台：Other Language/Format
+| 大分類 | 分類 | 概要 | リンク |
+|:---|:---|:---|:---|
+| Language| SQL | SQL構文　| [[30_SQL]] |
+| Language| JS/HTML/CSS | JS/HTML/CSS/Json　| [[30_JS/HTML/CSS]] |
+| Format  | Markdown|GiHubMarkdownと拡張記法|[[30_MarkdownSyntax]]<br>[[30_MarkdownPlantUML]]|
 
 ## 50番台：OS/Cloud/仮想環境
 | 大分類 | 分類 | 内容 | リンク |
