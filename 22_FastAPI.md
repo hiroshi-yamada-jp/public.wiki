@@ -25,7 +25,7 @@
 
 ### CRUDサンプルコード
 - Qiita:[FastAPIを使ってCRUD APIを作成する](https://qiita.com/t-iguchi/items/d01b24fed05db43fd0b8)
-<br>動作結果：未定。　それなりに詳しそう
+<br>動作結果：未定。　postgersqlを使ったサンプル。それなりに詳しそう
 
 - Qiita:[FastAPI｜DB接続してCRUDするPython製APIサーバーを構築](https://qiita.com/mtitg/items/47770e9a562dd150631d)
 <br>動作結果：OK。　シンプルなTodo CRUDサンプルで入門編としてはわかりやすい。
