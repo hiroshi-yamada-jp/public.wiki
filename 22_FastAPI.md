@@ -24,11 +24,15 @@
 <br>一通りの使い方がかいてあり、参考になる
 
 ### CRUDサンプルコード
+- Qiita:[FastAPIを使ってCRUD APIを作成する](https://qiita.com/t-iguchi/items/d01b24fed05db43fd0b8)
+<br>動作結果：未定。　それなりに詳しそう
+
 - Qiita:[FastAPI｜DB接続してCRUDするPython製APIサーバーを構築](https://qiita.com/mtitg/items/47770e9a562dd150631d)
 <br>動作結果：OK。　シンプルなTodo CRUDサンプルで入門編としてはわかりやすい。
 
-- Qiita:[FastAPIを使ってCRUD APIを作成する](https://qiita.com/t-iguchi/items/d01b24fed05db43fd0b8)
-<br>動作結果：未定。　それなりに詳しそう
+- [fastapi + SQLAlchemy で CRUDアプリケーションを作ってみる](https://www.tech-law-pyscho.info/2020/11/15/fastapi-sqlalchemy-%E3%81%A7-crud%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92%E4%BD%9C%E3%81%A3%E3%81%A6%E3%81%BF%E3%82%8B/)
+<br>動作結果：未定。　postgersqlを使ったサンプル。以下にコードあり
+  - [github](https://github.com/KenichiTanino/yoyo-migrations-sample)
 
 - Zenn:[[Python]Fast APIでTodoリストをつくってみた](https://zenn.dev/naoya_kuma/articles/788e83666a4034)
 <br>動作結果：未定。　それなりに詳しそう。Githubにコードあり
