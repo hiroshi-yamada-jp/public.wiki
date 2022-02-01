@@ -5,7 +5,8 @@
 | python| 全般 | Python全般| [[20_Python]] |
 | python| コーディング | コーディング| [[20_Python_Coding]] |
 | python| パッケージ管理&仮想環境 | pip/pipenv| [[20_Python_pip_pipenv]] |
-| python| Library | グラフ・Pandas| [[21_Linrary]] |
+| python| Library | グラフ・Pandas| [[21_BI_Linrary]] |
+| python| Library | db関連| [[21_DB_Linrary]] |
 | python| Web FlameWork | Flask| [[22_Flask]] |
 | python| Web FlameWork | Flask| [[22_django]] |
 | python| API FlameWork | Flask-RestX| [[22_Flask_API_FrameWork]] |
@@ -29,7 +30,7 @@
 | Language| JS/HTML/CSS | JS/HTML/CSS/Json　| [[30_JS/HTML/CSS]] |
 | Format  | Markdown|GiHubMarkdownと拡張記法|[[30_MarkdownSyntax]]<br>[[30_MarkdownPlantUML]]|
 
-## 50番台：OS/Cloud/仮想環境
+## 50番台：OS/Cloud/仮想環境/DB/WebServer
 | 大分類 | 分類 | 内容 | リンク |
 |:---|:---|:---|:---|
 | OS| Windows | DOSコマンド|[[50_Windows]] |
@@ -38,6 +39,10 @@
 | Cloud| Azure | Microsoft Azure各種サービス|[[51_Azure]] |
 | Cloud| GCP | Google Cloud各種サービス|[[51_GCP]] |
 | 仮想環境| Docker | |[[55_Docker]] |
+| DB| NoSQL |MongoDB |[[57_MongoDB]] |
+| DB| RDB |PostgreSQL |[[57_PostgreSQL]] |
+| DB| RDB |MySQL |[[57_MySQL]] |
+
 
 ## 60番台：開発ツール・コミュニケーションツール
 | 大分類 | 分類 | 概要 | リンク |
