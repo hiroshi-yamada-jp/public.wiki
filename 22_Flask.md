@@ -1,4 +1,4 @@
-# Flask公式サイト一覧
+# 公式サイト
 - [Flask公式(日)](https://a2c.bitbucket.io/flask/): Flask本体
 - [Jinja2公式(英)](https://jinja.palletsprojects.com/): Flaskのテンプレートライブラリ
   - [Template Designer Documentation](https://jinja.palletsprojects.com/en/2.11.x/templates/#list-of-control-structures)
@@ -25,7 +25,7 @@
   - github:[Flask-SocketIO](https://github.com/miguelgrinberg/Flask-SocketIO)
   - [python-socketio](https://python-socketio.readthedocs.io/) : python-socketio本体
 
-## Flask参考情報(日本語)
+## 参考情報
 ### Flask基本・全般
 [たぬハック:「Flask」記事一覧](https://tanuhack.com/category/python/flask/)
 - [【Flask】Jinja2の制御構文(if, for in)でクライアントサイドを柔軟に簡素化する](https://tanuhack.com/jinja2-if-for/)
