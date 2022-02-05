@@ -32,14 +32,8 @@
 - DB系：　[[57_MongoDB]]　|　[[57_PostgreSQL]] |　[[57_MySQL]] |
 
 ## 60番台：開発ツール・コミュニケーションツール
-| 大分類 | 分類 | 概要 | リンク |
-|:---|:---|:---|:---|
-| 開発ツール| VSCode |Markdown/PlantUML/OpenAPI表示 |[[60_VSCode]]|
-| 開発ツール | Git & GitHub|Git Client & Repository|[[60_Git]] |
-| 開発ツール | SSH | ssh接続|[[60_SSH]] |
-| 開発ツール | curl |Web Test |[[60_Curl]] |
-| チャット |Slack |Slack |[[65_Slack]] |
-| チャット |Teams |Teams |[[65_Teams]] |
+- 開発ツール: [[60_VSCode]] | [[60_Git]] | [[60_Curl]] | [[60_SSH]]  
+- チャット: [[65_Teams]] | [[65_Slack]] |
 
 # 備忘録
 ## 番号メモ
