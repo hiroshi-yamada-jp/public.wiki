@@ -1,6 +1,6 @@
 ## 20番台：Python
 - [[20_Python全般・Tips]] | [[20_Python_Coding]] 
-- 環境構築：[[20_Python_pip_pipenv]] |
+- OS別情報：[[20_Python_pip_pipenv]] | [[20_Linux環境]]  | 
 
 ### 21番: ライブラリ
 - BI系： [[21_BI_Linrary]] 
