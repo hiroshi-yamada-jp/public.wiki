@@ -1,6 +1,6 @@
 ## 20番台：Python関連
 - 全般：[[20_Python全般]] | [[20_PythonTips]] | [[20_PythonCoding]]  | 
-- PIP関連：[[20_pip]] | [[20_pipenv_virtualenv]] 
+- PIP関連：[[20_pip]] | [[20_pipenv_venv]] 
 
 
 ### 21番: ライブラリ
