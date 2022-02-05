@@ -23,22 +23,19 @@
 - Qiita:[[FastAPI] Python製のASGI Web フレームワーク FastAPIに入門する](https://qiita.com/bee2/items/75d9c0d7ba20e7a4a0e9)
 <br>一通りの使い方がかいてあり、参考になる
 
-### CRUDサンプルコード
+### 実装の参考になるサンプルコード
+
+#### CRUD
 - Qiita:[FastAPIを使ってCRUD APIを作成する](https://qiita.com/t-iguchi/items/d01b24fed05db43fd0b8)
 <br>動作結果：未定。　postgersqlを使ったサンプル。それなりに詳しそう
 
 - Qiita:[FastAPI｜DB接続してCRUDするPython製APIサーバーを構築](https://qiita.com/mtitg/items/47770e9a562dd150631d)
 <br>動作結果：OK。　SQLiteを使ったシンプルなTodo CRUDサンプル。入門編としてわかりやすい。
 
-- Zenn:[[Python]Fast APIでTodoリストをつくってみた](https://zenn.dev/naoya_kuma/articles/788e83666a4034)
-<br>動作結果：未定。　それなりに詳しそう。Githubにコードあり
-  - Gitコード:[バックエンド](https://github.com/momonoki1990/fastapi-todo-list-api)
-
 - Qiita:[FastAPIでMongoDBを使用する](https://qiita.com/t-iguchi/items/d01b24fed05db43fd0b8)
 <br>動作結果：未定。　MongoDBと使ったCRUDサンプル。楽そう
 
-
-### 利用シーン別参考記事
+#### その他
 - Qiita: [FastAPI 色々なレスポンスまとめ](https://qiita.com/aKuad/items/d213dc1f7075ab2dd69a)
 <br> 動作結果：OK。　FastAPIで各種(Json/HTMLText等)のレスポンスを返す書き方の参考
 
@@ -46,5 +43,5 @@
 <br>　動作結果：OK。　Fileアップロードの実装の参考
 
 ## Tips
-###  fastAPIの一括インストール: `pip install fastapi[all]`
+### fastAPIの一括インストール方法：　`pip install fastapi[all]`
 
