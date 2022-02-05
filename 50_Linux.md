@@ -211,9 +211,7 @@ passwd: password updated successfully
 
 --------------------------
 ## パッケージ管理
-
-### 参考
-- [「apt-get」はもう古い？新しい「apt」コマンドを使ったUbuntuのパッケージ管理](https://linuxfan.info/package-management-ubuntu)
+- 便利:[「apt-get」はもう古い？新しい「apt」コマンドを使ったUbuntuのパッケージ管理](https://linuxfan.info/package-management-ubuntu)
 
 1. パッケージの更新確認
 
