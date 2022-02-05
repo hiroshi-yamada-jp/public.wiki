@@ -9,7 +9,7 @@
 | python| Library | db関連| 
 
 ### 21番: ライブラリ
-- GUI系： [[21_Streamlit]] :JS不要　|　[[21_PySimpleGUI]] |
+- GUI系： [[21_Streamlit]]　|　[[21_PySimpleGUI]] |
 - BI系： [[21_BI_Linrary]] 
 - DB系: [[21_DB_Linrary]]
 
@@ -22,12 +22,10 @@
 ### 25番：AI・機械学習
 - 全般:[[25_AI_General]] | [[25_AutoML ]] | [[25_Scikitlearn]] | [[25_Kears_TesorFlow]]
  
-## 30番台：Other Language/Format
-| 大分類 | 分類 | 概要 | リンク |
-|:---|:---|:---|:---|
-| Language| SQL | SQL構文　| [[30_SQL]] |
-| Language| JS/HTML/CSS | JS/HTML/CSS/Json　| [[30_JS/HTML/CSS]] |
-| Format  | Markdown|GiHubMarkdownと拡張記法|[[30_MarkdownSyntax]]<br>[[30_MarkdownPlantUML]]|
+## 30番台：Program Language/Format
+- MarkDown：[[30_SQL]] |　[[30_MarkdownSyntax]] | [[30_MarkdownPlantUML]] |
+- JS関係：[[31_JS/HTML/CSS]] |　[[31_xxx]] |
+- DB関係：[[32_SQL]] |　[[32_xxx]] |
 
 ## 50番台：OS/Cloud/仮想環境/DB/WebServer
 | 大分類 | 分類 | 内容 | リンク |
@@ -59,6 +57,6 @@
 ## 番号メモ
 - 10番台：Reserved
 - 20番台：Python
-- 30番台：Program Language/Format/設計ガイド
+- 30番台：Program Language/Format
 - 50番台：OS/Cloud/仮想環境
 - 60番台：開発Tool・コミュニケーションツール
