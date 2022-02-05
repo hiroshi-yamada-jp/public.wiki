@@ -1,6 +1,6 @@
 ## 20番台：Python
 - 全般：[[20_Python全般]] | [[20_PythonTips]] | [[20_PythonCoding]]  | [[20_pip]] | [[20_pipenv_virtualenv]] 
-- 環境：[[20_Ubuntu環境構築]] | [[20_CentOS環境構築]]  |  [[20_PyCharm]] |
+- 環境：[[20_Python環境構築Ubuntu]] | [[20_Python環境構築CentOS]]  |  [[20_PyCharm]] |
 
 ### 21番: ライブラリ
 - BI系： [[21_BI_Linrary]] 
