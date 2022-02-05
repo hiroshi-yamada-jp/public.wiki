@@ -25,8 +25,54 @@ $ locale -a　# ロケールの確認
 
 ```
 
-## 日本語環境
+--------------------------
+## パッケージ管理
+- 便利:[「apt-get」はもう古い？新しい「apt」コマンドを使ったUbuntuのパッケージ管理](https://linuxfan.info/package-management-ubuntu)
 
+1. パッケージの更新確認
+
+```bash
+# 更新可能なパッケージ一覧の表示
+sudo apt list --upgradable | grep  [xxx]
+
+# 指定パッケージの更新有無確認表示
+sudo apt list [xxxxx]
+```
+
+2. パッケージインストール
+
+```bash
+# 指定パッケージの更新(更新済の場合、更新されない)
+sudo apt install [xxx]
+   or
+sudo apt-get install --only-upgrade [xxx]
+```
+
+3. パッケージの全更新
+
+```bash
+sudo apt update
+sudo apt list --upgradable
+
+# アップグレード可能な全パッケージの一括更新
+sudo apt update && sudo apt upgrade -y
+
+# パッケージの削除を伴う更新を行う場合に実行する
+sudo apt full-upgrade
+
+# 他パッケージ削除で不要となったパッケージを削除
+sudo apt autoremove
+```
+
+4. パッケージの削除
+```bash
+# パッケージの削除 - apt remove
+sudo apt remove パッケージ名
+# パッケージの完全削除 - apt purge
+sudo apt purge パッケージ名
+```
+
+## 日本語環境
 1. 日本語環境の設定
 ```shell
 # 日本語環境の確認
@@ -36,7 +82,6 @@ $ locale -a
 $ sudo apt install language-pack-ja
 $ LANG=C.UTF8
 $ locale -a
-
 ```
 
 2. localeコマンド
@@ -84,7 +129,8 @@ NAME="Ubuntu"
 VERSION="18.04.5 LTS (Bionic Beaver)"
 (以下略)
 ```
-### システム管理
+
+### システム管理: systemctl
 - 参考: Qiita:[systemctl コマンド](https://qiita.com/sinsengumi/items/24d726ec6c761fc75cc9)
 
 ```bash
@@ -102,12 +148,9 @@ $ systemctl is-enabled ${Unit}
 # 電源関連
 $ systemctl poweroff
 $ systemctl reboot
-
 ```
 
-### ホスト管理
-
-hostnameコマンド
+### ホスト管理: hostname
 
 ```bash
 $ hostname -h
@@ -131,7 +174,6 @@ Program options:
     -s, --short            short host name
     -y, --yp, --nis        NIS/YP domain name
 ```
-
 
 ### ネットワーク管理
 
@@ -209,53 +251,6 @@ passwd: password updated successfully
 ## SSH設定(Linux Server)
 - [[Ubuntu server 18.04 SSH]](http://www.yamamo10.jp/yamamoto/comp/home_server/WEB_server3/ssh/index.php)
 
---------------------------
-## パッケージ管理
-- 便利:[「apt-get」はもう古い？新しい「apt」コマンドを使ったUbuntuのパッケージ管理](https://linuxfan.info/package-management-ubuntu)
-
-1. パッケージの更新確認
-
-```bash
-# 更新可能なパッケージ一覧の表示
-sudo apt list --upgradable | grep  [xxx]
-
-# 指定パッケージの更新有無確認表示
-sudo apt list [xxxxx]
-```
-
-2. パッケージインストール
-
-```bash
-# 指定パッケージの更新(更新済の場合、更新されない)
-sudo apt install [xxx]
-   or
-sudo apt-get install --only-upgrade [xxx]
-```
-
-3. パッケージの全更新
-
-```bash
-sudo apt update
-sudo apt list --upgradable
-
-# アップグレード可能な全パッケージの一括更新
-sudo apt update && sudo apt upgrade -y
-
-# パッケージの削除を伴う更新を行う場合に実行する
-sudo apt full-upgrade
-
-# 他パッケージ削除で不要となったパッケージを削除
-sudo apt autoremove
-```
-
-4. パッケージの削除
-```bash
-# パッケージの削除 - apt remove
-sudo apt remove パッケージ名
-# パッケージの完全削除 - apt purge
-sudo apt purge パッケージ名
-```
-
 ## Editor:vim/vi
 - 参考
   - Qiita:[Vim初心者に捧ぐ実践的入門](https://qiita.com/okamos/items/c97970ab34ff55ff3167)
@@ -268,5 +263,3 @@ $ code
 2. VSCodeで任意ファイルを編集
 $ code <file>
 ```
-
-
