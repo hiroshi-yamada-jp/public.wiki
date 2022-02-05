@@ -1,5 +1,5 @@
 ## 20番台：Python
-- 全般・Tips：[[20_Python全般]] | [[20_PythonTips]] | [[20_PythonCoding]]  | [[20_PIPコマンド]] 
+- 全般・Tips：[[20_Python全般]] | [[20_PythonTips]] | [[20_PythonCoding]]  | [[20_pip&pipenv]] 
 - 環境構築：[[20_Linux系環境構築]] | [[20_Linux系環境構築]]  | 
 - IDE： [[20_PyCharm]] |
 
