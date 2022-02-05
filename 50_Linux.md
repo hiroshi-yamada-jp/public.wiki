@@ -250,9 +250,12 @@ sudo apt full-upgrade
 sudo apt autoremove
 ```
 
-4. 
+4. パッケージの削除
 ```bash
-sudo apt-get remove 【パッケージ】
+# パッケージの削除 - apt remove
+sudo apt remove パッケージ名
+# パッケージの完全削除 - apt purge
+sudo apt purge パッケージ名
 ```
 
 ## Editor:vim/vi
