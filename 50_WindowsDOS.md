@@ -1,4 +1,4 @@
-# Windows　DOSコマンド
+# DOSコマンド
 
 ## 参考
 - [コマンドプロンプト](https://www.k-tanaka.net/cmd/) ※　便利そう
