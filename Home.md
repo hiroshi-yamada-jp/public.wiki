@@ -25,12 +25,12 @@
 - DB関係：[[32_SQL]] |　[[32_xxx]] |
 
 # 50番台：OS/Cloud/仮想環境/DB/WebServer
-- Windows：[[50_WinDOS]] |　[[50_WinTool]]  |
-- Linux： [[51_LinuxCommand]] |　[[51_Linux_Tips]] | [[51_WSL_Tips]]
+- Windows：[[50_WinCommand]] |　[[50_WinTool]]  | [[50_WinTips]]  |
+- Linux： [[51_LinuxCommand]] |　[[51_Linux_Tips]] 
 - WSL：  [[52_WSL2環境構築]] | [[52_WSL_Tips]]
 - Cloud：[[53_AWS]]　|　[[53_Azure]] |　[[53_GCP]] |
 - 仮想環境：[[55_Docker]] |
-- DB系：　[[57_MongoDB]]　|　[[57_PostgreSQL]] |　[[57_MySQL]] |
+- DB系：　[[58_MongoDB]]　|　[[58_PostgreSQL]] |　[[58_MySQL]] |
 
 # 60番台：開発ツール・コミュニケーションツール
 - 開発ツール:[[60_PyCharm]] | [[60_VSCode]] | [[60_Git]] | [[60_Curl]] | [[60_SSH]]  
