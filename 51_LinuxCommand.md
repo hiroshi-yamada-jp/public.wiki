@@ -71,6 +71,49 @@ sudo apt remove パッケージ名
 # パッケージの完全削除 - apt purge
 sudo apt purge パッケージ名
 ```
+## ユーザ管理
+
+### 参考
+- [【Ubuntu】ユーザ管理の方法について、ちゃんと調べてみた](https://thoames.hatenadiary.jp/entry/2020/05/22/143845)
+- Qiita:[Ubuntuでユーザーの確認・追加・削除・sudoに追加](https://qiita.com/RYOSKATE/items/81b564b2ab281ec7f27d)
+
+1. 新規ユーザ作成
+
+```bash
+形式：adduser <user_name>
+
+# 実行例
+$ sudo adduser h-yamada
+# 実行結果：ユーザとホームディレクトリが作成される
+```
+
+2. 指定ユーザをsudoに追加
+
+```bash
+形式：sudo gpasswd -a <user_name> sudo
+
+# 実行例
+$ sudo gpasswd -a h-yamada sudo
+```
+
+3. ユーザ削除
+
+```bash
+形式：deluser <user_name>
+
+# 実行例(ホームディレクトリも併せて削除する)
+$ sudo deluser --remove-home xxxxx
+```
+
+4. 現ユーザのパスワード更新
+
+```bash
+# 実行例
+$ sudo passwd
+Enter new UNIX password: xxxxxx
+Retype new UNIX password: xxxxxx
+passwd: password updated successfully
+```
 
 ## 日本語環境
 1. 日本語環境の設定
@@ -202,50 +245,6 @@ $ timedatectl
 systemd-timesyncd.service active: yes
                  RTC in local TZ: no
 
-```
-
-## ユーザ管理
-
-### 参考
-- [【Ubuntu】ユーザ管理の方法について、ちゃんと調べてみた](https://thoames.hatenadiary.jp/entry/2020/05/22/143845)
-- Qiita:[Ubuntuでユーザーの確認・追加・削除・sudoに追加](https://qiita.com/RYOSKATE/items/81b564b2ab281ec7f27d)
-
-1. 新規ユーザ作成
-
-```bash
-形式：adduser <user_name>
-
-# 実行例
-$ sudo adduser h-yamada
-# 実行結果：ユーザとホームディレクトリが作成される
-```
-
-2. 指定ユーザをsudoに追加
-
-```bash
-形式：sudo gpasswd -a <user_name> sudo
-
-# 実行例
-$ sudo gpasswd -a h-yamada sudo
-```
-
-3. ユーザ削除
-
-```bash
-形式：deluser <user_name>
-
-# 実行例(ホームディレクトリも併せて削除する)
-$ sudo deluser --remove-home xxxxx
-```
-
-4. 現ユーザのパスワード更新
-
-```bash
-# 実行例
-$ sudo passwd
-Enter new UNIX password: xxxxxx
-Retype new UNIX password: xxxxxx
-passwd: password updated successfully
 ```
 
 ## SSH設定(Linux Server)
