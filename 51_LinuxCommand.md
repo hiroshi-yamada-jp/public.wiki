@@ -22,6 +22,13 @@ $ locale -a　# ロケールの確認
 
 ```
 
+## Helpコマンド
+```bash
+# 以下のどれかをたたいてみる
+help [xxx]
+man [xxx]
+xxxx -h
+```
 --------------------------
 ## パッケージ管理
 - 便利:[「apt-get」はもう古い？新しい「apt」コマンドを使ったUbuntuのパッケージ管理](https://linuxfan.info/package-management-ubuntu)
