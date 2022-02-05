@@ -4,7 +4,7 @@
   | [ガイド](https://pleiades.io/help/pycharm/quick-start-guide.html)
 
 ----------------------------------------
-## 設定
+## 環境構築
 
 ### 日本語化[設定 > プラグイン] 
 ```
