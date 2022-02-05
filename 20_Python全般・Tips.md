@@ -8,11 +8,11 @@
 - Anaconda Python公式（英）:[[Top]](https://www.anaconda.com/)
 - [[日本語参考文献]](https://www.python.jp/install/anaconda/index.html)
 
-## 一般サイト
+## よく使う一般サイト
 - note.nkmk.me:[[Top]](https://note.nkmk.me/python/)
  : リファレンスとして役に立つ
 - 自調自考の旅: [[サイトマップ]](https://own-search-and-study.xyz/%E3%82%B5%E3%82%A4%E3%83%88%E3%83%9E%E3%83%83%E3%83%97/)
- : 実装時に参考になる。特にPandasは使える。
+ : 実装時に参考になる。特にPandas系は使える。
 - [[Python ヒッチハイク・ガイド]](http://python-guideja.readthedocs.io/ja/latest/index.html)
  : 内容的に使える　(ライブラリ選定・開発環境・パッケージ等）
 - [[Python学習講座]](http://www.python.ambitious-engineer.com/)
