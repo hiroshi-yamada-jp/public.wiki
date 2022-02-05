@@ -23,7 +23,7 @@
 - DEEP Learning: [[25_Kears_TesorFlow]] | 
  
 ## 30番台：Program Language/Format
-- MarkDown：[[30_SQL]] |　[[30_MarkdownSyntax]] | [[30_MarkdownPlantUML]] |
+- MarkDown：[[30_Markdown]] | [[30_PlantUML]] |
 - JS関係：[[31_JS/HTML/CSS]] |　[[31_xxx]] |
 - DB関係：[[32_SQL]] |　[[32_xxx]] |
 
