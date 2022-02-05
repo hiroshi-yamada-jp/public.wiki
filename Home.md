@@ -1,4 +1,4 @@
-## 20番台：Python : 24番：Python Library
+## 20番台：Python
 
 | 大分類 | 分類 | 概要 | リンク |
 |:---|:---|:---|:---|
@@ -9,13 +9,16 @@
 | python| Library | db関連| [[21_DB_Linrary]] |
 | python| Library |JS不要のGUI | [[21_Streamlit]] |
 | python| Library|Desktop GUI | [[21_PySimpleGUI]] |
-| python| Web FlameWork | Flask| [[22_Flask]] |
+| python| Web FlameWork | Flask| |
 | python| Web FlameWork | Flask| [[22_django]] |
-| python| API FlameWork | Flask-RestX| [[22_Flask_API_FrameWork]] |
+| python| API FlameWork | Flask-RestX|  |
 | python| API FlameWork | FastAPI| [[22_FastAPI]] |
 | ガイド | RestAPI　|RestAPI_rule|[[30_RestAPI_Rule]]|
 
-### 25番：AI・機械学習
+#### 22番：Python Web Flamework
+- [[22_FastAPI]] | [[22_Flask]] | [[22_django]]  | 
+
+#### 25番：AI・機械学習
 - 機械学習全般:[[25_AI_General]] | [[25_AutoML ]] | [[25_Scikitlearn]] | [[25_Kears_TesorFlow]]
  
 ## 30番台：Other Language/Format
