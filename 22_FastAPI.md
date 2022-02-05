@@ -14,6 +14,10 @@
 
 - 用語の参考:[FastAPI、uvicorn + gunicorn で デーモン化したWebサーバーの起動、確認、停止方法](https://qiita.com/hachicomb/items/39c83252c10b05a421f1)
 
+## Tips
+###  fastAPIの一括インストール方法
+`pip install fastapi[all]`
+
 ## 参考記事
 
 ### 総合的な使い方
