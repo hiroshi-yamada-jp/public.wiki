@@ -24,16 +24,16 @@ $ pipenv --python 3.8
 ### Step2. 仮想環境で必要パッケージのインストール
 
 ```bash
-# Step2-1. pipenv を使ってPythonパッケージを個別インストール
+# パターン1. pipenv を使ってPythonパッケージを個別インストール
 # pipenv を使ってパッケージをインストールするとPipfileにパッケージが追加される
 $ pipenv install [pkg-name]
 $ pipenv install -r ./requirements.txt　# requirements.txtからの一括インストール
 
-# Step2-2. Pipfile/Pipfile.lockファイルから動作環境を構築
+# パターン2. Pipfile/Pipfile.lockファイルから動作環境を構築
 $ pipenv install　# Pipfileファイルから動作環境を再現
 $ pipenv sync # Pipfile.lockファイルから動作環境を再現する場合
 
-# Step2-3. 仮想環境を有効にして通常のpipコマンドを使う
+# パターン3. 仮想環境を有効にして通常のpipコマンドでインストールする
 $ pipenv shell　# 仮想環境を有効にする
 $ pip install fastapi[all] # fastapiパッケージ一式を仮想環境にインストール
 $ exit      # 仮想環境から抜け出す
