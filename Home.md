@@ -13,7 +13,7 @@
 
 ### 22番：Python Web Flame-Work
 - FastAPI系: [[22_FastAPI]] | |  | [[22_xxxx]]
-- Flask系:  [[22_Flask]] |  | [[22_xxxx]]
+- Flask系:  [[22_Flask]] |  | [[22_Flask Restx]]
 - django系:  [[22_django]]  | [[22_xxxx]]
 - 設計ガイド：[[22_RestAPI_Rule] | [[22_xxxx]] | 
 
