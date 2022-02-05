@@ -5,7 +5,8 @@
 - GAMMASOFT:[Pythonライブラリのインストール － pipの使い方](https://gammasoft.jp/python/python-library-install/)
 - GAMMASOFT:[pip installでエラーになりインストールできない場合（Windows）](https://gammasoft.jp/support/pip-install-error/)
 
-## パッケージのインストール/アンインストール
+## pipコマンド
+### pip install/uninstall: パッケージインストール
 ```bash
 1. パッケージのインストール
  pip install <パッケージ名==バージョン指定>
@@ -33,7 +34,6 @@
  pip install pandas -t ./lib # ./libディレクトリにインストール
 ```
 
-## Tips
 ### requirements.txt でパッケージ一式をインストール/アンインストール
 ```
 1. パッケージ一式をインストール
@@ -48,7 +48,7 @@
  pip freeze > requirements.txt
 ```
 
-## パッケージの状態表示
+### pip list / pip show: パッケージの状態表示
 ```
 1. インストールパッケージの一覧表示
  pip list
@@ -56,7 +56,7 @@
  pip show [xxxx]
 ```
 
-## パッケージの依存関係を確認
+#### パッケージの依存関係を確認
 ```
 1.他パッケージから依存されていないパッケージのみ表示する。
   出力内容はアンインストールしても依存関係が崩れないので、複数パッケージがインストールされた環境で不要パッケージをみつけるのに便利。
