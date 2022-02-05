@@ -1,10 +1,8 @@
-## 参考文献
-
+# pipenv 
 - 公式：[Pipenv: 人間のためのPython開発ワークフロー](https://pipenv-ja.readthedocs.io/ja/translate-ja/)
 - Qiita:[Pipenvを使ったPython開発まとめ](https://qiita.com/y-tsutsu/items/54c10e0b2c6b565c887a) : pyenv+pipenvの環境設定
 
 ## pipenv コマンド
-
 - ゼロから学ぶPython [pipenv](https://rinatz.github.io/python-book/ch04-05-pipenv/)
 - [最低限のpipenvの使い方](https://takake-blog.com/pipenv-how-to-use/)
 
