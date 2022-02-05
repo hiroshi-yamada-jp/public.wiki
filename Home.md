@@ -1,5 +1,4 @@
-
-- 20番台：Python : 24番：Python Library
+## 20番台：Python : 24番：Python Library
 
 | 大分類 | 分類 | 概要 | リンク |
 |:---|:---|:---|:---|
@@ -16,8 +15,8 @@
 | python| API FlameWork | FastAPI| [[22_FastAPI]] |
 | ガイド | RestAPI　|RestAPI_rule|[[30_RestAPI_Rule]]|
 
-## 25番：AI・機械学習
-- 機械学習全般:[[25_AI_General]]  |  [[25_AutoML ]] |[[25_Scikitlearn]] | [[25_Kears_TesorFlow]]
+### 25番：AI・機械学習
+- 機械学習全般:[[25_AI_General]] | [[25_AutoML ]] | [[25_Scikitlearn]] | [[25_Kears_TesorFlow]]
  
 ## 30番台：Other Language/Format
 | 大分類 | 分類 | 概要 | リンク |
