@@ -8,7 +8,6 @@
 | python| Library | グラフ・Pandas||
 | python| Library | db関連| 
 
-
 ### 21番: ライブラリ
 - GUI系： [[21_Streamlit]] :JS不要　|　[[21_PySimpleGUI]] |
 - BI系： [[21_BI_Linrary]] 
