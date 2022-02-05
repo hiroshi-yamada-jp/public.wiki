@@ -12,7 +12,10 @@
 ## pipenv コマンド
 
 ```bash
-# Step1. 新規のプロジェクトの初期化: 仮想環境で利用するPythonバージョンを指定
+# Step1-1. pipenvのインストール
+$ pip3 install pipenv
+
+# Step1-2. 仮想環境の作成: 仮想環境で利用するPythonバージョンを指定
 # 例1. Python3系で初期化する
 $ pipenv --python 3
 # 例2. Python3.8で初期化する。pyenvがインストール済の場合、Pythonインストールも併せて実行される
