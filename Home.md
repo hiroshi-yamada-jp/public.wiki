@@ -1,7 +1,7 @@
 ## 20番台：Python
 - 全般・Tips：[[20_Python全般]] | [[20_PythonTips]] | [[20_PythonCoding]] 
 - 環境構築：[[20_Python_pip_pipenv]] | [[20_Linux系環境構築]]  | 
-- IDE: [[20_PyCharm]] |
+- IDE： [[20_PyCharm]] |
 
 ### 21番: ライブラリ
 - BI系： [[21_BI_Linrary]] 
