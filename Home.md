@@ -1,5 +1,5 @@
 
-## 20番台：Python/設計ガイド
+- 20番台：Python : 24番：Python Library 25番：AI・機械学習
 | 大分類 | 分類 | 概要 | リンク |
 |:---|:---|:---|:---|
 | python| 全般 | Python全般| [[20_Python]] |
@@ -15,13 +15,10 @@
 | python| API FlameWork | FastAPI| [[22_FastAPI]] |
 | ガイド | RestAPI　|RestAPI_rule|[[30_RestAPI_Rule]]|
 
-## 40番台：AI・機械学習
-| 大分類 | 分類 | 概要 | リンク |
-|:---|:---|:---|:---|
-|ML|機械学習 | 機械学習全般|[[40_AI_General]] |
-|ML|機械学習 | AutoML |[[40_AutoML ]] |
-|ML|機械学習 | Scikitlearn|[[40_Scikitlearn]] |
-|DL|DeelLearning| Kears&TesorFlow|[[40_Kears_TesorFlow]] |
+## 25番台：AI・機械学習
+- 機械学習全般:[40_AI_General] | AutoML[[40_AutoML ]] |
+- Scikitlearn|[[40_Scikitlearn]] |
+- Kears&TesorFlow|[[40_Kears_TesorFlow]] |
 
 ## 30番台：Other Language/Format
 | 大分類 | 分類 | 概要 | リンク |
@@ -59,8 +56,7 @@
 # 備忘録
 ## 番号メモ
 - 10番台：Reserved
-- 20番台：Python
+- 20番台：Python : 24番：Python Library 25番：AI・機械学習
 - 30番台：Other Language/Format/設計ガイド
-- 40番台：AI・機械学習
 - 50番台：OS/Cloud/仮想環境
 - 60番台：開発Tool・コミュニケーションツール
