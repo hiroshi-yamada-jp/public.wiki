@@ -1,8 +1,4 @@
-
-
-### Python環境設定
-- [windowsでのpython開発環境構築例（wsl2, vscode, pipenv）](https://qiita.com/imasaaki/items/25694783ae50dd66303e)
-- [WSL2+Docker+VSCodeの開発環境構築とPythonでWebアプリを試すまで](https://zenn.dev/kcabo/articles/c4f9b7fecc503a)
+## Tips
 
 ### Linuxコマンドをコマンドプロンプトから利用する
 ```bash
