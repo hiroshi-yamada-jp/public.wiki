@@ -5,8 +5,6 @@
 | python| 全般 | Python全般| [[20_Python]] |
 | python| コーディング | コーディング| [[20_Python_Coding]] |
 | python| パッケージ管理&仮想環境 | pip/pipenv| [[20_Python_pip_pipenv]] |
-| python| Library | グラフ・Pandas||
-| python| Library | db関連| 
 
 ### 21番: ライブラリ
 - GUI系： [[21_Streamlit]]　|　[[21_PySimpleGUI]] |
@@ -28,18 +26,11 @@
 - DB関係：[[32_SQL]] |　[[32_xxx]] |
 
 ## 50番台：OS/Cloud/仮想環境/DB/WebServer
-| 大分類 | 分類 | 内容 | リンク |
-|:---|:---|:---|:---|
-| OS| Windows | DOSコマンド|[[50_Windows]] |
-| OS| Linux | Ubuntu/WSL |[[50_Linux]] |
-| Cloud| AWS | Amazon AWS各種サービス|[[51_AWS]] |
-| Cloud| Azure | Microsoft Azure各種サービス|[[51_Azure]] |
-| Cloud| GCP | Google Cloud各種サービス|[[51_GCP]] |
-| 仮想環境| Docker | |[[55_Docker]] |
-| DB| NoSQL |MongoDB |[[57_MongoDB]] |
-| DB| RDB |PostgreSQL |[[57_PostgreSQL]] |
-| DB| RDB |MySQL |[[57_MySQL]] |
 
+- OS系：　[[50_Windows]] |　[[50_Linux]] |
+- Cloud系：　[[51_AWS]]　|　[[51_Azure]] |　[[51_GCP]] |
+- 仮想環境：|[[55_Docker]] |
+- DB系：　[[57_MongoDB]]　|　[[57_PostgreSQL]] |　[[57_MySQL]] |
 
 ## 60番台：開発ツール・コミュニケーションツール
 | 大分類 | 分類 | 概要 | リンク |
