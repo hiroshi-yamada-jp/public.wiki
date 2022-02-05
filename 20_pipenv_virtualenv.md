@@ -15,7 +15,9 @@
 # pipenvのインストール
 $ pip3 install pipenv
 
-# 仮想環境の作成: 仮想環境で利用するPythonバージョンを指定
+# 仮想環境の作成: # 環境構築用のディレクトリを作成し、そこで仮想環境で利用するPythonバージョンを指定
+mkdir [xxxx]
+cd [xxx]
 # 例1. Python3系で初期化する
 $ pipenv --python 3
 # 例2. Python3.8で初期化する。pyenvがインストール済の場合、Pythonインストールも併せて実行される
