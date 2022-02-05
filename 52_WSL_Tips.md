@@ -26,5 +26,5 @@ wsl <command>
 - [WSL2+Docker+VSCodeの開発環境構築とPythonでWebアプリを試すまで](https://zenn.dev/kcabo/articles/c4f9b7fecc503a)
 
 ### WSL2内のサーバにWindows側から接続する
-- 未検証：[WSL2内で立ち上げたサーバにWindows側からlocalhostで接続する](https://qiita.com/snaka/items/a8eee4cfc8f7d733e6ab)
-- 未検証：[WSL2で起動したサーバーに外部の端末からアクセスする](https://gunmagisgeek.com/blog/other/7171)
+- 未検証の便利機能：[WSL2のWEBサーバにlocalhostでアクセスできる新機能を設定する](https://yukituna.com/2284/#0)
+- 未検証の古いやり方：[WSL2で起動したサーバーに外部の端末からアクセスする](https://gunmagisgeek.com/blog/other/7171)
