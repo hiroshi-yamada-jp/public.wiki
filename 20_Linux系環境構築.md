@@ -1,23 +1,48 @@
 ## Linux系
 
-### Ubuntu 20.04でのインストール実施例
-- 参考：[Python 3をインストールしUbuntu 20.04サーバーにプログラミング環境を設定する方法](https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-programming-environment-on-an-ubuntu-20-04-server-ja)
+### Ubuntu 20.04
 
+Step1. Python & PIPインストール
 ```bash
-# バージョン確認。3.8がインストールされているので、通常は更新不要
-which python3
+# バージョン確認。3.8が標準インストール済なので、通常は更新不要
+which python3 or python
 python3 -V
 
 #　pip3をインストール
 sudo apt update
 sudo apt install -y python3-pip
-whick pip3
+which pip3 or pip
 pip3 -V
+```
 
+Step2. pipenvを共通環境にインストール
+```bash
 # pipenvを共通環境にインストール
 sudo pip3 install pipenv
 pipenv -h
 which pipenv
+```
+
+Step3. pipenvで環境構築
+```bash
+# pipenv環境を構築
+mkdir [xxxxx]
+cd [xxxxx]
+# 仮想環境の作成（3.8の環境を作成する場合）
+pipenv --python 3.8
+
+# pipenvで作られた仮想環境シェルを有効化
+pipenv shell
+
+# 必要ライブラリを仮想環境にインストール
+pipenv install <package>
+ or
+pipenv install -r requirements.txt
+```
+
+
+$ python --version
+```
 ```
 
 ## Windows10
