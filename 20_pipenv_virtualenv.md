@@ -2,29 +2,36 @@
 - 公式：[Pipenv: 人間のためのPython開発ワークフロー](https://pipenv-ja.readthedocs.io/ja/translate-ja/)
 
 ## 参考文献
-- Qiita:[Pipenvを使ったPython開発まとめ](https://qiita.com/y-tsutsu/items/54c10e0b2c6b565c887a) : pyenv+pipenvの環境設定
 - ゼロから学ぶPython [pipenv](https://rinatz.github.io/python-book/ch04-05-pipenv/)
+：初心者向けで分かりやすい
 - [最低限のpipenvの使い方](https://takake-blog.com/pipenv-how-to-use/)
+- Qiita:[Pipenvを使ったPython開発まとめ](https://qiita.com/y-tsutsu/items/54c10e0b2c6b565c887a) 
+: pyenv+pipenvの環境設定
+
 
 ## pipenv コマンド
 
-### 新規のプロジェクトの初期化方法
-```
-# 仮想環境で利用するPythonバージョンを指定
-# pyenvがインストール済の場合、Pythonインストールも併せて実行される
-$ pipenv --python 3.8 # Python3.8で初期化する
+```bash
+# Step1. 新規のプロジェクトの初期化: 仮想環境で利用するPythonバージョンを指定
+# 例1. Python3系で初期化する
+$ pipenv --python 3
+# 例2. Python3.8で初期化する。pyenvがインストール済の場合、Pythonインストールも併せて実行される
+$ pipenv --python 3.8
 
-# 指定パッケージをインストール
+# Step2: 必要パッケージをインストールして動作環境を構築：以下のどちらでもよい
+# Step2-1. pipenv を使ってPythonパッケージを個別インストール
+# pipenv を使ってパッケージをインストールするとPipfileにパッケージが追加される
 $ pipenv install [pkg-name]
+$ pipenv install -r ./requirements.txt　# requirements.txtからの一括インストール
 
-# Pipfile.lockから環境再現
-$ pipenv sync
+# Step2-2. Pipfile/Pipfile.lockファイルから動作環境を構築
+$ pipenv install　# Pipfileファイルから動作環境を再現
+$ pipenv sync # Pipfile.lockファイルから動作環境を再現する場合
 
-# Pipfileファイルから環境再現
-$ pipenv install
-
-# 仮想環境を有効/無効にする
+# Step3. 仮想環境を有効にする
 $ pipenv shell
+
+# Step4. 仮想環境を終了する
 $ exit      # 仮想環境に入った状態で実施
 
 # 仮想環境のパスが知りたい場合
