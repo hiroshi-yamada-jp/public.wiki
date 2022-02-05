@@ -17,10 +17,9 @@ pip3 -V
 
 Step2. pipenvを共通環境にインストール
 ```bash
-# pipenvを共通環境にインストール
-sudo pip3 install pipenv  # 共通環境にインストールする場合
+# pipenvをインストール
+pip3 install pipenv  # 共通環境にインストールする場合
 pipenv -h
-which pipenv
 ```
 
 Step3. pipenvで環境構築
