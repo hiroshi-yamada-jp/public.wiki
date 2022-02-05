@@ -48,6 +48,7 @@
  pip freeze > requirements.txt
 ```
 
+
 ### pip list / pip show: パッケージの状態表示
 ```
 1. インストールパッケージの一覧表示
@@ -56,7 +57,7 @@
  pip show [xxxx]
 ```
 
-#### パッケージの依存関係を確認
+### pip check: パッケージの依存関係を確認
 ```
 1.他パッケージから依存されていないパッケージのみ表示する。
   出力内容はアンインストールしても依存関係が崩れないので、複数パッケージがインストールされた環境で不要パッケージをみつけるのに便利。
@@ -70,10 +71,11 @@
   pip check
 ```
 
-## オフライン環境のインストール
+### オフライン環境でのパッケージインストール
 
 ``` 
-# 実行例: 以下の様に必要ファイル一式(xxx.whl)が一括ダウンロードされる。
+# Step1. パッケージの取得
+# 　pip downloadでの実行例: 以下の様に必要ファイル一式(xxx.whl)が一括ダウンロードされる。
 $ pip download requests
 Collecting requests
   Using cached requests-2.24.0-py2.py3-none-any.whl (61 kB)
@@ -85,8 +87,7 @@ Collecting urllib3!=1.25.0,!=1.25.1,<1.26,>=1.21.1
 $ pip install --no-deps requests-2.24.0-py2.py3-none-any.whl
 $ pip install --no-deps urllib3-1.25.10-py2.py3-none-any.whl
 ```
-
-### Linux環境のスクリプト例：事前にパッケージをダウンロードしておくこと
+### Linux環境の一括インストールのスクリプト例：事前にパッケージをダウンロードしておくこと
 
 ```bash
 #!/bin/sh
@@ -137,12 +138,12 @@ echo "Check results of pip check (No broken requirements found.)"
 pip check
 ```
 
-# pipenv
+## pipenv
 
 - 公式：[Pipenv: 人間のためのPython開発ワークフロー](https://pipenv-ja.readthedocs.io/ja/translate-ja/)
 - Qiita:[Pipenvを使ったPython開発まとめ](https://qiita.com/y-tsutsu/items/54c10e0b2c6b565c887a) : pyenv+pipenvの環境設定
 
-## pipenv主要コマンド
+## pipenvコマンド
 
 - ゼロから学ぶPython [pipenv](https://rinatz.github.io/python-book/ch04-05-pipenv/)
 - [最低限のpipenvの使い方](https://takake-blog.com/pipenv-how-to-use/)
