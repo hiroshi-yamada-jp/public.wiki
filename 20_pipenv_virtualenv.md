@@ -8,10 +8,11 @@
 
 ## pipenv コマンド
 
+### 新規のプロジェクトの初期化方法
 ```
 # 仮想環境で利用するPythonバージョンを指定
-# pyenvがインストール済の場合、Pythonインストールも併せて実行される模様
-$ pipenv --python 3.8 
+# pyenvがインストール済の場合、Pythonインストールも併せて実行される
+$ pipenv --python 3.8 # Python3.8で初期化する
 
 # 指定パッケージをインストール
 $ pipenv install [pkg-name]
