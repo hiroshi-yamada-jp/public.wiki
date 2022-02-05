@@ -1,6 +1,7 @@
 ## 20番台：Python
 - 全般・Tips：[[20_Python全般]] | [[20_PythonTips]] | [[20_PythonCoding]] 
 - 環境構築：[[20_Python_pip_pipenv]] | [[20_Linux系環境構築]]  | 
+- 開発ツール: [[60_PyCharm]] |
 
 ### 21番: ライブラリ
 - BI系： [[21_BI_Linrary]] 
@@ -33,7 +34,6 @@
 ## 60番台：開発ツール・コミュニケーションツール
 | 大分類 | 分類 | 概要 | リンク |
 |:---|:---|:---|:---|
-| 開発ツール| PyCharm  |PyCharm設定|[[60_PyCharm]] |
 | 開発ツール| VSCode |Markdown/PlantUML/OpenAPI表示 |[[60_VSCode]]|
 | 開発ツール | Git & GitHub|Git Client & Repository|[[60_Git]] |
 | 開発ツール | SSH | ssh接続|[[60_SSH]] |
