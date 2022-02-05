@@ -28,6 +28,26 @@ $ exit      # 仮想環境に入った状態で実施
 $ pipenv --venv
 ```
 
+# virtualenv(venv)
+- [Python の実行環境を切り替えて使用する (venv) Python3.3以降](https://maku77.github.io/python/env/venv.html)
+- [Python入門】virtualenvで仮想環境を作ろう](https://www.sejuku.net/blog/68398)
 
+## venv コマンド
+```
+# 1. 仮想環境の作成
+$ mkdir ~/myapp
+$ cd ~/myapp
+$ python3 -m venv [.venv]     # [.venv]が仮想環境名
+$ ls -al [.venv]  # 環境作成を確認
 
+# 2. 仮想環境の有効化
+$ source [.venv]/bin/activate
+この状態でpipコマンドでパッケージをインストールすると他に影響を与えない
+
+# 3. 仮想環境の終了
+$ deactivate　　　# 仮想環境に入った状態で行う
+
+# 4. 仮想環境の削除
+$ rm -rf [.venv]
+```
 
