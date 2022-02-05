@@ -1,10 +1,6 @@
 ## 20番台：Python
-
-| 大分類 | 分類 | 概要 | リンク |
-|:---|:---|:---|:---|
-| python| 全般 | Python全般| [[20_Python]] |
-| python| コーディング | コーディング| [[20_Python_Coding]] |
-| python| パッケージ管理&仮想環境 | pip/pipenv| [[20_Python_pip_pipenv]] |
+- 総合：[[20_Python]] | [[20_Python_Coding]] 
+- PIP系：[[20_Python_pip_pipenv]] |
 
 ### 21番: ライブラリ
 - BI系： [[21_BI_Linrary]] 
