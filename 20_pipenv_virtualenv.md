@@ -23,6 +23,7 @@ $ pipenv --python 3
 # 例2. Python3.8で初期化する。pyenvがインストール済の場合、Pythonインストールも併せて実行される
 $ pipenv --python 3.8
 ```
+
 ### Step2. 仮想環境で必要パッケージのインストール
 
 ```bash
@@ -42,6 +43,15 @@ $ pipenv sync # Pipfile.lockファイルから動作環境を再現する場合
 $ pipenv shell　# 仮想環境を有効にする
 $ pip install fastapi[all] # fastapiパッケージ一式を仮想環境にインストール
 $ exit      # 仮想環境から抜け出す
+```
+
+### Step3. 仮想環境で実行
+
+```bash
+# 作成したディレクトリに移動し、仮想環境にはいる
+cd [xxx]
+pipenv shell
+pip listで実行環境を確認する
 ```
 
 ### よく使うpipenvコマンド
