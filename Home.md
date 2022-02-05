@@ -18,7 +18,7 @@
 - 設計ガイド：[[22_RestAPI_Rule] | [[22_xxxx]] | 
 
 ### 25番：AI・機械学習
-- 全般:[[25_AI_General]] | [[25_AutoML ]] | [[25_Scikitlearn]] | [[25_Kears_TesorFlow]]
+- AI全般:[[25_AI_General]] | [[25_AutoML ]] | [[25_Scikitlearn]] | [[25_Kears_TesorFlow]]
  
 ## 30番台：Program Language/Format
 - MarkDown：[[30_SQL]] |　[[30_MarkdownSyntax]] | [[30_MarkdownPlantUML]] |
