@@ -20,3 +20,7 @@ wsl <command>
 2. WSLからWindows:  /mnt/{ドライブ名}でアクセス
 /mnt/c　　　# cドライブの例
 ```
+
+### Remote-WSLでVSCodeからWSL2に接続する(Dockerなしで)
+下記記事参照
+- [WSL2+Docker+VSCodeの開発環境構築とPythonでWebアプリを試すまで](https://zenn.dev/kcabo/articles/c4f9b7fecc503a)
