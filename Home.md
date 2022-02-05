@@ -47,7 +47,7 @@
 |:---|:---|:---|
 | 10番台| - |Reserved|
 | 20番台| Python ||
-| 30番台| Program Language/Format |Reserved|
+| 30番台| Program Language/Format ||
 | 40番台| - |Reserved|
 | 50番台| OS/Cloud/仮想環境 ||
 | 10番台| 開発Tool・コミュニケーションツール ||
