@@ -10,12 +10,11 @@
 | python| Library |JS不要のGUI | [[21_Streamlit]] |
 | python| Library|Desktop GUI | [[21_PySimpleGUI]] |
 
-
-#### 22番：Python Web Flamework
+### 22番：Python Web Flamework
 - [[22_FastAPI]] | [[22_Flask]] | [[22_django]]  | [[22_xxxx]]
 - 設計ガイド：[[22_RestAPI_Rule] | [[22_xxxx]] |  [[22_xxxx]] | [[22_xxxx]]
 
-#### 25番：AI・機械学習
+### 25番：AI・機械学習
 - 機械学習全般:[[25_AI_General]] | [[25_AutoML ]] | [[25_Scikitlearn]] | [[25_Kears_TesorFlow]]
  
 ## 30番台：Other Language/Format
@@ -54,7 +53,7 @@
 # 備忘録
 ## 番号メモ
 - 10番台：Reserved
-- 20番台：Python : 24番：Python Library 25番：AI・機械学習
+- 20番台：Python
 - 30番台：Other Language/Format/設計ガイド
 - 50番台：OS/Cloud/仮想環境
 - 60番台：開発Tool・コミュニケーションツール
