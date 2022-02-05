@@ -26,6 +26,9 @@ $ pipenv --python 3.8
 ### Step2. 仮想環境で必要パッケージのインストール
 
 ```bash
+# 仮想環境にはいり次のことを行う
+cd [xxx]
+pipenv shell
 # パターン1. pipenv を使ってPythonパッケージを個別インストール
 # pipenv を使ってパッケージをインストールするとPipfileにパッケージが追加される
 $ pipenv install [pkg-name]
