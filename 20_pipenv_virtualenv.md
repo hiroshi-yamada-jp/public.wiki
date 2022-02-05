@@ -39,6 +39,7 @@ $ pipenv sync # Pipfile.lockファイルから動作環境を再現する場合
 ```bash
 # Step3-1. 仮想環境を有効にする
 $ pipenv shell
+#
 
 # Step3-2. 仮想環境を終了する
 $ exit      # 仮想環境に入った状態で実施
