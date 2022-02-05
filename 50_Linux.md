@@ -250,6 +250,11 @@ sudo apt full-upgrade
 sudo apt autoremove
 ```
 
+4. 
+```bash
+sudo apt-get remove 【パッケージ】
+```
+
 ## Editor:vim/vi
 - 参考
   - Qiita:[Vim初心者に捧ぐ実践的入門](https://qiita.com/okamos/items/c97970ab34ff55ff3167)
