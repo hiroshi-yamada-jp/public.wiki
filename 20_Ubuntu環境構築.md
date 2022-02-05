@@ -1,6 +1,4 @@
-## Linux系
-
-### Ubuntu 20.04
+## Ubuntu 20.04
 
 Step1. Python & PIPインストール
 ```bash
