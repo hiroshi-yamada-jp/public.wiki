@@ -7,8 +7,8 @@
 | python| パッケージ管理&仮想環境 | pip/pipenv| [[20_Python_pip_pipenv]] |
 
 ### 21番: ライブラリ
-- GUI系： [[21_Streamlit]]　|　[[21_PySimpleGUI]] |
 - BI系： [[21_BI_Linrary]] 
+- GUI系： [[21_Streamlit]]　|　[[21_PySimpleGUI]] |
 - DB系: [[21_DB_Linrary]]
 
 ### 22番：Python Web Flame-Work
