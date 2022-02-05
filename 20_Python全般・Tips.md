@@ -22,7 +22,7 @@
 - とほほのWWW入門:[[Top]](http://tohoho-web.com/www.htm) 
  | [[Python]](http://tohoho-web.com/python/index.html)
 
-## Python Tips
+## Tips
 
 ### WSL2(ubuntu: 20.04)で Jupyter notebook
 - [WSL2(ubuntu: 20.04)で Jupyter notebook インストールメモ](https://zenn.dev/akiyuu/articles/e6a8135858a26f2e5681)
@@ -45,7 +45,7 @@ echo '{"key": "value"}' | python -m json.tool
 ### ユーザ定義モジュールのパッケージ化
 -HatenaBlog:Python入門[[モジュールとパッケージ]](http://python-works.hatenablog.com/entry/2017/01/23/022416)
 
-###  PythonでWindows実行ファイルを作成する方法 
+### PythonでWindows実行ファイルを作成する方法 
 - [[pythonスクリプトをexeに変換する（つまづきポイントまとめ）]](https://qiita.com/pocket_kyoto/items/80a1ac0e46819d90737f)
 
 1. Pyinstallerパッケージをインストール
