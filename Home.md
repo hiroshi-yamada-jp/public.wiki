@@ -32,7 +32,7 @@
 - DB系：　[[57_MongoDB]]　|　[[57_PostgreSQL]] |　[[57_MySQL]] |
 
 # 60番台：開発ツール・コミュニケーションツール
-- 開発ツール:[[20_PyCharm]] | [[60_VSCode]] | [[60_Git]] | [[60_Curl]] | [[60_SSH]]  
+- 開発ツール:[[60_PyCharm]] | [[60_VSCode]] | [[60_Git]] | [[60_Curl]] | [[60_SSH]]  
 - チャット: [[65_Teams]] | [[65_Slack]] |
 
 # 備忘録
