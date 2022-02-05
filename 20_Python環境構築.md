@@ -1,6 +1,4 @@
-# Python環境構築
-
-### Ubuntu 20.04
+## Ubuntu 20.04でのインストール
 - 参考：[Python 3をインストールしUbuntu 20.04サーバーにプログラミング環境を設定する方法](https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-programming-environment-on-an-ubuntu-20-04-server-ja)
 
 ```bash
