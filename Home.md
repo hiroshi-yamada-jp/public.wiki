@@ -1,5 +1,5 @@
 ## 20番台：Python
-- 全般・Tips：[[20_Python全般]] | [[20_PythonTips]] | [[20_Python_Coding]] 
+- 全般・Tips：[[20_Python全般]] | [[20_PythonTips]] | [[20_PythonCoding]] 
 - 環境構築：[[20_Python_pip_pipenv]] | [[20_Linux系環境構築]]  | 
 
 ### 21番: ライブラリ
