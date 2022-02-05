@@ -20,8 +20,7 @@
     HTTP: proxys.xxxx.jp
     PORT: xxxx
 ```
-
-### Proxy環境のPIP用の環境変数設定(上記Proxy設定しても動作しない場合、試す価値あり)
+#### 補足)Proxy環境のPIP用の環境変数設定(上記Proxy設定しても動作しない場合、試す価値あり)
 ```cmd
 set HTTP_PROXY=proxy.xxx.com:8080
 set HTTPS_PROXY=proxy.xxx.com:8080
@@ -54,19 +53,19 @@ set HTTPS_PROXY=proxy.xxx.com:8080
 ```
 
 ### 改行コードを一括変換する
-
 ```
   1. ファイル（またはフォルダー）を選択
   2. ファイル > ファイルプロパティ > 行セパレータ　を選択
   3. 変換したい改行コードを選択する
 ```
 
-# Git連携
+### Git連携
 - [[Git リポジトリをセットアップする]](https://pleiades.io/help/pycharm/set-up-a-git-repository.html)
 - [[GitHub でホストされているプロジェクトを管理する]](https://pleiades.io/help/pycharm/manage-projects-hosted-on-github.html)
 
-## リモートサーバの設定
-### リモート環境のPythonインタプリタを使ってデバッグする方法
+### リモートサーバの設定
+
+#### リモート環境のPythonインタプリタを使ってデバッグする方法
 概略手順 ※ Pro版のみ利用可能
 
 1. リモートサーバのSSH接続設定：　リモートサーバとSSH接続を有効にする設定を行う
@@ -129,7 +128,7 @@ set HTTPS_PROXY=proxy.xxx.com:8080
   3. 次に、アップロード先のメニューが表示されるので、アップロード先のサーバを選択する
 ```
 
-## Pipenv環境の構築
+### Pipenv環境の構築
 
 参考：
 - pycharm:[Pipenv 環境を構成する](https://pleiades.io/help/pycharm/pipenv.html)
