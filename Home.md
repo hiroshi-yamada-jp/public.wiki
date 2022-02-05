@@ -43,8 +43,11 @@
 
 # 備忘録
 ## 番号メモ
-- 10番台：Reserved
-- 20番台：Python
-- 30番台：Program Language/Format
-- 50番台：OS/Cloud/仮想環境
-- 60番台：開発Tool・コミュニケーションツール
+| 番号 | 分類 | 備考 | 
+|:---|:---|:---|
+| 10番台| - |Reserved|
+| 20番台| Python ||
+| 30番台| Program Language/Format |Reserved|
+| 40番台| - |Reserved|
+| 50番台| OS/Cloud/仮想環境 ||
+| 10番台| 開発Tool・コミュニケーションツール ||
