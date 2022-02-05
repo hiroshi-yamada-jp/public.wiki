@@ -13,17 +13,17 @@
 
 ### Step1. 環境構築
 ```bash
-# Step1-1. pipenvのインストール
+# pipenvのインストール
 $ pip3 install pipenv
 
-# Step1-2. 仮想環境の作成: 仮想環境で利用するPythonバージョンを指定
+# 仮想環境の作成: 仮想環境で利用するPythonバージョンを指定
 # 例1. Python3系で初期化する
 $ pipenv --python 3
 # 例2. Python3.8で初期化する。pyenvがインストール済の場合、Pythonインストールも併せて実行される
 $ pipenv --python 3.8
-
 ```
 ### Step2. 仮想環境で必要パッケージのインストール
+
 ```bash
 # Step2-1. pipenv を使ってPythonパッケージを個別インストール
 # pipenv を使ってパッケージをインストールするとPipfileにパッケージが追加される
@@ -34,15 +34,12 @@ $ pipenv install -r ./requirements.txt　# requirements.txtからの一括イン
 $ pipenv install　# Pipfileファイルから動作環境を再現
 $ pipenv sync # Pipfile.lockファイルから動作環境を再現する場合
 
+# Step2-3. 仮想環境を有効にして通常のpipコマンドを使う
+$ pipenv shell　# 仮想環境を有効にする
+$ pip install fastapi[all] # fastapiパッケージ一式を仮想環境にインストール
+$ exit      # 仮想環境から抜け出す
 ```
-### Step3. 仮想環境を有効にする・抜け出す
-```bash
-# Step3-1. 仮想環境を有効にする
-$ pipenv shell
-#
 
-# Step3-2. 仮想環境を終了する
-$ exit      # 仮想環境に入った状態で実施
 
 # 仮想環境のパスが知りたい場合
 $ pipenv --venv
