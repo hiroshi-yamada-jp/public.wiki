@@ -1,16 +1,9 @@
-# pip
 
-## Reference:
+## PIP Reference:
 - 公式(英）：[pip documentation ](https://pip.pypa.io/en/stable/reference/)
 - [Pythonのpipコマンドの一覧と使い方](https://senablog.com/python-pip-command/)
 - GAMMASOFT:[Pythonライブラリのインストール － pipの使い方](https://gammasoft.jp/python/python-library-install/)
 - GAMMASOFT:[pip installでエラーになりインストールできない場合（Windows）](https://gammasoft.jp/support/pip-install-error/)
-
-## Proxy環境の変数設定(Win環境)
-```cmd
-set HTTP_PROXY=http://proxy.xxx.com:8080
-set HTTPS_PROXY=https://proxy.xxx.com:8080
-```
 
 ## パッケージのインストール/アンインストール
 ```bash
@@ -40,7 +33,8 @@ set HTTPS_PROXY=https://proxy.xxx.com:8080
  pip install pandas -t ./lib # ./libディレクトリにインストール
 ```
 
-## requirements.txtでパッケージ一式をインストール/アンインストール
+## Tips
+### requirements.txt でパッケージ一式をインストール/アンインストール
 ```
 1. パッケージ一式をインストール
  pip install -r "requirements.txt"
