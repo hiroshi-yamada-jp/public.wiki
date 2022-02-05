@@ -1,5 +1,6 @@
 
 - 20番台：Python : 24番：Python Library 25番：AI・機械学習
+
 | 大分類 | 分類 | 概要 | リンク |
 |:---|:---|:---|:---|
 | python| 全般 | Python全般| [[20_Python]] |
