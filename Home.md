@@ -25,7 +25,8 @@
 
 ## 50番台：OS/Cloud/仮想環境/DB/WebServer
 
-- OS：　[[50_Windows]] |　[[50_Linux]] |
+- Windows：　[[50_WindowsDOS]]
+- Linux: [[50_Linux]] |
 - Cloud：[[51_AWS]]　|　[[51_Azure]] |　[[51_GCP]] |
 - 仮想環境：[[55_Docker]] |
 - DB系：　[[57_MongoDB]]　|　[[57_PostgreSQL]] |　[[57_MySQL]] |
