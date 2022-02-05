@@ -1,4 +1,4 @@
-## 20番台：Python
+# 20番台：Python
 - 全般：[[20_Python全般]] | [[20_PythonTips]] | [[20_PythonCoding]]  | [[20_pip]] | [[20_pipenv_virtualenv]] 
 - 環境：[[20_Python環境構築Ubuntu]] | [[20_Python環境構築CentOS]]  |  [[20_PyCharm]] |
 
@@ -18,12 +18,12 @@
 - 機械学習：[[25_Scikitlearn]] | 
 - DEEP Learning: [[25_Kears_TesorFlow]] | 
  
-## 30番台：Program Language/Format
+# 30番台：Program Language/Format
 - MarkDown：[[30_Markdown]] | [[30_PlantUML]] |
 - JS関係：[[31_JS/HTML/CSS]] |　[[31_xxx]] |
 - DB関係：[[32_SQL]] |　[[32_xxx]] |
 
-## 50番台：OS/Cloud/仮想環境/DB/WebServer
+# 50番台：OS/Cloud/仮想環境/DB/WebServer
 
 - Windows：[[50_WindowsDOS]] |　[[50_WinTool]]  |
 - Linux: [[50_Linux]] | |　[[50_XXX]] |
