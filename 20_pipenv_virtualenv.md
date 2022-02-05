@@ -8,7 +8,6 @@
 - Qiita:[Pipenvを使ったPython開発まとめ](https://qiita.com/y-tsutsu/items/54c10e0b2c6b565c887a) 
 : pyenv+pipenvの環境設定
 
-
 ## pipenv コマンド
 
 ### Step1. 環境構築
@@ -40,9 +39,18 @@ $ pip install fastapi[all] # fastapiパッケージ一式を仮想環境にイ�
 $ exit      # 仮想環境から抜け出す
 ```
 
-
-# 仮想環境のパスが知りたい場合
+### よく使うpipenvコマンド
+```bash
+# 仮想環境のパス名の確認
 $ pipenv --venv
+/home/..../py38_pipenv-R1DvS6hf
+
+# 仮想環境にはいる
+$ pipenv shell
+(py38_pipenv) $
+
+# ヘルプコマンド
+$ pipenv -h
 ```
 
 # virtualenv(venv)
