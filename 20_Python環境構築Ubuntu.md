@@ -1,8 +1,10 @@
-## Ubuntu 20.04
+## Ubuntu での環境構築
+
+### WSL Ubuntu20.4の実施例
 
 Step1. Python & PIPインストール
 ```bash
-# バージョン確認。3.8が標準インストール済なので、通常は更新不要
+# Python バージョン確認。3.8が標準インストール済なので、通常は更新不要
 which python3 or python
 python3 -V
 
@@ -16,7 +18,7 @@ pip3 -V
 Step2. pipenvを共通環境にインストール
 ```bash
 # pipenvを共通環境にインストール
-sudo pip3 install pipenv
+sudo pip3 install pipenv  # 共通環境にインストールする場合
 pipenv -h
 which pipenv
 ```
