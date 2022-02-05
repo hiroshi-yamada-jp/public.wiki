@@ -5,18 +5,20 @@
 | python| 全般 | Python全般| [[20_Python]] |
 | python| コーディング | コーディング| [[20_Python_Coding]] |
 | python| パッケージ管理&仮想環境 | pip/pipenv| [[20_Python_pip_pipenv]] |
-| python| Library | グラフ・Pandas| [[21_BI_Linrary]] |
-| python| Library | db関連| [[21_DB_Linrary]] |
-| python| Library |JS不要のGUI | [[21_Streamlit]] |
-| python| Library|Desktop GUI | [[21_PySimpleGUI]] |
+| python| Library | グラフ・Pandas||
+| python| Library | db関連| 
 
-### 21番：標準ライブラリ
 
-### 22番：Python Web Flamework
-- [[22_FastAPI]] | [[22_Flask]] | [[22_django]]  | [[22_xxxx]]
-- 設計ガイド：[[22_RestAPI_Rule] | [[22_xxxx]] |  [[22_xxxx]] | [[22_xxxx]]
+### 21番: ライブラリ
+- GUI系： [[21_Streamlit]] :JS不要　|　[[21_PySimpleGUI]] |
+- BI系： [[21_BI_Linrary]] 
+- DB系: [[21_DB_Linrary]]
 
-### 23番
+### 22番：Python Web Flame-Work
+- FastAPI系: [[22_FastAPI]] | |  | [[22_xxxx]]
+- Flask系:  [[22_Flask]] |  | [[22_xxxx]]
+- django系:  [[22_django]]  | [[22_xxxx]]
+- 設計ガイド：[[22_RestAPI_Rule] | [[22_xxxx]] | 
 
 ### 25番：AI・機械学習
 - 全般:[[25_AI_General]] | [[25_AutoML ]] | [[25_Scikitlearn]] | [[25_Kears_TesorFlow]]
@@ -58,6 +60,6 @@
 ## 番号メモ
 - 10番台：Reserved
 - 20番台：Python
-- 30番台：Other Language/Format/設計ガイド
+- 30番台：Program Language/Format/設計ガイド
 - 50番台：OS/Cloud/仮想環境
 - 60番台：開発Tool・コミュニケーションツール
