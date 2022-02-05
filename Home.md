@@ -1,7 +1,7 @@
 # 20番台：Python関連
 - 全般：[[20_Python全般]] | [[20_PythonTips]] | [[20_PythonCoding]]  | 
 - PIP関連：[[20_pip]] | [[20_pipenv_virtualenv]] 
-- 環境構築メモ：　[[20_WSL2環境構築]] |
+
 
 ### 21番: ライブラリ
 - BI系： [[21_BI_Linrary]] 
@@ -27,6 +27,7 @@
 # 50番台：OS/Cloud/仮想環境/DB/WebServer
 - Windows：[[50_WinDOS]] |　[[50_WinTool]]  |
 - Linux： [[51_LinuxCommand]] |　[[51_Linux_Tips]] | [[51_WSL_Tips]]
+- WSL：  [[52_WSL2環境構築]] | [[52_WSL_Tips]]
 - Cloud：[[53_AWS]]　|　[[53_Azure]] |　[[53_GCP]] |
 - 仮想環境：[[55_Docker]] |
 - DB系：　[[57_MongoDB]]　|　[[57_PostgreSQL]] |　[[57_MySQL]] |
