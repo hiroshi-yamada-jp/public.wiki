@@ -26,7 +26,7 @@
 
 # 50番台：OS/Cloud/仮想環境/DB/WebServer
 - Windows：[[50_WinDOS]] |　[[50_WinTool]]  |
-- Linux： [[51_LinuxCommand]] |　
+- Linux： [[51_LinuxCommand]] |　[[51_Linux_Tips]] | [[51_WSL_Tips]]
 - Cloud：[[53_AWS]]　|　[[53_Azure]] |　[[53_GCP]] |
 - 仮想環境：[[55_Docker]] |
 - DB系：　[[57_MongoDB]]　|　[[57_PostgreSQL]] |　[[57_MySQL]] |
