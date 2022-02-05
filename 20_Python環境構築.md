@@ -1,4 +1,6 @@
-## Ubuntu 20.04でのインストール
+## Linux系
+
+### Ubuntu 20.04でのインストール実施例
 - 参考：[Python 3をインストールしUbuntu 20.04サーバーにプログラミング環境を設定する方法](https://www.digitalocean.com/community/tutorials/how-to-install-python-3-and-set-up-a-programming-environment-on-an-ubuntu-20-04-server-ja)
 
 ```bash
