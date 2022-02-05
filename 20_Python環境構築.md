@@ -19,3 +19,6 @@ sudo pip3 install pipenv
 pipenv -h
 which pipenv
 ```
+
+## Windows10
+- 略
