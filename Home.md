@@ -17,9 +17,8 @@
 | ガイド | RestAPI　|RestAPI_rule|[[30_RestAPI_Rule]]|
 
 ## 25番：AI・機械学習
-- 機械学習全般:[[25_AI_General]] | AutoML: [[25_AutoML ]] |
-- Scikitlearn:[[25_Scikitlearn]] |  Kears&TesorFlow|[[25_Kears_TesorFlow]]
-
+- 機械学習全般:[[25_AI_General]]  |  [[25_AutoML ]] |[[25_Scikitlearn]] | [[25_Kears_TesorFlow]]
+ 
 ## 30番台：Other Language/Format
 | 大分類 | 分類 | 概要 | リンク |
 |:---|:---|:---|:---|
