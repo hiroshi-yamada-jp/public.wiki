@@ -3,18 +3,20 @@
 - Qiita:[venv: Python 仮想環境管理](https://qiita.com/fiftystorm36/items/b2fd47cf32c7694adc2e)
 
 ### 使い方
-```
-# 1. 仮想環境の作成
-$ mkdir ~/myapp
-$ cd ~/myapp
-$ python3 -m venv [.venv]     # [.venv]が仮想環境名
-$ ls -al [.venv]  # 環境作成を確認
 
-# 2. 仮想環境の有効化
-$ source [.venv]/bin/activate
+```bash
+# Step1. 仮想環境の作成
+$ mkdir ~/[projectdir]
+$ cd [projectdir]
+$ python3 -m venv [new_vnv_name]
+$ ls -al   # 環境作成を確認
+
+# Step2. 作成した仮想環境を有効ににしてpipでパッケージをインストールする
+$ $ cd ~/myapp
+$ $ source [new_vnv_name]/bin/activate
 この状態でpipコマンドでパッケージをインストールすると他に影響を与えない
 
-# 3. 仮想環境の終了
+# Step3. 仮想環境を終了
 $ deactivate　　　# 仮想環境に入った状態で行う
 
 # 4. 仮想環境の削除
