@@ -25,8 +25,8 @@
 
 ## 50番台：OS/Cloud/仮想環境/DB/WebServer
 
-- Windows：　[[50_WindowsDOS]]
-- Linux: [[50_Linux]] |
+- Windows：[[50_WindowsDOS]] |　[[50_WinTool]]  |
+- Linux: [[50_Linux]] | |　[[50_XXX]] |
 - Cloud：[[51_AWS]]　|　[[51_Azure]] |　[[51_GCP]] |
 - 仮想環境：[[55_Docker]] |
 - DB系：　[[57_MongoDB]]　|　[[57_PostgreSQL]] |　[[57_MySQL]] |
@@ -37,7 +37,6 @@
 | 開発ツール| VSCode |Markdown/PlantUML/OpenAPI表示 |[[60_VSCode]]|
 | 開発ツール | Git & GitHub|Git Client & Repository|[[60_Git]] |
 | 開発ツール | SSH | ssh接続|[[60_SSH]] |
-| 開発ツール| Win Tool |WinMerge/rlogin等 |[[60_WinTool]] |
 | 開発ツール | curl |Web Test |[[60_Curl]] |
 | チャット |Slack |Slack |[[65_Slack]] |
 | チャット |Teams |Teams |[[65_Teams]] |
