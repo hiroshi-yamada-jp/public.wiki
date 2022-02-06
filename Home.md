@@ -1,21 +1,22 @@
-## 20番台：Python関連
+# 20番台：Python関連
+
+### 全般情報
 - 全般：[[20_Python全般]] | [[20_PythonTips]] | [[20_PythonCoding]]  | 
 - PIP関連：[[20_pip]] | [[20_pipenv_venv]] 
 
-
 ### 21番: ライブラリ
-- 科学/BIライブラリ： [[21_Pandas]] |　[[21_BI]] | [[21_Grpah]] 
-- GUIライブラリ： [[21_Streamlit]]　|　[[21_PySimpleGUI]] |
-- DBライブラリ: [[21_sqlAlchemy]]
+- GUI： [[21_Streamlit]]　|　[[21_PySimpleGUI]] |
+- DB: [[21_sqlAlchemy]]
 
-### 22番：Python Web Flame-Work
+### 22番：Web/API Flame-Work
 - FastAPI系: [[22_FastAPI]] |  [[22_xxxx]]
 - Flask系:  [[22_Flask]] |  | [[22_Flask-Restx]]
 - django系:  [[22_django]]  | [[22_xxxx]]
 - 設計ガイド：[[22_RestAPI_Rule]] | [[22_xxxx]] | 
 
-### 25番：AI・機械学習
+### 25番：AI/BI 機械学習・科学計算・統計
 - AI全般:[[25_AI_General]] | [[25_AutoML ]] | 
+- 関連ライブラリ： [[21_Pandas]] |　[[21_BI]] | [[21_Grpah]] 
 - 機械学習：[[25_Scikitlearn]] | 
 - DEEP Learning: [[25_Kears_TesorFlow]] | 
  
