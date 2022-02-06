@@ -17,6 +17,8 @@
 
 ## import文：モジュールのインポート方法。
 
+**要点** : 使い方は、参考文献参照
+
 **参考**
 - [[Python from・importの基本的な使い方]](https://pg-chain.com/python-from-import) 
 : 基本的な使い方を網羅
@@ -25,7 +27,7 @@
 
 ## 変数のスコープ
 
-**要点**
+**要点** : 詳細は、参考文献参照
 - if __name__ == '__main__'下はグローバルスコープであり、そこで定義された変数は、すべてグローバル変数になる
 
 **参考**
@@ -34,6 +36,8 @@
 - [[if __name__ == '__main__' の下にコードをダラダラと書く人、挙手しなさい]](https://qiita.com/pashango2/items/57d8a08e53a4548fb5a)
 
 ## ロギングの書き方
+
+**要点** : 使い方は、参考文献参照
 
 **参考記事**
 - Qiita:[[Pythonでロギングをきちんと]](https://qiita.com/ryskiwt/items/3fe59abd1c92eaf5f85d)
