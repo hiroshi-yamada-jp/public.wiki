@@ -9,14 +9,16 @@
 | [[Example gallery]](https://docs.enthought.com/mayavi/mayavi/auto/examples.html?highlight=sample)
 - 日本語版:[Mayabi](https://mayavi.readthedocs.io/ja/latest/overview.html#)
 
-## 各種Tips
+## Tips: Jupyter 
 
-### Jupyter Notebook(matplotlib)で日本語フォントの文字化け対応方法
+### Jupyter Notebookでモジュールをインストールする: 下記参照
+```python
+!pip install pyautogui
+```
 
+### Jupyter Notebook(matplotlib)で日本語フォントの文字化け対応: 下記参照
 方法1. japanize_matplotlibをインストールする
  ※　anaconda環境では、conda install不可なので、pip installでanaconda環境にインストールが必要
 
 - 参考1: [1分で簡単！Matplotlibの日本語対応を徹底解説](https://ai-inter1.com/matplotlib-japanize/)
 - 参考2：[【Seaborn】日本語を表示する (フォントを変更する)](https://qiita.com/keisuke-nakata/items/2309764d21438645f6b9)
-
-
