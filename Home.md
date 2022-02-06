@@ -4,7 +4,7 @@
 
 
 ### 21番: ライブラリ
-- BIライブラリ： [[21_BI_Linrary]] 
+- BIライブラリ： [[21_Pandas]] |　[[21_BI]] | [[21_Grpah]] |
 - GUIライブラリ： [[21_Streamlit]]　|　[[21_PySimpleGUI]] |
 - DBライブラリ: [[21_sqlAlchemy]]
 
