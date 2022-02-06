@@ -1,4 +1,7 @@
-## PEP8:コーディングスタイル pyCharmのコードインスペクション機能で自動検査可能
+## PEP8:コーディングスタイル
+
+pyCharmのコードインスペクション機能で自動検査可能
+
 - PEP8スタイルガイド :[[日本語訳]](http://pep8-ja.readthedocs.io/ja/latest)
   | [[コメント]](https://pep8-ja.readthedocs.io/ja/latest/#id19)
   | [[命名規約]](https://pep8-ja.readthedocs.io/ja/latest/#id23)
@@ -41,6 +44,7 @@
 
 
 ## PyDoc
+
 Pythonモジュールから自動でドキュメント生成する(docstringを抽出）。
 
 **参考記事**
