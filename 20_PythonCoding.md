@@ -8,10 +8,10 @@
 - [【Python】変数・関数・クラス・メソッドの命名規則（PEP-8）](https://algorithm.joho.info/programming/python/naming-conventions-pep-8/)
 - [Python:コーディング規約(PEP8)を学んで、Pythonらしいコードを書く](https://www.yoheim.net/blog.php?q=20160612)
 
-## シェバング（shebang）：コードの先頭に記載
+## シェバング（shebang）：コードの先頭に記載　※　現在は、記述しなくても問題ない
+- [[Pythonプログラムの先頭行の #! シバン（Shebang）について]](https://gammasoft.jp/python/python-shebang/)
 
 **利用方法**
-
 - 作成ファイルはシェバン行の後に、以下のようにコメント行を記載する。
 - Python3ではエンコーディング指定がなくても、デフォルトでUTF-8とみなされる
 
@@ -20,19 +20,31 @@
  # -*- coding: utf-8 -*-   <-- コーディングをutf-8で行う事を明示的に通知
 ```
 
-**参考記事**
-- [[Pythonプログラムの先頭行の #! シバン（Shebang）について]](https://gammasoft.jp/python/python-shebang/)
-
-
-## import文
+## import文：モジュールのインポート方法。
 
 **参考記事**
 - [[Python from・importの基本的な使い方]](https://pg-chain.com/python-from-import) 
 - Qiita:[[Python 3でのファイルのimportのしかたまとめ]](https://qiita.com/karadaharu/items/37403e6e82ae4417d1b3)
 
+## 変数のスコープ
+
+**参考記事**
+- [[Python: 関数のスコープは3層入れ子構造（ネスト）の具体例で理解しよう]](https://snowtree-injune.com/2018/07/28/post-662/)
+- [[Pythonのスコープ（グローバル変数とローカル変数）のルール]](https://www.headboost.jp/python-scope-global-local-variables/)
+- [[if __name__ == '__main__' の下にコードをダラダラと書く人、挙手しなさい]](https://qiita.com/pashango2/items/57d8a08e53a4548fb5a)
+
+**要点**
+- if __name__ == '__main__'下はグローバルスコープであり、そこで定義された変数は、すべてグローバル変数になる
+
+## ロギング
+
+**参考記事**
+- Qiita:[[Pythonでロギングをきちんと]](https://qiita.com/ryskiwt/items/3fe59abd1c92eaf5f85d)
+- Qiita:[[ログ出力のための print と import logging はやめてほしい]](https://qiita.com/amedama/items/b856b2f30c2f38665701)
+
+
 ## PyDoc
 Pythonモジュールから自動でドキュメント生成する(docstringを抽出）。
-
 
 **参考記事**
 - [[pydoc公式]](https://docs.python.org/ja/3.7/library/pydoc.html)
@@ -42,8 +54,6 @@ Pythonモジュールから自動でドキュメント生成する(docstringを�
 **書き方**
 - [[Example Google Style Python Docstrings]](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html)
 - [[GoogleスタイルのPython Docstringsの例]](http://www.sphinx-doc.org/ja/stable/ext/example_google.html)
-
-- [[NumPy および Google スタイルの docstring をドキュメントに取り込む]](http://www.sphinx-doc.org/ja/stable/ext/napoleon.html)
 - [[Example NumPy Style Python Docstrings]](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_numpy.html#example-numpy)
 
 **Googleスタイルの記載例**
@@ -65,21 +75,4 @@ Pythonモジュールから自動でドキュメント生成する(docstringを�
     val = [1,2,3]
     return val
 ```
-
-## 変数のスコープ
-
-**参考記事**
-- [[Python: 関数のスコープは3層入れ子構造（ネスト）の具体例で理解しよう]](https://snowtree-injune.com/2018/07/28/post-662/)
-- [[Pythonのスコープ（グローバル変数とローカル変数）のルール]](https://www.headboost.jp/python-scope-global-local-variables/)
-- [[if __name__ == '__main__' の下にコードをダラダラと書く人、挙手しなさい]](https://qiita.com/pashango2/items/57d8a08e53a4548fb5a)
-
-**要点**
-- if __name__ == '__main__'下はグローバルスコープであり、そこで定義された変数は、すべてグローバル変数になる
-
-## ロギング
-
-**参考記事**
-- Qiita:[[Pythonでロギングをきちんと]](https://qiita.com/ryskiwt/items/3fe59abd1c92eaf5f85d)
-- Qiita:[[ログ出力のための print と import logging はやめてほしい]](https://qiita.com/amedama/items/b856b2f30c2f38665701)
-
 
