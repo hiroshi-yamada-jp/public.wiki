@@ -19,7 +19,9 @@
 
 **参考**
 - [[Python from・importの基本的な使い方]](https://pg-chain.com/python-from-import) 
+: 基本的な使い方を網羅
 - Qiita:[[Python 3でのファイルのimportのしかたまとめ]](https://qiita.com/karadaharu/items/37403e6e82ae4417d1b3)
+: 自作モジュールのインポート方法を記載
 
 ## 変数のスコープ
 
