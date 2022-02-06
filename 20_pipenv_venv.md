@@ -26,7 +26,6 @@ $ rm -rf [.venv]
 ## pipenv公式
 - 公式：[Pipenv: 人間のためのPython開発ワークフロー](https://pipenv-ja.readthedocs.io/ja/translate-ja/)
 
-
 - ゼロから学ぶPython [pipenv](https://rinatz.github.io/python-book/ch04-05-pipenv/)
 ：初心者向けで分かりやすい
 - [最低限のpipenvの使い方](https://takake-blog.com/pipenv-how-to-use/)
@@ -38,7 +37,7 @@ $ rm -rf [.venv]
 ### Step1. 環境構築
 ```bash
 # pipenvのインストール
-$ pip3 install pipenv
+$ (sudo) pip3 install pipenv
 
 # 仮想環境の作成: # 環境構築用のディレクトリを作成し、そこで仮想環境で利用するPythonバージョンを指定
 mkdir [xxxx]
