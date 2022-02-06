@@ -1,6 +1,4 @@
-## Tips
-
-### PEP8:コーディングスタイル pyCharmのコードインスペクション機能で自動検査可能
+## PEP8:コーディングスタイル pyCharmのコードインスペクション機能で自動検査可能
 - PEP8スタイルガイド :[[日本語訳]](http://pep8-ja.readthedocs.io/ja/latest)
   | [[コメント]](https://pep8-ja.readthedocs.io/ja/latest/#id19)
   | [[命名規約]](https://pep8-ja.readthedocs.io/ja/latest/#id23)
@@ -10,7 +8,7 @@
 - [【Python】変数・関数・クラス・メソッドの命名規則（PEP-8）](https://algorithm.joho.info/programming/python/naming-conventions-pep-8/)
 - [Python:コーディング規約(PEP8)を学んで、Pythonらしいコードを書く](https://www.yoheim.net/blog.php?q=20160612)
 
-### シェバング（shebang）の書き方　※　現在は、記述不要
+## シェバング（shebang）の書き方　※　現在は、記述不要
 - [[Pythonプログラムの先頭行の #! シバン（Shebang）について]](https://gammasoft.jp/python/python-shebang/)
 
 **利用例**
@@ -19,13 +17,13 @@
  # -*- coding: utf-8 -*-   # コーディングをutf-8で行う事を明示的に通知
 ```
 
-### import文：モジュールのインポート方法。
+## import文：モジュールのインポート方法。
 
 **参考記事**
 - [[Python from・importの基本的な使い方]](https://pg-chain.com/python-from-import) 
 - Qiita:[[Python 3でのファイルのimportのしかたまとめ]](https://qiita.com/karadaharu/items/37403e6e82ae4417d1b3)
 
-### 変数のスコープ
+## 変数のスコープ
 
 **参考記事**
 - [[Python: 関数のスコープは3層入れ子構造（ネスト）の具体例で理解しよう]](https://snowtree-injune.com/2018/07/28/post-662/)
@@ -35,14 +33,14 @@
 **要点**
 - if __name__ == '__main__'下はグローバルスコープであり、そこで定義された変数は、すべてグローバル変数になる
 
-### ロギング
+## ロギングの書き方
 
 **参考記事**
 - Qiita:[[Pythonでロギングをきちんと]](https://qiita.com/ryskiwt/items/3fe59abd1c92eaf5f85d)
 - Qiita:[[ログ出力のための print と import logging はやめてほしい]](https://qiita.com/amedama/items/b856b2f30c2f38665701)
 
 
-### PyDoc
+## PyDoc
 Pythonモジュールから自動でドキュメント生成する(docstringを抽出）。
 
 **参考記事**
