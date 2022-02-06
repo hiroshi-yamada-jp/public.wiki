@@ -11,9 +11,17 @@
   | [[プログラミングに関する推奨事項]](https://pep8-ja.readthedocs.io/ja/latest/#id41)
 
 **参考**
-- [【Python】変数・関数・クラス・メソッドの命名規則（PEP-8）](https://algorithm.joho.info/programming/python/naming-conventions-pep-8/)
+- Qiita: [Python命名規則（PEP8より)](https://qiita.com/shiracamus/items/bc3bdfc206b39e0a75b2)
+: 簡潔でわかりやすい
 - [Python:コーディング規約(PEP8)を学んで、Pythonらしいコードを書く](https://www.yoheim.net/blog.php?q=20160612)
 
+## Type Hint(Typingモジュール）：変数や戻り値の型の記述方法
+
+**要点** : 使い方は、参考文献参照　※　バージョンにより進化しているので、後日整理
+
+**参考**
+- Qiita:[[Pythonの型を完全に理解するためのtypingモジュール全解説(3.10対応)]](https://qiita.com/nicco_mirai/items/5591c1c48b1422c324c9)
+: 整理されており、わかりやすい
 
 ## import文：モジュールのインポート方法。
 
