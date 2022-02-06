@@ -76,19 +76,6 @@ $ pipenv install fastapi[all]   # pipenv環境でfastapiパッケージ一式を
 ```
 pipenvの詳細は、[[20_pipenv_virtualenv]]を参照
 
-## オフライン環境でのWSL2インストール
-- オフライン環境でのインストール:[WSL2のインストールと更新方法](https://codeaid.jp/blog/wsl2%e3%81%ae%e3%82%a4%e3%83%b3%e3%82%b9%e3%83%88%e3%83%bc%e3%83%ab%e3%81%a8%e6%9b%b4%e6%96%b0%e6%96%b9%e6%b3%95/)
-- 参考(Windows Storeを使わない場合)：[How to install wsl2 offline](https://ripon-banik.medium.com/how-to-install-wsl2-offline-b470ab6eaf0e)
-
-```cmd
-1. powershellを起動する
-2. Ubuntu 20.04をダウンロードする
-Invoke-WebRequest -Uri https://aka.ms/wslubuntu2004 -OutFile Ubuntu.appx -UseBasicParsing
-3. powershellを管理者モードで起動する
-4. ダウンロードしたファイルがあるディレクトリに移動する
-5. ダウンロードしたファイルをインストールする
-Add-AppxPackage .\Ubuntu.appx # 一般系：Add-AppxPackage .\<app_name>.appx
-```
 
 ### Step1. 環境構築
 ```bash
