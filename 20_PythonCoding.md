@@ -1,27 +1,26 @@
-## PEP8:コーディングスタイル
+## Tips
 
-pyCharm：コードインスペクション機能でPEP8スタイルの検査が自動でできる。
-
+### PEP8:コーディングスタイル pyCharmのコードインスペクション機能で自動検査可能
 - PEP8スタイルガイド :[[日本語訳]](http://pep8-ja.readthedocs.io/ja/latest)
   | [[コメント]](https://pep8-ja.readthedocs.io/ja/latest/#id19)
   | [[命名規約]](https://pep8-ja.readthedocs.io/ja/latest/#id23)
   | [[プログラミングに関する推奨事項]](https://pep8-ja.readthedocs.io/ja/latest/#id41)
 
+**参考記事**
 - [【Python】変数・関数・クラス・メソッドの命名規則（PEP-8）](https://algorithm.joho.info/programming/python/naming-conventions-pep-8/)
 - [Python:コーディング規約(PEP8)を学んで、Pythonらしいコードを書く](https://www.yoheim.net/blog.php?q=20160612)
 
-## シェバング（shebang）：コードの先頭に記載　※　現在は、記述不要となっている
+### シェバング（shebang）：コードの先頭に記載　※　現在は、記述不要となっている
 - [[Pythonプログラムの先頭行の #! シバン（Shebang）について]](https://gammasoft.jp/python/python-shebang/)
 
 **利用方法**
-以下のようにコメント行を記載する。
 
 ```python
  #!/usr/bin/env python     # シェバング行
  # -*- coding: utf-8 -*-   # コーディングをutf-8で行う事を明示的に通知
 ```
 
-## import文：モジュールのインポート方法。
+### import文：モジュールのインポート方法。
 
 **参考記事**
 - [[Python from・importの基本的な使い方]](https://pg-chain.com/python-from-import) 
