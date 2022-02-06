@@ -17,8 +17,8 @@ pyCharm：コードインスペクション機能でPEP8スタイルの検査が
 以下のようにコメント行を記載する。
 
 ```python
- #!/usr/bin/env python     <-- シェバング行
- # -*- coding: utf-8 -*-   <-- コーディングをutf-8で行う事を明示的に通知
+ #!/usr/bin/env python     # シェバング行
+ # -*- coding: utf-8 -*-   # コーディングをutf-8で行う事を明示的に通知
 ```
 
 ## import文：モジュールのインポート方法。
