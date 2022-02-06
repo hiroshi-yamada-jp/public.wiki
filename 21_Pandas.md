@@ -32,3 +32,7 @@
 ### df.sort_values()/df.sort_index():データのソート
 - [[pandas.DataFrame, Seriesをソートするsort_values, sort_index]](https://note.nkmk.me/python-pandas-sort-values-sort-index/)
 - [[pandas.DataFrame, Seriesの行をランダムソート（シャッフル）]](https://note.nkmk.me/python-pandas-random-sort-shuffle/)
+
+## pandas_profiling: データ可視化を超簡単に行うEDAツール
+- 公式(英文）:[[Pandas Profiling]](https://pandas-profiling.github.io/pandas-profiling)
+- 参考情報：[pandas_profilingという罪](https://dragstar.hatenablog.com/entry/2019/05/08/115626)
