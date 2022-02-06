@@ -6,9 +6,9 @@
 - クラス名：キャメルケースが原則
 
 - PEP8スタイルガイド :[[日本語訳]](http://pep8-ja.readthedocs.io/ja/latest)
-  | [[コメント]](https://pep8-ja.readthedocs.io/ja/latest/#id19)
-  | [[命名規約]](https://pep8-ja.readthedocs.io/ja/latest/#id23)
-  | [[プログラミングに関する推奨事項]](https://pep8-ja.readthedocs.io/ja/latest/#id41)
+  | [コメント](https://pep8-ja.readthedocs.io/ja/latest/#id19)
+  | [命名規約](https://pep8-ja.readthedocs.io/ja/latest/#id23)
+  | [プログラミングに関する推奨事項](https://pep8-ja.readthedocs.io/ja/latest/#id41)
 
 **参考**
 - Qiita: [Python命名規則（PEP8より)](https://qiita.com/shiracamus/items/bc3bdfc206b39e0a75b2)
@@ -20,7 +20,7 @@
 **要点** : 使い方は、参考文献参照　※　バージョンにより進化しているので、後日整理
 
 **参考**
-- Qiita:[[Pythonの型を完全に理解するためのtypingモジュール全解説(3.10対応)]](https://qiita.com/nicco_mirai/items/5591c1c48b1422c324c9)
+- Qiita:[Pythonの型を完全に理解するためのtypingモジュール全解説(3.10対応)](https://qiita.com/nicco_mirai/items/5591c1c48b1422c324c9)
 : 整理されており、わかりやすい
 
 ## import文：モジュールのインポート方法。
@@ -28,9 +28,9 @@
 **要点** : 使い方は、参考文献参照
 
 **参考**
-- [[Python from・importの基本的な使い方]](https://pg-chain.com/python-from-import) 
+- [Python from・importの基本的な使い方](https://pg-chain.com/python-from-import) 
 : 基本的な使い方を網羅
-- Qiita:[[Python 3でのファイルのimportのしかたまとめ]](https://qiita.com/karadaharu/items/37403e6e82ae4417d1b3)
+- Qiita:[Python 3でのファイルのimportのしかたまとめ](https://qiita.com/karadaharu/items/37403e6e82ae4417d1b3)
 : 自作モジュールのインポート方法を記載
 
 ## 変数のスコープ
@@ -39,17 +39,17 @@
 - if __name__ == '__main__'下はグローバルスコープであり、そこで定義された変数は、すべてグローバル変数になる
 
 **参考**
-- [[Python: 関数のスコープは3層入れ子構造（ネスト）の具体例で理解しよう]](https://snowtree-injune.com/2018/07/28/post-662/)
-- [[Pythonのスコープ（グローバル変数とローカル変数）のルール]](https://www.headboost.jp/python-scope-global-local-variables/)
-- [[if __name__ == '__main__' の下にコードをダラダラと書く人、挙手しなさい]](https://qiita.com/pashango2/items/57d8a08e53a4548fb5a)
+- [Python: 関数のスコープは3層入れ子構造（ネスト）の具体例で理解しよう](https://snowtree-injune.com/2018/07/28/post-662/)
+- [Pythonのスコープ（グローバル変数とローカル変数）のルール](https://www.headboost.jp/python-scope-global-local-variables/)
+- [if __name__ == '__main__' の下にコードをダラダラと書く人、挙手しなさい](https://qiita.com/pashango2/items/57d8a08e53a4548fb5a)
 
 ## ロギングの書き方
 
 **要点** : 使い方は、参考文献参照
 
 **参考記事**
-- Qiita:[[Pythonでロギングをきちんと]](https://qiita.com/ryskiwt/items/3fe59abd1c92eaf5f85d)
-- Qiita:[[ログ出力のための print と import logging はやめてほしい]](https://qiita.com/amedama/items/b856b2f30c2f38665701)
+- Qiita:[Pythonでロギングをきちんと](https://qiita.com/ryskiwt/items/3fe59abd1c92eaf5f85d)
+- Qiita:[ログ出力のための print と import logging はやめてほしい](https://qiita.com/amedama/items/b856b2f30c2f38665701)
 
 
 ## PyDoc
@@ -57,14 +57,14 @@
 Pythonモジュールから自動でドキュメント生成する(docstringを抽出）。
 
 **参考記事**
-- [[pydoc公式]](https://docs.python.org/ja/3.7/library/pydoc.html)
-- 参考：[[Python_ドキュメント生成]](http://capm-network.com/?tag=Python_%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E7%94%9F%E6%88%90)
-- 参考：[[Pythonでdocstringにテストコードを記述するdoctestの書き方、使い方]](https://note.nkmk.me/python-doctest-example/)
+- [pydoc公式](https://docs.python.org/ja/3.7/library/pydoc.html)
+- 参考：[Python_ドキュメント生成](http://capm-network.com/?tag=Python_%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E7%94%9F%E6%88%90)
+- 参考：[Pythonでdocstringにテストコードを記述するdoctestの書き方、使い方](https://note.nkmk.me/python-doctest-example/)
 
 **書き方**
-- [[Example Google Style Python Docstrings]](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html)
-- [[GoogleスタイルのPython Docstringsの例]](http://www.sphinx-doc.org/ja/stable/ext/example_google.html)
-- [[Example NumPy Style Python Docstrings]](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_numpy.html#example-numpy)
+- [Example Google Style Python Docstrings](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html)
+- [GoogleスタイルのPython Docstringsの例](http://www.sphinx-doc.org/ja/stable/ext/example_google.html)
+- [Example NumPy Style Python Docstrings](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_numpy.html#example-numpy)
 
 **Googleスタイルの記載例**
 
@@ -88,7 +88,7 @@ Pythonモジュールから自動でドキュメント生成する(docstringを�
 
 ## Obsolete
 ### シェバング（shebang）の書き方　※　現在は、記述不要
-- [[Pythonプログラムの先頭行の #! シバン（Shebang）について]](https://gammasoft.jp/python/python-shebang/)
+- [Pythonプログラムの先頭行の #! シバン（Shebang）について](https://gammasoft.jp/python/python-shebang/)
 
 **利用例**
 ```python
