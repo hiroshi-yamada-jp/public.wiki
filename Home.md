@@ -4,9 +4,9 @@
 
 
 ### 21番: ライブラリ
-- BI系： [[21_BI_Linrary]] 
-- GUI系： [[21_Streamlit]]　|　[[21_PySimpleGUI]] |
-- DB系: [[21_DB_Linrary]]
+- BIライブラリ： [[21_BI_Linrary]] 
+- GUIライブラリ： [[21_Streamlit]]　|　[[21_PySimpleGUI]] |
+- DBライブラリ: [[21_sqlAlchemy]]
 
 ### 22番：Python Web Flame-Work
 - FastAPI系: [[22_FastAPI]] |  [[22_xxxx]]
