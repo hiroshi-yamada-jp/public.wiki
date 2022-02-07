@@ -3,12 +3,13 @@
 - Qiita:[venv: Python 仮想環境管理](https://qiita.com/fiftystorm36/items/b2fd47cf32c7694adc2e)
 
 ### 仮想環境の初期設定手順
-1. venvインストール
+
+#### Step1. venvインストール
 ```bash
 sudo apt install python3.8-venv  # 共通環境にインストールする場合、sudoで行うと色々と楽
 ```
 
-2. 仮想環境構築　（ディレクトリを変えれば複数作成可能）
+#### Step2. 仮想環境構築　（ディレクトリを変えれば複数作成可能）
 ```bash
 $ mkdir ~/[projectdir]
 $ cd [projectdir]
@@ -16,20 +17,20 @@ $ python3 -m venv [new_vnv_name]
 $ ls -al   # 環境作成を確認
 ```
 
-3. 作成した仮想環境に入る
+#### Step3. 作成した仮想環境に入る
 ```bash
-$ cd ~/myapp
-$ source [new_vnv_name]/bin/activate
+cd ~/myapp
+source [new_vnv_name]/bin/activate
 # 仮想環境でパッケージインストール
 pip install xxxx
 ```
 
-4. 仮想環境を終了する
+#### Step4. 仮想環境を終了する
 ```bash
-$ deactivate　　　# 仮想環境に入った状態で行う
+deactivate　　　# 仮想環境に入った状態で行う
 ```
 
-5. 仮想環境の削除
+#### 仮想環境の削除
 ```bash
 $ rm -rf [.venv]
 ```
@@ -41,35 +42,6 @@ $ rm -rf [.venv]
 - [最低限のpipenvの使い方](https://takake-blog.com/pipenv-how-to-use/)
 - Qiita:[Pipenvを使ったPython開発まとめ](https://qiita.com/y-tsutsu/items/54c10e0b2c6b565c887a) 
 : pyenv+pipenvの環境設定
-
-### 仮想環境の初期設定手順
-
-1. 
-
-2. 
-
-3. 作成した仮想環境に入る
-```bash
-cd python38　　# pipenv環境用のディレクトリに移動
-pipenv shell   # pipenv環境にはいる
-```
-
-4. pipenv環境でパッケージインストール
-```bash
-# パターン1. pipenv を使ってPythonパッケージを個別インストール
-$ pipenv install [pkg-name]
-$ pipenv install -r ./requirements.txt　# requirements.txtからの一括インストール
-
-# パターン2. Pipfile/Pipfile.lockファイルから動作環境を構築
-$ pipenv install　# Pipfileファイルから動作環境を再現
-$ pipenv sync # Pipfile.lockファイルから動作環境を再現する場合
-
-# パターン3. 仮想環境を有効にして通常のpipコマンドでインストールする
-$ pipenv shell　# 仮想環境を有効にする
-$ pip install fastapi[all] # fastapiパッケージ一式を仮想環境にインストール
-$ exit      # 仮想環境から抜け出す
-$ pipenv install fastapi[all]   # pipenv環境でfastapiパッケージ一式をインストールする例
-```
 
 ### 仮想環境の初期設定手順
 
@@ -108,8 +80,6 @@ $ pipenv shell　# 仮想環境を有効にする
 $ pip install fastapi[all] # fastapiパッケージ一式を仮想環境にインストール
 $ exit      # 仮想環境から抜け出す
 ```
-
-#### Step4. 仮想環境で実行
 
 ### よく使うpipenvコマンド
 ```bash
