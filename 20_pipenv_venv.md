@@ -44,20 +44,9 @@ $ rm -rf [.venv]
 
 ### 仮想環境の初期設定手順
 
-1. pipenvインストール
-```bash
-sudo pip install pipenv  # 共通環境にインストールする場合、sudoで行うと色々と楽
-# pipenvコマンドの実行確認
-pipenv -h
-```
+1. 
 
-2. 仮想環境構築　（ディレクトリを変えれば複数作成可能）
-```bash
-mkdir python38    # pipenv環境用のディレクトリを作成し、移動
-cd python38    # pipenv環境用のディレクトリに移動
-# 仮想環境の作成（3.8の環境を作成する場合）
-pipenv --python 3.8
-```
+2. 
 
 3. 作成した仮想環境に入る
 ```bash
@@ -84,18 +73,22 @@ $ pipenv install fastapi[all]   # pipenv環境でfastapiパッケージ一式を
 
 ### 仮想環境の初期設定手順
 
-#### Step1. 環境構築
+#### Step1. pipenvインストール
 ```bash
-# pipenvのインストール
-$ (sudo) pip3 install pipenv
-# 仮想環境作成: # 環境構築用のディレクトリを作成し、そこで仮想環境で利用するPythonバージョンを指定
-mkdir [xxxx]
-cd [xxx]
-# 例. Python3.8で初期化する
-$ pipenv --python 3.8
+sudo pip install pipenv  # 共通環境にインストールする場合、sudoで行うと色々と楽
+# pipenvコマンドの実行確認
+pipenv -h
 ```
 
-### Step2. 仮想環境で必要パッケージのインストール
+#### Step2. 仮想環境構築　（ディレクトリを変えれば複数作成可能）
+```bash
+mkdir python38    # pipenv環境用のディレクトリを作成し、移動
+cd python38    # pipenv環境用のディレクトリに移動
+# 仮想環境の作成（3.8の環境を作成する場合）
+pipenv --python 3.8
+```
+
+#### Step3. 仮想環境で必要パッケージのインストール
 
 ```bash
 # 仮想環境にはいり、パッケージをインストールする
@@ -116,14 +109,7 @@ $ pip install fastapi[all] # fastapiパッケージ一式を仮想環境にイ�
 $ exit      # 仮想環境から抜け出す
 ```
 
-### Step3. 仮想環境で実行
-
-```bash
-# 作成したディレクトリに移動し、仮想環境にはいる
-cd [xxx]
-pipenv shell
-pip listで実行環境を確認する
-```
+#### Step4. 仮想環境で実行
 
 ### よく使うpipenvコマンド
 ```bash
