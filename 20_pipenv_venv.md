@@ -1,4 +1,4 @@
-## venv
+# venv
 - 公式：[venv:仮想環境の作成](https://docs.python.org/ja/3/library/venv.html)
 - Qiita:[venv: Python 仮想環境管理](https://qiita.com/fiftystorm36/items/b2fd47cf32c7694adc2e)
 
@@ -34,28 +34,24 @@ $ deactivate　　　# 仮想環境に入った状態で行う
 $ rm -rf [.venv]
 ```
 
-## pipenv公式
+# pipenv
 - 公式：[Pipenv: 人間のためのPython開発ワークフロー](https://pipenv-ja.readthedocs.io/ja/translate-ja/)
-
 - ゼロから学ぶPython [pipenv](https://rinatz.github.io/python-book/ch04-05-pipenv/)
 ：初心者向けで分かりやすい
 - [最低限のpipenvの使い方](https://takake-blog.com/pipenv-how-to-use/)
 - Qiita:[Pipenvを使ったPython開発まとめ](https://qiita.com/y-tsutsu/items/54c10e0b2c6b565c887a) 
 : pyenv+pipenvの環境設定
 
-### pipenv 使い方
+### 仮想環境の初期設定手順
 
-### pipenvで仮想環境構築
-1. pipenvをインストール
+1. pipenvインストール
 ```bash
-# pipenvをインストール
 sudo pip install pipenv  # 共通環境にインストールする場合、sudoで行うと色々と楽
 # pipenvコマンドの実行確認
 pipenv -h
-pipenv --version
 ```
 
-2. pipenvの可能環境構築　（ディレクトリを変えれば複数作成可能）
+2. 仮想環境構築　（ディレクトリを変えれば複数作成可能）
 ```bash
 mkdir python38    # pipenv環境用のディレクトリを作成し、移動
 cd python38    # pipenv環境用のディレクトリに移動
@@ -85,7 +81,6 @@ $ pip install fastapi[all] # fastapiパッケージ一式を仮想環境にイ�
 $ exit      # 仮想環境から抜け出す
 $ pipenv install fastapi[all]   # pipenv環境でfastapiパッケージ一式をインストールする例
 ```
-pipenvの詳細は、[[20_pipenv_virtualenv]]を参照
 
 
 ### Step1. 環境構築
