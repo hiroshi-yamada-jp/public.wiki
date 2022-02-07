@@ -13,14 +13,14 @@ sudo apt install python3.8-venv  # 共通環境にインストールする場合
 ```bash
 $ mkdir ~/[projectdir]
 $ cd [projectdir]
-$ python3 -m venv [new_vnv_name]
+$ python3 -m venv [venv_name]
 $ ls -al   # 環境作成を確認
 ```
 
 #### Step3. 作成した仮想環境に入る
 ```bash
 cd ~/myapp
-source [new_vnv_name]/bin/activate
+source [venv_name]/bin/activate
 # 仮想環境でパッケージインストール
 pip install xxxx
 ```
@@ -30,9 +30,10 @@ pip install xxxx
 deactivate　　　# 仮想環境に入った状態で行う
 ```
 
-#### 仮想環境の削除
+### よく使うコマンド
 ```bash
-$ rm -rf [.venv]
+source [venv_name]/bin/activate # 仮想環境にはいる
+rm -rf [venv_name]  # 仮想環境の削除
 ```
 
 # pipenv
