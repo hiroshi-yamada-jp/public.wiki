@@ -2,12 +2,9 @@
 - 公式：[venv:仮想環境の作成](https://docs.python.org/ja/3/library/venv.html)
 - Qiita:[venv: Python 仮想環境管理](https://qiita.com/fiftystorm36/items/b2fd47cf32c7694adc2e)
 
-
 ### 仮想環境の初期設定手順
-
 1. venvインストール
 ```bash
-# venvをインストール
 sudo apt install python3.8-venv  # 共通環境にインストールする場合、sudoで行うと色々と楽
 ```
 
@@ -21,27 +18,19 @@ $ ls -al   # 環境作成を確認
 
 3. 作成した仮想環境に入る
 ```bash
-cd python38　　# pipenv環境用のディレクトリに移動
-pipenv shell   # pipenv環境にはいる
+$ cd ~/myapp
+$ source [new_vnv_name]/bin/activate
+# 仮想環境でパッケージインストール
+pip install xxxx
 ```
 
-
+4. 仮想環境を終了する
 ```bash
-# Step1. 仮想環境の作成
-$ mkdir ~/[projectdir]
-$ cd [projectdir]
-$ python3 -m venv [new_vnv_name]
-$ ls -al   # 環境作成を確認
-
-# Step2. 作成した仮想環境を有効ににしてpipでパッケージをインストールする
-$ $ cd ~/myapp
-$ $ source [new_vnv_name]/bin/activate
-この状態でpipコマンドでパッケージをインストールすると他に影響を与えない
-
-# Step3. 仮想環境を終了
 $ deactivate　　　# 仮想環境に入った状態で行う
+```
 
-# 4. 仮想環境の削除
+5. 仮想環境の削除
+```bash
 $ rm -rf [.venv]
 ```
 
