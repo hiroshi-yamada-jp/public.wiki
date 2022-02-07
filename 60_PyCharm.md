@@ -13,13 +13,13 @@
 
 ### Proxy設定[設定> 外観 > システム設定]
 参考:PyCharm：[HTTP プロキシ](https://pleiades.io/help/pycharm/settings-http-proxy.html)
-
 ```
   1. 設定> 外観 > システム設定 > HTTPプロキシー を選択
   2. 手動プロキシー構成で上記設定を行う。
     HTTP: proxys.xxxx.jp
     PORT: xxxx
 ```
+
 #### 補足)Proxy環境のPIP用の環境変数設定(上記Proxy設定しても動作しない場合、試す価値あり)
 ```cmd
 set HTTP_PROXY=proxy.xxx.com:8080
@@ -59,6 +59,12 @@ set HTTPS_PROXY=proxy.xxx.com:8080
   3. 関数等の定義でdoc　Stringを入れると自動でひな型を作成してくれるようになる
 ```
 
+### ターミナルを変更する(powershell/cmd/bashなど）
+```
+  1. ファイル | 設定 | ツール | ターミナルを選択
+  2. シェルパス欄で任意のものに変更する
+```
+
 ### 改行コードを一括変換する
 ```
   1. ファイル（またはフォルダー）を選択
@@ -66,7 +72,7 @@ set HTTPS_PROXY=proxy.xxx.com:8080
   3. 変換したい改行コードを選択する
 ```
 
-### Git連携
+## Git連携
 - [[Git リポジトリをセットアップする]](https://pleiades.io/help/pycharm/set-up-a-git-repository.html)
 - [[GitHub でホストされているプロジェクトを管理する]](https://pleiades.io/help/pycharm/manage-projects-hosted-on-github.html)
 
