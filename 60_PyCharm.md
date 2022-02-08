@@ -16,8 +16,8 @@
 ```
   1. 設定> 外観 > システム設定 > HTTPプロキシー を選択
   2. 手動プロキシー構成で上記設定を行う。
-    HTTP: proxys.xxxx.jp
-    PORT: xxxx
+    HTTP: proxys.xxxx.jp  PORT: xxxx　プロキシなし：localhost等
+  3. 接続確認する：　https://pypi.org/
 ```
 
 #### 補足)Proxy環境のPIP用の環境変数設定(上記Proxy設定しても動作しない場合、試す価値あり)
