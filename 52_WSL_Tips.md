@@ -1,6 +1,6 @@
 ## Tips
 
-### Linuxコマンドをコマンドプロンプトから利用する
+### LinuxコマンドをWindows上のコマンドプロンプトから利用する
 ```bash
 1. bashを起動して、以降Linuxコマンドを利用可能にする
 wsl　　# bash起動
@@ -11,7 +11,7 @@ exit   # bash終了
 wsl <command>
 ```
 
-### Windows/WSL間のファイル・アクセス
+### Windows/WSL間のファイルアクセス
 
 ```
 1. windowsからWSL: エクスプローラで下記パスを入力
@@ -19,6 +19,24 @@ wsl <command>
 
 2. WSLからWindows:  /mnt/{ドライブ名}でアクセス
 /mnt/c　　　# cドライブの例
+```
+
+### WSLで起動したサーバーにWindowsからアクセスする(Curl/ブラウザ）
+
+下記記事参照
+- Microsoft:[https://docs.microsoft.com/ja-jp/windows/wsl/networking](https://docs.microsoft.com/ja-jp/windows/wsl/networking)
+- Qiita:[WSL2内で立ち上げたサーバにWindows側からlocalhostで接続する](https://qiita.com/snaka/items/a8eee4cfc8f7d733e6ab)
+
+```bash
+# Step1. WSL側のIPアドレスを確認
+ip a show dev eth0    # IP Addressの確認（例：17x.xx.xx.xx)
+# WSL側でPythonサーバ(ポート番号例:8080)を立ち上げ、アクセスを確認する
+python3 xxxx &
+curl localhost:8080
+
+# Windows側でpingで確認し、サーバへアクセスする
+ping 172.22.237.23
+curl localhost:8080 or ブラウザでアクセス
 ```
 
 ### Remote-WSLでVSCodeからWSL2に接続する(Dockerなしで)
