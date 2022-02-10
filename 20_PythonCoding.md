@@ -21,6 +21,10 @@
 
 ## @dataclasses：クラス定義の進化版
 **要点** : 参考文献参照
+- コンストラクターが省略可能
+- イミュータブル(変更不可）なデータクラスを実現可能 (frozen=True)
+- 初期化後の処理(__post__init__())が記述可能
+- 便利なユーティリティ関数(asdict()/astuple()=クラスオブジェクトをdict/tuple変換)
 
 **参考**
 - Zenn:[[詳解] Pythonのdataclasses](https://zenn.dev/enven/articles/8b80ff38461b4ff329aa)
