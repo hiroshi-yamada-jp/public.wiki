@@ -31,7 +31,7 @@
 
 **参考**
 -Qiita:[pydanticを使って実行時にも型情報が適用されるPythonコードを書く](https://qiita.com/koralle/items/93b094ddb6d3af917702)
--[]()
+-[FastAPIを使っていなくても、Pydanticは便利です](https://attsun1031.github.io/blog/pydantic-intro)
 
 ### @dataclasses：3.7以降で導入されたクラス定義の進化版
 **要点** : 参考文献参照
@@ -43,8 +43,6 @@
 **参考**
 - Zenn:[[詳解] Pythonのdataclasses](https://zenn.dev/enven/articles/8b80ff38461b4ff329aa)
 - Qiita:[Python3.7からは「Data Classes」がクラス定義のスタンダードになるかもしれない](https://qiita.com/tag1216/items/13b032348c893667862a)
-
-
 
 ## import文：モジュールのインポート方法。
 **要点** : 参考文献参照
