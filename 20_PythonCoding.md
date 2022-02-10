@@ -1,7 +1,5 @@
 ### PEP8:コーディングスタイル
-
 **要点**
-
 - pyCharmのコードインスペクション機能で自動検査可能
 - 変数・関数名・メソッド名：小文字でスネークケース表記が原則
 - クラス名：キャメルケースが原則
@@ -10,24 +8,24 @@
   | [コメント](https://pep8-ja.readthedocs.io/ja/latest/#id19)
   | [命名規約](https://pep8-ja.readthedocs.io/ja/latest/#id23)
   | [プログラミングに関する推奨事項](https://pep8-ja.readthedocs.io/ja/latest/#id41)
-
 **参考**
 - Qiita: [Python命名規則（PEP8より)](https://qiita.com/shiracamus/items/bc3bdfc206b39e0a75b2)
 : 簡潔でわかりやすい
 - [Python:コーディング規約(PEP8)を学んで、Pythonらしいコードを書く](https://www.yoheim.net/blog.php?q=20160612)
 
 ## Type Hint(Typingモジュール）：変数や戻り値の型の記述方法
-
 **要点** : 使い方は、参考文献参照　※　バージョンにより進化しているので、後日整理
-
 **参考**
 - Qiita:[Pythonの型を完全に理解するためのtypingモジュール全解説(3.10対応)](https://qiita.com/nicco_mirai/items/5591c1c48b1422c324c9)
 : 整理されており、わかりやすい
 
 ## import文：モジュールのインポート方法。
-
 **要点** : 使い方は、参考文献参照
+**参考**
+https://zenn.dev/enven/articles/8b80ff38461b4ff329aa
 
+## import文：モジュールのインポート方法。
+**要点** : 使い方は、参考文献参照
 **参考**
 - [Python from・importの基本的な使い方](https://pg-chain.com/python-from-import) 
 : 基本的な使い方を網羅
