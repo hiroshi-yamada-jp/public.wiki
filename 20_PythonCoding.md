@@ -8,6 +8,7 @@
   | [コメント](https://pep8-ja.readthedocs.io/ja/latest/#id19)
   | [命名規約](https://pep8-ja.readthedocs.io/ja/latest/#id23)
   | [プログラミングに関する推奨事項](https://pep8-ja.readthedocs.io/ja/latest/#id41)
+
 **参考**
 - Qiita: [Python命名規則（PEP8より)](https://qiita.com/shiracamus/items/bc3bdfc206b39e0a75b2)
 : 簡潔でわかりやすい
@@ -15,17 +16,20 @@
 
 ## Type Hint(Typingモジュール）：変数や戻り値の型の記述方法
 **要点** : 使い方は、参考文献参照　※　バージョンにより進化しているので、後日整理
+
 **参考**
 - Qiita:[Pythonの型を完全に理解するためのtypingモジュール全解説(3.10対応)](https://qiita.com/nicco_mirai/items/5591c1c48b1422c324c9)
 : 整理されており、わかりやすい
 
 ## import文：モジュールのインポート方法。
 **要点** : 使い方は、参考文献参照
+
 **参考**
 https://zenn.dev/enven/articles/8b80ff38461b4ff329aa
 
 ## import文：モジュールのインポート方法。
 **要点** : 使い方は、参考文献参照
+
 **参考**
 - [Python from・importの基本的な使い方](https://pg-chain.com/python-from-import) 
 : 基本的な使い方を網羅
@@ -33,7 +37,6 @@ https://zenn.dev/enven/articles/8b80ff38461b4ff329aa
 : 自作モジュールのインポート方法を記載
 
 ## 変数のスコープ
-
 **要点** : 詳細は、参考文献参照
 - if __name__ == '__main__'下はグローバルスコープであり、そこで定義された変数は、すべてグローバル変数になる
 
@@ -43,17 +46,15 @@ https://zenn.dev/enven/articles/8b80ff38461b4ff329aa
 - [if __name__ == '__main__' の下にコードをダラダラと書く人、挙手しなさい](https://qiita.com/pashango2/items/57d8a08e53a4548fb5a)
 
 ## ロギングの書き方
-
 **要点** : 使い方は、参考文献参照
 
-**参考記事**
+**参考**
 - Qiita:[Pythonでロギングをきちんと](https://qiita.com/ryskiwt/items/3fe59abd1c92eaf5f85d)
 - Qiita:[ログ出力のための print と import logging はやめてほしい](https://qiita.com/amedama/items/b856b2f30c2f38665701)
 
-
 ## PyDoc
-
-Pythonモジュールから自動でドキュメント生成する(docstringを抽出）。
+**要点** : 詳細は、参考文献参照
+- Pythonモジュールから自動でドキュメント生成する(docstringを抽出）。
 
 **参考記事**
 - [pydoc公式](https://docs.python.org/ja/3.7/library/pydoc.html)
