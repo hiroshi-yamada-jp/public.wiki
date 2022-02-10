@@ -88,12 +88,8 @@ https://zenn.dev/enven/articles/8b80ff38461b4ff329aa
 
 ## Obsolete
 ### シェバング（shebang）の書き方　※　現在は、記述不要
-- [Pythonプログラムの先頭行の #! シバン（Shebang）について](https://gammasoft.jp/python/python-shebang/)
-
-**利用例**
+**記述例**
 ```python
  #!/usr/bin/env python     # シェバング行
  # -*- coding: utf-8 -*-   # コーディングをutf-8で行う事を明示的に通知
 ```
-
-
