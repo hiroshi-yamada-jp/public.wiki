@@ -29,6 +29,7 @@
 
 **参考**
 - Zenn:[[詳解] Pythonのdataclasses](https://zenn.dev/enven/articles/8b80ff38461b4ff329aa)
+- Qiita:[Python3.7からは「Data Classes」がクラス定義のスタンダードになるかもしれない](https://qiita.com/tag1216/items/13b032348c893667862a)
 
 ## import文：モジュールのインポート方法。
 **要点** : 参考文献参照
