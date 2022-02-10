@@ -20,7 +20,20 @@
 - Qiita:[Pythonの型を完全に理解するためのtypingモジュール全解説(3.10対応)](https://qiita.com/nicco_mirai/items/5591c1c48b1422c324c9)
 : 整理されており、わかりやすい
 
-## @dataclasses：クラス定義の進化版
+## クラス定義
+**要点** 
+- 動的なタイプチェックを導入したクラスを実装したい場合：pydanticを継承したクラスを使う
+- 以前より楽にクラスを実装したい場合：@dataclassesを使う
+- 静的な定数パラメータの集合クラスを実装したい場合：@dataclassesでfrozen=Trueを使う
+
+### pydantic: 動的な型検査等を行うクラス定義が可能なライブラリ
+**要点** : 参考文献参照
+
+**参考**
+-Qiita:[pydanticを使って実行時にも型情報が適用されるPythonコードを書く](https://qiita.com/koralle/items/93b094ddb6d3af917702)
+-[]()
+
+### @dataclasses：3.7以降で導入されたクラス定義の進化版
 **要点** : 参考文献参照
 - コンストラクターが省略可能
 - イミュータブル(変更不可）なデータクラスを実現可能 (frozen=True)
@@ -30,6 +43,8 @@
 **参考**
 - Zenn:[[詳解] Pythonのdataclasses](https://zenn.dev/enven/articles/8b80ff38461b4ff329aa)
 - Qiita:[Python3.7からは「Data Classes」がクラス定義のスタンダードになるかもしれない](https://qiita.com/tag1216/items/13b032348c893667862a)
+
+
 
 ## import文：モジュールのインポート方法。
 **要点** : 参考文献参照
