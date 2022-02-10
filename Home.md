@@ -1,7 +1,8 @@
 # 20番台：Python関連
 
 ### 全般情報
-- 全般：[[20_Python全般]] | [[20_PythonTips]] | [[20_PythonCoding]]  | 
+- 全般・Tips：[[20_Python全般]] | [[20_PythonTips]] 
+- 実装：[[20_PythonCoding]] | [[20_PythonCoding2]]  | 
 - PIP関連：[[20_pip]] | [[20_pipenv_venv]] 
 
 ### 21番: ライブラリ
