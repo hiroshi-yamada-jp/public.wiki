@@ -5,8 +5,8 @@
 : 利用可能なデータ型の情報
 
 ### 参考
-- []()
-- []()
+- [FastAPIを使っていなくても、Pydanticは便利です](https://attsun1031.github.io/blog/pydantic-intro)
+- Qiita:[pydanticを使って実行時にも型情報が適用されるPythonコードを書く](https://qiita.com/koralle/items/93b094ddb6d3af917702)
 - []()
 
  
