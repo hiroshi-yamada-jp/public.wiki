@@ -32,6 +32,7 @@ xxxx  --help or  -h
 
 ### sudoコマンドオプション
 -[【 sudo 】コマンド――スーパーユーザー（rootユーザー）の権限でコマンドを実行する](https://atmarkit.itmedia.co.jp/ait/articles/1611/28/news036.html)
+- sudo -E: 現在の環境変数を保持してコマンドを実行する　例sudo-E pip install xxx
 
 ### password変更
 
