@@ -29,6 +29,12 @@ help [xxx]
 man [xxx]
 xxxx  --help or  -h
 ```
+
+### sudoコマンドオプション
+-[【 sudo 】コマンド――スーパーユーザー（rootユーザー）の権限でコマンドを実行する](https://atmarkit.itmedia.co.jp/ait/articles/1611/28/news036.html)
+
+### password変更
+
 --------------------------
 ## パッケージ管理
 - 便利:[「apt-get」はもう古い？新しい「apt」コマンドを使ったUbuntuのパッケージ管理](https://linuxfan.info/package-management-ubuntu)
