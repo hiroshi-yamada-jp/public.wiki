@@ -72,6 +72,9 @@ set HTTPS_PROXY=proxy.xxx.com:8080
   3. 変換したい改行コードを選択する
 ```
 
+## Proxy環境での設定
+
+
 ## Git連携
 - [[Git リポジトリをセットアップする]](https://pleiades.io/help/pycharm/set-up-a-git-repository.html)
 - [[GitHub でホストされているプロジェクトを管理する]](https://pleiades.io/help/pycharm/manage-projects-hosted-on-github.html)
