@@ -11,21 +11,6 @@
   2. 検索窓で'japan'を入力し、'japanease Language Pack'をインストールする。
 ```
 
-### Proxy設定[設定> 外観 > システム設定]
-参考:PyCharm：[HTTP プロキシ](https://pleiades.io/help/pycharm/settings-http-proxy.html)
-```
-  1. 設定> 外観 > システム設定 > HTTPプロキシー を選択
-  2. 手動プロキシー構成で上記設定を行う。
-    HTTP: proxys.xxxx.jp  PORT: xxxx　プロキシなし：localhost等
-  3. 接続確認する：　https://pypi.org/
-```
-
-補足)Proxy環境のPIP用の環境変数設定(上記Proxy設定しても動作しない場合、試す価値あり)
-```cmd
-set HTTP_PROXY=proxy.xxx.com:8080
-set HTTPS_PROXY=proxy.xxx.com:8080
-```
-
 ### エンコードタイプ設定[設定 > エディター > ファイル・エンコーディング]
 設定方法：[ファイル・エンコード](https://pleiades.io/help/pycharm/configuring-individual-file-encoding.html)
 
@@ -74,6 +59,33 @@ set HTTPS_PROXY=proxy.xxx.com:8080
 
 ## Proxy環境での設定
 
+### Proxy設定[設定> 外観 > システム設定]
+参考:PyCharm：[HTTP プロキシ](https://pleiades.io/help/pycharm/settings-http-proxy.html)
+```
+  1. 設定> 外観 > システム設定 > HTTPプロキシー を選択
+  2. 手動プロキシー構成で上記設定を行う。
+    HTTP: proxys.xxxx.jp  PORT: xxxx　プロキシなし：localhost等
+  3. 接続確認する：　https://pypi.org/
+```
+
+### Proxy環境下のPycharm仮想環境でpipコマンドを実行する
+
+Step1. Proxy環境を設定する。
+```cmd
+# Proxyの設定
+set HTTP_PROXY=http://user:pwd@proxy.com:8080
+set HTTPS_PROXY=http://user:pwd@proxy.com:8080
+```
+
+Step2. 仮想環境に入り、pipコマンドを実行する
+```cmd
+# 仮想環境に入る
+venv\Scripts\activate.bat
+# pipコマンドを仮想環境で実行する
+pip install fastapi[all],sqlalchemy
+## 仮想環境から抜け出す
+venv\Scripts\deactivate.bat
+```
 
 ## Git連携
 - [[Git リポジトリをセットアップする]](https://pleiades.io/help/pycharm/set-up-a-git-repository.html)
