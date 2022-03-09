@@ -181,14 +181,9 @@ Usage: uname [OPTION]...
       --version  output version information and exit
 ```
 
-2. /etc下の情報を確認し、指定情報の中身を確認する。
+2. /etc下の情報(OS-rel*)を確認する。
 ```
 $ cat /etc/os-release
- or
-$ cd /etc
-$ ls *rel*
-os-release
-$ cat os-release
 NAME="Ubuntu"
 VERSION="18.04.5 LTS (Bionic Beaver)"
 (以下略)
@@ -200,6 +195,9 @@ VERSION="18.04.5 LTS (Bionic Beaver)"
 ```bash
 # メモリ容量
 $ free -h
+              total        used        free      shared  buff/cache   available
+Mem:          7.8Gi       2.2Gi       2.2Gi       1.0Mi       3.3Gi       5.3Gi
+Swap:         4.0Gi       157Mi       3.8Gi
 
 # CPUコア数
 $ cat /proc/cpuinfo
