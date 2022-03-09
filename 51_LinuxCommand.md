@@ -283,3 +283,17 @@ $ code
 2. VSCodeで任意ファイルを編集
 $ code <file>
 ```
+
+## サーバのメモリサイズ・CPU情報などの確認
+- 参照：[https://www.utakata.work/entry/20180309/1520557200](https://www.utakata.work/entry/20180309/1520557200)
+
+```bash
+# メモリ容量
+$ free -h
+
+# CPUコア数
+$ cat /proc/cpuinfo
+
+# ディスク容量
+$ df -h
+```
