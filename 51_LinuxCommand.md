@@ -194,6 +194,20 @@ VERSION="18.04.5 LTS (Bionic Beaver)"
 (以下略)
 ```
 
+### メモリサイズ・CPU情報・ディスク容量
+- 参照：[https://www.utakata.work/entry/20180309/1520557200](https://www.utakata.work/entry/20180309/1520557200)
+
+```bash
+# メモリ容量
+$ free -h
+
+# CPUコア数
+$ cat /proc/cpuinfo
+
+# ディスク容量
+$ df -h
+```
+
 ### システム管理: systemctl
 - 参考: Qiita:[systemctl コマンド](https://qiita.com/sinsengumi/items/24d726ec6c761fc75cc9)
 
@@ -284,16 +298,3 @@ $ code
 $ code <file>
 ```
 
-## サーバのメモリサイズ・CPU情報などの確認
-- 参照：[https://www.utakata.work/entry/20180309/1520557200](https://www.utakata.work/entry/20180309/1520557200)
-
-```bash
-# メモリ容量
-$ free -h
-
-# CPUコア数
-$ cat /proc/cpuinfo
-
-# ディスク容量
-$ df -h
-```
