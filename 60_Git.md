@@ -18,6 +18,7 @@
 ## Git基本コマンド
 
 **初期設定**
+
 ```
 # ディレクトリを作成し、gitを初期化する。
 $ mkdir git_top
@@ -35,6 +36,7 @@ $ git config --global http.sslVerify false
 ```
 
 **状態確認**
+
 ```
 # git status: ファイルの更新状況を確認する
 $ git log:  コミット履歴を確認する
@@ -49,6 +51,7 @@ $ git config --unset <設定解除項目名>
 ```
 
 **リポジトリ操作**
+
 ```
 # git clone ：　リモートリポジトリの内容をローカルリポジトリにclone(コピー)する
 ## 形式：git clone -b <ブランチ名> <リモートURL>
@@ -67,6 +70,7 @@ $ git push origin local
 ```
 
 **ブランチ関連**
+
 ```
 # git branch [ブランチ名]  指定ブランチを作成
 
