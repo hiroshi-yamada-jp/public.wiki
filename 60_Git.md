@@ -31,10 +31,6 @@ git config --global http.proxy http://proxy.com:8080
 git config --global https.proxy http://proxy.com:8080
 # SSL認証が不要な場合、以下を設定する
 git config --global http.sslVerify false
-# 設定状態を確認する
-git config --global --list
-# global設定が不要になった場合、以下を実行する
-git config --global --unset <設定解除項目名>
 ```
 
 **状態確認**
@@ -45,9 +41,12 @@ cd <git_directory>
 git status
 # コミット履歴を確認する
 git log
-# 設定状態を確認する(global設定・設定)
+# 設定状態を確認する
 git config --global --list
 git config --list
+# 設定が不要な場合、以下を実行する
+git config --global --unset <設定解除項目名>
+git config --unset <設定解除項目名>
 ```
 
 **リポジトリ操作**
