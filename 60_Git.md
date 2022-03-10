@@ -1,17 +1,17 @@
-## 参考資料
-
-### Git
+## Git公式
 - [GitHub公式](https://docs.github.com/ja)
   - [Git を使用する](https://docs.github.com/ja/get-started/using-git)
   - [Git Cheet Sheet](https://training.github.com/downloads/ja/github-git-cheat-sheet/)
 
+## 参考資料
+
+### コマンド編
+
 - [サル先生のGit入門](https://backlog.com/ja/git-tutorial/)
-
 - [Gitコマンドの使い方を体系的に覚える【一覧あり】](https://kitsune.blog/git-command) : わかりやすい
-
 - 東京大学:[WSL2-Ubuntu での Git の基本](https://estuarine.jp/2020/10/git/): わかりやすい
 
-### TortoiseGit
+### TortoiseGit編
 - [TortoiseGit の基礎勉強 〜TortoiseGit によるバージョン管理を使う〜](https://tracpath.com/bootcamp/learning_tortoisegit.html)
 
 ## Git基本コマンド
