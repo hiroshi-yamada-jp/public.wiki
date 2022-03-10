@@ -6,11 +6,10 @@
   - [Git Cheet Sheet](https://training.github.com/downloads/ja/github-git-cheat-sheet/)
 
 - [サル先生のGit入門](https://backlog.com/ja/git-tutorial/)
+
 - [Gitコマンドの使い方を体系的に覚える【一覧あり】](https://kitsune.blog/git-command) : わかりやすい
 
 - 東京大学:[WSL2-Ubuntu での Git の基本](https://estuarine.jp/2020/10/git/): わかりやすい
-
-- Qiita:[Gitでよく使うコマンド一覧](https://qiita.com/uhooi/items/c26c7c1beb5b36e7418e)
 
 ### TortoiseGit
 - [TortoiseGit の基礎勉強 〜TortoiseGit によるバージョン管理を使う〜](https://tracpath.com/bootcamp/learning_tortoisegit.html)
@@ -71,7 +70,7 @@ $ git clone -b dev https://url/xxx.git　　　# リモートのdevブランチ�
 $ git merge origin/master  # 現ブランチにリモートブランチ「origin/master」の内容を取り込む
 
 # git pull: 「git fetch」と「git merge」をまとめて実行するコマンド
-$ git pull  # ブランチ名を省略　現ブランチにリモートブランチ「origin/master」の内容を取り込む
+$ git pull  # ブランチ名省略時：　現ブランチにリモートブランチの内容を取り込む
 $ git pull  # 現ブランチにリモートブランチ「origin/master」の内容を取り込む
 
 # git push：ローカルブランチ「local」を、リモートリポジトリ「origin」以下の同名ブランチに反映する
