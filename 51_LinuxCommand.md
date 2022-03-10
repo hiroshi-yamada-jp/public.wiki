@@ -210,15 +210,18 @@ $ df -h
 - 参考: Qiita:[systemctl コマンド](https://qiita.com/sinsengumi/items/24d726ec6c761fc75cc9)
 
 ```bash
-# サービス起動・停止・状態表示
+# サービス起動・再起動
 $ systemctl start xxxxx
 $ systemctl restart xxxxx
+# サービス停止
 $ systemctl stop xxxxx
+# サービス状態表示
 $ systemctl status xxxxx
 
-# サービス自動起動の設定・停止・状態確認
+# サービス自動起動の設定・停止
 $ systemctl enable xxxxx
 $ systemctl disable xxxxx
+# サービス自動起動の状態確認
 $ systemctl is-enabled xxxxx
 
 # 電源関連
