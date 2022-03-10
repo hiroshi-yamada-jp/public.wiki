@@ -56,22 +56,21 @@ $ git diff --cached    # ステージングエリアと直前のコミット（�
 ```
 
 **リポジトリ操作**
-- 参考:[git fetch、git merge、git pullの違いについて](https://qiita.com/wann/items/688bc17460a457104d7d)
+- 参考: [git fetch、git merge、git pullの違いについて](https://qiita.com/wann/items/688bc17460a457104d7d)
 ```
 # git clone ：　リモートリポジトリの内容をローカルリポジトリにclone(コピー)する
 ## 形式：git clone -b <ブランチ名> <リモートURL>
 $ git clone https://url/xxx.git　　　# リモートから現ディレクトリにclone
 $ git clone -b dev https://url/xxx.git　　　# リモートのdevブランチから現ディレクトリにclone
 
-# git fetch：リモートリポジトリの更新情報をローカルリポジトリの「origin/master」ブランチに反映
-## ※　更新情報の取得なので、ワーキングディレクトリのファイル内容は何も変わらない
-
+# git fetch：リモートの「master」ブランチ の内容を ローカルの「origin/master」ブランチに反映　※　更新情報の取得のみ
 # git merge: 特定ブランチやリビジョンを、現在のブランチに取り込む
-$ git merge origin/master  # 現ブランチにリモートブランチ「origin/master」の内容を取り込む
-
 # git pull: 「git fetch」と「git merge」をまとめて実行するコマンド
+# 実施例
+$ git fetch
+$ git merge origin/master 
 $ git pull  # ブランチ名省略時：　現ブランチにリモートブランチの内容を取り込む
-$ git pull origin master  # 現ブランチにリモートブランチ「origin/master」の内容を取り込む
+$ git pull origin master  # 現ブランチにリモートブランチの内容を取り込む
 
 # git push：ローカルブランチ「local」を、リモートリポジトリ「origin」以下の同名ブランチに反映する
 $ git push origin local
