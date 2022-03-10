@@ -36,11 +36,8 @@ $ git config --global http.sslVerify false
 
 **状態確認**
 ```
-# ファイルの更新状況を確認する
-$ git status
-
-# コミット履歴を確認する
-$ git log
+# git status: ファイルの更新状況を確認する
+$ git log:  コミット履歴を確認する
 
 # 設定状態を確認する
 $ git config --global --list
@@ -63,7 +60,7 @@ $ git clone -b dev https://url/xxx.git　　　# リモートのdevブランチ�
 $ git fetch
 
 # git merge: 特定ブランチやリビジョンを、現在のブランチに取り込む
-$ git merge origin/master  # 現在のブランチにリモートブランチ「origin/master」の内容を取り込む
+$ git merge origin/master  # 現ブランチにリモートブランチ「origin/master」の内容を取り込む
 
 # リモートリポジトリへpush：ローカルブランチ「local」を、リモートリポジトリ「origin」以下の同名ブランチに反映する
 $ git push origin local
@@ -71,25 +68,13 @@ $ git push origin local
 
 **ブランチ関連**
 ```
-# gitリポジトリのディレクトリに移動
-cd <git_directory>
+# git branch [ブランチ名]  指定ブランチを作成
 
-# ブランチを作成する
-git branch [ブランチ名]
+# git branch -d [ブランチ名]   指定ブランチを削除する
 
-# ブランチを削除する
-git branch -d [ブランチ名]
+# git branch     ローカルブランチ一覧表示
+# git branch -r  リモートブランチ一覧表示
+# git branch -a  リモート&ローカルブランチ一覧表示
 
-# ローカルブランチ一覧を確認
-git branch
-
-# リモートブランチ一覧を確認
-git branch -r
-
-# ブランチを変更する
-git checkout [ブランチ名]
-
-# ブランチのマージ（ブランチの変更をマスターブランチに反映する）
-git merge [マスターブランチ名]
-
+# git checkout [ブランチ名]     指定ブランチにチェックアウトする
 ```
