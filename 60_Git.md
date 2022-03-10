@@ -41,29 +41,31 @@ git config --global -l
 ```
 # gitリポジトリのディレクトリに移動
 cd <git_directory>
-
 # ファイルの更新状況を確認する
 git status
-
 # コミット履歴を確認する
 git log
-
-# 設定状態を確認する
-git config --global -l
+# 設定状態を確認する(global設定・設定)
+git config --global --list
+git config --list
 ```
 
 **リポジトリ操作**
 ```
-# リモート・リポジトリのクローン
-形式：　git clone -b <ブランチ名> <リモートURL>
-# 例：リモート・リポジトリのdevブランチをクローン
-$ git clone -b dev https://url/xxx/xxx.git
+# git clone ：　リモートリポジトリの内容をローカルリポジトリにコピー(clone)する
+## 形式：git clone -b <ブランチ名> <リモートURL>
+## 実行例：リモート・リポジトリのdevブランチを現ディレクトリにクローン
+$ git clone -b dev https://url/xxx.git
 
-# リモートリポジトリのフェッチ：最新状態をローカルブランチにダウンロード
-git fetch
+# git fetch：リモートリポジトリの更新情報をローカルリポジトリ反映 ※　更新情報の取得なので、ワーキングディレクトリのファイル内容は何も変わらない
+$ git fetch
+
+# git merge: 特定のブランチやリビジョンを、現在のブランチに取り込む
+## 実行例：現在のブランチにリモートブランチ「origin/master」の内容を取り込む
+$ git merge origin/master
 
 # リモートリポジトリへpush：ローカルブランチ「local」を、リモートリポジトリ「origin」以下の同名ブランチに反映する
-git push origin local
+$ git push origin local
 ```
 
 **ブランチ関連**
