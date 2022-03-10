@@ -32,6 +32,8 @@ $ git config --global http.proxy http://proxy.com:8080
 $ git config --global https.proxy http://proxy.com:8080
 # SSL認証が不要な場合、以下を設定する
 $ git config --global http.sslVerify false
+# リモートアドレスの設定を行う
+$ git remote add origin https://xxxx/xxx.git
 ```
 
 **状態確認**
