@@ -23,8 +23,7 @@
 mkdir git_top
 cd git_top
 git init
-
-# 初期設定を行う
+# 初期設定
 git config --global user.name <Name>
 git config --global user.email <E-mail>
 # proxy設定が必要な場合、以下を実行する
@@ -33,8 +32,9 @@ git config --global https.proxy http://proxy.com:8080
 # SSL認証が不要な場合、以下を設定する
 git config --global http.sslVerify false
 # 設定状態を確認する
-git config --global -l
-
+git config --global --list
+# global設定が不要になった場合、以下を実行する
+git config --global --unset <設定解除項目名>
 ```
 
 **状態確認**
