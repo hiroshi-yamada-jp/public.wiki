@@ -49,6 +49,9 @@ $ git config --list
 # 設定が不要な場合、以下を実行する
 $ git config --global --unset <設定解除項目名>
 $ git config --unset <設定解除項目名>
+
+# リモート設定の確認
+$ git remote -v
 ```
 
 **差分確認**
