@@ -36,32 +36,32 @@ git config --global http.sslVerify false
 **状態確認**
 ```
 # gitリポジトリのディレクトリに移動
-cd <git_directory>
+$ cd <git_directory>
 # ファイルの更新状況を確認する
-git status
+$ git status
 # コミット履歴を確認する
-git log
+$ git log
 # 設定状態を確認する
-git config --global --list
-git config --list
+$ git config --global --list
+$ git config --list
 # 設定が不要な場合、以下を実行する
-git config --global --unset <設定解除項目名>
-git config --unset <設定解除項目名>
+$ git config --global --unset <設定解除項目名>
+$ git config --unset <設定解除項目名>
 ```
 
 **リポジトリ操作**
 ```
-# git clone ：　リモートリポジトリの内容をローカルリポジトリにコピー(clone)する
+# git clone ：　リモートリポジトリの内容をローカルリポジトリにclone(コピー)する
 ## 形式：git clone -b <ブランチ名> <リモートURL>
-## 実行例：リモート・リポジトリのdevブランチを現ディレクトリにクローン
-$ git clone -b dev https://url/xxx.git
+$ git clone https://url/xxx.git　　　# リモートから現ディレクトリにclone
+$ git clone -b dev https://url/xxx.git　　　# リモートのdevブランチから現ディレクトリにclone
 
-# git fetch：リモートリポジトリの更新情報をローカルリポジトリ反映 ※　更新情報の取得なので、ワーキングディレクトリのファイル内容は何も変わらない
+# git fetch：リモートリポジトリの更新情報をローカルリポジトリ反映
+## ※　更新情報の取得なので、ワーキングディレクトリのファイル内容は何も変わらない
 $ git fetch
 
-# git merge: 特定のブランチやリビジョンを、現在のブランチに取り込む
-## 実行例：現在のブランチにリモートブランチ「origin/master」の内容を取り込む
-$ git merge origin/master
+# git merge: 特定ブランチやリビジョンを、現在のブランチに取り込む
+$ git merge origin/master  # 現在のブランチにリモートブランチ「origin/master」の内容を取り込む
 
 # リモートリポジトリへpush：ローカルブランチ「local」を、リモートリポジトリ「origin」以下の同名ブランチに反映する
 $ git push origin local
