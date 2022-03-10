@@ -23,6 +23,7 @@
 $ mkdir git_top
 $ cd git_top
 $ git init
+
 # 初期設定
 $ git config --global user.name <Name>
 $ git config --global user.email <E-mail>
@@ -37,11 +38,14 @@ $ git config --global http.sslVerify false
 ```
 # ファイルの更新状況を確認する
 $ git status
+
 # コミット履歴を確認する
 $ git log
+
 # 設定状態を確認する
 $ git config --global --list
 $ git config --list
+
 # 設定が不要な場合、以下を実行する
 $ git config --global --unset <設定解除項目名>
 $ git config --unset <設定解除項目名>
