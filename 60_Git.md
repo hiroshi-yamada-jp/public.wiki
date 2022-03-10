@@ -9,6 +9,7 @@
 - @IT:[【 git push 】コマンド（基礎編）](https://atmarkit.itmedia.co.jp/ait/articles/2005/21/news023.html)
 : サブコマンドの一覧表がわかりやすい
 - [Gitコマンドの使い方を体系的に覚える【一覧あり】](https://kitsune.blog/git-command)
+- 東京大学:[WSL2-Ubuntu での Git の基本](https://estuarine.jp/2020/10/git/)
 - Qiita:
     - [Gitでよく使うコマンド一覧](https://qiita.com/uhooi/items/c26c7c1beb5b36e7418e)
     - [Gitコマンド一覧](https://qiita.com/fukumone/items/73e1a9a62c5e4454263b)
