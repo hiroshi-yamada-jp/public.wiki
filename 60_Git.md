@@ -38,8 +38,8 @@ $ git config --global http.sslVerify false
 **状態確認**
 
 ```
-# git status: ファイルの更新状況を確認する
-$ git log:  コミット履歴を確認する
+$ git status        # ファイルの更新状況を確認する
+$ git log           # コミット履歴を確認する
 
 # 設定状態を確認する
 $ git config --global --list
@@ -48,6 +48,12 @@ $ git config --list
 # 設定が不要な場合、以下を実行する
 $ git config --global --unset <設定解除項目名>
 $ git config --unset <設定解除項目名>
+```
+
+**差分確認**
+```
+$ git diff             # 作業ツリーとステージングエリアの差分確認
+$ git diff --cached    # ステージングエリアと直前のコミット（リポジトリ）の差分
 ```
 
 **リポジトリ操作**
@@ -60,12 +66,15 @@ $ git clone -b dev https://url/xxx.git　　　# リモートのdevブランチ�
 
 # git fetch：リモートリポジトリの更新情報をローカルリポジトリ反映
 ## ※　更新情報の取得なので、ワーキングディレクトリのファイル内容は何も変わらない
-$ git fetch
 
 # git merge: 特定ブランチやリビジョンを、現在のブランチに取り込む
 $ git merge origin/master  # 現ブランチにリモートブランチ「origin/master」の内容を取り込む
 
-# リモートリポジトリへpush：ローカルブランチ「local」を、リモートリポジトリ「origin」以下の同名ブランチに反映する
+# git pull: 「git fetch」と「git merge」をまとめて実行するコマンド
+$ git pull  # ブランチ名を省略　現ブランチにリモートブランチ「origin/master」の内容を取り込む
+$ git pull  # 現ブランチにリモートブランチ「origin/master」の内容を取り込む
+
+# git push：ローカルブランチ「local」を、リモートリポジトリ「origin」以下の同名ブランチに反映する
 $ git push origin local
 ```
 
