@@ -6,9 +6,8 @@
   - [Git Cheet Sheet](https://training.github.com/downloads/ja/github-git-cheat-sheet/)
 
 - [サル先生のGit入門](https://backlog.com/ja/git-tutorial/)
-- @IT:[【 git push 】コマンド（基礎編）](https://atmarkit.itmedia.co.jp/ait/articles/2005/21/news023.html)
-: サブコマンドの一覧表がわかりやすい
-- [Gitコマンドの使い方を体系的に覚える【一覧あり】](https://kitsune.blog/git-command)
+- [Gitコマンドの使い方を体系的に覚える【一覧あり】](https://kitsune.blog/git-command) : わかりやすい
+
 - 東京大学:[WSL2-Ubuntu での Git の基本](https://estuarine.jp/2020/10/git/)
 - Qiita:
     - [Gitでよく使うコマンド一覧](https://qiita.com/uhooi/items/c26c7c1beb5b36e7418e)
