@@ -211,15 +211,15 @@ $ df -h
 
 ```bash
 # サービス起動・停止・状態表示
-$ systemctl start ${Unit}
-$ systemctl restart ${Unit}
-$ systemctl stop ${Unit}
-$ systemctl status ${Unit}
+$ systemctl start xxxxx
+$ systemctl restart xxxxx
+$ systemctl stop xxxxx
+$ systemctl status xxxxx
 
 # サービス自動起動の設定・停止・状態確認
-$ systemctl enable ${Unit}
-$ systemctl disable ${Unit}
-$ systemctl is-enabled ${Unit}
+$ systemctl enable xxxxx
+$ systemctl disable xxxxx
+$ systemctl is-enabled xxxxx
 
 # 電源関連
 $ systemctl poweroff
