@@ -6,7 +6,7 @@
 
 ## pipコマンド
 
-### proxy環境の設定
+### pip installコマンド用のproxy設定　
 
 ```cmd
 # Windows環境の場合
