@@ -32,9 +32,6 @@ export https_proxy=$PROXY
  pip install <パッケージ名==バージョン指定>
  # Proxyを使う場合
  pip install --proxy="http://proxy.com:8080"  pandas
- # 上記でダメな場合は、以下を設定する
- set HTTP_PROXY=http://user:pass@proxy.com:8080
- set HTTPS_PROXY=http://user:pass@proxy.com:8080
  # バージョン指定の場合
  pip install pandas==0.16.2
 
@@ -70,7 +67,6 @@ export https_proxy=$PROXY
 3.　requirements.txtの作成
  pip freeze > requirements.txt
 ```
-
 
 ### pip list / pip show: パッケージの状態表示
 ```
