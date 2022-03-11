@@ -5,6 +5,27 @@
 - GAMMASOFT:[pip installでエラーになりインストールできない場合（Windows）](https://gammasoft.jp/support/pip-install-error/)
 
 ## pipコマンド
+
+### proxy環境の設定
+
+```cmd
+# Windows環境の場合
+set HTTP_PROXY=http://xxxx:8080
+set HTTPS_PROXY=http://xxxx:8080
+ or
+set HTTP_PROXY=http://user:pass@xxxx:8080
+set HTTPS_PROXY=http://user:pass@xxxx:8080
+```
+
+```bash
+# Linux環境の場合: 以下を.profileまたは.bashrcに追加する
+PROXY="http://xxxx:8080"
+export HTTP_PROXY=$PROXY
+export HTTPS_PROXY=$PROXY
+export http_proxy=$PROXY
+export https_proxy=$PROXY
+```
+
 ### pip install/uninstall: パッケージインストール
 ```bash
 1. パッケージのインストール
