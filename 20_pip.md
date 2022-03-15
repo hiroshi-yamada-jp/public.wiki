@@ -30,8 +30,6 @@ export https_proxy=$PROXY
 ```bash
 1. パッケージのインストール
  pip install <パッケージ名==バージョン指定>
- # Proxyを使う場合
- pip install --proxy="http://proxy.com:8080"  pandas
  # バージョン指定の場合
  pip install pandas==0.16.2
 
@@ -57,9 +55,7 @@ export https_proxy=$PROXY
 ### requirements.txt でパッケージ一式をインストール/アンインストール
 ```
 1. パッケージ一式をインストール
- pip install -r "requirements.txt"
  pip install -r -y "requirements.txt"      # インタラクティブモードをオフする。
- pip install -r "requirements.txt" --proxy="http://proxy.com:8080"
 
 2. パッケージ一式をアンインストール
  pip uninstall -y -r "requirements.txt"      # インタラクティブモードをオフする。
