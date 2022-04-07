@@ -6,10 +6,13 @@
 | [[pandas.DataFrame.plot]](https://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.plot.html)
 
 ### 関連サイト
-- note.nkmk.me：[[pandas関連記事まとめ]](https://note.nkmk.me/python-pandas-post-summary/)
-- 自調自考の旅：[[Pandasの全メソッドを解説]](http://own-search-and-study.xyz/2017/06/18/pandas%E3%81%AE%E5%85%A8%E3%83%A1%E3%82%BD%E3%83%83%E3%83%89%E3%82%92%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%81%9D%E3%81%AE%EF%BC%91%EF%BC%89/)
-- Qiita:[[逆引き DataFrameのデータ抽出(選択)処理]](https://qiita.com/k_maki/items/812967c8cbf26331e418)
-- ぴよぴよ日記：[[Pandasを使ったデータ操作の基本]](http://cocodrips.hateblo.jp/entry/2017/07/30/185430) : わかりやすい
+- note.nkmk.me：[pandas関連記事まとめ](https://note.nkmk.me/python-pandas-post-summary/)
+- 自調自考の旅：[Pandasの全メソッドを解説](http://own-search-and-study.xyz/2017/06/18/pandas%E3%81%AE%E5%85%A8%E3%83%A1%E3%82%BD%E3%83%83%E3%83%89%E3%82%92%E8%A7%A3%E8%AA%AC%EF%BC%88%E3%81%9D%E3%81%AE%EF%BC%91%EF%BC%89/)
+- Qiita:[逆引き DataFrameのデータ抽出(選択)処理](https://qiita.com/k_maki/items/812967c8cbf26331e418)
+- ぴよぴよ日記：[Pandasを使ったデータ操作の基本](http://cocodrips.hateblo.jp/entry/2017/07/30/185430) : わかりやすい
+
+- datacamp:[Top](https://www.datacamp.com/)
+  - 
 
 ### pd.read_csv()/df.to_csv()
 
