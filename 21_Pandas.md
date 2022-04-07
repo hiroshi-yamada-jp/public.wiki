@@ -11,8 +11,8 @@
 - Qiita:[逆引き DataFrameのデータ抽出(選択)処理](https://qiita.com/k_maki/items/812967c8cbf26331e418)
 - ぴよぴよ日記：[Pandasを使ったデータ操作の基本](http://cocodrips.hateblo.jp/entry/2017/07/30/185430) : わかりやすい
 
-- datacamp:[Top](https://www.datacamp.com/)
-  - 
+- datacamp(英):[Top](https://www.datacamp.com/)
+-- 
 
 ### pd.read_csv()/df.to_csv()
 
