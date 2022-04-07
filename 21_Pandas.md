@@ -12,7 +12,7 @@
 - ぴよぴよ日記：[Pandasを使ったデータ操作の基本](http://cocodrips.hateblo.jp/entry/2017/07/30/185430) : わかりやすい
 
 - datacamp(英):[Top](https://www.datacamp.com/)
--- 
+  - [CeatSheet](https://www.datacamp.com/community/data-science-cheatsheets) 👍 pandas/numpyのものが使えそう
 
 ### pd.read_csv()/df.to_csv()
 
