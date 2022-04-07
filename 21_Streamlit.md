@@ -2,7 +2,7 @@
 
 ### 公式
 
-- 英：[Streamlit](https://streamlit.io/) | [doc](https://docs.streamlit.io/)
+- 英：[Streamlit](https://streamlit.io/) | [Documentation](https://docs.streamlit.io/)
 
 ### 一般サイト
 - datacamp(英):[Python Tutorial: Streamlit](https://www.datacamp.com/community/tutorials/streamlit) 👍 
