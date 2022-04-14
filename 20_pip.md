@@ -6,7 +6,7 @@
 
 ## pipコマンド
 
-### pip installコマンド用のproxy設定　
+### pip installコマンドのproxy設定　
 
 ```cmd
 # Windows環境の場合
@@ -46,7 +46,7 @@ export https_proxy=$PROXY
   pip download -d <download先> <パッケージ名>
   pip --proxy=<proxy.url> download -d <download先>　<パッケージ名>
 
-1-2. パッケージをローカルディレクトリにインストール
+6. パッケージをローカルディレクトリにインストール
  pip install <パッケージ名> -t <インストール先ディレクトリ>
  pip install pandas -t . # カレントディレクトリにインストール
  pip install pandas -t ./lib # ./libディレクトリにインストール
@@ -86,11 +86,11 @@ export https_proxy=$PROXY
   pip check
 ```
 
-### オフライン環境でのパッケージインストール
+## オフライン環境でのパッケージインストール
 
 ``` 
 # Step1. パッケージの取得
-# 　pip downloadでの実行例: 以下の様に必要ファイル一式(xxx.whl)が一括ダウンロードされる。
+# pip download実行例: 以下の様に必要ファイル一式(xxx.whl)が一括ダウンロードされる。
 $ pip download requests
 Collecting requests
   Using cached requests-2.24.0-py2.py3-none-any.whl (61 kB)
@@ -102,7 +102,8 @@ Collecting urllib3!=1.25.0,!=1.25.1,<1.26,>=1.21.1
 $ pip install --no-deps requests-2.24.0-py2.py3-none-any.whl
 $ pip install --no-deps urllib3-1.25.10-py2.py3-none-any.whl
 ```
-### Linux環境の一括インストールのスクリプト例：事前にパッケージをダウンロードしておくこと
+
+### Linux環境の一括インストールスクリプト例：事前にパッケージをダウンロードしておくこと
 
 ```bash
 #!/bin/sh
