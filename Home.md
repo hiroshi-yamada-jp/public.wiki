@@ -3,7 +3,8 @@
 - パッケージ管理：[[20_pip]] | [[20_pipenv_venv]] 
 - ライブラリ
   - GUI： [[21_Streamlit]] | [[21_PySimpleGUI]] |
-  - データ分析/BI/グラフ： [[21_Pandas]] | [[21_BI]] | [[21_Grpah]] 
+  - DB CRUD： [[21_sqlalchemy]] | 
+  - データ分析/グラフ： [[21_Pandas]] | [[21_BI]] | [[21_Grpah]] 
   - 機械学習/DeepLeran/AutoML：[[21_Scikitlearn]] | [[21_AutoML ]] | [[21_Kears_TesorFlow]]
 
 - Web Framework
