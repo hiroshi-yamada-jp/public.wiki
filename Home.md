@@ -5,7 +5,7 @@
 - ライブラリ
   - GUI： [[21_Streamlit]] | [[21_PySimpleGUI]] |
   - データ分析/BI/グラフ： [[21_Pandas]] | [[21_BI]] | [[21_Grpah]] 
-  - 機械学習/DeepLeran/AutoML：[[25_Scikitlearn]] | [[25_AutoML ]] | 
+  - 機械学習/DeepLeran/AutoML：[[25_Scikitlearn]] | [[21_AutoML ]] | 
 
 - Web Framework
   - FastAPI: [[22_FastAPI]] |  [[22_pydantic]] |
