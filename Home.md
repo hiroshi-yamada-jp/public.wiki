@@ -22,12 +22,14 @@
 - DEEP Learning: [[25_Kears_TesorFlow]] | 
  
 # 30番台：Java/Script/HTML/CSS
-- JS関係：[[31_JS/HTML/CSS]] |　[[31_xxx]] |
+- 全般：[[30_JS/HTML/CSS]] |　
+- React：[[31_JS/HTML/CSS]] |
+- Vue.js：[[32_JS/HTML/CSS]] |
 
 # 40番台：Other Program Language/Format
-- MarkDown：[[30_Markdown]] | [[30_PlantUML]] |
-- JS関係：[[31_JS/HTML/CSS]] |　[[31_xxx]] |
-- DB関係：[[32_SQL]] |　[[32_xxx]] |
+- MarkDown：[[40_Markdown]] | [[40_PlantUML]] |
+- SQL：[[41_SQL]] |　[[42_xxx]] |
+- PHP: [[42_PHP]]
 
 # 50番台：OS/Cloud/仮想環境/DB/WebServer
 - Windows：[[50_WinCommand]] |　[[50_WinTool]]  | [[50_WinTips]]  |
