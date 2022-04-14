@@ -13,9 +13,8 @@
   - django:  [[22_django]]  |
   - RestAPIガイド：[[22_RestAPI_Rule]] |
 
-## 25番：AI/機械学習/DeelLearning
-- AI全般:[[25_AI_General]] | 
-- DEEP Learning: [[25_Kears_TesorFlow]] | 
+- AI/機械学習/DeelLearning
+  - 全般:[[25_AI_General]] | [[25_Kears_TesorFlow]] | 
  
 # 30番台：JavaScript/HTML/CSS/HTTP
 - 全般：[[30_JS/HTML/CSS]] |　
