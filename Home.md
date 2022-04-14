@@ -5,6 +5,9 @@
 - ライブラリ
   - GUI： [[21_Streamlit]]　|　[[21_PySimpleGUI]] |
   - DB: [[21_sqlAlchemy]]
+  - データ分析/BI/グラフ： [[21_Pandas]] |　[[21_BI]] | [[21_Grpah]] 
+　- 機械学習：[[25_Scikitlearn]] | 
+
 - Web Framework
   - FastAPI: [[22_FastAPI]] |  [[22_pydantic]] |
   - Flask:  [[22_Flask]] | [[22_Flask-Restx]]
@@ -13,8 +16,6 @@
 
 ## 25番：AI/BI 機械学習・科学計算・統計
 - AI全般:[[25_AI_General]] | [[25_AutoML ]] | 
-- 関連ライブラリ： [[21_Pandas]] |　[[21_BI]] | [[21_Grpah]] 
-- 機械学習：[[25_Scikitlearn]] | 
 - DEEP Learning: [[25_Kears_TesorFlow]] | 
  
 # 30番台：Java/Script/HTML/CSS
