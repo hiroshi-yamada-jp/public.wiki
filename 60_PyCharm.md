@@ -57,7 +57,7 @@
   3. 変換したい改行コードを選択する
 ```
 
-### pycharmでstreamlitアプリを直接実行
+### pycharmからstreamlitアプリを直接実行
 ```txt
   1. 実行ファイルを選択　> 実行構成の変更　を選択
   2. インタープリタオプション欄に設定: `-m streamlit run`
