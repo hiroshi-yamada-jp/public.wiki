@@ -1,19 +1,14 @@
 # 20番台：Python関連
-
-### 全般情報
-- 全般・Tips：[[20_Python全般]] | [[20_PythonTips]] 
-- 実装：[[20_PythonCoding]] | [[20_PythonCoding2]]  | 
-- PIP関連：[[20_pip]] | [[20_pipenv_venv]] 
-- 21. ライブラリ
+  - 全般： [[20_Python全般]] | [[20_PythonTips]] | [[20_PythonCoding]] | [[20_PythonCoding2]] 
+  - PIP関連：[[20_pip]] | [[20_pipenv_venv]] 
+- 21番台：ライブラリ
   - GUI： [[21_Streamlit]]　|　[[21_PySimpleGUI]] |
   - DB: [[21_sqlAlchemy]]
-
-
-### 22番：Web/API Flame-Work
-- FastAPI: [[22_FastAPI]] |  [[22_pydantic]] |
-- Flask:  [[22_Flask]] | [[22_Flask-Restx]]
-- django:  [[22_django]]  |
-- RestAPI設計ガイド：[[22_RestAPI_Rule]] |
+- 22番台：Web Framework
+  - FastAPI: [[22_FastAPI]] |  [[22_pydantic]] |
+  - Flask:  [[22_Flask]] | [[22_Flask-Restx]]
+  - django:  [[22_django]]  |
+  - RestAPIガイド：[[22_RestAPI_Rule]] |
 
 ### 25番：AI/BI 機械学習・科学計算・統計
 - AI全般:[[25_AI_General]] | [[25_AutoML ]] | 
@@ -23,8 +18,8 @@
  
 # 30番台：Java/Script/HTML/CSS
 - 全般：[[30_JS/HTML/CSS]] |　
-- React：[[31_JS/HTML/CSS]] |
-- Vue.js：[[32_JS/HTML/CSS]] |
+- React：[[31_React]] |
+- Vue.js：[[32_Vue]] |
 
 # 40番台：Other Program Language/Format
 - MarkDown：[[40_Markdown]] | [[40_PlantUML]] |
