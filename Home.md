@@ -1,4 +1,4 @@
-# 20番台：Python関連
+# 20番台：Python
 - 全般: [[20_Python全般]] | [[20_PythonTips]] | [[20_PythonCoding]] | [[20_PyCharm]] | 
 - パッケージ管理：[[20_pip]] | [[20_pipenv_venv]] 
 - ライブラリ
