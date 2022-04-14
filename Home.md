@@ -5,7 +5,7 @@
 - ライブラリ
   - GUI： [[21_Streamlit]] | [[21_PySimpleGUI]] |
   - データ分析/BI/グラフ： [[21_Pandas]] | [[21_BI]] | [[21_Grpah]] 
-  - 機械学習/DeepLeran/AutoML：[[21_Scikitlearn]] | [[21_AutoML ]] | 
+  - 機械学習/DeepLeran/AutoML：[[21_Scikitlearn]] | [[21_AutoML ]] | [[21_Kears_TesorFlow]]
 
 - Web Framework
   - FastAPI: [[22_FastAPI]] |  [[22_pydantic]] |
@@ -14,7 +14,7 @@
   - RestAPIガイド：[[22_RestAPI_Rule]] |
 
 - AI/機械学習/DeelLearning
-  - 全般:[[25_AI_General]] | [[25_Kears_TesorFlow]] | 
+  - 全般:[[25_AI_General]] | 
  
 # 30番台：JavaScript/HTML/CSS/HTTP
 - 全般：[[30_JS/HTML/CSS]] |　
