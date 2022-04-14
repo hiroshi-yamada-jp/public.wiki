@@ -1,7 +1,8 @@
 # 20番台：Python関連
 - 全般
-  - [[20_Python全般]] | [[20_PythonTips]] | [[20_PythonCoding]] | [[20_PythonCoding2]] 
+  - [[20_Python全般]] | [[20_PythonTips]] | [[20_PythonCoding]] |
   - PIP：[[20_pip]] | [[20_pipenv_venv]] 
+
 - ライブラリ
   - GUI： [[21_Streamlit]] | [[21_PySimpleGUI]] |
   - データ分析/BI/グラフ： [[21_Pandas]] | [[21_BI]] | [[21_Grpah]] 
