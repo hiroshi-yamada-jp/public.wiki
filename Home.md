@@ -13,8 +13,7 @@
   - django:  [[22_django]]  |
   - RestAPIガイド：[[22_RestAPI_Rule]] |
 
-- AI/機械学習/DeelLearning
-  - 全般:[[25_AI_General]] | 
+- AI/機械学習/DeePLearning :[[25_AI_General]] | 
  
 # 30番台：JavaScript/HTML/CSS/HTTP
 - 全般：[[30_JS/HTML/CSS]] |　
