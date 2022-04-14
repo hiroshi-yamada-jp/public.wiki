@@ -58,12 +58,10 @@
 ```
 
 ### pycharmでstreamlitアプリを実行:python -m streamlit run xxxxを行う設定
-
 ```txt
-Step1. 実行ファイルを選択　> 実行構成の変更　を選択
-Step2. インタープリタオプション欄に設定: `-m streamlit run`
-上記設定は以下の実行と同じ意味になる
-`python -m streamlit run <file-name>`
+  1. 実行ファイルを選択　> 実行構成の変更　を選択
+  2. インタープリタオプション欄に設定: `-m streamlit run`
+    上記設定は右記と同じ意味になる：`python -m streamlit run <file-name>`
 ```
 
 ## Proxy環境での設定
