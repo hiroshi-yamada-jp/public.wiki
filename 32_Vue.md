@@ -6,6 +6,7 @@
 ## 参考情報
 - 入門文書
   - [初めてのReact「入門編」導入から基本まで](https://wk-partners.co.jp/homepage/blog/hpseisaku/javascript/react-start/)
+  - Qiita:[今から始めるReact入門 〜 React の基本](https://qiita.com/TsutomuNakamura/items/72d8cf9f07a5a30be048)
   - Zenn:[React入門するときに役に立つかもしれない #記事まとめ](https://zenn.dev/syuheifujita/articles/react_readable_code)
 
 ## インストール・初期設定
