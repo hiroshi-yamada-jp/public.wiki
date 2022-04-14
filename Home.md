@@ -27,10 +27,10 @@
 - PHP: [[42_PHP]] |
 
 # 50番台：OS/Cloud/仮想環境/DB/WebServer
-- Windows：[[50_WinCommand]] | [[50_WinTool]] | [[50_WinTips]] 
-- Linux/WSL： [[51_LinuxCommand]] | [[51_Linux_Tips]] | [[52_WSL2環境構築]] | [[52_WSL_Tips]]
-- Cloud：[[53_AWS]]　|　[[53_Azure]] |　[[53_GCP]] |
-- 仮想環境：[[55_Docker]] |
+- Windows：[[50_WinCommand]] | [[50_WinTool]] |
+- Linux/WSL： [[51_LinuxCommand]] | [[52_WSL2環境構築]] | [[52_WSL_Tips]]
+- Cloud/仮想環境：[[53_AWS]] | [[53_Azure]] | [[53_GCP]] | [[55_Docker]] |
+- WebServer: [[56_nginx]
 - DB系：　[[58_MongoDB]]　|　[[58_PostgreSQL]] |　[[58_MySQL]] |
 
 # 60番台：開発ツール・コミュニケーションツール
