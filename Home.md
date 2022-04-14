@@ -18,8 +18,7 @@
  
 # 30番台：JavaScript/HTML/CSS/HTTP
 - 全般：[[30_JS/HTML/CSS]] |　
-- React：[[31_React]] |
-- Vue.js：[[32_Vue]] |
+- JavaScript：[[31_React]] | [[32_Vue]] |
 
 # 40番台：Other Program Language/Format
 - MarkDown：[[40_Markdown]] | [[40_PlantUML]] |
