@@ -4,7 +4,6 @@
   - PIP：[[20_pip]] | [[20_pipenv_venv]] 
 - ライブラリ
   - GUI： [[21_Streamlit]]　|　[[21_PySimpleGUI]] |
-  - DB: [[21_sqlAlchemy]]
   - データ分析/BI/グラフ： [[21_Pandas]] |　[[21_BI]] | [[21_Grpah]] 
 　- 機械学習：[[25_Scikitlearn]] | 
 
