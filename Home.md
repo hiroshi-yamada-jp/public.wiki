@@ -30,8 +30,8 @@
 - Windows：[[50_WinCommand]] | [[50_WinTool]] |
 - Linux/WSL： [[51_LinuxCommand]] | [[52_WSL2環境構築]] | [[52_WSL_Tips]]
 - Cloud/仮想環境：[[53_AWS]] | [[53_Azure]] | [[53_GCP]] | [[53_Docker]] |
-- WebServer: [[56_nginx]
-- DB系：　[[58_MongoDB]]　|　[[58_PostgreSQL]] |　[[58_MySQL]] |
+- WebServer: [[57_nginx]] |
+- DB系：　[[58_MongoDB]]　| [[58_PostgreSQL]] | [[58_MySQL]] |
 
 # 60番台：開発ツール・コミュニケーションツール
 - 開発ツール:[[60_PyCharm]] | [[60_VSCode]] | [[60_Git]] | [[60_Curl]] | [[60_SSH]]  
