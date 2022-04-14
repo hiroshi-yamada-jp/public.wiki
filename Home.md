@@ -17,7 +17,7 @@
 - AI全般:[[25_AI_General]] | [[25_AutoML ]] | 
 - DEEP Learning: [[25_Kears_TesorFlow]] | 
  
-# 30番台：Java/Script/HTML/CSS
+# 30番台：JavaScript/HTML/CSS/HTTP
 - 全般：[[30_JS/HTML/CSS]] |　
 - React：[[31_React]] |
 - Vue.js：[[32_Vue]] |
