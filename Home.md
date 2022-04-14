@@ -21,7 +21,10 @@
 - 機械学習：[[25_Scikitlearn]] | 
 - DEEP Learning: [[25_Kears_TesorFlow]] | 
  
-# 30番台：Program Language/Format
+# 30番台：Java/Script/HTML/CSS
+- JS関係：[[31_JS/HTML/CSS]] |　[[31_xxx]] |
+
+# 40番台：Other Program Language/Format
 - MarkDown：[[30_Markdown]] | [[30_PlantUML]] |
 - JS関係：[[31_JS/HTML/CSS]] |　[[31_xxx]] |
 - DB関係：[[32_SQL]] |　[[32_xxx]] |
@@ -44,7 +47,7 @@
 |:---|:---|:---|
 | 10番台| - |Reserved|
 | 20番台| Python ||
-| 30番台| Program Language/Format ||
-| 40番台| - |Reserved|
+| 30番台| Java/Script/HTML/CSS ||
+| 40番台| Other Program Language/Format ||
 | 50番台| OS/Cloud/仮想環境 ||
 | 10番台| 開発Tool・コミュニケーションツール ||
