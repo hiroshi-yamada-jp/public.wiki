@@ -3,8 +3,8 @@
   - [[20_Python全般]] | [[20_PythonTips]] | [[20_PythonCoding]] | [[20_PythonCoding2]] 
   - PIP：[[20_pip]] | [[20_pipenv_venv]] 
 - ライブラリ
-  - GUI： [[21_Streamlit]]　|　[[21_PySimpleGUI]] |
-  - データ分析/BI/グラフ： [[21_Pandas]] |　[[21_BI]] | [[21_Grpah]] 
+  - GUI： [[21_Streamlit]] | [[21_PySimpleGUI]] |
+  - データ分析/BI/グラフ： [[21_Pandas]] | [[21_BI]] | [[21_Grpah]] 
   - 機械学習：[[25_Scikitlearn]] | 
 
 - Web Framework
