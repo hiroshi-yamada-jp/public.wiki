@@ -1,5 +1,5 @@
 # 20番台：Python関連
-- 全般: [[20_Python全般]] | [[20_PythonTips]] | [[20_PythonCoding]] |
+- 全般: [[20_Python全般]] | [[20_PythonTips]] | [[20_PythonCoding]] | [[20_PyCharm]] | 
 - パッケージ管理：[[20_pip]] | [[20_pipenv_venv]] 
 - ライブラリ
   - GUI： [[21_Streamlit]] | [[21_PySimpleGUI]] |
@@ -32,7 +32,7 @@
 - DB系：　[[58_MongoDB]]　| [[58_PostgreSQL]] | [[58_MySQL]] |
 
 # 60番台：開発ツール・コミュニケーションツール
-- 開発ツール:[[60_PyCharm]] | [[60_VSCode]] | [[60_Git]] | [[60_Curl]] | [[60_SSH]]  
+- 開発ツール:[[60_VSCode]] | [[60_Git]] | [[60_Curl]] | [[60_SSH]]  
 - チャット: [[65_Teams]] | [[65_Slack]] |
 
 # 備忘録
