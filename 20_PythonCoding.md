@@ -39,8 +39,9 @@ def get_int()  -> Optional[int]:  # 戻り値は、int or Noneのいずれか
 ```
 
 **参考**
-- Qiita:[型ヒントのお試し](https://qiita.com/terapyon/items/bd34763f78f2cb6f0131)
-- Qiita:[Pythonの型を完全に理解するためのtypingモジュール全解説(3.10対応)](https://qiita.com/nicco_mirai/items/5591c1c48b1422c324c9)
+- Qiita:[Pythonの型を完全に理解するためのtypingモジュール全解説(3.10対応)](https://qiita.com/nicco_mirai/items/5591c1c48b1422c324c9) : 3.10以降でつかえなくなるtypingなどの記述があり、内容が詳しい
+- Qiita:[型ヒントのお試し](https://qiita.com/terapyon/items/bd34763f78f2cb6f0131) : 少し古いが簡潔でわかりやすい
+
 
 ## クラス定義
 **要点** 
