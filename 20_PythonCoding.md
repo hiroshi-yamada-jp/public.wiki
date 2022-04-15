@@ -22,10 +22,10 @@
 from typing import List, Tuple, Dict
 from typing import Union, Optional, Any
 
-PY10 = False
 # UnionとOptionalの利用例
-hoge: Union[int, None]  # int or float or Noneを許容
-hoge: Optional[int]  # 上記と同じ意味
+val1: Optional[int] = 1  # int or Noneを許容
+val2: Union[int, None] = 1  # int or Noneを許容、Optional[int] と同じ意味
+val3: Union[int, float, None] = 1.0  # int or float,Noneを許容、Optional[int] と同じ意味
 
 
 def convert_to_int(val: Union[float, int, str]) -> Optional[int]:
@@ -42,6 +42,7 @@ def convert_to_int(val: Union[float, int, str]) -> Optional[int]:
 
 
 # Python 3.10以降で変る記述方法（将来は、Tuple / List / Dict / Set / FrozenSetは非サポートなる予定）
+PY10 = False
 if PY10:
     # Python 3.10以降の記述方法
     l1: list[int] = [1, 2, 3]  # int型のリスト
