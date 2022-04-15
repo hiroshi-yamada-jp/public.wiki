@@ -3,7 +3,6 @@
 **要点**
 - pyCharmのコードインスペクション機能で自動検査可能
 - 変数・関数名・メソッド名：小文字でスネークケース表記が原則。クラス名：キャメルケースが原則
-
 - PEP8スタイルガイド :[[日本語訳]](http://pep8-ja.readthedocs.io/ja/latest)
   | [コメント](https://pep8-ja.readthedocs.io/ja/latest/#id19)
   | [命名規約](https://pep8-ja.readthedocs.io/ja/latest/#id23)
@@ -15,8 +14,12 @@
 
 ## Type Hint(Typingモジュール）：変数や戻り値の型の記述方法
 **要点** :  Typingモジュールで型の拡張定義可能。参考文献参照　※　バージョンにより進化しているため、下記記載はPython3.8の例
-- 
-  -
+- Union 型: いずれかの型が設定される可能性があることを示す
+
+```python
+def get_xxx()  -> Union[float, int]:
+    return xx
+```
 -
 
 **参考**
