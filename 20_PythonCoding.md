@@ -13,10 +13,11 @@
 : 簡潔でわかりやすい
 
 ## Type Hint(Typingモジュール）：変数や戻り値の型の記述
-**要点** :  以下のような拡張した型定義可能　※　バージョンにより進化しているため、注意
+**要点** :  以下のような特殊な型定義も可能　※　バージョンにより進化しているため、注意
 - Any型：制約のない型を示す特別な型。すなわちどんな型でもOK
-- Optional 型: 指定の型 or Noneを、許容する型　※　下記例参照
-- Tuple / List / Dict / Set / FrozenSet: Python10以降は、組み込み型で以下のような指定が可能になるので、将来削除されるので極力、使わないこと
+- Optional 型: 指定型 or Noneを、許容する　※　下記例参照
+- Union 型: 指定の型のいずれかを許容する　※　下記例参照
+- Tuple / List / Dict / Set / FrozenSet: Python10以降は、組み込み型が拡張されこれらと同様な指定が可能になるので、将来削除予定　※　下記例参照
 
 ```python
 from typing import List, Tuple, Dict
