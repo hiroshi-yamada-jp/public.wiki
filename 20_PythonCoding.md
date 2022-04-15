@@ -12,19 +12,29 @@
 - Qiita: [Python命名規則（PEP8より)](https://qiita.com/shiracamus/items/bc3bdfc206b39e0a75b2)
 : 簡潔でわかりやすい
 
-## Type Hint(Typingモジュール）：変数や戻り値の型の記述方法
-**要点** :  Typingモジュールで型の拡張定義可能。参考文献参照　※　バージョンにより進化しているため、下記記載はPython3.8の例
-- Union 型: いずれかの型が設定される可能性があることを示す
-
+## Type Hint(Typingモジュール）：変数や戻り値の型の記述
+**要点** :  Typingモジュールで型の以下のような拡張定義可能　※　バージョンにより進化しているため、下記記載はPython3.8以降の例
+- Any型：制約のない型であることを示す特別な型。すなわちどんな型でもOK
+- Optional 型: 指定の型 or Noneを、許容する型　※　下記例参照
 ```python
-def get_xxx()  -> Union[float, int]:
+from typing import
+
+```
+- Union 型: 2つのいずれかの型を示す　※　下記例参照
+```python
+from typing import Union, Optional
+
+def get_number()  -> Union[float, int]:  # 戻り値は、int or floatのいずれ
+
+    return xx
+def get_int()  -> Optional[int]:  # 戻り値は、int or Noneのいずれか
+
     return xx
 ```
--
 
 **参考**
+- Qiita:[型ヒントのお試し](https://qiita.com/terapyon/items/bd34763f78f2cb6f0131)
 - Qiita:[Pythonの型を完全に理解するためのtypingモジュール全解説(3.10対応)](https://qiita.com/nicco_mirai/items/5591c1c48b1422c324c9)
-: 整理されており、わかりやすい
 
 ## クラス定義
 **要点** 
