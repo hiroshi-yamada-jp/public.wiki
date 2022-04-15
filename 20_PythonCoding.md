@@ -13,16 +13,22 @@
 : 簡潔でわかりやすい
 
 ## Type Hint(Typingモジュール）：変数や戻り値の型の記述
-**要点** :  Typingモジュールで型の以下のような拡張定義可能　※　バージョンにより進化しているため、下記記載はPython3.8以降の例
-- Any型：制約のない型であることを示す特別な型。すなわちどんな型でもOK
+**要点** :  以下のような拡張した型定義可能　※　バージョンにより進化しているため、注意
+- Any型：制約のない型を示す特別な型。すなわちどんな型でもOK
 - Optional 型: 指定の型 or Noneを、許容する型　※　下記例参照
-```python
-from typing import
+- Tuple / List / Dict / Set / FrozenSet: Python10以降は、組み込み型で以下のような指定が可能になるので、将来削除されるので極力、使わないこと
 
+```python
+# 以下の記述は、Python 3.10以降では利用可能となる
+list[int] = [1, 2, 3]　# int型の配列　Python 3.8の記載 List[int]
+tuple[int, int, int] = (1, 2, 3) # int型3つのタプル Python 3.8の記載 Tuple[int,int,int]
 ```
 - Union 型: 2つのいずれかの型を示す　※　下記例参照
 ```python
 from typing import Union, Optional
+
+hoge: Union[int, None]
+hoge: Optional[int]
 
 def get_number()  -> Union[float, int]:  # 戻り値は、int or floatのいずれ
 
