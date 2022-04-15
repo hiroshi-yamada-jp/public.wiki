@@ -1,6 +1,6 @@
 # 20番台：Python
 - 全般: [[20_Python全般]] | [[20_PythonTips]] | | [[20_PyCharm]] | 
-- Coding:[[20_PythonCoding]] | [20_TypeHint]]
+- Coding:[[20_PythonCoding]] | [[20_TypeHint]]
 - パッケージ管理：[[20_pip]] | [[20_pipenv_venv]] 
 - ライブラリ
   - GUI： [[21_Streamlit]] | [[21_PySimpleGUI]] |
