@@ -19,23 +19,49 @@
 - Tuple / List / Dict / Set / FrozenSet: Python10以降は、組み込み型で以下のような指定が可能になるので、将来削除されるので極力、使わないこと
 
 ```python
-# 以下の記述は、Python 3.10以降では利用可能となる
-list[int] = [1, 2, 3]　# int型の配列　Python 3.8の記載 List[int]
-tuple[int, int, int] = (1, 2, 3) # int型3つのタプル Python 3.8の記載 Tuple[int,int,int]
-```
-- Union 型: 2つのいずれかの型を示す　※　下記例参照
-```python
-from typing import Union, Optional
+from typing import List, Tuple, Dict
+from typing import Union, Optional, Any
 
-hoge: Union[int, None]
-hoge: Optional[int]
+PY10 = False
+# UnionとOptionalの利用例
+hoge: Union[int, None]  # int or float or Noneを許容
+hoge: Optional[int]  # 上記と同じ意味
 
-def get_number()  -> Union[float, int]:  # 戻り値は、int or floatのいずれ
 
-    return xx
-def get_int()  -> Optional[int]:  # 戻り値は、int or Noneのいずれか
+def convert_to_int(val: Union[float, int, str]) -> Optional[int]:
+    """入力内容を数値に変換する
+    Args:
+        val: 数値または数字文字列
+    Returns:
+        数値またはNone
+    """
+    try:
+        return (int(val))
+    except Exception:
+        return None
 
-    return xx
+
+# Python 3.10以降で変る記述方法（将来は、Tuple / List / Dict / Set / FrozenSetは非サポートなる予定）
+if PY10:
+    # Python 3.10以降の記述方法
+    l1: list[int] = [1, 2, 3]  # int型のリスト
+    l2: list[int | str] = [1, "abc", 3]  # int or str型のリスト
+    t1: tuple[int, int, int] = (1, 2, 3)  # int型3つのタプル
+    t2: tuple[int, ...] = (1, 2, 3)  # int型が複数あるタプル
+    d1: dict[str, int] = {"alice": 1, "bob": 2, "carol": 3}  # str型がkeyでint型をvalueとする辞書
+else:
+    # Python 3.8の記述方法(その1)
+    l1: List[int] = [1, 2, 3]  # int型のリスト
+    l2: List[int or str] = [1, "abc", 3]  # int or str型のリスト
+    t1: Tuple[int, int, int] = (1, 2, 3)  # int型3つのタプル
+    t2: Tuple[int, ...] = (1, 2, 3)  # int型が複数あるタプル
+    d1: Dict[str, int] = {"alice": 1, "bob": 2, "carol": 3}  # str型がkeyでint型をvalueとする辞書
+    # Python 3.8の記述方法(その2)※　厳密な指定を行わないようにする
+    l1: list = [1, 2, 3]  # int型のリスト
+    l2: list = [1, "abc", 3]  # int or str型のリスト
+    t1: tuple = (1, 2, 3)  # int型3つのタプル
+    t2: tuple = (1, 2, 3)  # int型が複数あるタプル
+    d1: dict = {"alice": 1, "bob": 2, "carol": 3}  # str型がkeyでint型をvalueとする辞書
 ```
 
 **参考**
