@@ -2,7 +2,7 @@
 - 全般: [[20_Python全般]] | [[20_PythonCoding]] | [[20_PythonTips]] | [[20_PyCharm]] | 
 - パッケージ管理：[[20_pip]] | [[20_pipenv_venv]] 
 - ライブラリ
-  - GUI： [[21_Streamlit]] | [[21_PySimpleGUI]] |
+  - GUI： [[21_Streamlit]] |[[21_PyWebIO]] | [[21_PySimpleGUI]] |
   - DB CRUD： [[21_sqlalchemy]] | 
   - データ分析/グラフ： [[21_Pandas]] | [[21_DataScience]] | [[21_Graph]] 
   - 機械学習/DeepLeran/AutoML：[[21_Scikitlearn]] | [[21_AutoML ]] | [[21_Kears_TesorFlow]]
