@@ -9,3 +9,6 @@
 ## 関連アプリ
 - Edior GUI:[streamlit_ace](https://github.com/okld/streamlit-ace)
 
+## Tips
+
+
