@@ -11,4 +11,6 @@
 
 ## Tips
 
+### pycharmからstreamlitアプリを直接実行する
+- [[]]
 
