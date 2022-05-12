@@ -1,14 +1,9 @@
-- 英：[Streamlit](https://streamlit.io/) | [Documentation](https://docs.streamlit.io/)
+## 公式
+- 英：[SQLAlchemy](https://www.sqlalchemy.org/) 
 
 ### 一般サイト
-- datacamp(英):[Python Tutorial: Streamlit](https://www.datacamp.com/community/tutorials/streamlit) 👍 
-- qiita：[Streamlit を用いたデータ分析アプリ制作](https://qiita.com/keisuke-ota/items/a18f158389f1585a9aa0)
-- [Python: Streamlit を使って手早く WebUI 付きのプロトタイプを作る](https://blog.amedama.jp/entry/streamlit-tutorial)
+- [Python の O/Rマッパー SQLAlchemy を使ったリレーショナルマッピング基本 4 パターン](https://momijiame.tumblr.com/post/27327972441/)
+- [pythonのORM：SQLAlchemy の基本的な使い方](https://takuya-1st.hatenablog.jp/entry/2017/03/29/002701)
 
-## 関連アプリ
-- Edior GUI:[streamlit_ace](https://github.com/okld/streamlit-ace)
 
 ## Tips
-
-### pycharmからstreamlitアプリを直接実行する
-- [[20_PyCharm]]参照
