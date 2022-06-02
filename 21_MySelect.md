@@ -1,4 +1,4 @@
-## 開発時のおすすめライブラリ
+## おすすめライブラリ
 
 ### Logging:loguru
 - loguru:[公式](https://loguru.readthedocs.io/en/stable/api/logger.html) 
