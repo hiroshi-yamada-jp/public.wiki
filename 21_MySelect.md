@@ -11,7 +11,8 @@
 
 ### Excel操作
 決め手はないがとりあえず以下を使う
-- op
+- openpyxl: Excel操作
+- panadas: Excelファイルのデータ集計、集計結果の書き込み
 
 ### APIサーバ
 制約がない場合は、FastAPIが現時点では一番便利、次点がFlask
