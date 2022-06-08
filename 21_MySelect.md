@@ -9,10 +9,12 @@
 -- 簡単かつ使いやすく、ログのファイル保存やカラー表示も装備
 -- FastApiやFlaskでの使い方も簡単
 
-### Excel操作
+### DB Crud for SQLite MySQL PostgreSQL
+
 決め手はないがとりあえず以下を使う
-- openpyxl: Excel操作
-- panadas: Excelファイルのデータ集計、集計結果の書き込み
+
+- sqlalchemy: 現時点では情報量が多く、色々と便利
+- peewee: 扱いやすそうだが情報量が少し足りない。自動で作成日。更新日も組み込みでは用意されていないらしい
 
 ### APIサーバ
 制約がない場合は、FastAPIが現時点では一番便利、次点がFlask
@@ -22,5 +24,9 @@
 -- SwageerUIで、テストクライアントの作成不要で動作確認が可能
 -- Flaskに比較的近いが、簡単かつ便利
 
+### Excel操作
+決め手はないがとりあえず以下を使う
+- openpyxl: Excel操作
+- panadas: Excelファイルのデータ集計、集計結果の書き込み
 
 
