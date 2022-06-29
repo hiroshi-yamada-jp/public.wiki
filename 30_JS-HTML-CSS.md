@@ -1,9 +1,9 @@
 # 総合サイト
 - [とほほのWWW入門](https://www.tohoho-web.com/www.htm)
+- MDM:[Top](https://developer.mozilla.org/ja/)
 
 ## HTML/CSS
-- MDM:[Top](https://developer.mozilla.org/ja/)
- | [HTML](https://developer.mozilla.org/ja/docs/Web/HTML)
+- MDM:[HTML](https://developer.mozilla.org/ja/docs/Web/HTML)
  | [CSS](https://developer.mozilla.org/ja/docs/Web/CSS)
 - [HTMLクイックリファレンス](http://www.htmq.com/) : HTML/CSS総合サイト
 
@@ -15,8 +15,7 @@
 
 
 ## JavaScript/JSON
-- MDM:[Top](https://developer.mozilla.org/ja/)
- | MDN:[JavaScript](https://developer.mozilla.org/ja/docs/Web/JavaScript)
+- MDN:[JavaScript](https://developer.mozilla.org/ja/docs/Web/JavaScript)
  | MDN:[JSON](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/JSON)
 - とほほ:[JSON入門](https://www.tohoho-web.com/ex/json.html) ：　わかりやすい
 
