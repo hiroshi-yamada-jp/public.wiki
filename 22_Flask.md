@@ -16,12 +16,12 @@
   - [WTForms(英)](https://wtforms.readthedocs.io/): WTForms本体
 
 - [Flask-Bootstrap(英)](https://pythonhosted.org/Flask-Bootstrap/)
-: FlaskでBootstrapをより簡単に利用可能にするライブラリ　<br> ※ Bootstrap利用が多少簡単になるかも？（必須レベルではない）
+: FlaskでBootstrapをより簡単に利用可能にするライブラリ　<br> ※ Bootstrap利用が多少簡単になる（必須レベルではない）
   - [Basic usage](https://pythonhosted.org/Flask-Bootstrap/basic-usage.html)
   - github:[flask-bootstrap](https://github.com/mbr/flask-bootstrap)
 
 - [Flask-SocketIO公式(英)](https://flask-socketio.readthedocs.io/)
-: FlaskでsocketIOをより簡単に利用可能にするライブラリ
+: FlaskでsocketIOをより簡単に利用可能になる
   - github:[Flask-SocketIO](https://github.com/miguelgrinberg/Flask-SocketIO)
   - [python-socketio](https://python-socketio.readthedocs.io/) : python-socketio本体
 
