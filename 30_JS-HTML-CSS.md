@@ -1,23 +1,23 @@
 # 総合サイト
-- MDM:[Top](https://developer.mozilla.org/ja/)
 - [とほほのWWW入門](https://www.tohoho-web.com/www.htm)
 - [HTMLクイックリファレンス](http://www.htmq.com/) : HTML/CSS総合サイト
 
 ## HTML/CSS
-- MDN:[HTML](https://developer.mozilla.org/ja/docs/Web/HTML)
-- MDN:[CSS](https://developer.mozilla.org/ja/docs/Web/CSS)
+- MDM:[Top](https://developer.mozilla.org/ja/)
+ | [HTML](https://developer.mozilla.org/ja/docs/Web/HTML)
+ | [CSS](https://developer.mozilla.org/ja/docs/Web/CSS)
 
 ## Bootstrap
-- 公式:[TOP](https://getbootstrap.jp/)
+- Bootstrap公式:[TOP](https://getbootstrap.jp/)
  | [Documents](https://getbootstrap.jp/docs/5.0/getting-started/introduction/)
  | [Examples](https://getbootstrap.jp/docs/5.0/examples/) 
 
 
 ## JavaScript/JSON
-- MDN:[JavaScript](https://developer.mozilla.org/ja/docs/Web/JavaScript)
-- MDN:[JSON](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/JSON)
-- とほほ:[JSON入門](https://www.tohoho-web.com/ex/json.html)
-：　わかりやすい
+- MDM:[Top](https://developer.mozilla.org/ja/)
+ | MDN:[JavaScript](https://developer.mozilla.org/ja/docs/Web/JavaScript)
+ | MDN:[JSON](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/JSON)
+- とほほ:[JSON入門](https://www.tohoho-web.com/ex/json.html) ：　わかりやすい
 
 ## HTTP
 - MDN:[HTTP](https://developer.mozilla.org/ja/docs/Web/HTTP)
