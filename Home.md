@@ -6,7 +6,8 @@
   - GUI： [[21_Streamlit]] |[[21_PyWebIO]] | [[21_PySimpleGUI]] |
   - DB CRUD： [[21_sqlalchemy]] | [[21_peewee]]
   - データ分析/グラフ： [[21_Pandas]] | [[21_DataScience]] | [[21_Graph]] 
-  - 機械学習/DeepLeran/AutoML：[[21_Scikitlearn]] | [[21_AutoML ]] | [[21_Kears_TesorFlow]]
+  - 機械学習/DP：[[21_Scikitlearn]] | [[21_Kears_TesorFlow]]
+  - AutoML：[[21_AutoML ]]
 
 - Web Framework
   - FastAPI: [[22_FastAPI]] |  [[22_pydantic]] |
