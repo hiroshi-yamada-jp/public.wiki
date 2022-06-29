@@ -17,19 +17,14 @@
 ## 参考記事
 
 ### 総合的な使い方
-- Zenn:[FastAPI入門](https://zenn.dev/sh0nk/books/537bb028709ab9)
-<br>入門本のWeb版。CRUDサンプルを含め一通りの記載が詳しく書いてある。
+- Zenn:[FastAPI入門](https://zenn.dev/sh0nk/books/537bb028709ab9): 入門本のWeb版。CRUDサンプルを含め一通りの記載が書いてある。
   - Zenn:[FastAPI を使い始める](https://buildersbox.corp-sansan.com/entry/2021/02/10/110000)
-- Zenn:[早引き FastAPI](https://zenn.dev/chanyou0311/articles/fast-api-intro)
-<br>よく使うパターンがわかりやすく書いてあり、参考になる
+  - Zenn:[早引き FastAPI](https://zenn.dev/chanyou0311/articles/fast-api-intro): よく使うパターンがわかりやすく、参考になる
 
 - Qiita:[[FastAPI] Python製のASGI Web フレームワーク FastAPIに入門する](https://qiita.com/bee2/items/75d9c0d7ba20e7a4a0e9)
-<br>一通りの使い方がかいてあり、参考になる
+ : 一通りの使い方がかいてあり、参考になる
 
 ### CRUDサンプルコード
-
-- Qiita:[FastAPIを使ってCRUD APIを作成する](https://qiita.com/t-iguchi/items/d01b24fed05db43fd0b8)
-<br>動作結果：未定。　postgersqlを使ったサンプル。それなりに詳しそう
 
 - Qiita:[FastAPI｜DB接続してCRUDするPython製APIサーバーを構築](https://qiita.com/mtitg/items/47770e9a562dd150631d)
 <br>動作結果：OK。　SQLiteを使ったシンプルなTodo CRUDサンプル。入門編としてわかりやすい。
