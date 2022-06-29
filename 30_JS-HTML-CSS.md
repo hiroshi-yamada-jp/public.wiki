@@ -1,6 +1,7 @@
 # 総合サイト
-- [とほほのWWW入門](https://www.tohoho-web.com/www.htm)
 - MDM:[Top](https://developer.mozilla.org/ja/)
+
+- [とほほのWWW入門](https://www.tohoho-web.com/www.htm)
 
 ## HTML/CSS
 - MDM:[HTML](https://developer.mozilla.org/ja/docs/Web/HTML)
