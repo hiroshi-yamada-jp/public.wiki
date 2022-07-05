@@ -25,6 +25,10 @@
   - github:[Flask-SocketIO](https://github.com/miguelgrinberg/Flask-SocketIO)
   - [python-socketio](https://python-socketio.readthedocs.io/) : python-socketio本体
 
+- [[Flask-RESTX公式(英）]](https://flask-restx.readthedocs.io/)
+: FlaskでSwagger UI付きのRestAPIが作成できる
+  - gitihub:[[flask-restx]](https://github.com/python-restx/flask-restx)
+
 ## 参考情報
 ### Flask基本・全般
 [たぬハック:「Flask」記事一覧](https://tanuhack.com/category/python/flask/)
