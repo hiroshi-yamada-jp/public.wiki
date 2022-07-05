@@ -16,17 +16,17 @@
   - [WTForms(英)](https://wtforms.readthedocs.io/): WTForms本体
 
 - [Flask-Bootstrap(英)](https://pythonhosted.org/Flask-Bootstrap/)
-: FlaskでBootstrapをより簡単に利用可能にするライブラリ　<br> ※ Bootstrap利用が多少簡単になる（必須レベルではない）
+: FlaskでBootstrapをより簡単に利用可能　<br> ※ Bootstrap利用が多少簡単になるレベルで、必須ではない
   - [Basic usage](https://pythonhosted.org/Flask-Bootstrap/basic-usage.html)
   - github:[flask-bootstrap](https://github.com/mbr/flask-bootstrap)
 
 - [Flask-SocketIO公式(英)](https://flask-socketio.readthedocs.io/)
-: FlaskでsocketIOをより簡単に利用可能になる
+: FlaskでsocketIOをより簡単に利用可能
   - github:[Flask-SocketIO](https://github.com/miguelgrinberg/Flask-SocketIO)
   - [python-socketio](https://python-socketio.readthedocs.io/) : python-socketio本体
 
-- [[Flask-RESTX公式(英）]](https://flask-restx.readthedocs.io/)
-: FlaskでSwagger UI付きのRestAPIが作成できる
+- [Flask-RESTX公式(英)](https://flask-restx.readthedocs.io/)
+: FlaskでSwagger UI付きのRestAPIが作成可能。FlaskベースでAPIを作る場合には、有力候補
   - gitihub:[[flask-restx]](https://github.com/python-restx/flask-restx)
 
 ## 参考情報
