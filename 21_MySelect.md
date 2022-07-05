@@ -29,4 +29,9 @@
 - openpyxl: Excel操作
 - panadas: Excelファイルのデータ集計、集計結果の書き込み
 
+### GUI
+TBD
+- HTMLベース: Pyscript / Brython: 実用にはもう少し待ったほうがよさそう
+- Pure Python: 
+
 
