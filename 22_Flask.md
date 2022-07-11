@@ -44,6 +44,7 @@ Qiita:
 : Flaskの基本理解に役に立つ。
 
 ### Flask-SQLAlchemy
+- [FLASK SQLAlchemyを使ってみる](https://mycodingjp.blogspot.com/2019/03/flask-sqlalchemy.html):有用
 - [Flask-SQLAlchemyの基本的な使い方](https://www.tcom242242.net/entry/%e3%83%a9%e3%82%a4%e3%83%96%e3%83%a9%e3%83%aa/flask-sqlalchemy%e3%81%ae%e5%9f%ba%e6%9c%ac%e7%9a%84%e3%81%aa%e4%bd%bf%e3%81%84%e6%96%b9%e3%80%82mysql%e3%82%92%e4%bd%bf%e3%81%84%e3%81%be%e3%81%99/)
 : Flask-SQLAlchemyを使ったCRUD操作をわかりやすく解説したサイト
 - [Flask + SQLAlchemyでDBの操作](https://blog.imind.jp/entry/2020/02/03/191237)
