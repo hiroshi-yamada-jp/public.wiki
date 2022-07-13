@@ -116,15 +116,23 @@ $ sudo gpasswd -a h-yamada sudo
 $ sudo deluser --remove-home xxxxx
 ```
 
-4. 現ユーザのパスワード更新
+4. ユーザのパスワード更新
 
 ```bash
-# 実行例
-$ sudo passwd
+# 実行例:自ユーザの更新
+$ passwd
+Enter new UNIX password: xxxxxx
+Retype new UNIX password: xxxxxx
+passwd: password updated successfully
+
+# 実行例:指定ユーザの更新
+$ sudo passwd <user-name>
 Enter new UNIX password: xxxxxx
 Retype new UNIX password: xxxxxx
 passwd: password updated successfully
 ```
+
+
 
 ## 日本語環境
 1. 日本語環境の設定
