@@ -1,4 +1,9 @@
+# poetry
+- 公式：[Doc](https://python-poetry.org/docs/)
+
+
 # venv
+
 - 公式：[venv:仮想環境の作成](https://docs.python.org/ja/3/library/venv.html)
 - Qiita:[venv: Python 仮想環境管理](https://qiita.com/fiftystorm36/items/b2fd47cf32c7694adc2e)
 
