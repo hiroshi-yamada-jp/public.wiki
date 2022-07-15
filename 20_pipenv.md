@@ -48,6 +48,8 @@ $ exit      # 仮想環境から抜け出す
 
 ## pipenvコマンド
 
+### 仮想環境関連
+
 ```bash
 # 仮想環境のパス名の確認
 $ pipenv --venv
@@ -57,6 +59,13 @@ $ pipenv --venv
 $ pipenv shell
 (py38_pipenv) $
 
+# 仮想環境から抜ける
+$ exit
+```
+
+### コマンド一覧
+
+```bash
 # ヘルプコマンド
 $ pipenv -h
 Usage Examples:
