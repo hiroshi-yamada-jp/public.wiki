@@ -2,6 +2,7 @@
 - 公式：[Doc](https://python-poetry.org/docs/)
 
 - [パッケージ管理のPoetryの使い方](https://self-methods.com/python-poetry/)
+: 情報が整理されており、わかりやすそう
 - Zenn:[Poetryをインストールして使ってみた](https://zenn.dev/rihito/articles/1b096b1f695f06)
 
 
