@@ -1,11 +1,9 @@
 # poetry
 - 公式：[Doc](https://python-poetry.org/docs/)
 
-- ゼロから学ぶPython [pipenv](https://rinatz.github.io/python-book/ch04-05-pipenv/)
-：初心者向けで分かりやすい
-- [最低限のpipenvの使い方](https://takake-blog.com/pipenv-how-to-use/)
-- Qiita:[Pipenvを使ったPython開発まとめ](https://qiita.com/y-tsutsu/items/54c10e0b2c6b565c887a) 
-: pyenv+pipenvの環境設定
+- [パッケージ管理のPoetryの使い方](https://self-methods.com/python-poetry/)
+- Zenn:[Poetryをインストールして使ってみた](https://zenn.dev/rihito/articles/1b096b1f695f06)
+
 
 ## 仮想環境の構築
 
