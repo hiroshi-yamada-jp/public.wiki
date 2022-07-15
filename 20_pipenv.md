@@ -93,6 +93,3 @@ Usage Examples:
    Use a lower-level pip command:
    $ pipenv run pip freeze
 ```
-
-
-
