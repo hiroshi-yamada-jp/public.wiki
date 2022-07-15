@@ -3,7 +3,7 @@
   | [ダウンロード](https://www.jetbrains.com/ja-jp/pycharm/download/)
   | [ガイド](https://pleiades.io/help/pycharm/quick-start-guide.html)
 
-## Pychrm設定Tips
+## Tips:Pychrm設定
 
 ### 日本語化[設定 > プラグイン] 
 ```
@@ -64,7 +64,7 @@
     上記設定は右記と同じ意味になる：`python -m streamlit run <file-name>`
 ```
 
-## Proxy環境での設定
+## Tips:Proxy環境における設定
 
 ### Proxy設定[設定> 外観 > システム設定]
 参考:PyCharm：[HTTP プロキシ](https://pleiades.io/help/pycharm/settings-http-proxy.html)
@@ -94,12 +94,12 @@ pip install fastapi[all],sqlalchemy
 venv\Scripts\deactivate.bat
 ```
 
-## Git連携
+## Tips:Git連携
 - [[Git リポジトリをセットアップする]](https://pleiades.io/help/pycharm/set-up-a-git-repository.html)
 - [[GitHub でホストされているプロジェクトを管理する]](https://pleiades.io/help/pycharm/manage-projects-hosted-on-github.html)
 
 
-## リモート環境のPythonインタプリタを使ってデバッグする方法
+## Tips:リモート環境のPythonインタプリタを使ってデバッグする方法　※ 有償バージョンのみ利用可能
 概略手順 ※ Pro版のみ利用可能
 
 1. リモートサーバのSSH接続設定：　リモートサーバとSSH接続を有効にする設定を行う
@@ -162,7 +162,7 @@ venv\Scripts\deactivate.bat
   3. 次に、アップロード先のメニューが表示されるので、アップロード先のサーバを選択する
 ```
 
-## Pipenv環境の構築
+## Tips:Pipenv環境の構築
 
 参考：
 - pycharm:[Pipenv 環境を構成する](https://pleiades.io/help/pycharm/pipenv.html)
