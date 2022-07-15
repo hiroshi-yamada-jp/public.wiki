@@ -8,9 +8,9 @@
 
 ## 仮想環境の構築
 
-### Linux環境
+### Linux環境　(Ubuntu18 or 20)
 
-#### Step1. pipenvインストール
+#### Step1. インストール
 ```bash
 sudo pip install pipenv  # 共通環境にインストールする場合、sudoで行うと色々と楽
 # pipenvコマンドの実行確認
@@ -25,7 +25,7 @@ cd python38    # pipenv環境用のディレクトリに移動
 pipenv --python 3.8
 ```
 
-#### Step3. 仮想環境で必要パッケージのインストール
+#### Step3. 仮想環境に必要パッケージをインストール
 
 ```bash
 # 仮想環境にはいり、パッケージをインストールする
@@ -46,7 +46,7 @@ $ pip install fastapi[all] # fastapiパッケージ一式を仮想環境にイ�
 $ exit      # 仮想環境から抜け出す
 ```
 
-## pipenvコマンド
+## コマンド
 
 ### 仮想環境関連
 
