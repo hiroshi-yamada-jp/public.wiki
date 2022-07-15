@@ -1,0 +1,89 @@
+# poetry
+- 公式：[Doc](https://python-poetry.org/docs/)
+
+
+TBD
+
+# pipenv
+- 公式：[Pipenv: 人間のためのPython開発ワークフロー](https://pipenv-ja.readthedocs.io/ja/translate-ja/)
+- ゼロから学ぶPython [pipenv](https://rinatz.github.io/python-book/ch04-05-pipenv/)
+：初心者向けで分かりやすい
+- [最低限のpipenvの使い方](https://takake-blog.com/pipenv-how-to-use/)
+- Qiita:[Pipenvを使ったPython開発まとめ](https://qiita.com/y-tsutsu/items/54c10e0b2c6b565c887a) 
+: pyenv+pipenvの環境設定
+
+### 仮想環境の初期設定手順
+
+#### Step1. pipenvインストール
+```bash
+sudo pip install pipenv  # 共通環境にインストールする場合、sudoで行うと色々と楽
+# pipenvコマンドの実行確認
+pipenv -h
+```
+
+#### Step2. 仮想環境構築　（ディレクトリを変えれば複数作成可能）
+```bash
+mkdir python38    # pipenv環境用のディレクトリを作成し、移動
+cd python38    # pipenv環境用のディレクトリに移動
+# 仮想環境の作成（3.8の環境を作成する場合）
+pipenv --python 3.8
+```
+
+#### Step3. 仮想環境で必要パッケージのインストール
+
+```bash
+# 仮想環境にはいり、パッケージをインストールする
+cd [xxx]
+pipenv shell
+# パターン1. pipenv を使ってPythonパッケージを個別インストール
+# pipenv を使ってパッケージをインストールするとPipfileにパッケージが追加される
+$ pipenv install [pkg-name]
+$ pipenv install -r ./requirements.txt　# requirements.txtからの一括インストール
+
+# パターン2. Pipfile/Pipfile.lockファイルから動作環境を構築
+$ pipenv install　# Pipfileファイルから動作環境を再現
+$ pipenv sync # Pipfile.lockファイルから動作環境を再現する場合
+
+# パターン3. 仮想環境を有効にして通常のpipコマンドでインストールする
+$ pipenv shell　# 仮想環境を有効にする
+$ pip install fastapi[all] # fastapiパッケージ一式を仮想環境にインストール
+$ exit      # 仮想環境から抜け出す
+```
+
+### よく使うpipenvコマンド
+```bash
+# 仮想環境のパス名の確認
+$ pipenv --venv
+/home/..../py38_pipenv-R1DvS6hf
+
+# 仮想環境にはいる
+$ pipenv shell
+(py38_pipenv) $
+
+# ヘルプコマンド
+$ pipenv -h
+Usage Examples:
+   Create a new project using Python 3.7, specifically:
+   $ pipenv --python 3.7
+
+   Remove project virtualenv (inferred from current directory):
+   $ pipenv --rm
+
+   Install all dependencies for a project (including dev):
+   $ pipenv install --dev
+
+   Create a lockfile containing pre-releases:
+   $ pipenv lock --pre
+
+   Show a graph of your installed dependencies:
+   $ pipenv graph
+
+   Check your installed dependencies for security vulnerabilities:
+   $ pipenv check
+
+   Install a local setup.py into your virtual environment/Pipfile:
+   $ pipenv install -e .
+
+   Use a lower-level pip command:
+   $ pipenv run pip freeze
+```
