@@ -46,7 +46,8 @@ $ pip install fastapi[all] # fastapiパッケージ一式を仮想環境にイ�
 $ exit      # 仮想環境から抜け出す
 ```
 
-### よく使うpipenvコマンド
+## pipenvコマンド
+
 ```bash
 # 仮想環境のパス名の確認
 $ pipenv --venv
