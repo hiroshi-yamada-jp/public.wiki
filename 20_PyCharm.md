@@ -8,7 +8,7 @@
 ### 日本語化[設定 > プラグイン] 
 ```
   1. 設定 > プラグイン を選択
-  2. 検索窓で'japan'を入力し、'japanease Language Pack'をインストールする。
+  2. 検索窓で'japan'を入力し、'japanease Language Pack'をインストール
 ```
 
 ### エンコードタイプ設定[設定 > エディター > ファイル・エンコーディング]
@@ -94,14 +94,12 @@ pip install fastapi[all],sqlalchemy
 venv\Scripts\deactivate.bat
 ```
 
-
 ## Git連携
 - [[Git リポジトリをセットアップする]](https://pleiades.io/help/pycharm/set-up-a-git-repository.html)
 - [[GitHub でホストされているプロジェクトを管理する]](https://pleiades.io/help/pycharm/manage-projects-hosted-on-github.html)
 
-### リモートサーバの設定
 
-#### リモート環境のPythonインタプリタを使ってデバッグする方法
+## リモート環境のPythonインタプリタを使ってデバッグする方法
 概略手順 ※ Pro版のみ利用可能
 
 1. リモートサーバのSSH接続設定：　リモートサーバとSSH接続を有効にする設定を行う
@@ -164,7 +162,7 @@ venv\Scripts\deactivate.bat
   3. 次に、アップロード先のメニューが表示されるので、アップロード先のサーバを選択する
 ```
 
-### Pipenv環境の構築
+## Pipenv環境の構築
 
 参考：
 - pycharm:[Pipenv 環境を構成する](https://pleiades.io/help/pycharm/pipenv.html)
