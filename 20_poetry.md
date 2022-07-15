@@ -4,8 +4,9 @@
 - [パッケージ管理のPoetryの使い方](https://self-methods.com/python-poetry/)
 : 情報が整理されており、わかりやすそう
 
-- Zenn
-  - [Poetryをインストールして使ってみた](https://zenn.dev/rihito/articles/1b096b1f695f06)
+- Zenn:[Poetry実践入門](https://zenn.dev/t4aru/articles/fdc73127b895a5)
+: 応用的な記載が使えそう
+- Zenn:[Poetryをインストールして使ってみた](https://zenn.dev/rihito/articles/1b096b1f695f06)
 
 
 ## 仮想環境の構築
