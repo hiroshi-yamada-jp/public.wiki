@@ -6,7 +6,9 @@
 - Qiita:[Pipenvを使ったPython開発まとめ](https://qiita.com/y-tsutsu/items/54c10e0b2c6b565c887a) 
 : pyenv+pipenvの環境設定
 
-### 仮想環境の設定手順
+## 仮想環境の構築
+
+### Linux環境
 
 #### Step1. pipenvインストール
 ```bash
