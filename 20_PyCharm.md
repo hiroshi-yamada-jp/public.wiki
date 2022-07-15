@@ -179,4 +179,4 @@ venv\Scripts\deactivate.bat
 ## FAQ
 
 ### Q. import文で自作モジュール内のファイルが認識されずにimportエラーになる。
-Ans. 該当パッケージに`__init__.py`を追加して実行する
+Ans. 該当パッケージに`__init__.py`を追加し、再実行してみる
