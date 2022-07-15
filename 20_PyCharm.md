@@ -98,6 +98,20 @@ venv\Scripts\deactivate.bat
 - [[Git リポジトリをセットアップする]](https://pleiades.io/help/pycharm/set-up-a-git-repository.html)
 - [[GitHub でホストされているプロジェクトを管理する]](https://pleiades.io/help/pycharm/manage-projects-hosted-on-github.html)
 
+## Tips:Pipenv環境の構築
+
+参考：
+- pycharm:[Pipenv 環境を構成する](https://pleiades.io/help/pycharm/pipenv.html)
+- Qiita: [Windows環境でPycharmにPipenvをセットアップ](https://qiita.com/mairu/items/879ceaafcdce6e5e2e3e)
+
+```
+<要点>
+  1. Pipenvをインストールする。 (pip install pipenv)
+  2. Pipenvのパスを通す(Path変数に環境変数を追加する)
+　　　`例：　C:\Users\xxxx\AppData\Local\Programs\Python\Python38\Scripts\`
+  3. pycharmで新規プロジェクトダイアログでpipenv を設定する 
+```
+
 
 ## Tips:リモート環境のPythonインタプリタを使ってデバッグする方法　※ 有償バージョンのみ利用可能
 概略手順 ※ Pro版のみ利用可能
@@ -162,16 +176,7 @@ venv\Scripts\deactivate.bat
   3. 次に、アップロード先のメニューが表示されるので、アップロード先のサーバを選択する
 ```
 
-## Tips:Pipenv環境の構築
+## FAQ
 
-参考：
-- pycharm:[Pipenv 環境を構成する](https://pleiades.io/help/pycharm/pipenv.html)
-- Qiita: [Windows環境でPycharmにPipenvをセットアップ](https://qiita.com/mairu/items/879ceaafcdce6e5e2e3e)
-
-```
-<要点>
-  1. Pipenvをインストールする。 (pip install pipenv)
-  2. Pipenvのパスを通す(Path変数に環境変数を追加する)
-　　　`例：　C:\Users\xxxx\AppData\Local\Programs\Python\Python38\Scripts\`
-  3. pycharmで新規プロジェクトダイアログでpipenv を設定する 
-```
+### Q. import文で自作モジュール内のファイルが認識されないずにエラーになる場合がある。
+Ans. 該当パッケージに<pre>__init__.py</pre>を追加して実行する
