@@ -46,10 +46,7 @@ $ poetry update pip # pipの更新
 
 ## コマンド
 
-
-
 ```bash
-# ヘルプコマンド
 $ poetry --help
 Poetry version 1.1.14
 
@@ -95,5 +92,5 @@ AVAILABLE COMMANDS
   update                 Update the dependencies as according to the pyproject.toml file.
   version                Shows the version of the project or bumps it when a valid bump rule is provided.
 
-hyamada@nict-dev:~/python10$
+$
 ```
