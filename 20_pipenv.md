@@ -1,9 +1,3 @@
-# poetry
-- 公式：[Doc](https://python-poetry.org/docs/)
-
-
-TBD
-
 # pipenv
 - 公式：[Pipenv: 人間のためのPython開発ワークフロー](https://pipenv-ja.readthedocs.io/ja/translate-ja/)
 - ゼロから学ぶPython [pipenv](https://rinatz.github.io/python-book/ch04-05-pipenv/)
@@ -12,7 +6,7 @@ TBD
 - Qiita:[Pipenvを使ったPython開発まとめ](https://qiita.com/y-tsutsu/items/54c10e0b2c6b565c887a) 
 : pyenv+pipenvの環境設定
 
-### 仮想環境の初期設定手順
+### 仮想環境の設定手順
 
 #### Step1. pipenvインストール
 ```bash
