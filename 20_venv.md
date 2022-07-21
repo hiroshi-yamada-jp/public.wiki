@@ -37,14 +37,15 @@ pyenv install 3.7.13
 
 ```bash
 # パターン#1: 現シェルで使用するPythonのバージョンを設定する場合
-pyenv shell 3.7.13
-python -V
+$ python3 -V
+Python 3.8.10　 # <-- 起動直後のpython3のバージョン
+$ pyenv shell 3.7.13
+$ python3 -V
+Python 3.7.13 　<-- 変更後のpython3のバージョン
 # パターン#2: カレントディレクトリ以下で使用するPythonのバージョンを設定する場合
 pyenv local  3.7.13
-python -V
 # パターン#3: 全てのシェルで使用するPythonのバージョンを設定する場合
 pyenv global 3.7.13
-python -V
 ```
 
 
