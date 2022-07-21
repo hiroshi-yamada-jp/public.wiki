@@ -1,9 +1,7 @@
 ## venv
 - 公式：[venv: 人間のためのPython開発ワークフロー](https://docs.python.org/ja/3/library/venv.html)
 
-## 仮想環境の構築
-
-### Linux環境　(WSL2 ubuntu20.4)
+## Linux環境での環境構築　(WSL2 ubuntu20.4)
 
 #### Step1. インストール
 ```bash
