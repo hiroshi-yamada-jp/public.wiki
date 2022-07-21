@@ -2,6 +2,7 @@
 - 公式：[venv: 人間のためのPython開発ワークフロー](https://docs.python.org/ja/3/library/venv.html)
 
 ## Linux環境での環境構築　(WSL2 ubuntu20.4)
+- [pyenv で複数バージョンを管理する 【Ubuntu】](https://ai-can-fly.hateblo.jp/entry/how-to-use-pyenv)
 
 #### Step1. インストール
 ```bash
