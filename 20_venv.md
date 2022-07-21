@@ -1,89 +1,42 @@
 ## venv
 - 公式：[venv: 人間のためのPython開発ワークフロー](https://docs.python.org/ja/3/library/venv.html)
 
-## Linux環境での環境構築　(WSL2 ubuntu20.4)
-- [pyenv で複数バージョンを管理する 【Ubuntu】](https://ai-can-fly.hateblo.jp/entry/how-to-use-pyenv)
+### 参考資料
+- 1: [pyenv で複数バージョンを管理する 【Ubuntu】](https://ai-can-fly.hateblo.jp/entry/how-to-use-pyenv)
+: とても親切で分かりやすい
 
-#### Step1. インストール
+
+## Linux環境での環境構築　(WSL2 ubuntu 20.4での実施結果)
+
+#### Step1. venvインストール
+参考資料1の記載手順通りでOK
+
 ```bash
-sudo pip install pipenv  # 共通環境にインストールする場合、sudoで行うと色々と楽
-# pipenvコマンドの実行確認
-pipenv -h
+# 1. pyenv のソースコードを clone
+git clone https://github.com/pyenv/pyenv.git ~/.pyenv
+# 2. 環境変数を定義
+echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.bashrc
+echo 'export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.bashrc
+# 3. pyenv 初期化処理を .bashrc へ追記
+echo -e 'if command -v pyenv 1>/dev/null 2>&1; then\n  eval "$(pyenv init -)"\nfi' >> ~/.bashrc
+source ~/.bashrc
 ```
 
-#### Step2. 仮想環境構築　（ディレクトリを変えれば複数作成可能）
+#### Step2. 指定バージョンのPythonインストール
 ```bash
-mkdir python38    # pipenv環境用のディレクトリを作成し、移動
-cd python38    # pipenv環境用のディレクトリに移動
-# 仮想環境の作成（3.8の環境を作成する場合）
-pipenv --python 3.8
+# 1. 事前に必要パッケージをインストールする
+sudo apt update ; sudo apt upgrade -y
+sudo apt install build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev tk-dev libffi-dev liblzma-dev libgdbm-dev libdb-dev
+# 2. venvでインストール可能なPythonバージョン一覧を確認
+pyenv install --list
+# 3. Python の指定バージョンをインストール(3.7の最新バージョンを使う場合）※anaconda等も利用可能
+pyenv install 3.7.13
 ```
 
 #### Step3. 仮想環境に必要パッケージをインストール
 
 ```bash
-# 仮想環境にはいり、パッケージをインストールする
-cd [xxx]
-pipenv shell
-# パターン1. pipenv を使ってPythonパッケージを個別インストール
-# pipenv を使ってパッケージをインストールするとPipfileにパッケージが追加される
-$ pipenv install [pkg-name]
-$ pipenv install -r ./requirements.txt　# requirements.txtからの一括インストール
 
-# パターン2. Pipfile/Pipfile.lockファイルから動作環境を構築
-$ pipenv install　# Pipfileファイルから動作環境を再現
-$ pipenv sync # Pipfile.lockファイルから動作環境を再現する場合
-
-# パターン3. 仮想環境を有効にして通常のpipコマンドでインストールする
-$ pipenv shell　# 仮想環境を有効にする
-$ pip install fastapi[all] # fastapiパッケージ一式を仮想環境にインストール
-$ exit      # 仮想環境から抜け出す
 ```
 
 ## コマンド
-
-### 仮想環境関連
-
-```bash
-# 仮想環境のパス名の確認
-$ pipenv --venv
-/home/..../py38_pipenv-R1DvS6hf
-
-# 仮想環境にはいる
-$ pipenv shell
-(py38_pipenv) $
-
-# 仮想環境から抜ける
-$ exit
-```
-
-### コマンド一覧
-
-```bash
-# ヘルプコマンド
-$ pipenv -h
-Usage Examples:
-   Create a new project using Python 3.7, specifically:
-   $ pipenv --python 3.7
-
-   Remove project virtualenv (inferred from current directory):
-   $ pipenv --rm
-
-   Install all dependencies for a project (including dev):
-   $ pipenv install --dev
-
-   Create a lockfile containing pre-releases:
-   $ pipenv lock --pre
-
-   Show a graph of your installed dependencies:
-   $ pipenv graph
-
-   Check your installed dependencies for security vulnerabilities:
-   $ pipenv check
-
-   Install a local setup.py into your virtual environment/Pipfile:
-   $ pipenv install -e .
-
-   Use a lower-level pip command:
-   $ pipenv run pip freeze
-```
