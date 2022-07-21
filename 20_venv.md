@@ -3,13 +3,13 @@
 
 ### 参考資料
 - 1: [pyenv で複数バージョンを管理する 【Ubuntu】](https://ai-can-fly.hateblo.jp/entry/how-to-use-pyenv)
-: とても親切で分かりやすい
+: とても丁寧で分かりやすい
 
 
 ## Linux環境での環境構築　(WSL2 ubuntu 20.4での実施結果)
+- 参考資料1の記載手順通りでOK
 
 #### Step1. venvインストール
-参考資料1の記載手順通りでOK
 
 ```bash
 # 1. pyenv のソースコードを clone
@@ -24,7 +24,7 @@ source ~/.bashrc
 
 #### Step2. 指定バージョンのPythonインストール
 ```bash
-# 1. 事前に必要パッケージをインストールする
+# 1. 事前にビルドに必要なパッケージをインストール　※　初回のみ
 sudo apt update ; sudo apt upgrade -y
 sudo apt install build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev tk-dev libffi-dev liblzma-dev libgdbm-dev libdb-dev
 # 2. venvでインストール可能なPythonバージョン一覧を確認
@@ -33,10 +33,22 @@ pyenv install --list
 pyenv install 3.7.13
 ```
 
-#### Step3. 仮想環境に必要パッケージをインストール
+#### Step3. インストールしたpythonを利用する
 
 ```bash
-
+# パターン#1: 現シェルで使用するPythonのバージョンを設定する場合
+pyenv shell 3.7.13
+python -V
+# パターン#2: カレントディレクトリ以下で使用するPythonのバージョンを設定する場合
+pyenv local  3.7.13
+python -V
+# パターン#3: 全てのシェルで使用するPythonのバージョンを設定する場合
+pyenv global 3.7.13
+python -V
 ```
 
+
 ## コマンド
+- 参考資料1を参照
+
+
