@@ -1,6 +1,6 @@
 # 20番台：Python
 - 全般: [[20_Python全般]] | [[20_PythonCoding]] | [[20_PythonTips]] | [[20_PyCharm]] | 
-- パッケージ管理：[[20_pip]] | [[20_pipenv]] | [[20_poetry]] 
+- パッケージ管理：[[20_pip]] | [[20_pipenv]] | [[20_poetry]] | [[20_venv]] 
 - ライブラリ
   - 一般: [[21_MySelect]]
   - GUI： [[21_Streamlit]] |[[21_PyWebIO]] | [[21_PySimpleGUI]] | [[21_Pyscript]] 
