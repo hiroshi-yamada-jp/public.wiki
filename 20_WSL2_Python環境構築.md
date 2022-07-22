@@ -1,5 +1,5 @@
 ## WSL Ubuntu2x.4 LTS の環境構築
-- Ubuntu20.4 LTS@2022/02実施
+- Ubuntu20.4 LTS@2022/07更新
 - Ubuntu22.4 LTS@2022/06実施
 
 ### 参考文献
