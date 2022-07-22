@@ -36,6 +36,12 @@ xxxx  --help or  -h
 
 ### passwd: passwordを変更する
 
+### ディレクトリ操作
+1. ディレクトリの強制削除
+```bash
+rm -rf <directory-name>
+```
+
 --------------------------
 ## パッケージ管理
 - 便利:[「apt-get」はもう古い？新しい「apt」コマンドを使ったUbuntuのパッケージ管理](https://linuxfan.info/package-management-ubuntu)
