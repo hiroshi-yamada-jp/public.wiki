@@ -32,15 +32,12 @@ xxxx  --help or  -h
 
 ### sudoコマンドのオプション
 -[【 sudo 】コマンド――スーパーユーザー（rootユーザー）の権限でコマンドを実行する](https://atmarkit.itmedia.co.jp/ait/articles/1611/28/news036.html)
-- sudo -E: 現在の環境変数を保持してコマンドを実行する　例: sudo-E pip install xxx
+- sudo -E: 現在の環境変数を保持してコマンドを実行: sudo-E pip install xxx
 
 ### passwd: passwordを変更する
 
 ### ディレクトリ操作
-1. ディレクトリの強制削除
-```bash
-rm -rf <directory-name>
-```
+1. ディレクトリの強制削除: $ rm -rf <directory-name>
 
 --------------------------
 ## パッケージ管理
