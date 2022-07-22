@@ -27,7 +27,7 @@ Step2. Windows StoreからUbuntu20.4 or 22.4をインストール
 \\wsl$
 ```
 
-3. proxyの設定（必要な場合）:/etc/apt/apt.confを作成し、以下を記載
+3. proxyの設定:/etc/apt/apt.confを作成し、以下を記載(必要に応じて実施)
 ```
 Acquire::http::proxy "http://id:pass@proxysrv:port/";
 Acquire::https::proxy "https://id:pass@proxysrv:port/";
