@@ -32,12 +32,16 @@ Step2. Windows StoreからUbuntu20.4 or 22.4をインストール
 Acquire::http::proxy "http://id:pass@proxysrv:port/";
 Acquire::https::proxy "https://id:pass@proxysrv:port/";
 ```
+
 4. パッケージ更新
 ```bash
 # アップグレード可能な全パッケージの一括更新　少し時間がかかるかも
 sudo apt update && sudo apt upgrade -y
+# 各種ビルド環境で使うパッケージの事前インストール
+sudo apt update
+sudo apt install build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev tk-dev libffi-dev liblzma-dev libgdbm-dev libdb-dev
 # 不要となったパッケージの削除
-sudo apt autoremove
+sudo apt autoremove -y
 ```
 
 5. shell環境の設定
