@@ -17,17 +17,7 @@ dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all
 PCを再起動するかどうか問い合わせがある場合、Yを入力し、再起動する。
 ```
 Step2. Windows StoreからUbuntu20.4 or 22.4をインストール
-
-Step2別方法. コマンドで行う場合は、以下の手順となる
-
-```cmd
-1. powershellを起動する
-2. Ubuntu 20.04をダウンロードする
-Invoke-WebRequest -Uri https://aka.ms/wslubuntu2004 -OutFile Ubuntu2004.appx -UseBasicParsing
-3. powershellを**管理者モード**で起動し、ダウンロードしたファイルがあるディレクトリに移動する
-4. ダウンロードしたファイルをインストールする
-Add-AppxPackage .\Ubuntu.appx
-```
+コマンドで行う場合は、Tips記述を参照
 
 ### WSL Ubuntus初期設定
 
