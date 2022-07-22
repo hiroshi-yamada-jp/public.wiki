@@ -1,6 +1,6 @@
 # 20番台：Python
 - 全般: [[20_Python全般]] | [[20_PythonCoding]] | [[20_PythonTips]] | [[20_PyCharm]] | 
-- 環境構築: [[20_Python全般]] 
+- 環境構築: [[20_WSL2_Python環境構築]] 
 
 - パッケージ管理：[[20_pip]] | [[20_pipenv_venv]] | [[20_poetry]] |
 - ライブラリ
