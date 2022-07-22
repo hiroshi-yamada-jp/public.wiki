@@ -6,9 +6,9 @@
 - [windowsでのpython開発環境構築例（wsl2, vscode, pipenv）](https://qiita.com/imasaaki/items/25694783ae50dd66303e)
 - [WSL2上のUbuntuで最初にする作業まとめ](https://qiita.com/nab/items/18b5b6092ae0fc31a457)
 
-### Ubuntuの初期設定
+### WSL Ubuntuインストール
 
-0. WSL2の実行環境の設定(WSLと仮想マシンのイネーブルを未設定の場合、実施)
+Step1. WSL2の実行環境の設定(WSLと仮想マシンのイネーブルを未設定の場合、実施)
 ```powershell
 # powershellを管理者モードで起動し、以下のコマンドでWSLを有効化
 dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
@@ -16,8 +16,21 @@ dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux 
 dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all
 PCを再起動するかどうか問い合わせがある場合、Yを入力し、再起動する。
 ```
+Step2. Windows StoreからUbuntu20.4 or 22.4をインストール
 
-1. Windows StoreからUbuntu20.4 or 22.4をインストール
+Step2別方法. コマンドで行う場合は、以下の手順となる
+
+```cmd
+1. powershellを起動する
+2. Ubuntu 20.04をダウンロードする
+Invoke-WebRequest -Uri https://aka.ms/wslubuntu2004 -OutFile Ubuntu2004.appx -UseBasicParsing
+3. powershellを**管理者モード**で起動し、ダウンロードしたファイルがあるディレクトリに移動する
+4. ダウンロードしたファイルをインストールする
+Add-AppxPackage .\Ubuntu.appx
+```
+
+### WSL Ubuntus初期設定
+
 2. Ubuntuを起動　※　初回はユーザとパスワードを設定
 3. proxyの設定（必要な場合）:/etc/apt/apt.confを作成し、以下を記載
 ```
@@ -49,8 +62,6 @@ pip -V
 # 4. pipを最新版に更新する
 sudo pip install -U pip
 ```
-
-
 
 ### 仮想環境構築:venvのケース
 
