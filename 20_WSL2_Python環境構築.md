@@ -79,11 +79,11 @@ deactivate　　　# 仮想環境に入った状態で行う
 ```cmd
 1. powershellを起動する
 2. Ubuntu 20.04をダウンロードする
-Invoke-WebRequest -Uri https://aka.ms/wslubuntu2004 -OutFile Ubuntu.appx -UseBasicParsing
+Invoke-WebRequest -Uri https://aka.ms/wslubuntu2004 -OutFile Ubuntu2004.appx -UseBasicParsing
 3. powershellを**管理者モード**で起動する
 4. ダウンロードしたファイルがあるディレクトリに移動する
 5. ダウンロードしたファイルをインストールする
-Add-AppxPackage .\Ubuntu.appx
+Add-AppxPackage .\Ubuntu2004.appx
 ```
 
 ### 別バージョンのPythonをシステムに追加インストールする方法
