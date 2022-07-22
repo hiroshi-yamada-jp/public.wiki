@@ -58,8 +58,6 @@ sudo apt install -y python3-pip
 # 3. pip(pip3)のバージョン確認
 which pip3 or pip
 pip -V
-# 4. pipを最新版に更新する
-sudo pip install -U pip
 ```
 
 ### 仮想環境構築:venvのケース
