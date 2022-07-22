@@ -17,7 +17,7 @@ dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all
 PCを再起動するかどうか問い合わせがある場合、Yを入力し、再起動する。
 ```
 Step2. Windows StoreからUbuntu20.4 or 22.4をインストール
-コマンドで行う場合は、Tips記述を参照
+- powershellを使ってコマンドで行う場合は、Tips記述を参照
 
 ### WSL Ubuntus初期設定
 
