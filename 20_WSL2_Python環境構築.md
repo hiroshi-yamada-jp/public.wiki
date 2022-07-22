@@ -45,7 +45,7 @@ sudo apt autoremove -y
 ```
 
 5. shell環境の設定
-5-1 .bash_aliasesを作成し、aliasを追加(必要に応じて実施)
+- 1 .bash_aliasesを作成し、aliasを追加(必要に応じて実施)
 
 ### Python環境構築:PIPインストール
 
