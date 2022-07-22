@@ -60,22 +60,9 @@ which pip3 or pip
 pip -V
 ```
 
-### 仮想環境構築:venvのケース
+### 仮想環境構築
+[[20_pipenv_venv]]を参照
 
-```bash
-# Step1. venvインストール
-sudo apt install python3.8-venv  # 共通環境にインストールする場合、sudoで行うと色々と楽
-# Step2. 仮想環境構築
-mkdir ~/[projectdir]
-cd [projectdir]
-python3 -m venv [venv_name]
-# Step3. 作成した仮想環境に入り、パッケージをインストール
-source [venv_name]/bin/activate
-# 仮想環境でパッケージインストール
-pip install xxxx
-# Step4. 仮想環境を終了する
-deactivate　　　# 仮想環境に入った状態で行う
-```
 
 ## Tips
 
