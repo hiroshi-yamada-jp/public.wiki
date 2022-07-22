@@ -37,7 +37,7 @@ xxxx  --help or  -h
 ### passwd: passwordを変更する
 
 ### ディレクトリ操作
-1. 指定ディレクトリの強制削除: $ rm -rf <directory-name>
+1. 指定ディレクトリの強制削除: $ rm -rf directory-name
 
 --------------------------
 ## パッケージ管理
