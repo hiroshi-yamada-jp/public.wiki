@@ -53,8 +53,7 @@ sudo apt autoremove -y
 # 1. Python バージョン確認
 python3 -V
 # 2. pip3をインストール
-sudo apt update
-sudo apt install -y python3-pip
+sudo apt update && sudo apt install -y python3-pip
 # 3. pip(pip3)のバージョン確認
 which pip3 or pip
 pip -V
