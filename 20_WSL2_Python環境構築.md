@@ -72,7 +72,7 @@ deactivate　　　# 仮想環境に入った状態で行う
 
 ## Tips
 
-### オフライン環境でのWSL2インストール(CLIを使ったインストール）
+### powershellを使ったWSL2インストール
 - オフライン環境でのインストール:[WSL2のインストールと更新方法](https://codeaid.jp/blog/wsl2%e3%81%ae%e3%82%a4%e3%83%b3%e3%82%b9%e3%83%88%e3%83%bc%e3%83%ab%e3%81%a8%e6%9b%b4%e6%96%b0%e6%96%b9%e6%b3%95/)
 - 参考(Windows Storeを使わない場合)：[How to install wsl2 offline](https://ripon-banik.medium.com/how-to-install-wsl2-offline-b470ab6eaf0e)
 
@@ -86,7 +86,7 @@ Invoke-WebRequest -Uri https://aka.ms/wslubuntu2004 -OutFile Ubuntu.appx -UseBas
 Add-AppxPackage .\Ubuntu.appx
 ```
 
-### 別バージョンのPythonを追加インストールする方法
+### 別バージョンのPythonをシステムに追加インストールする方法
 - 参考：[Ubuntu - Python 3.9のインストール方法](https://codechacha.com/ja/ubuntu-install-python39/)
 
 ```bash
