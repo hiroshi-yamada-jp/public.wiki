@@ -14,17 +14,26 @@
 
 #### Step1. インストール
 ```bash
-sudo pip install pipenv  # 共通環境にインストールする場合、sudoで行うと色々と楽
-# pipenvコマンドの実行確認
+# 1. pipを使ってinstall ※　sudoで行ってインストールするとpath設定が不要で、色々楽
+sudo pip install pipenv
+# 2. pipenvコマンドの実行確認
+pipenv --version
 pipenv -h
 ```
 
 #### Step2. 仮想環境構築　（ディレクトリを変えれば複数作成可能）
 ```bash
-mkdir python38    # pipenv環境用のディレクトリを作成し、移動
-cd python38    # pipenv環境用のディレクトリに移動
-# 仮想環境の作成（3.8の環境を作成する場合）
-pipenv --python 3.8
+# 1. pipenv環境用のディレクトリを作成し、移動
+mkdir python37 
+cd python37
+# 2. 仮想環境の作成 ※　指定可能なバージョンはシステムにインストールされているバージョン
+pipenv --python 3.7 # version 3.7環境を作成する場合
+# 仮想環境にはいり、バージョンを確認
+$ pipenv shell
+(python37-xxx) xxx@xxxx:~/python37$ python -V
+Python 3.7.13
+# 仮想環境から抜ける
+(python37-xxx) xxx@xxxx:~/python37$ exit
 ```
 
 #### Step3. 仮想環境に必要パッケージをインストール
