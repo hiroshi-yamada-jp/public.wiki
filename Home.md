@@ -1,6 +1,6 @@
 # 20番台：Python
 - 全般: [[20_Python全般]] | [[20_PythonCoding]] | [[20_PythonTips]] | [[20_PyCharm]] | 
-- 環境構築: [[20_WSL2_Python環境構築]] 
+- 環境構築: [[20_WSL2_Python環境構築]] | | [[20_WSL_Tips]]
 
 - パッケージ管理：[[20_pip]] | [[20_pipenv_venv]] | [[20_poetry]] |
 - ライブラリ
@@ -30,7 +30,7 @@
 
 # 50番台：OS/Cloud/仮想環境/DB/WebServer
 - Windows：[[50_WinCommand]] | [[50_WinTool]] |
-- Linux/WSL： [[51_LinuxCommand]] | [[52_WSL_Tips]]
+- Linux： [[51_LinuxCommand]] 
 - Cloud/仮想環境：[[53_AWS]] | [[53_Azure]] | [[53_GCP]] | [[53_Docker]] |
 - WebServer: [[57_nginx]] |
 - DB系：　[[58_MongoDB]]　| [[58_PostgreSQL]] | [[58_MySQL]] |
