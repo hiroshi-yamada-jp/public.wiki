@@ -23,7 +23,10 @@ Step2. Windows StoreからUbuntu20.4 or 22.4をインストール
 
 1. Ubuntuを起動　※　初回はユーザとパスワードを設定
 2. windowsからWSLをアクセス可能にするため、エクスプローラで以下の入力する
+```bash
 \\wsl$
+```
+
 3. proxyの設定（必要な場合）:/etc/apt/apt.confを作成し、以下を記載
 ```
 Acquire::http::proxy "http://id:pass@proxysrv:port/";
