@@ -25,7 +25,8 @@
 - トライフィールズ:[Ubuntu 20.04にDockerをインストールする手順](https://www.trifields.jp/how-to-install-docker-on-ubuntu-2004-4436)
 : snap/sudo apt/公式サイトの3種類のインストール方法を記載
 
-1. docker & docker-composeのインストール WSL2 Ubuntuの実施結果
+####  WSL2 Ubuntu20.04の実施結果
+1. docker & docker-composeのインストール
 ```
 $ sudo apt update
 # Ubuntu標準リポジトリを用いてDockerをインストール
