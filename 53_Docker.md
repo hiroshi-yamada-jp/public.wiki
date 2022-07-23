@@ -75,6 +75,23 @@ c9a7bb46181f   python:3.8    "/bin/bash"    2 days ago      Up 8 minutes      py
 docker rm <CONTAINER ID>      # コンテナ削除 ※　停止状態にあること
 docker start/stop　<CONTAINER ID> or <NAMES>  # コンテナを起動/再開/停止
 docker exec -it <CONTAINER ID> /bin/bash      #  起動中コンテナにログインし、bash起動
+
+## Docker コンテナ/ホスト間のコピー
+docker cp [ホストファイルパス] [コンテナID or Name]:[コンテナコピー先パス]
+## 単独ファイルのコピー (* wildcardの指定は使えない)
+docker cp ./test01_env.py c9a7bb46181f:/tmp         or
+docker cp ./test02_json.py py38:/tmp
+## ディレクトリ単位のコピー
+docker cp OSTest py38:/
+docker cp Python_lib py38:/
+docker cp crems py38:/
+docker cp OSTest reverent_shaw:/home/runner/
+
+ホスト(windows)→コンテナ(linux)へのコピー
+> docker cp <コンテナID>:<コピー元ファイルのフルパス> <コピー先>
+
+コンテナ(linux)→ホスト(windows)へのコピー
+> docker cp <コピー元> <コンテナID>:<コピー先のフルパス>
 ```
 
 ## 補足：docker run & docker exec
@@ -131,23 +148,4 @@ runner@b6a1f981f6f9:~$ ls /usr/local/bin/pyth*
 runner@b6a1f981f6f9:~$
 ```
 
-## Docker コンテナ/ホスト間のコピー
-
-```
-docker cp [ホストファイルパス] [コンテナID or Name]:[コンテナコピー先パス]
-## 単独ファイルのコピー (* wildcardの指定は使えない)
-docker cp ./test01_env.py c9a7bb46181f:/tmp         or
-docker cp ./test02_json.py py38:/tmp
-## ディレクトリ単位のコピー
-docker cp OSTest py38:/
-docker cp Python_lib py38:/
-docker cp crems py38:/
-docker cp OSTest reverent_shaw:/home/runner/
-
-ホスト(windows)→コンテナ(linux)へのコピー
-> docker cp <コンテナID>:<コピー元ファイルのフルパス> <コピー先>
-
-コンテナ(linux)→ホスト(windows)へのコピー
-> docker cp <コピー元> <コンテナID>:<コピー先のフルパス>
-```
 
