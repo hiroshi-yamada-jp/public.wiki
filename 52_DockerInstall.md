@@ -1,0 +1,35 @@
+- 公式(英): [Docker Desktop for Windowsユーザーマニュアル](https://docs.docker.com/docker-for-windows/)
+- Docker ドキュメント日本語化プロジェクト: [Top](https://docs.docker.jp/)
+|　[逆引きガイド](https://docs.docker.jp/guide.html)
+|  [DockerDesktop](https://docs.docker.jp/desktop/toc.html)
+
+
+## Windows 10 : Docker Desktop インストール
+- [Windows に Docker Desktop をインストール](https://docs.docker.jp/desktop/windows/install.html)
+
+```
+Step1. Docker Desktop Installerを公式サイトからダウンロードして実行
+Step2. Proxy環境の場合、Docker Desktopを起動してproxyサーバの設定を行う
+  - settiongs(歯車アイコン) > Resources > PROXIESの画面を選択
+  - Manual Proxy configurationを有効にして、proxyの設定を行う 例：http://proxy.com:8080
+  - proxyを設定しないドメインを指定する　例；localhost
+Step3. ターミナルから以下のコマンドを実行し、動作確認
+> docker -v   # バージョンの確認
+> docker run hello-world # コンテナアクセスの確認
+```
+  
+## Linux: docker & docker-compose インストール
+- トライフィールズ:[Ubuntu 20.04にDockerをインストールする手順](https://www.trifields.jp/how-to-install-docker-on-ubuntu-2004-4436)
+: snap/sudo apt/公式サイトの3種類のインストール方法を記載
+
+```
+Step1. docker & docker-composeのインストール
+$ sudo apt update
+# Ubuntu標準リポジトリを用いてDockerをインストール
+$ sudo apt install -y docker docker-compose
+Step2. インストール結果の確認
+$ docker version
+$ docker-compose version
+$ docker run hello-world
+```
+
