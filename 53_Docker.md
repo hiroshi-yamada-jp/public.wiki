@@ -37,37 +37,17 @@ $ docker-compose version
 $ docker run hello-world
 ```
 
-## Docker 管理コマンド
+## Docker コマンド
+
+
 ```
+## 管理コマンド
 docker version          # バージョン情報の表示
 docker system info      # Docker 実行環境の表示
 docker system df        # 各Dockerイメージのディスク利用状況の表示
 docker info             # Docker インストールに関するシステム情報を表示
 
-Management Commands:
-  app*        Docker Application (Docker Inc., v0.8.0)
-  builder     Manage builds
-  buildx*     Build with BuildKit (Docker Inc., v0.3.1-tp-docker)
-  config      Manage Docker configs
-  container   Manage containers
-  context     Manage contexts
-  image       Manage images
-  manifest    Manage Docker image manifests and manifest lists
-  mutagen*    Synchronize files with Docker Desktop (Docker Inc., testing)
-  network     Manage networks
-  node        Manage Swarm nodes
-  plugin      Manage plugins
-  secret      Manage Docker secrets
-  service     Manage services
-  stack       Manage Docker stacks
-  swarm       Manage Swarm
-  system      Manage Docker
-  trust       Manage trust on Docker images
-  volume      Manage volumes
-```
-
-## Docker イメージ管理コマンド
-```
+## イメージ管理コマンド
 docker pull [オプション] イメージ名[:タグ名]  # リポジトリよりDockerイメージをローカル環境に取得する
 > docker pull python:3.8        # python3.8 のイメージを取得
 
@@ -81,26 +61,8 @@ docker rmi <イメージID>      # 取得しているイメージを削除
 docker history <イメージID>      # イメージの履歴表示
 docker inspect <コンテナID>     # コンテナの詳細情報を表示
 
+## コンテナ起動コマンド
 
-備考　一覧
-Commands:
-  build       Build an image from a Dockerfile
-  history     Show the history of an image：イメージの履歴表
-  import      Import the contents from a tarball to create a filesystem image
-  inspect     Display detailed information on one or more images：コンテナの詳細情報を表：
-  load        Load an image from a tar archive or STDIN
-  ls          List images
-  prune       Remove unused images
-  pull        Pull an image or a repository from a registry
-  push        Push an image or a repository to a registry
-  rm          Remove one or more images
-  save        Save one or more images to a tar archive (streamed to STDOUT by default)
-  tag         Create a tag TARGET_IMAGE that refers to SOURCE_IMAGE
-```
-
-## Docker コンテナ起動コマンド
-
-```
 docker run -it <イメージID> /bin/bash  # コンテナを作成し、そのコンテナを起動する
  # -itを付けると、コンテナ起動後に自動的にターミナルに入り、付けないとコンテナ起動だけで処理が終了する
  #  /bin/bash をつけるとlinuxの場合、bashが起動される
@@ -115,9 +77,7 @@ CONTAINER ID   IMAGE         COMMAND        CREATED         STATUS  PORTS     NA
 c9a7bb46181f   python:3.8    "/bin/bash"    2 days ago      Up 8 minutes      py38
 
 docker rm <CONTAINER ID>      # コンテナを削除 ※　停止状態にあること
-
 docker start/stop　<CONTAINER ID> or <NAMES>  # コンテナを起動/再開/停止
-
 docker exec -it <CONTAINER ID> /bin/bash      #  起動中コンテナにログインし、bash起動
 ```
 
