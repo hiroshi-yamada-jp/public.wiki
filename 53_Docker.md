@@ -5,9 +5,10 @@
 
 ## 参考文献
 - Qiita: [dockerコマンド一覧](https://qiita.com/suzukihi724/items/961112f6578a60dd6266)
-- [docker execコマンドの使い方](https://www.memotansu.jp/docker/591/
+- [Dockerコマンドの一覧（オリジナルな実例付き](https://www.memotansu.jp/docker/642/)
 
 ## Windows 10 Docker Desktop インストール
+- [Windows に Docker Desktop をインストール](https://docs.docker.jp/desktop/windows/install.html)
 
 ```
 Step1. Docker Desktop Installerを公式サイトからダウンロードして実行
