@@ -7,7 +7,8 @@
 - Qiita: [dockerコマンド一覧](https://qiita.com/suzukihi724/items/961112f6578a60dd6266)
 - [Dockerコマンドの一覧（オリジナルな実例付き](https://www.memotansu.jp/docker/642/)
 
-## Windows 10 Docker Desktop インストール
+## インストール
+### Windows 10 Docker Desktop インストール
 - [Windows に Docker Desktop をインストール](https://docs.docker.jp/desktop/windows/install.html)
 
 ```
@@ -24,8 +25,6 @@ Step3. ターミナルから以下のコマンドを実行し、動作確認
 ### Linuxへのdocker インストール
 - トライフィールズ:[Ubuntu 20.04にDockerをインストールする手順](https://www.trifields.jp/how-to-install-docker-on-ubuntu-2004-4436)
 : snap/sudo apt/公式サイトの3種類のインストール方法を記載
-
-####  WSL2 Ubuntu20.04の実施結果
 
 ```
 Step1. docker & docker-composeのインストール
