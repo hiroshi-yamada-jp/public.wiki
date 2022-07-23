@@ -30,7 +30,7 @@
 
 ### GUI
 TBD
-- HTMLベース: Pyscript / Brython: 実用にはもう少し待ったほうがよさそう
+- HTMLベース: Pyscript ?? : 実用には少し待ったほうがよさそう
 - Pure Python: streamlit/pywebio ??
 
 
