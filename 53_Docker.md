@@ -37,8 +37,7 @@ $ docker-compose version
 $ docker run hello-world
 ```
 
-## Docker コマンド
-
+## Docker コマンド抜粋
 
 ```
 ## 管理コマンド
@@ -51,32 +50,29 @@ docker info             # Docker インストールに関するシステム情�
 docker pull [オプション] イメージ名[:タグ名]  # リポジトリよりDockerイメージをローカル環境に取得する
 > docker pull python:3.8        # python3.8 のイメージを取得
 
-docker images               # 取得イメージを一覧表示
+docker images  # 取得イメージを一覧表示
 >docker images
 REPOSITORY      TAG         IMAGE ID        CREATED         SIZE
 python         latest       a7cda474cef4    7 weeks ago     882MB
 ubuntu         18.04        6526a1858e5d    2 months ago    64.2MB
 
-docker rmi <イメージID>      # 取得しているイメージを削除
-docker history <イメージID>      # イメージの履歴表示
-docker inspect <コンテナID>     # コンテナの詳細情報を表示
+docker rmi <イメージID>      # 取得イメージの削除
+docker history <イメージID>  # イメージの履歴表示
+docker inspect <コンテナID>  # コンテナ詳細情報を表示
 
-## コンテナ起動コマンド
-
+## コンテナ管理コマンド
 docker run -it <イメージID> /bin/bash  # コンテナを作成し、そのコンテナを起動する
  # -itを付けると、コンテナ起動後に自動的にターミナルに入り、付けないとコンテナ起動だけで処理が終了する
  #  /bin/bash をつけるとlinuxの場合、bashが起動される
 docker run -dit --init --name ubuntsu ubuntu:18.04
-docker run -it --name pytest python:3.6 /bin/bash
-docker run -p 8089:8089 -it -–name python:3.8 /bin/bash
+docker run -it --name python36 python:3.6 /bin/bash
 
-docker ps -a                # コンテナを一覧表示
+docker ps -a                # コンテナ一覧表示
 >docker ps -a
 CONTAINER ID   IMAGE         COMMAND        CREATED         STATUS  PORTS     NAMES
-4c907e3725ec   ubuntu:18.04  "/bin/bash"    24 hours ago    Exited (0) ...    ubuntsu18
 c9a7bb46181f   python:3.8    "/bin/bash"    2 days ago      Up 8 minutes      py38
 
-docker rm <CONTAINER ID>      # コンテナを削除 ※　停止状態にあること
+docker rm <CONTAINER ID>      # コンテナ削除 ※　停止状態にあること
 docker start/stop　<CONTAINER ID> or <NAMES>  # コンテナを起動/再開/停止
 docker exec -it <CONTAINER ID> /bin/bash      #  起動中コンテナにログインし、bash起動
 ```
