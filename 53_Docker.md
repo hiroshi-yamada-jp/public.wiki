@@ -21,16 +21,22 @@
 > docker run hello-world # コンテナアクセスの確認
 ```
   
-### Linuxへのdocker & docker-composeのインストール
+### Linuxへのインストール
 - トライフィールズ:[Ubuntu 20.04にDockerをインストールする手順](https://www.trifields.jp/how-to-install-docker-on-ubuntu-2004-4436)
 : snap/sudo apt/公式サイトの3種類のインストール方法を記載
 
 - WSL Ubuntu 20.04 LTSの実施例
+
+1. docker & docker-composeのインストール
 ```
 $ sudo apt update
 # Ubuntu標準リポジトリを用いてDockerをインストール
 $ sudo apt install -y docker docker-compose
+# インストール結果の確認
+$ sudo docker version
+$ sudo docker-compose version
 ```
+2. 
 
 ## Docker 管理コマンド
 ```
