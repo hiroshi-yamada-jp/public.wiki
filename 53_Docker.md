@@ -4,13 +4,11 @@
   - [Docker ドキュメント逆引きガイド](https://docs.docker.jp/guide.html)
 
 - Qiita: [dockerコマンド一覧](https://qiita.com/suzukihi724/items/961112f6578a60dd6266)
-- [Docker](https://www.memotansu.jp/category/docker/)　※　各コマンドの使い方が実例付きで掲載
 - [docker execコマンドの使い方](https://www.memotansu.jp/docker/591/)
 
 ## Docker セットアップ
-- Qiita: [【入門】はじめての Docker Desktop for Windows のインストールと CentOS の仮想環境構築のセットアップ](https://qiita.com/gahoh/items/7b21377b5c9e3ffddf4a)
 
-### Windows上でのDocker Desktop
+### Windows 10 Docker Desktop
 1. Docker Desktopを公式サイトからダウンロードしてインストール
 2. Proxy環境の場合、proxyサーバの設定を行う
   - タスクトレイのDockerアイコンからsettiongsをクリックし起動する。
