@@ -1,4 +1,4 @@
-# 20番台：Python
+## 20番台：Python
 - 全般: [[20_Python全般]] | [[20_PythonCoding]] | [[20_PythonTips]] | [[20_PyCharm]] | 
 - WSL環境構築: [[20_WSL2_Python環境構築]] |  [[20_WSL_Tips]]
 
@@ -19,16 +19,16 @@
 
 - AI/機械学習/DeePLearning :[[25_AI_General]] | 
  
-# 30番台：JavaScript/HTML/CSS/HTTP
+## 30番台：JavaScript/HTML/CSS/HTTP
 - 全般：[[30_JS/HTML/CSS]] |　
 - JavaScript：[[31_React]] | [[32_Vue]] |
 
-# 40番台：Other Program Language/Format
+## 40番台：Other Program Language/Format
 - MarkDown：[[40_Markdown]] | [[40_PlantUML]] |
 - SQL：[[41_SQL]] |
 - PHP: [[42_PHP]] |
 
-# 50番台：OS/Cloud/仮想環境/DB/WebServer
+## 50番台：OS/Cloud/仮想環境/DB/WebServer
 - Windows：[[50_WinCommand]] | [[50_WinTool]] |
 - Linux： [[51_LinuxCommand]]
 - Docker： [[52_DockerInstall]] | [[52_DockerCommand]] |
@@ -36,7 +36,7 @@
 - WebServer: [[57_nginx]] |
 - DB系：　[[58_PostgreSQL]] | [[58_MySQL]] | [[58_MongoDB]]　| 
 
-# 60番台：開発ツール
+## 60番台：開発ツール
 - 開発ツール:[[60_VSCode]] | [[60_Git]] | [[60_Curl]] | [[60_SSH]]  
 - チャット: [[65_Teams]] | [[65_Slack]] |
 - タスク管理: [[66_Trello]] | [[66_Jira]] | [[66_RedMine]]
