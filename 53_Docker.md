@@ -26,16 +26,17 @@ Step3. ターミナルから以下のコマンドを実行し、動作確認
 : snap/sudo apt/公式サイトの3種類のインストール方法を記載
 
 ####  WSL2 Ubuntu20.04の実施結果
-1. docker & docker-composeのインストール
+
 ```
+Step1. docker & docker-composeのインストール
 $ sudo apt update
 # Ubuntu標準リポジトリを用いてDockerをインストール
 $ sudo apt install -y docker docker-compose
-# インストール結果の確認
+Step2. インストール結果の確認
 $ docker version
 $ docker-compose version
+$ docker run hello-world
 ```
-2. 
 
 ## Docker 管理コマンド
 ```
