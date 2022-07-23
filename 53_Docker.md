@@ -28,6 +28,7 @@
 - WSL Ubuntu 20.04 LTSの実施例
 ```
 $ sudo apt update
+# Ubuntu標準リポジトリを用いてDockerをインストール
 $ sudo apt install -y docker docker-compose
 ```
 
