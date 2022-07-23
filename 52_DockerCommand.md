@@ -9,14 +9,17 @@
 
 ## Docker コマンド抜粋
 
+
+### 管理コマンド
 ```
-## 管理コマンド
 docker version          # バージョン情報の表示
 docker system info      # Docker 実行環境の表示
 docker system df        # 各Dockerイメージのディスク利用状況の表示
 docker info             # Docker インストールに関するシステム情報を表示
+```
 
-## イメージ管理コマンド
+### イメージ管理コマンド
+```
 docker pull [オプション] イメージ名[:タグ名]  # リポジトリよりDockerイメージをローカル環境に取得する
 > docker pull python:3.8        # python3.8 のイメージを取得
 
@@ -29,8 +32,10 @@ ubuntu         18.04        6526a1858e5d    2 months ago    64.2MB
 docker rmi <イメージID>      # 取得イメージの削除
 docker history <イメージID>  # イメージの履歴表示
 docker inspect <コンテナID>  # コンテナ詳細情報を表示
+```
 
-## コンテナ管理コマンド
+### コンテナ管理コマンド
+```
 docker run -it <イメージID> /bin/bash  # コンテナを作成し、そのコンテナを起動する
  # -itを付けると、コンテナ起動後に自動的にターミナルに入り、付けないとコンテナ起動だけで処理が終了する
  #  /bin/bash をつけるとlinuxの場合、bashが起動される
@@ -45,8 +50,10 @@ c9a7bb46181f   python:3.8    "/bin/bash"    2 days ago      Up 8 minutes      py
 docker rm <CONTAINER ID>      # コンテナ削除 ※　停止状態にあること
 docker start/stop　<CONTAINER ID> or <NAMES>  # コンテナを起動/再開/停止
 docker exec -it <CONTAINER ID> /bin/bash      #  起動中コンテナにログインし、bash起動
+```
 
 ## Docker コンテナ/ホスト間のコピー
+```
 docker cp [ホストファイルパス] [コンテナID or Name]:[コンテナコピー先パス]
 ## 単独ファイルのコピー (* wildcardの指定は使えない)
 docker cp ./test01_env.py c9a7bb46181f:/tmp         or
