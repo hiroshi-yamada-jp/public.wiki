@@ -8,7 +8,7 @@
 
 ## Docker Setup
 
-### 1. Windows 10 Docker Desktop
+### Windows 10 Docker Desktop
 1. Docker Desktopを公式サイトからダウンロードしてインストール
 2. Proxy環境の場合、proxyサーバの設定を行う
   - タスクトレイのDockerアイコンからsettiongsをクリックし起動する。
@@ -21,29 +21,12 @@
 > docker run hello-world # コンテナアクセスの確認
 ```
   
-### 2. WSL2 Ubuntu 20.04
+### Linuxへのdocker & docker-composeのインストール
+- トライフィールズ:[Ubuntu 20.04にDockerをインストールする手順](https://www.trifields.jp/how-to-install-docker-on-ubuntu-2004-4436)
+: snap/sudo apt/公式サイトの3種類のインストール方法を記載
 
-1. docker インストール 参考資料：https://docs.docker.com/engine/install/ubuntu/
-- 実施例
-   ```
-   sudo -s
-   apt-get update
-   apt-get remove docker docker-engine docker.io containerd runc
-   apt-get install     apt-transport-https     ca-certificates     curl     gnupg-agent     software-properties-common
-   curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
-   add-apt-repository    "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
-      $(lsb_release -cs) \
-      stable"
-   apt-get update
-   apt-get install docker-ce docker-ce-cli containerd.io
-   ```
-2. docker-compose インストール 参考資料：https://docs.docker.com/compose/install/
-- 実施例
-
-```shell
-   sudo -s
-   curl -L "https://github.com/docker/compose/releases/download/1.26.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
-   chmod +x /usr/local/bin/docker-compose
+- WSL Ubuntu 20.04 LTSの実施例
+```
 ```
 
 ## Docker 管理コマンド
