@@ -8,17 +8,16 @@
 
 ## Docker インストール
 
-### Windows 10 Docker Desktop
-1. Docker Desktopを公式サイトからダウンロードしてインストール
-2. Proxy環境の場合、proxyサーバの設定を行う
-  - タスクトレイのDockerアイコンからsettiongsをクリックし起動する。
-  - Resources > PROXIESの画面を選択
+## Windows 10 Docker Desktop インストール
+1. Docker Desktop Installerを公式サイトからダウンロードして実行
+2. Proxy環境の場合、Docker Desktopを起動してproxyサーバの設定を行う
+  - settiongs(歯車アイコン) > Resources > PROXIESの画面を選択
   - Manual Proxy configurationを有効にして、proxyの設定を行う 例：http://proxy.com:8080
   - proxyを設定しないドメインを指定する　例；localhost
-3. 動作確認
+3. ターミナルから以下のコマンドを実行し、動作確認
 ```
-> docker -v   # バージョンの確認
-> docker run hello-world # コンテナアクセスの確認
+docker -v   # バージョンの確認
+docker run hello-world # コンテナアクセスの確認
 ```
   
 ### Linuxへのインストール
