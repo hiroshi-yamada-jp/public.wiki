@@ -4,8 +4,7 @@
   - [Docker ドキュメント逆引きガイド](https://docs.docker.jp/guide.html)
 
 - Qiita: [dockerコマンド一覧](https://qiita.com/suzukihi724/items/961112f6578a60dd6266)
-- [Docker](hhttps://www.memotansu.jp/category/docker/)
- ※　各コマンドの使い方が実例付きで掲載
+- [Docker](hhttps://www.memotansu.jp/category/docker/)　※　各コマンドの使い方が実例付きで掲載
 - [docker execコマンドの使い方](https://www.memotansu.jp/docker/591/)
 
 ## Docker セットアップ
