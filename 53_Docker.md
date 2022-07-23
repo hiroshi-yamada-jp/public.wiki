@@ -32,8 +32,8 @@ $ sudo apt update
 # Ubuntu標準リポジトリを用いてDockerをインストール
 $ sudo apt install -y docker docker-compose
 # インストール結果の確認
-$ sudo docker version
-$ sudo docker-compose version
+$ docker version
+$ docker-compose version
 ```
 2. 
 
