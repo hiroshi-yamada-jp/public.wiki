@@ -6,7 +6,7 @@
 - Qiita: [dockerコマンド一覧](https://qiita.com/suzukihi724/items/961112f6578a60dd6266)
 - [docker execコマンドの使い方](https://www.memotansu.jp/docker/591/)
 
-## Docker Setup
+## Docker インストール
 
 ### Windows 10 Docker Desktop
 1. Docker Desktopを公式サイトからダウンロードしてインストール
@@ -25,9 +25,7 @@
 - トライフィールズ:[Ubuntu 20.04にDockerをインストールする手順](https://www.trifields.jp/how-to-install-docker-on-ubuntu-2004-4436)
 : snap/sudo apt/公式サイトの3種類のインストール方法を記載
 
-- WSL Ubuntu 20.04 LTSの実施例
-
-1. docker & docker-composeのインストール
+1. docker & docker-composeのインストール WSL2 Ubuntuの実施結果
 ```
 $ sudo apt update
 # Ubuntu標準リポジトリを用いてDockerをインストール
