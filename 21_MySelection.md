@@ -1,28 +1,27 @@
 ## 選定ライブラリ
 
-### ロギング関連
-
-制約がない場合は、**loguru**の一択
+### ロギング
+結論：特に制約がない場合は、**loguru**を利用する
 - loguru:[公式](https://loguru.readthedocs.io/en/stable/api/logger.html) 
 
-- ポイント
+- loguruポイント
 -- 簡単かつ使いやすく、ログのファイル保存やカラー表示も装備
 -- FastApiやFlaskでの使い方も簡単
 
 ### DB Crud for SQLite MySQL PostgreSQL
+結論：決め手にはかけるがsqlalchemyが第一優先。次点がpeewee
 
-決め手はないが以下を使う
-
-- sqlalchemy: 現時点では情報量が多く、色々と便利
+- sqlalchemy: 現時点では情報量が多く、便利。Flask-sqlalchemyも利用可能。
 - peewee: sqlalchemyより扱いやすそうだが情報量が少し足りない。自動で作成日・更新日のデータ作成が組み込みではないらしい
 
 ### APIサーバ
-制約がない場合は、FastAPIが現時点では一番便利、次点がFlask.Djangoはまだ試していない。
+- API CRUDサーバ機能のみであれば、FastAPIが第一優先。
+- HTML連携やFORM連携も併用する場合は、Flask(+flask-restx+flask-wtf等を併用)
 
 - ポイント
--- SwageerUIにより、ドキュメント性も非常に高い（※　API設計ドキュメントは、ソースにDocstringをちゃんと書けばほぼ不要）
+-- SwageerUIにより、ドキュメント性が非常に高い（※　API設計ドキュメントは、ソースにDocstringをちゃんと書けばほぼ不要）
 -- SwageerUIにより、テストクライアントが作成不要で簡単に動作確認が可能
--- Flaskに比較的近いが、簡単かつ便利
+-- pydanticによりパラメータの型検査が適用可能なため、エラー処理が楽
 
 ### Excel操作
 決め手はないがとりあえず以下を使う
@@ -32,6 +31,6 @@
 ### GUI
 TBD
 - HTMLベース: Pyscript / Brython: 実用にはもう少し待ったほうがよさそう
-- Pure Python: 
+- Pure Python: streamlit/pywebio ??
 
 
