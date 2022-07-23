@@ -6,9 +6,9 @@
 - Qiita: [dockerコマンド一覧](https://qiita.com/suzukihi724/items/961112f6578a60dd6266)
 - [docker execコマンドの使い方](https://www.memotansu.jp/docker/591/)
 
-## Docker セットアップ
+## Docker Setup
 
-### Windows 10 Docker Desktop
+### 1. Windows 10 Docker Desktop
 1. Docker Desktopを公式サイトからダウンロードしてインストール
 2. Proxy環境の場合、proxyサーバの設定を行う
   - タスクトレイのDockerアイコンからsettiongsをクリックし起動する。
@@ -21,7 +21,7 @@
 > docker run hello-world # コンテナアクセスの確認
 ```
   
-### Linux環境でのセットアップ
+### 2. WSL2 Ubuntu 20.04
 
 1. docker インストール 参考資料：https://docs.docker.com/engine/install/ubuntu/
 - 実施例
