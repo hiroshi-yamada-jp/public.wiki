@@ -2,7 +2,7 @@
 - 全般: [[20_Python全般]] | [[20_PythonCoding]] | [[20_PythonTips]] | [[20_PyCharm]] | 
 - WSL環境構築: [[20_WSL2_Python環境構築]] |  [[20_WSL_Tips]]
 
-- パッケージ管理：[[20_pip]] | [[20_pipenv]] | [[20_poetry]] |
+- パッケージ管理：[[20_pip]] | [[20_pipenv]] | [[20_poetry]] | [[20_pyenv]] ※　非推奨|
 - ライブラリ
   - 一般: [[21_MySelection]]
   - GUI： [[21_Streamlit]] |[[21_PyWebIO]] | [[21_PySimpleGUI]] | [[21_Pyscript]] 
