@@ -27,16 +27,20 @@ Step2. Windows StoreからUbuntu20.4 or 22.4をインストール
 \\wsl$
 ```
 
-3. proxyの設定:/etc/apt/apt.confを作成し、以下を記載(必要に応じて実施)
+3. proxy設定(必要に応じて実施)
+- /etc/apt/apt.confを作成し、以下を記載
 ```
 Acquire::http::proxy "http://id:pass@proxysrv:port/";
 Acquire::https::proxy "https://id:pass@proxysrv:port/";
 ```
 
-4. パッケージの追加・更新
+- .bashrc/.curlrcにProxy設定追加
+
+4. shell環境の設定(必要に応じて実施)
+- .bash_aliasesを作成し、aliasを追加
+
+5. パッケージの追加・更新
 ```bash
-# アップグレード可能な全パッケージの一括更新　少し時間がかかるかも
-sudo apt update && sudo apt upgrade -y
 # 各種ビルド環境で使うパッケージの事前インストール(必要に応じて実施)
 sudo apt update
 sudo apt install build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev tk-dev libffi-dev liblzma-dev libgdbm-dev libdb-dev
@@ -44,8 +48,7 @@ sudo apt install build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-de
 sudo apt autoremove -y
 ```
 
-5. shell環境の設定(必要に応じて実施)
-- .bash_aliasesを作成し、aliasを追加
+
 
 ### Python環境構築:PIPインストール
 
