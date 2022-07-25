@@ -55,10 +55,10 @@ export https_proxy=$PROXY
 ### requirements.txt でパッケージ一式をインストール/アンインストール
 ```
 1. パッケージ一式をインストール
- pip install -r -y "requirements.txt"      # インタラクティブモードをオフする。
+ pip install -r "requirements.txt" 
 
 2. パッケージ一式をアンインストール
- pip uninstall -y -r "requirements.txt"      # インタラクティブモードをオフする。
+ pip uninstall -r "requirements.txt"
 
 3.　requirements.txtの作成
  pip freeze > requirements.txt
