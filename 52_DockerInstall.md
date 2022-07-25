@@ -24,9 +24,9 @@ Step3. ターミナルから以下のコマンドを実行し、動作確認
 
 
 
-## Linux: docker & docker-compose インストール
+## Linux: docker & docker-compose ubuntu repositoryからインストール
 - トライフィールズ:[Ubuntu 20.04にDockerをインストールする手順](https://www.trifields.jp/how-to-install-docker-on-ubuntu-2004-4436)
-: snap/sudo apt/公式サイトの3種類のインストール方法を記載
+: snap/sudo apt/公式サイトの3種類のインストール方法の記載
 
 ```
 Step1. docker & docker-composeのインストール
