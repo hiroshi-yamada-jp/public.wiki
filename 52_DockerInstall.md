@@ -17,7 +17,13 @@ Step3. ターミナルから以下のコマンドを実行し、動作確認
 > docker -v   # バージョンの確認
 > docker run hello-world # コンテナアクセスの確認
 ```
-  
+
+## Linux: docker公式版インストール
+- [Ubuntu 20.04へのDockerのインストールおよび使用方法](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04-ja)
+
+
+
+
 ## Linux: docker & docker-compose インストール
 - トライフィールズ:[Ubuntu 20.04にDockerをインストールする手順](https://www.trifields.jp/how-to-install-docker-on-ubuntu-2004-4436)
 : snap/sudo apt/公式サイトの3種類のインストール方法を記載
