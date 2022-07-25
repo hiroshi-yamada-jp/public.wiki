@@ -19,9 +19,9 @@ Step3. ターミナルから以下のコマンドを実行し、動作確認
 ```
 
 ## Linux: docker公式版インストール
+kaki
 - [Ubuntu 20.04へのDockerのインストールおよび使用方法](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04-ja)
-
-
+- [Ubuntu 20.04 LTS に Docker をインストールする](https://www.softek.co.jp/SID/support/sidfmvm/guide/install-docker-ubuntu2004.html)
 
 
 ## Linux: docker & docker-compose ubuntu repositoryからインストール
