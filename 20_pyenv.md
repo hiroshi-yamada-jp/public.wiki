@@ -24,7 +24,7 @@ source ~/.bashrc
 #### Step2. 指定バージョンのPythonインストール
 ```bash
 # 1. 事前にビルドに必要なパッケージをインストール　※　初回のみ
-sudo apt update ; sudo apt upgrade -y
+sudo apt update && sudo apt upgrade -y
 sudo apt install build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev tk-dev libffi-dev liblzma-dev libgdbm-dev libdb-dev
 # 2. venvでインストール可能なPythonバージョン一覧を確認
 pyenv install --list
