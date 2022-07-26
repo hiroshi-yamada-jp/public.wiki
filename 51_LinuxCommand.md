@@ -135,8 +135,6 @@ Retype new UNIX password: xxxxxx
 passwd: password updated successfully
 ```
 
-
-
 ## 日本語環境
 1. 日本語環境の設定
 ```shell
@@ -192,12 +190,18 @@ Usage: uname [OPTION]...
       --version  output version information and exit
 ```
 
-2. /etc下の情報(OS-rel*)を確認する。
+2. /etc下の情報(os-release/lsb-release)を確認する。
 ```
 $ cat /etc/os-release
 NAME="Ubuntu"
 VERSION="18.04.5 LTS (Bionic Beaver)"
 (以下略)
+
+$ cat /etc/lsb-release
+DISTRIB_ID=Ubuntu
+DISTRIB_RELEASE=22.04
+DISTRIB_CODENAME=jammy
+DISTRIB_DESCRIPTION="Ubuntu 22.04 LTS"
 ```
 
 ### メモリサイズ・CPU情報・ディスク容量
