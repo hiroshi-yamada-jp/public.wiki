@@ -48,8 +48,6 @@ sudo apt install build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-de
 sudo apt autoremove -y
 ```
 
-
-
 ### Python環境構築:PIPインストール
 
 ```bash
@@ -62,11 +60,6 @@ which pip3 or pip
 pip -V
 ```
 
-### 仮想環境構築
-- 参考情報：[[20_pipenv_venv]]
-
-- Step1. 参考情報を参照し、venvをインストールする
-- Step2. 参考情報を参照し、追加するPythonバージョンをvenvを使ってインストールする。
 
 
 ## Tips
