@@ -96,7 +96,7 @@ $ wget https://www.python.org/ftp/python/3.x.x/Python-3.x.x.tgz
 $ tar -xf Python-3.x.x.tgz
 $ cd Python-3.x.x
 $ ./configure --enable-optimizations
-$ make
+$ make -j 12
 
 # 3. ビルド完了後にインストール
 $ sudo make altinstall
