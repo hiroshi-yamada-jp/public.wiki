@@ -85,11 +85,16 @@ Invoke-WebRequest -Uri https://aka.ms/wslubuntu2004 -OutFile Ubuntu2004.appx -Us
 Add-AppxPackage .\Ubuntu2004.appx
 ```
 
-### 別バージョンのPythonをシステムに追加インストールする方法
+## Linux:別バージョンのPythonを追加インストールする方法
+### 方法1. sudo 
+- 参考：英:[How to Install Python 3.7 on Ubuntu 20.04 LTS](https://www.linuxcapable.com/how-to-install-python-3-7-on-ubuntu-20-04-lts/)
+
+
+### 方法2. ソースからmakeして追加する方法
 - 参考：[Ubuntu - Python 3.9のインストール方法](https://codechacha.com/ja/ubuntu-install-python39/)
 
 ```bash
-# 1. 必要パッケージのインストール
+# 1. 必要パッケージの事前インストール
 $ sudo apt update
 $ sudo apt install build-essential zlib1g-dev libncurses5-dev libgdbm-dev libnss3-dev libssl-dev libreadline-dev libffi-dev libsqlite3-dev wget libbz2-dev
 
