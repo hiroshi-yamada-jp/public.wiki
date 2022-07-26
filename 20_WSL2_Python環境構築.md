@@ -102,4 +102,5 @@ $ make -j 12
 $ sudo make altinstall
 # インストール成功を確認
 $ python3.x -V
+$ which python3.x
 ```
