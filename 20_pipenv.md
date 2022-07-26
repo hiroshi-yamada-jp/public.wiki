@@ -10,7 +10,7 @@
 
 ## 仮想環境の構築
 
-### Linux環境　(Ubuntu18 or 20)
+### Linux環境　(Ubuntu 20.04)
 
 #### Step1. インストール
 ```bash
