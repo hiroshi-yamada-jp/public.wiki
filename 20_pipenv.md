@@ -14,8 +14,9 @@
 
 #### Step1. インストール
 ```bash
-# 1. pipを使ってinstall ※　sudoで行ってインストールするとpath設定が不要で、色々楽
+# 1. 以下のどちらかでInstall ※　sudoで行ってインストールするとpath設定が不要で、色々楽
 sudo pip install pipenv
+sudo apt install pipenv
 # 2. pipenvコマンドの実行確認
 pipenv --version
 pipenv -h
