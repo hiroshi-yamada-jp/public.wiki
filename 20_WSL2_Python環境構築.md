@@ -17,7 +17,8 @@ dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all
 PCを再起動するかどうか問い合わせがある場合、Yを入力し、再起動する。
 ```
 Step2. Windows StoreからUbuntu20.4 or 22.4をインストール
-- powershellを使ってコマンドで行う場合は、Tips記述を参照
+- powershellを使ってコマンドで行う場合は、下記Tips参照
+
 
 ### WSL Ubuntus初期設定
 
@@ -34,7 +35,7 @@ Acquire::http::proxy "http://id:pass@proxysrv:port/";
 Acquire::https::proxy "https://id:pass@proxysrv:port/";
 ```
 
-- .bashrc/.curlrcにProxy設定追加
+- .bashrc/.curlrc/.wgetrcにProxy設定追加
 
 4. shell環境の設定(必要に応じて実施)
 - .bash_aliasesを作成し、aliasを追加
@@ -42,25 +43,24 @@ Acquire::https::proxy "https://id:pass@proxysrv:port/";
 5. パッケージの追加・更新
 ```bash
 # 各種ビルド環境で使うパッケージの事前インストール(必要に応じて実施)
-sudo apt update
+sudo apt update && sudo apt upgrade -y
 sudo apt install build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev tk-dev libffi-dev liblzma-dev libgdbm-dev libdb-dev
-# 不要となったパッケージの削除
+# 不要となったパッケージ削除
 sudo apt autoremove -y
 ```
+
+### Python環境構築:別バージョンのPythonインストール
+- 別バージョンのPythonをインストールする必要がある場合は、下記Tips参照
 
 ### Python環境構築:PIPインストール
 
 ```bash
-# 1. Python バージョン確認
-python3 -V
-# 2. pip3をインストール
+# 1. pip3をインストール
 sudo apt update && sudo apt install -y python3-pip
-# 3. pip(pip3)のバージョン確認
+# 3. pip(pip3)の動作確認
 which pip3 or pip
 pip -V
 ```
-
-
 
 ## Tips
 
