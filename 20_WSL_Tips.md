@@ -75,23 +75,22 @@ Acquire::https::proxy "http://<user>:<pwd>@xxx.proxy.com:8080/";
 function proxy_on(){
   # 認証が必要なプロキシ
   PROXY="http://<user>:<pwd>@xxx.proxy.com:8080/"
-
-  export HTTP_PROXY=$PROXY
-  export HTTPS_PROXY=$PROXY
-  export FTP_PROXY=$PROXY
   export http_proxy=$PROXY
   export https_proxy=$PROXY
   export ftp_proxy=$PROXY
-  export NO_PROXY="localhost,127.0.0.1"
   export no_proxy="localhost,127.0.0.1"
+  # 大文字しか認識しないプログラム用設定
+  export HTTP_PROXY=$PROXY
+  export HTTPS_PROXY=$PROXY
+  export FTP_PROXY=$PROXY
+  export NO_PROXY="localhost,127.0.0.1"
 }
 proxy_on
 ```
 
 #### ~/.curlrc: 以下を記載
 ```bash
-Acquire::http::proxy "http://<user>:<pwd>@xxx.proxy.com:8080/";
-Acquire::https::proxy "http://<user>:<pwd>@xxx.proxy.com:8080/";
+proxy="http://<user>:<pwd>@xxx.proxy.com:8080/"
 ```
 
 
