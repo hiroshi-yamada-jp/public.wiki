@@ -60,7 +60,7 @@ ping xxxxx
 
 # セットアップ編Tips
 
-### Proxy設定
+## Proxy環境の初期設定
 
 #### /etc/apt/apt.conf: 以下を記載
 
@@ -101,7 +101,7 @@ ftp_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 ```
 
 
-### オフライン環境でWSL2インストール(Powershellを使ったインストール）
+## オフライン環境でWSL2インストール(Powershellを使ったインストール）
 - オフライン環境でのインストール:[WSL2のインストールと更新方法](https://codeaid.jp/blog/wsl2%e3%81%ae%e3%82%a4%e3%83%b3%e3%82%b9%e3%83%88%e3%83%bc%e3%83%ab%e3%81%a8%e6%9b%b4%e6%96%b0%e6%96%b9%e6%b3%95/)
 - 参考(Windows Storeを使わない場合)：[How to install wsl2 offline](https://ripon-banik.medium.com/how-to-install-wsl2-offline-b470ab6eaf0e)
 
