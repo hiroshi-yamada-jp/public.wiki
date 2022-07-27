@@ -60,16 +60,16 @@ ping xxxxx
 
 ## セットアップ編Tips
 
-### Proxyの設定
+### Proxy設定
 
-### /etc/apt/apt.confを作成し、以下を記載
+#### /etc/apt/apt.conf: 以下を記載
 
 ```bash
 Acquire::http::proxy "http://<user>:<pwd>@xxx.proxy.com:8080/";
 Acquire::https::proxy "http://<user>:<pwd>@xxx.proxy.com:8080/";
 ```
 
-### ~/.bashrcにproxy設定を追加する
+#### ~/.bashrc: proxy設定を追加
 
 ```bash
 function proxy_on(){
@@ -88,7 +88,7 @@ function proxy_on(){
 proxy_on
 ```
 
-### ~/.curlrcを作成し、proxyを設定する
+#### ~/.curlrc: 以下を記載
 ```bash
 Acquire::http::proxy "http://<user>:<pwd>@xxx.proxy.com:8080/";
 Acquire::https::proxy "http://<user>:<pwd>@xxx.proxy.com:8080/";
