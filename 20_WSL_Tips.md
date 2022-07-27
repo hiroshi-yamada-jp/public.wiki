@@ -65,11 +65,14 @@ ping xxxxx
 - 参考(Windows Storeを使わない場合)：[How to install wsl2 offline](https://ripon-banik.medium.com/how-to-install-wsl2-offline-b470ab6eaf0e)
 
 Step1. powershellを起動する
+
 Step2. Ubuntu 20.04をダウンロードする
 ```powershell
 Invoke-WebRequest -Uri https://aka.ms/wslubuntu2004 -OutFile Ubuntu.appx -UseBasicParsing
 ```
+
 Step3. powershellを管理者モードで起動し、ダウンロードしたファイルがあるディレクトリに移動する
+
 Step4. インストールする
 ```powershell
 Add-AppxPackage .\Ubuntu.appx # 一般系：Add-AppxPackage .\<app_name>.appx
