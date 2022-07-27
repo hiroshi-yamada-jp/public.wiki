@@ -21,9 +21,9 @@ Step2. Windows StoreからUbuntu20.4 or 22.4をインストール
 
 ### WSL Ubuntus初期設定
 
-1. Ubuntuを起動　※　初回はユーザとパスワードを設定
-2. windowsからWSLをアクセス可能にする: エクスプローラで`\\wsl$`を入力し、アクセス可能にする
-3. proxy設定　※　必要な場合のみ実施
+Step1. Ubuntuを起動　※　初回はユーザとパスワードを設定
+Step2. windowsからWSLをアクセス可能にする: エクスプローラで`\\wsl$`を入力し、アクセス可能にする
+Step3. proxy設定　※　必要な場合のみ実施
 - /etc/apt/apt.confを作成し、以下を記載
 ```bash
 Acquire::http::proxy "http://id:pass@proxysrv:port/";
@@ -32,10 +32,10 @@ Acquire::https::proxy "https://id:pass@proxysrv:port/";
 
 - .bashrc/.curlrc/.wgetrcにProxy設定追加
 
-4. shell環境の設定(必要に応じて実施)
+Step4. shell環境の設定(必要に応じて実施)
 - .bash_aliasesを作成し、aliasを追加
 
-5. パッケージの追加・更新
+Step5. パッケージの追加・更新
 ```bash
 # 各種ビルド環境で使うパッケージの事前インストール(必要に応じて実施)
 sudo apt update && sudo apt upgrade -y
@@ -44,7 +44,7 @@ sudo apt install build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-de
 sudo apt autoremove -y
 ```
 
-6. pipのインストール
+Step6. pipのインストール
 ```bash
 sudo apt update && sudo apt install -y python3-pip
 # pip(pip3)の動作確認
