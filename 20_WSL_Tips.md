@@ -75,6 +75,7 @@ Step3. powershellを管理者モードで起動し、ダウンロードしたフ
 
 Step4. インストールする
 ```powershell
-Add-AppxPackage .\Ubuntu.appx # 一般系：Add-AppxPackage .\<app_name>.appx
+# Syntax：Add-AppxPackage .\<app_name>.appx
+Add-AppxPackage .\Ubuntu.appx
 ```
 
