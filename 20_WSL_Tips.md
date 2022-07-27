@@ -58,7 +58,7 @@ ping xxxxx
 例：172.26.105.228:808x/xxxx
 ```
 
-## セットアップ編Tips
+# セットアップ編Tips
 
 ### Proxy設定
 
@@ -92,6 +92,7 @@ proxy_on
 ```bash
 proxy="http://<user>:<pwd>@xxx.proxy.com:8080/"
 ```
+
 
 
 ### オフライン環境でWSL2インストール(Powershellを使ったインストール）
