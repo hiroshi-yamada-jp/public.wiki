@@ -60,6 +60,41 @@ ping xxxxx
 
 ## セットアップ編Tips
 
+### Proxyの設定
+
+### /etc/apt/apt.confを作成し、以下を記載
+
+```bash
+Acquire::http::proxy "http://<user>:<pwd>@xxx.proxy.com:8080/";
+Acquire::https::proxy "http://<user>:<pwd>@xxx.proxy.com:8080/";
+```
+
+### ~/.bashrcにproxy設定を追加する
+
+```bash
+function proxy_on(){
+  # 認証が必要なプロキシ
+  PROXY="http://<user>:<pwd>@xxx.proxy.com:8080/"
+
+  export HTTP_PROXY=$PROXY
+  export HTTPS_PROXY=$PROXY
+  export FTP_PROXY=$PROXY
+  export http_proxy=$PROXY
+  export https_proxy=$PROXY
+  export ftp_proxy=$PROXY
+  export NO_PROXY="localhost,127.0.0.1"
+  export no_proxy="localhost,127.0.0.1"
+}
+proxy_on
+```
+
+### ~/.curlrcを作成し、proxyを設定する
+```bash
+Acquire::http::proxy "http://<user>:<pwd>@xxx.proxy.com:8080/";
+Acquire::https::proxy "http://<user>:<pwd>@xxx.proxy.com:8080/";
+```
+
+
 ### オフライン環境でWSL2インストール(Powershellを使ったインストール）
 - オフライン環境でのインストール:[WSL2のインストールと更新方法](https://codeaid.jp/blog/wsl2%e3%81%ae%e3%82%a4%e3%83%b3%e3%82%b9%e3%83%88%e3%83%bc%e3%83%ab%e3%81%a8%e6%9b%b4%e6%96%b0%e6%96%b9%e6%b3%95/)
 - 参考(Windows Storeを使わない場合)：[How to install wsl2 offline](https://ripon-banik.medium.com/how-to-install-wsl2-offline-b470ab6eaf0e)
