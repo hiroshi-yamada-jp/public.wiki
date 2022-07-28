@@ -9,23 +9,23 @@
 
 1. パッケージ更新
 ```bash
-# 各種ビルドパッケージの更新　※　必要に応じて実施
+# 各種パッケージの更新　※　必要に応じて実施
 sudo apt update && sudo apt upgrade -y
 # 不要となったパッケージ削除
 sudo apt autoremove -y
 ```
 
-2. 各種パッケージの追加
+2. Python関連パッケージのインストール
 ```bash
-# 各種ビルド環境で使うパッケージの事前インストール(必要に応じて実施)
-sudo apt update
-sudo apt install build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev tk-dev libffi-dev liblzma-dev libgdbm-dev libdb-dev
-```
-
-3. Python関連パッケージのインストール
-```bash
+# 現在のバージョンの確認
+python3 -V
+# 各種パッケージのインストール確認
 sudo apt update
 sudo apt install -y python3-pip
+sudo apt install -y python3-venv
+sudo apt install build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev tk-dev libffi-dev liblzma-dev libgdbm-dev libdb-dev
+sudo apt install -y python3-dev
+
 # pip(pip3)の動作確認
 which pip3 or pip
 pip -V
