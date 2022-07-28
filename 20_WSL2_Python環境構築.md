@@ -5,9 +5,9 @@
 - [WSL2上のUbuntuで最初にする作業まとめ](https://qiita.com/nab/items/18b5b6092ae0fc31a457)
 
 
-## WSL Ubuntu20.04 LTSでの実施例
+## WSL Ubuntu20.04 LTSの実施例
 
-1. パッケージ更新
+### Step1. パッケージ更新
 ```bash
 # 各種パッケージの更新　※　必要に応じて実施
 sudo apt update && sudo apt upgrade -y
@@ -15,7 +15,7 @@ sudo apt update && sudo apt upgrade -y
 sudo apt autoremove -y
 ```
 
-2. Python関連パッケージのインストール
+### Step2. Python関連パッケージのインストール
 ```bash
 # 現在のバージョンの確認
 python3 -V
@@ -29,7 +29,7 @@ pip -V
 python3 -m venv -h
 ```
 
-3. 別バージョンのPythonインストール ※　必要な場合のみ実施
+### Step3. 別バージョンのPythonインストール ※　必要な場合のみ実施
 - インストール作業は、下記Tips参照
 
 
