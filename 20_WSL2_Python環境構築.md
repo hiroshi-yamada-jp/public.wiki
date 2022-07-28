@@ -21,36 +21,21 @@ sudo apt autoremove -y
 python3 -V
 # 各種パッケージのインストール確認
 sudo apt update
-sudo apt install -y python3-pip
-sudo apt install -y python3-venv
+sudo apt install -y python3-pip python3-venv python3-dev python3
 sudo apt install build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev tk-dev libffi-dev liblzma-dev libgdbm-dev libdb-dev
-sudo apt install -y python3-dev
-
-# pip(pip3)の動作確認
-which pip3 or pip
+# 動作確認
+python3 -V
 pip -V
+python3 -m venv -h
 ```
 
-Step7. 別バージョンのPythonインストール ※　必要な場合のみ実施
+3. 別バージョンのPythonインストール ※　必要な場合のみ実施
 - インストール作業は、下記Tips参照
 
-Step8. pipenv インストール
-- インストールと初期設定作業は [[20_pipenv]] を参照
 
 
 
-## 補足Tips
-
-### powershellを使ったWSL2インストール
-```cmd
-1. powershellを起動する
-2. Ubuntu 20.04をダウンロードする
-Invoke-WebRequest -Uri https://aka.ms/wslubuntu2004 -OutFile Ubuntu2004.appx -UseBasicParsing
-3. powershellを**管理者モード**で起動する
-4. ダウンロードしたファイルがあるディレクトリに移動する
-5. ダウンロードしたファイルをインストールする
-Add-AppxPackage .\Ubuntu2004.appx
-```
+# Tips
 
 ## Linux:別バージョンのPythonを追加インストールする方法
 ### 方法1. sudo 
