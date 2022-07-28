@@ -13,44 +13,50 @@ wsl --install
 ```
 
 #### Case2. 過去にインストール済の場合(Case1でWSLヘルプテキストが表示される場合)　※公式資料#2を参照
+
+Step1. WSL2の実行環境の設定　※　未設定の場合のみ実施
+
 ```powershell
-# 1. powershellを管理者モードで起動する
+# 1. powershellを管理者モードで起動
 # 2. Linux 用 Windows サブシステムを有効にする
 dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
 # 3. 仮想マシンの機能を有効にする
-dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
-# 4. PCを再起動して WSL のインストールを完了し、WSL 2 に更新
+dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all
+PCを再起動するかどうか問い合わせがある場合、Yを入力し、再起動する。
 # 5. Linux カーネル更新プログラム パッケージをダウンロードし、実行
-
+# WSL 2 を既定のバージョンとして設定する
+wsl --set-default-version 2
 ```
 
-Step1. WSL2の実行環境の設定(WSLと仮想マシンのイネーブルを未設定の場合、実施)
+Step2. WSL2のインストール
+
 ```powershell
-# powershellを管理者モードで起動し、以下のコマンドでWSLを有効化
-dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
-# 以下のコマンドで"Virtual Machine Platform"を有効化
-dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all
-PCを再起動するかどうか問い合わせがある場合、Yを入力し、再起動する。
+# 1. powershellを管理者モードで起動
+# 2. 以下のコマンドでインストール可能なディストリビューションの一覧を確認する
+wsl --list --online
+インストールできる有効なディストリビューションの一覧を次に示します。
+'wsl --install -d <Distro>' を使用してインストールします。
+NAME            FRIENDLY NAME
+Ubuntu          Ubuntu
+....
+Ubuntu-18.04    Ubuntu 18.04 LTS
+Ubuntu-20.04    Ubuntu 20.04 LTS
+PS C:\Windows\system32>
+# 3. 指定ディストリビューションをインストールする
+wsl --install -d Ubuntu
+　or 
+wsl --install -d Ubuntu-20.04
+# 4. Ubuntuが自動起動されるので、初回はユーザとパスワードを設定
 ```
 
+#### Case3. ダウンロードしたwslインストーラを使ってインストールする場合
 
-### WSL2 Ubuntuインストール(旧記述)
+Step1. WSL2の実行環境の設定：case2と同じ
 
-Step1. WSL2の実行環境の設定(WSLと仮想マシンのイネーブルを未設定の場合、実施)
-```powershell
-# powershellを管理者モードで起動し、以下のコマンドでWSLを有効化
-dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
-# 以下のコマンドで"Virtual Machine Platform"を有効化
-dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all
-PCを再起動するかどうか問い合わせがある場合、Yを入力し、再起動する。
-```
 Step2. Windows StoreからUbuntu20.4 or 22.4をインストール
-- powershellを使ってコマンドで行う場合は、下記Tips参照
-
-### powershellを使ったWSL2インストール
-```cmd
-1. powershellを起動する
-2. Ubuntu 20.04をダウンロードする
+```powershell
+# 1. powershellを管理者モードで起動
+# 2. Ubuntu 20.04をダウンロードする
 Invoke-WebRequest -Uri https://aka.ms/wslubuntu2004 -OutFile Ubuntu2004.appx -UseBasicParsing
 3. powershellを**管理者モード**で起動する
 4. ダウンロードしたファイルがあるディレクトリに移動する
@@ -58,7 +64,7 @@ Invoke-WebRequest -Uri https://aka.ms/wslubuntu2004 -OutFile Ubuntu2004.appx -Us
 Add-AppxPackage .\Ubuntu2004.appx
 ```
 
-### WSL Ubuntus初期設定
+### WSL2 Ubuntus初期設定
 Step1. Ubuntuを起動　※　初回はユーザとパスワードを設定
 Step2. windowsからWSLをアクセス可能にする: エクスプローラで`\\wsl$`を入力し、アクセス可能にする
 Step3. proxy設定　※　必要な場合のみ実施
