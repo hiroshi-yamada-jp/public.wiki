@@ -1,9 +1,7 @@
 # Ubuntus Python環境の構築
 
 ## 参考文献
-- [windowsでのpython開発環境構築例（wsl2, vscode, pipenv）](https://qiita.com/imasaaki/items/25694783ae50dd66303e)
 - [WSL2上のUbuntuで最初にする作業まとめ](https://qiita.com/nab/items/18b5b6092ae0fc31a457)
-
 
 ## WSL Ubuntu20.04 LTSの実施例
 
