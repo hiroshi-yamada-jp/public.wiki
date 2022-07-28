@@ -4,19 +4,9 @@
 
 ## Tips
 
-### LinuxコマンドをWindows上のコマンドプロンプトから利用する
-```bash
-1. bashを起動して、以降Linuxコマンドを利用可能にする
-wsl　　# bash起動
-pwd   # Linuxコマンドの実行
-exit   # bash終了
-
-2. Linuxコマンドを直接実行する
-wsl <command>
-```
+### LinuxコマンドをWindows上のコマンドプロンプトから利用する: `wsl <command>`
 
 ### Windows/WSL間のファイルアクセス
-
 ```
 1. windowsからWSL: エクスプローラで下記パスを入力
 \\wsl$
