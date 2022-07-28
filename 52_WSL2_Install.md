@@ -81,8 +81,6 @@ Acquire::https::proxy "https://id:pass@proxysrv:port/";
 4. パッケージの追加・更新
 ```bash
 sudo apt update && sudo apt upgrade -y
-# 各種ビルド環境で使うパッケージの事前インストール(必要に応じて実施)
-sudo apt install build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev tk-dev libffi-dev liblzma-dev libgdbm-dev libdb-dev
 # 不要となったパッケージ削除
 sudo apt autoremove -y
 ```
