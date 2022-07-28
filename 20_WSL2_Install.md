@@ -2,10 +2,6 @@
 - Ubuntu20.4 LTS@2022/07更新
 - Ubuntu22.4 LTS@2022/06実施
 
-### 参考文献
-- [windowsでのpython開発環境構築例（wsl2, vscode, pipenv）](https://qiita.com/imasaaki/items/25694783ae50dd66303e)
-- [WSL2上のUbuntuで最初にする作業まとめ](https://qiita.com/nab/items/18b5b6092ae0fc31a457)
-
 ### WSL Ubuntuインストール
 
 Step1. WSL2の実行環境の設定(WSLと仮想マシンのイネーブルを未設定の場合、実施)
