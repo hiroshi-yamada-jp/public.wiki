@@ -48,6 +48,8 @@ pip install -U pip setuptools
 # 必要なパッケージをインストール
 pip install fastapi[all]
 pip install -r requirements.txt
+# 仮想環境から抜け出す
+deactivate
 ```
 
 # Tips
