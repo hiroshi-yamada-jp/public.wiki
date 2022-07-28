@@ -33,7 +33,7 @@ python3 xxxx &
 curl localhost:8080
 
 # Windows側でpingで確認し、サーバへアクセスする
-ping 172.22.237.23
+ping 17x.xx.xx.xx
 curl localhost:8080 or ブラウザでアクセス
 ```
 
