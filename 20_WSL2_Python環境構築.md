@@ -17,7 +17,9 @@ sudo apt autoremove -y
 ```bash
 # 各種パッケージのインストール確認
 sudo apt update
-sudo apt install -y python3-pip python3-venv python3-dev python3 python-is-python3
+sudo apt install -y python3-pip python3-venv python3-dev
+# python-is-python3: python3をpythonとして扱う
+sudo apt install -y python-is-python3
 sudo apt install build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev tk-dev libffi-dev liblzma-dev libgdbm-dev libdb-dev
 # 動作確認
 python -V
