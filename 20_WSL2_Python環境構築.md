@@ -15,14 +15,12 @@ sudo apt autoremove -y
 
 ### Step2. Python関連パッケージのインストール
 ```bash
-# 現在のバージョンの確認
-python3 -V
 # 各種パッケージのインストール確認
 sudo apt update
 sudo apt install -y python3-pip python3-venv python3-dev python3
 sudo apt install build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev tk-dev libffi-dev liblzma-dev libgdbm-dev libdb-dev
 # 動作確認
-python -V
+python3 -V
 pip -V
 python3 -m venv -h
 ```
