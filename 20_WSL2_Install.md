@@ -10,6 +10,7 @@ PCを再起動するかどうか問い合わせがある場合、Yを入力し�
 ```
 Step2. Windows StoreからUbuntu20.4 or 22.4をインストール
 - powershellを使ってコマンドで行う場合は、下記Tips参照
+
 ### powershellを使ったWSL2インストール
 ```cmd
 1. powershellを起動する
@@ -20,8 +21,6 @@ Invoke-WebRequest -Uri https://aka.ms/wslubuntu2004 -OutFile Ubuntu2004.appx -Us
 5. ダウンロードしたファイルをインストールする
 Add-AppxPackage .\Ubuntu2004.appx
 ```
-
-
 
 ### WSL Ubuntus初期設定
 Step1. Ubuntuを起動　※　初回はユーザとパスワードを設定
