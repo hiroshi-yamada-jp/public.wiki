@@ -14,7 +14,7 @@ wsl --install
 
 #### Case2. 過去にインストール済の場合(Case1でWSLヘルプテキストが表示される場合)　※公式資料#2を参照
 
-Step1. WSL2の実行環境の設定　※　未設定の場合のみ実施
+1. WSL2の実行環境の設定　※　未設定の場合のみ実施
 
 ```powershell
 # 1. powershellを管理者モードで起動
@@ -28,7 +28,7 @@ PCを再起動するかどうか問い合わせがある場合、Yを入力し�
 wsl --set-default-version 2
 ```
 
-Step2. WSL2のインストール
+2. WSL2のインストール
 
 ```powershell
 # 1. powershellを管理者モードで起動
@@ -51,9 +51,9 @@ wsl --install -d Ubuntu-20.04
 
 #### Case3. wslインストーラをダウンロードして、インストールする場合　　※公式資料#2を参照
 
-Step1. WSL2の実行環境の設定：case2と同じ
+1. WSL2の実行環境の設定：case2と同じ
 
-Step2. Windows StoreからUbuntu20.4 or 22.4をインストール
+2. Windows StoreからUbuntu20.4 or 22.4をインストール
 ```powershell
 # 1. powershellを管理者モードで起動
 # 2. Ubuntu 20.04を以下のコマンドでダウンロードする　または、公式資料サイトのダウンロード一覧からダウンロードする
@@ -65,9 +65,10 @@ Add-AppxPackage .\Ubuntu2004.appx
 ```
 
 ### WSL2 Ubuntus初期設定
-Step1. Ubuntuを起動　※　初回の場合は、ユーザとパスワードを設定
-Step2. windowsからWSLをアクセス可能にする: エクスプローラで`\\wsl$`を入力し、アクセス可能にする
-Step3. proxy設定　※　必要な場合のみ実施
+1. Ubuntuを起動　※　初回の場合は、ユーザとパスワードを設定
+2. windowsからWSLをアクセス可能にする: エクスプローラで`\\wsl$`を入力し、アクセス可能にする
+3. proxy設定　※　必要に応じて実施
+
 - /etc/apt/apt.confを作成し、以下を記載
 ```bash
 Acquire::http::proxy "http://id:pass@proxysrv:port/";
@@ -76,13 +77,11 @@ Acquire::https::proxy "https://id:pass@proxysrv:port/";
 
 - .bashrc/.curlrc/.wgetrcにProxy設定追加
 
-Step4. shell環境の設定(必要に応じて実施)
-- .bash_aliasesを作成し、aliasを追加
 
-Step5. パッケージの追加・更新
+4. パッケージの追加・更新
 ```bash
-# 各種ビルド環境で使うパッケージの事前インストール(必要に応じて実施)
 sudo apt update && sudo apt upgrade -y
+# 各種ビルド環境で使うパッケージの事前インストール(必要に応じて実施)
 sudo apt install build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev tk-dev libffi-dev liblzma-dev libgdbm-dev libdb-dev
 # 不要となったパッケージ削除
 sudo apt autoremove -y
