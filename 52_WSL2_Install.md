@@ -64,7 +64,7 @@ Invoke-WebRequest -Uri https://aka.ms/wslubuntu2004 -OutFile Ubuntu2004.appx -Us
 Add-AppxPackage .\Ubuntu2004.appx
 ```
 
-### Step2. WSL2 Ubuntus初期設定
+### Step2. WSL2 Ubuntus初期設定 　※公式資料#3を参照
 1. Ubuntuを起動　※　初回の場合は、ユーザとパスワードを設定
 2. windowsからWSLをアクセス可能にする: エクスプローラで`\\wsl$`を入力し、アクセス可能にする
 3. proxy設定: [[52_WSL_Tips]]参照　※　必要に応じて実施
