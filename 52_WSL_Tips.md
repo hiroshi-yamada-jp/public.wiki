@@ -4,7 +4,7 @@
 
 ## Tips
 
-### LinuxコマンドをWindows上のコマンドプロンプトから利用する: `wsl <command>`
+### Linuxコマンドをコマンドプロンプトから直接利用する: `wsl <command>`
 
 ### Windows/WSL間のファイルアクセス
 ```
@@ -16,8 +16,7 @@
 ```
 
 ### WSLで起動したサーバーにWindowsからアクセスする(Curl/ブラウザ）
-
-下記記事参照
+下記参照
 - Microsoft:[https://docs.microsoft.com/ja-jp/windows/wsl/networking](https://docs.microsoft.com/ja-jp/windows/wsl/networking)
 - Qiita:[WSL2内で立ち上げたサーバにWindows側からlocalhostで接続する](https://qiita.com/snaka/items/a8eee4cfc8f7d733e6ab)
 
@@ -54,7 +53,7 @@ ping xxxxx
 
 # セットアップ編Tips
 
-## Proxy環境の設定
+## WSLのProxy環境の設定
 
 #### /etc/apt/apt.conf: 以下を記載
 
@@ -94,20 +93,15 @@ https_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 ftp_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 ```
 
-
 ## オフライン環境におけるWSL2インストール(Powershellコマンドによるインストール）
 - MS公式:[以前のバージョンの WSL の手動インストール手順](https://docs.microsoft.com/ja-jp/windows/wsl/install-manual)
 
-Step1. powershellを起動する
-
-Step2. Ubuntu 20.04をダウンロードする
+1. powershellを管理者モードで起動する
+2. Ubuntu 20.04をダウンロードする
 ```powershell
 Invoke-WebRequest -Uri https://aka.ms/wslubuntu2004 -OutFile Ubuntu.appx -UseBasicParsing
 ```
-
-Step3. powershellを管理者モードで起動し、ダウンロードしたファイルがあるディレクトリに移動する
-
-Step4. インストールする
+3. powershellを管理者モードで起動し、ダウンロードしたファイルがあるディレクトリに移動して、インストールする
 ```powershell
 # Syntax：Add-AppxPackage .\<app_name>.appx
 Add-AppxPackage .\Ubuntu.appx
