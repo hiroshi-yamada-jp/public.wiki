@@ -1,3 +1,35 @@
+## 参考情報
+- Microsoft公式資料
+1. [WSL を使用して Windows に Linux をインストールする](https://docs.microsoft.com/ja-jp/windows/wsl/install)
+2. [以前のバージョンの WSL の手動インストール手順](https://docs.microsoft.com/ja-jp/windows/wsl/install-manual#step-3---enable-virtual-machine-feature)
+3. [WSL 開発環境を設定する](https://docs.microsoft.com/ja-jp/windows/wsl/setup/environment)
+
+### Step1. WSL2 Ubuntuインストール
+### Case1. 初めてインストールする場合　※公式資料#1を参照
+```powershell
+# powershellを管理者モードで起動し、以下のコマンドを実行する
+wsl --install
+```
+
+### Case2. 過去にインストール済の場合(Case1でWSLヘルプテキストが表示される場合)　※公式資料#2を参照
+```powershell
+# powershellを管理者モードで起動し、"WSL"と"Virtual Machine Platform"を有効化
+dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
+dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
+# PCを再起動して WSL のインストールを完了し、WSL 2 に更新
+
+```
+
+Step1. WSL2の実行環境の設定(WSLと仮想マシンのイネーブルを未設定の場合、実施)
+```powershell
+# powershellを管理者モードで起動し、以下のコマンドでWSLを有効化
+dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
+# 以下のコマンドで"Virtual Machine Platform"を有効化
+dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all
+PCを再起動するかどうか問い合わせがある場合、Yを入力し、再起動する。
+```
+
+
 ### WSL2 Ubuntuインストール(旧記述)
 
 Step1. WSL2の実行環境の設定(WSLと仮想マシンのイネーブルを未設定の場合、実施)
