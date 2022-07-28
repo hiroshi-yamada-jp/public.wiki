@@ -93,7 +93,7 @@ https_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 ftp_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 ```
 
-### Linux GUI アプリを実行する　※　ビルド 22000 以降Windows 11が条件
+### Linux GUI アプリを実行する　※　ビルド 22000 以降Windows 11が必要
 以下の情報を参照
 - [Linux GUI アプリのインストール サポート](https://docs.microsoft.com/ja-jp/windows/wsl/tutorials/gui-apps)
 
