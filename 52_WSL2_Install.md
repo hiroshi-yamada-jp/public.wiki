@@ -49,14 +49,14 @@ wsl --install -d Ubuntu-20.04
 # 4. Ubuntuが自動起動されるので、初回はユーザとパスワードを設定
 ```
 
-#### Case3. ダウンロードしたwslインストーラを使ってインストールする場合
+#### Case3. wslインストーラをダウンロードして、インストールする場合　　※公式資料#2を参照
 
 Step1. WSL2の実行環境の設定：case2と同じ
 
 Step2. Windows StoreからUbuntu20.4 or 22.4をインストール
 ```powershell
 # 1. powershellを管理者モードで起動
-# 2. Ubuntu 20.04をダウンロードする
+# 2. Ubuntu 20.04を以下のコマンドでダウンロードする　または、公式資料サイトのダウンロード一覧からダウンロードする
 Invoke-WebRequest -Uri https://aka.ms/wslubuntu2004 -OutFile Ubuntu2004.appx -UseBasicParsing
 3. powershellを**管理者モード**で起動する
 4. ダウンロードしたファイルがあるディレクトリに移動する
@@ -65,7 +65,7 @@ Add-AppxPackage .\Ubuntu2004.appx
 ```
 
 ### WSL2 Ubuntus初期設定
-Step1. Ubuntuを起動　※　初回はユーザとパスワードを設定
+Step1. Ubuntuを起動　※　初回の場合は、ユーザとパスワードを設定
 Step2. windowsからWSLをアクセス可能にする: エクスプローラで`\\wsl$`を入力し、アクセス可能にする
 Step3. proxy設定　※　必要な場合のみ実施
 - /etc/apt/apt.confを作成し、以下を記載
