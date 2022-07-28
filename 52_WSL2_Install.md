@@ -5,6 +5,10 @@
 2. [以前のバージョンの WSL の手動インストール手順](https://docs.microsoft.com/ja-jp/windows/wsl/install-manual#step-3---enable-virtual-machine-feature)
 3. [WSL 開発環境を設定する](https://docs.microsoft.com/ja-jp/windows/wsl/setup/environment)
 
+### 参考資料
+- [WSL2上のUbuntuで最初にする作業まとめ](https://qiita.com/nab/items/18b5b6092ae0fc31a457)
+
+
 ### Step1. WSL2 Ubuntuインストール
 #### Case1. 初めてインストールする場合　※公式資料#1を参照
 ```powershell
