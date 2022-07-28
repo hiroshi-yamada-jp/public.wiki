@@ -94,9 +94,9 @@ ftp_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 ```
 
 ### オフライン環境におけるWSL2インストール(Powershellコマンドによるインストール）
-- MS公式:[以前のバージョンの WSL の手動インストール手順](https://docs.microsoft.com/ja-jp/windows/wsl/install-manual)
+- 公式サイト:[以前のバージョンの WSL の手動インストール手順](https://docs.microsoft.com/ja-jp/windows/wsl/install-manual)
 
-1. 対象ファイルを以下の公式サイトからダウンロードする
+1. 対象ファイルを公式サイトからダウンロードする
 2. powershellを管理者モードで起動し、ファイルがあるディレクトリに移動して、インストールする
 ```powershell
 # Syntax：Add-AppxPackage .\<app_name>.appx
