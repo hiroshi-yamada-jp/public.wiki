@@ -1,52 +1,31 @@
-## WSL Ubuntu2x.4 LTS の環境構築
-- Ubuntu20.4 LTS@2022/07更新
-- Ubuntu22.4 LTS@2022/06実施
+# Ubuntus Python環境の構築
 
-### 参考文献
+## 参考文献
 - [windowsでのpython開発環境構築例（wsl2, vscode, pipenv）](https://qiita.com/imasaaki/items/25694783ae50dd66303e)
 - [WSL2上のUbuntuで最初にする作業まとめ](https://qiita.com/nab/items/18b5b6092ae0fc31a457)
 
-### WSL Ubuntuインストール
 
-Step1. WSL2の実行環境の設定(WSLと仮想マシンのイネーブルを未設定の場合、実施)
-```powershell
-# powershellを管理者モードで起動し、以下のコマンドでWSLを有効化
-dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
-# 以下のコマンドで"Virtual Machine Platform"を有効化
-dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all
-PCを再起動するかどうか問い合わせがある場合、Yを入力し、再起動する。
-```
-Step2. Windows StoreからUbuntu20.4 or 22.4をインストール
-- powershellを使ってコマンドで行う場合は、下記Tips参照
+## WSL Ubuntu20.04 LTSでの実施例
 
-### WSL Ubuntus初期設定
-
-Step1. Ubuntuを起動　※　初回はユーザとパスワードを設定
-Step2. windowsからWSLをアクセス可能にする: エクスプローラで`\\wsl$`を入力し、アクセス可能にする
-Step3. proxy設定　※　必要な場合のみ実施
-- /etc/apt/apt.confを作成し、以下を記載
+1. パッケージ更新
 ```bash
-Acquire::http::proxy "http://id:pass@proxysrv:port/";
-Acquire::https::proxy "https://id:pass@proxysrv:port/";
-```
-
-- .bashrc/.curlrc/.wgetrcにProxy設定追加
-
-Step4. shell環境の設定(必要に応じて実施)
-- .bash_aliasesを作成し、aliasを追加
-
-Step5. パッケージの追加・更新
-```bash
-# 各種ビルド環境で使うパッケージの事前インストール(必要に応じて実施)
+# 各種ビルドパッケージの更新　※　必要に応じて実施
 sudo apt update && sudo apt upgrade -y
-sudo apt install build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev tk-dev libffi-dev liblzma-dev libgdbm-dev libdb-dev
 # 不要となったパッケージ削除
 sudo apt autoremove -y
 ```
 
-Step6. pipのインストール
+2. 各種パッケージの追加
 ```bash
-sudo apt update && sudo apt install -y python3-pip
+# 各種ビルド環境で使うパッケージの事前インストール(必要に応じて実施)
+sudo apt update
+sudo apt install build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev tk-dev libffi-dev liblzma-dev libgdbm-dev libdb-dev
+```
+
+3. Python関連パッケージのインストール
+```bash
+sudo apt update
+sudo apt install -y python3-pip
 # pip(pip3)の動作確認
 which pip3 or pip
 pip -V
