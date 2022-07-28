@@ -43,9 +43,12 @@ source ./py38_env/bin/activate
 # 念のため、pythonバージョンを確認
 python -V
 pip list
-# pipでパッケージ導入
-
-
+# 初期パッケージを更新
+pip install -U pip setuptools
+# 必要なパッケージをインストール
+pip install fastapi[all]
+pip install -r requirements.txt
+```
 
 # Tips
 
