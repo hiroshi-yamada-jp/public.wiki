@@ -53,7 +53,7 @@ ping xxxxx
 
 # セットアップ編Tips
 
-## WSLのProxy環境の設定
+### WSLのProxy環境の設定
 
 #### /etc/apt/apt.conf: 以下を記載
 
@@ -93,15 +93,11 @@ https_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 ftp_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 ```
 
-## オフライン環境におけるWSL2インストール(Powershellコマンドによるインストール）
+### オフライン環境におけるWSL2インストール(Powershellコマンドによるインストール）
 - MS公式:[以前のバージョンの WSL の手動インストール手順](https://docs.microsoft.com/ja-jp/windows/wsl/install-manual)
 
-1. powershellを管理者モードで起動する
-2. Ubuntu 20.04をダウンロードする
-```powershell
-Invoke-WebRequest -Uri https://aka.ms/wslubuntu2004 -OutFile Ubuntu.appx -UseBasicParsing
-```
-3. powershellを管理者モードで起動し、ダウンロードしたファイルがあるディレクトリに移動して、インストールする
+1. 対象ファイルを以下の公式サイトからダウンロードする
+2. powershellを管理者モードで起動し、ファイルがあるディレクトリに移動して、インストールする
 ```powershell
 # Syntax：Add-AppxPackage .\<app_name>.appx
 Add-AppxPackage .\Ubuntu.appx
