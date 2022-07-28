@@ -1,5 +1,3 @@
-## Tips
-
 ### LinuxコマンドをWindows上のコマンドプロンプトから利用する
 ```bash
 1. bashを起動して、以降Linuxコマンドを利用可能にする
