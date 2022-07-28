@@ -67,17 +67,7 @@ Add-AppxPackage .\Ubuntu2004.appx
 ### WSL2 Ubuntus初期設定
 1. Ubuntuを起動　※　初回の場合は、ユーザとパスワードを設定
 2. windowsからWSLをアクセス可能にする: エクスプローラで`\\wsl$`を入力し、アクセス可能にする
-3. proxy設定　※　必要に応じて実施
-
-- /etc/apt/apt.confを作成し、以下を記載
-```bash
-Acquire::http::proxy "http://id:pass@proxysrv:port/";
-Acquire::https::proxy "https://id:pass@proxysrv:port/";
-```
-
-- .bashrc/.curlrc/.wgetrcにProxy設定追加
-
-
+3. proxy設定: [[52_WSL_Tips]]参照　※　必要に応じて実施
 4. パッケージの追加・更新
 ```bash
 sudo apt update && sudo apt upgrade -y
