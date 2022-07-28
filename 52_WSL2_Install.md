@@ -1,22 +1,26 @@
 ## 参考情報
-- Microsoft公式資料
+
+### 公式資料
 1. [WSL を使用して Windows に Linux をインストールする](https://docs.microsoft.com/ja-jp/windows/wsl/install)
 2. [以前のバージョンの WSL の手動インストール手順](https://docs.microsoft.com/ja-jp/windows/wsl/install-manual#step-3---enable-virtual-machine-feature)
 3. [WSL 開発環境を設定する](https://docs.microsoft.com/ja-jp/windows/wsl/setup/environment)
 
 ### Step1. WSL2 Ubuntuインストール
-### Case1. 初めてインストールする場合　※公式資料#1を参照
+#### Case1. 初めてインストールする場合　※公式資料#1を参照
 ```powershell
 # powershellを管理者モードで起動し、以下のコマンドを実行する
 wsl --install
 ```
 
-### Case2. 過去にインストール済の場合(Case1でWSLヘルプテキストが表示される場合)　※公式資料#2を参照
+#### Case2. 過去にインストール済の場合(Case1でWSLヘルプテキストが表示される場合)　※公式資料#2を参照
 ```powershell
-# powershellを管理者モードで起動し、"WSL"と"Virtual Machine Platform"を有効化
+# 1. powershellを管理者モードで起動する
+# 2. Linux 用 Windows サブシステムを有効にする
 dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
+# 3. 仮想マシンの機能を有効にする
 dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all /norestart
-# PCを再起動して WSL のインストールを完了し、WSL 2 に更新
+# 4. PCを再起動して WSL のインストールを完了し、WSL 2 に更新
+# 5. Linux カーネル更新プログラム パッケージをダウンロードし、実行
 
 ```
 
