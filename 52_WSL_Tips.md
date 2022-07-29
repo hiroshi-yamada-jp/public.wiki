@@ -15,26 +15,24 @@
 /mnt/c　　　# cドライブの例
 ```
 
-### WSLで起動したサーバーにWindowsからアクセスする(Curl/ブラウザ）
+### WSL内で起動したサーバーにWindowsから接続する(Curl/ブラウザ）
 下記参照
 - Microsoft:[https://docs.microsoft.com/ja-jp/windows/wsl/networking](https://docs.microsoft.com/ja-jp/windows/wsl/networking)
 - Qiita:[WSL2内で立ち上げたサーバにWindows側からlocalhostで接続する](https://qiita.com/snaka/items/a8eee4cfc8f7d733e6ab)
 
 ```bash
-# Step1. WSL側のIPアドレスを確認
-ip a show dev eth0    # IP Addressの確認（例：17x.xx.xx.xx)
-# WSL側でPythonサーバ(ポート番号例:8080)を立ち上げ、アクセスを確認する
+# Step1. WSL側のIPアドレスを確認:eth0のinet情報を見る
+$ ifconfig
+ or 
+$ ip a show
+# WSL側でPythonサーバ(ポート番号例:8080)を立ち上げ、アクセス可能なことを確認する
 python3 xxxx &
 curl localhost:8080
 
-# Windows側でpingで確認し、サーバへアクセスする
+# WindowsからpingでIPアドレスにアクセス確認後、サーバへアクセスする
 ping 17x.xx.xx.xx
 curl localhost:8080 or ブラウザでアクセス
 ```
-
-### Remote-WSLでVSCodeからWSL2に接続する(Dockerなしで)
-下記記事参照
-- [WSL2+Docker+VSCodeの開発環境構築とPythonでWebアプリを試すまで](https://zenn.dev/kcabo/articles/c4f9b7fecc503a)
 
 ### WSL2内のサーバにWindows側から接続する
 - OK：[WSL2で起動したサーバーに外部の端末からアクセスする](https://gunmagisgeek.com/blog/other/7171)
@@ -50,6 +48,10 @@ ping xxxxx
 # Windows側のブラウザからサーバへアクセスする
 例：172.26.105.228:808x/xxxx
 ```
+
+### VSCode:Remote-WSLでVSCodeからWSL2にDockerなしで接続
+下記記事参照
+- [WSL2+Docker+VSCodeの開発環境構築とPythonでWebアプリを試すまで](https://zenn.dev/kcabo/articles/c4f9b7fecc503a)
 
 ## Tips:セットアップ編
 
