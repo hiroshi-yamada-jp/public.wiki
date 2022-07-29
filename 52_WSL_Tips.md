@@ -17,7 +17,7 @@
 
 ### WSL内で起動したサーバーにWindowsから接続する(Curl/ブラウザ）
 下記参照
-- Microsoft:[https://docs.microsoft.com/ja-jp/windows/wsl/networking](https://docs.microsoft.com/ja-jp/windows/wsl/networking)
+- Microsoft:[WSL を使用したネットワーク アプリケーションへのアクセス](https://docs.microsoft.com/ja-jp/windows/wsl/networking)
 
 ```bash
 # Step1. WSL側のIPアドレスを確認:eth0のinet情報を見る
