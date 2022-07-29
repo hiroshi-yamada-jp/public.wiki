@@ -32,6 +32,8 @@ python3 -m venv -h
 
 ### Step4. 仮想環境を作成し、必要パッケージをインストール
 ```bash
+# venvをインストール ※　未実施の場合
+sudo apt install -y python3-venv
 # 仮想環境を作成
 ## Case1. python3(python3.8)で仮想環境を作る場合
 python3 -m venv py38_env
