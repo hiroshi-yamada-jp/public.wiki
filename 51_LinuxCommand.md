@@ -19,13 +19,20 @@
 # 1. Proxyの設定
 # 2. パッケージの更新
 $ sudo apt update && sudo apt upgrade -y
-# 3. ロケールの確認 
-$ locale -a
-# 4. タイムゾーンの確認
-$ date
+
+# 3. ロケールの確認・更新 
+$ localectl
+$ localectl list-locales
+# 日本語ロケールを追加し、更新
+$ sudo apt install -y language-pack-ja
+$ sudo localectl set-locale LANG=ja_JP.UTF-8
+$ localectl
+
+# 4. タイムゾーンの確認・更新
 $ timedatectl
-# タイムゾーンを日本時間(JST)に変更
-sudo timedatectl set-timezone Asia/Tokyo
+# タイムゾーンを日本時間(JST)に変更し、再確認
+$ sudo timedatectl set-timezone Asia/Tokyo
+$ timedatectl
 ```
 
 ## コマンド全般
@@ -139,25 +146,6 @@ $ sudo passwd <user-name>
 Enter new UNIX password: xxxxxx
 Retype new UNIX password: xxxxxx
 passwd: password updated successfully
-```
-
-## 日本語環境
-1. 日本語環境の設定
-```shell
-# 日本語環境の確認
-$ echo $LANG
-$ locale -a
-# 言語環境のインストール
-$ sudo apt install language-pack-ja
-$ LANG=C.UTF8
-$ locale -a
-```
-
-2. localeコマンド
-```
-locale   # 現在のロケール一覧表示
-locale -a # 使用可能なロケールを一覧表示
-locale language   # 言語名を表示
 ```
 
 ## プロセス管理
