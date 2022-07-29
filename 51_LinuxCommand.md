@@ -16,10 +16,16 @@
 - [Ubuntu 20.04LTSのWSL2上へのインストールと初期設定](https://www.aise.ics.saitama-u.ac.jp/~gotoh/HowToInstallUbuntu2004OnWSL2.html)
 
 ```
-$ Proxyの設定
-$ sudo apt update && sudo apt upgrade -y  # パッケージの更新
-$ locale -a　# ロケールの確認
-
+# 1. Proxyの設定
+# 2. パッケージの更新
+$ sudo apt update && sudo apt upgrade -y
+# 3. ロケールの確認 
+$ locale -a
+# 4. タイムゾーンの確認
+$ date
+$ timedatectl
+# タイムゾーンを日本時間(JST)に変更
+sudo timedatectl set-timezone Asia/Tokyo
 ```
 
 ## コマンド全般
