@@ -18,7 +18,6 @@
 ### WSL内で起動したサーバーにWindowsから接続する(Curl/ブラウザ）
 下記参照
 - Microsoft:[https://docs.microsoft.com/ja-jp/windows/wsl/networking](https://docs.microsoft.com/ja-jp/windows/wsl/networking)
-- Qiita:[WSL2内で立ち上げたサーバにWindows側からlocalhostで接続する](https://qiita.com/snaka/items/a8eee4cfc8f7d733e6ab)
 
 ```bash
 # Step1. WSL側のIPアドレスを確認:eth0のinet情報を見る
@@ -32,21 +31,6 @@ curl localhost:8080
 # WindowsからpingでIPアドレスにアクセス確認後、サーバへアクセスする
 ping 17x.xx.xx.xx
 curl localhost:8080 or ブラウザでアクセス
-```
-
-### WSL2内のサーバにWindows側から接続する
-- OK：[WSL2で起動したサーバーに外部の端末からアクセスする](https://gunmagisgeek.com/blog/other/7171)
-```
-# WSL側でIP Addressの確認（例：172.26.105.228)
-$ ip a show dev eth0
-# WSL側でサーバを立ち上げる
-# python3 xxxx &
-# curl localhostでサーバアクセスを確認する
-
-# Windows側でpingで確認する
-ping xxxxx
-# Windows側のブラウザからサーバへアクセスする
-例：172.26.105.228:808x/xxxx
 ```
 
 ### VSCode:Remote-WSLでVSCodeからWSL2にDockerなしで接続
