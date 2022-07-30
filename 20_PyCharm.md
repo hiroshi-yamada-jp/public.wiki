@@ -42,10 +42,9 @@
 1. 設定 > ツール >  ターミナルを選択
 2. シェルパス欄で任意のものに変更する
 
-#### Git連携
-下記資料を参照
-- [[Git リポジトリをセットアップする]](https://pleiades.io/help/pycharm/set-up-a-git-repository.html)
-- [[GitHub でホストされているプロジェクトを管理する]](https://pleiades.io/help/pycharm/manage-projects-hosted-on-github.html)
+#### Git連携: 下記資料を参照
+- PyCharm公式:[Gitリポジトリをセットアップする](https://pleiades.io/help/pycharm/set-up-a-git-repository.html)
+- PyCharm公式:[GitHub でホストされているプロジェクトを管理する](https://pleiades.io/help/pycharm/manage-projects-hosted-on-github.html)
 
 #### Pipenv環境の構築
 
@@ -60,7 +59,6 @@
 　　　`例：　C:\Users\xxxx\AppData\Local\Programs\Python\Python38\Scripts\`
   3. pycharmで新規プロジェクトダイアログでpipenv を設定する 
 ```
-
 
 ## Tips:利用編
 
