@@ -15,24 +15,28 @@
 ### 初期設定
 - [Ubuntu 20.04LTSのWSL2上へのインストールと初期設定](https://www.aise.ics.saitama-u.ac.jp/~gotoh/HowToInstallUbuntu2004OnWSL2.html)
 
-```
+```bash
 # 1. Proxyの設定
 # 2. パッケージの更新
 $ sudo apt update && sudo apt upgrade -y
 
-# 3. ロケールの確認・更新 ※　文字化けするので現時点ではやらないほうが良い
+# 3. 日本語ロケールの確認・更新
+# 3-1: 現ロケールの確認
 $ locale
 LANG=C.UTF-8
-# 日本語環境を追加し、ロケール変更後に、再起動する
-$ sudo apt install -y language-pack-ja
-$ sudo localectl set-locale LANG=ja_JP.UTF-8
-# 補足：以下の方法は、WSL2環境では実行不可であった。
-$ localectl
+# 3-2. WSLウインドウの利用フォントをMSゴシックに変更する
+# 3-3. 日本語環境を追加し、ロケール変更後に、再起動する
 $ sudo apt install -y language-pack-ja
 $ sudo update-locale LANG=ja_JP.UTF8
+# 3-9. 失敗した場合は、以下に戻す
+$ sudo update-locale LANG=C.UTF-8
+# 補足：以下の方法は、WSL2環境では実行不可
+$ localectl
+$ sudo apt install -y language-pack-ja
+$ sudo localectl set-locale LANG=ja_JP.UTF-8
 
 # 4. タイムゾーンの確認・更新
-# 以下のコマンドで「アジア」→「東京」を選択
+# 4-1. 以下のコマンドで「アジア」→「東京」を選択
 $ sudo dpkg-reconfigure tzdata
 # 補足：以下の方法は、WSL2環境では実行不可であった。
 $ timedatectl
