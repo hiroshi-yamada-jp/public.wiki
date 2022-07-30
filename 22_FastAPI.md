@@ -1,10 +1,10 @@
-## FastAPI
+# FastAPI
 - 公式：[FastAPI](https://fastapi.tiangolo.com/ja/)
 - gitihub:[[fastapi]](https://github.com/tiangolo/fastapi)
 
 - 用語の参考:[FastAPI、uvicorn + gunicorn で デーモン化したWebサーバーの起動、確認、停止方法](https://qiita.com/hachicomb/items/39c83252c10b05a421f1)
 
-### pydantic
+## pydantic
 - 公式(英)：[pydantic](https://pydantic-docs.helpmanual.io/)
   | [Models](https://pydantic-docs.helpmanual.io/usage/models/)
   | [Field Types](https://pydantic-docs.helpmanual.io/usage/types/) 
