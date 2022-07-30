@@ -23,7 +23,7 @@
 # Step1. WSL側のIPアドレスを確認:eth0のinet情報を見る
 $ ifconfig
  or 
-$ ip a show
+$ ip address show
 # WSL側でPythonサーバ(ポート番号例:8080)を立ち上げ、アクセス可能なことを確認する
 python3 xxxx &
 curl localhost:8080
