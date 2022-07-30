@@ -16,8 +16,7 @@ ls /mnt/c/
 ```
 
 ### WSL内で起動したサーバーにWindows(Curl/ブラウザ）から接続
-下記参照
-- Microsoft:[WSL を使用したネットワーク アプリケーションへのアクセス](https://docs.microsoft.com/ja-jp/windows/wsl/networking)
+- 参考： Microsoft:[WSL を使用したネットワーク アプリケーションへのアクセス](https://docs.microsoft.com/ja-jp/windows/wsl/networking)
 
 ```bash
 # 1. WSL側: IPアドレス確認:eth0のinet情報を見る
@@ -34,7 +33,7 @@ curl 17x.xx.xx.xx:8080 or ブラウザでアクセス
 ```
 
 ### VSCode:Remote-WSLでVSCodeからWSL2にDockerなしで接続:下記記事参照
-- [WSL2+Docker+VSCodeの開発環境構築とPythonでWebアプリを試すまで](https://zenn.dev/kcabo/articles/c4f9b7fecc503a)
+- 参考：[WSL2+Docker+VSCodeの開発環境構築とPythonでWebアプリを試すまで](https://zenn.dev/kcabo/articles/c4f9b7fecc503a)
 
 ## Tips:セットアップ編
 
