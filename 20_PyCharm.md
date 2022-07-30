@@ -33,45 +33,39 @@
 1. 設定 > エディター > コードスタイル を選択
 2. 一般タブで`行セパレータ`を設定する
 
-### Docstring をgoogle形式に設定　[設定 > ツール > Python 統合ツール]
+#### Docstring をgoogle形式に設定　[設定 > ツール > Python 統合ツール]
 1. 設定 > ツール > Python 統合ツールを選択
 2. Docstring 形式で`google`を選択
 3. 関数定義等のでdoc　Stringを挿入すると自動でひな型を作成してくれる
 
-### コマンドターミナルの変更　[設定 > ツール > ターミナル]
+#### コマンドターミナルの変更　[設定 > ツール > ターミナル]
 1. 設定 > ツール >  ターミナルを選択
 2. シェルパス欄で任意のものに変更する
 
 ## Tips:利用編
 
-### 改行コードを一括変換する
+#### 改行コードの一括変換
 1. ファイル（またはフォルダー）を選択
 2. ファイル > ファイルプロパティ > 行セパレータ　を選択
 3. 変換したい改行コードを選択する
 
-### pycharm からstreamlitアプリを直接実行する
+#### pycharm からstreamlitアプリを直接実行　[実行ファイルを選択　> 実行構成の変更]
 1. 実行ファイルを選択　> 実行構成の変更　を選択
 2. インタープリタオプション欄に次の文字列を設定して起動: `-m streamlit run`
   - 上記設定により、次の実行と同じ意味になる：`python -m streamlit run <file-name>`
 
+#### Proxy環境下のPycharm仮想環境でpipコマンドを実行する
 
-
-### Proxy環境下のPycharm仮想環境でpipコマンドを実行する
-
-Step1. Proxy環境を設定する。
-```cmd
-# Proxyの設定
+```bash
+# 1. Proxy環境の設定
 set HTTP_PROXY=http://user:pwd@proxy.com:8080
 set HTTPS_PROXY=http://user:pwd@proxy.com:8080
-```
-
-Step2. 仮想環境に入り、pipコマンドを実行する
-```cmd
-# 仮想環境に入る
+# 2. 仮想環境に入る
 venv\Scripts\activate.bat
-# pipコマンドを仮想環境で実行する
-pip install fastapi[all],sqlalchemy
-## 仮想環境から抜け出す
+# 3. pipコマンドを仮想環境で実行する
+pip install -r requirements.txt
+pip install fastapi[all]
+# 4. 仮想環境から抜け出す
 venv\Scripts\deactivate.bat
 ```
 
