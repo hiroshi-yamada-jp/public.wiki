@@ -45,10 +45,8 @@
 
 ### pycharm からstreamlitアプリを直接実行する
 1. 実行ファイルを選択　> 実行構成の変更　を選択
-2. インタープリタオプション欄を設定: `-m streamlit run`
-　上記設定は右記と同じ意味になる：`python -m streamlit run <file-name>`
-
-## Tips:Proxy環境における設定
+2. インタープリタオプション欄に次の文字列を設定して起動: `-m streamlit run`
+  - 上記設定により、次の実行と同じ意味になる：`python -m streamlit run <file-name>`
 
 ### Proxy設定[設定> 外観 > システム設定]
 参考:PyCharm：[HTTP プロキシ](https://pleiades.io/help/pycharm/settings-http-proxy.html)
