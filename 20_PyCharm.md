@@ -19,15 +19,15 @@
 1. 設定 > エディター > 一般 > 外観 を選択
 2. 空白表示をOnにする
 
-### タブの設定（スペース文字に設定）[設定 > エディター > コードスタイル > Python]
+### タブ入力をスペース文字に設定　[設定 > エディター > コードスタイル > Python]
 1. 設定 > エディター > コードスタイル > Python を選択
-2. タブとインデント欄でタブ　を選択
+2. タブとインデント欄で`タブ`を選択
 
 ### 改行コード設定[設定 > エディター> コードスタイル]　※　複数OS環境ではLinux形式に統一する
 1. 設定 > エディター > コードスタイル を選択
-2. 一般タブで行セパレータを設定する
+2. 一般タブで`行セパレータ`を設定する
 
-### Docstring をgoogle形式に設定 [設定 > ツール > Python 統合ツール]
+### Docstring をgoogle形式に設定　[設定 > ツール > Python 統合ツール]
 1. 設定 > ツール > Python 統合ツールを選択
 2. Docstring 形式でgoogleを選択する
 3. 関数定義でdoc　Stringを入れると自動でひな型を作成してくれる
@@ -35,6 +35,15 @@
 ### コマンドターミナルの変更　[設定 > ツール > ターミナル]
 1. 設定 > ツール >  ターミナルを選択
 2. シェルパス欄で任意のものに変更する
+
+### Proxy設定　[設定> 外観 > システム設定]
+参考:PyCharm：[HTTP プロキシ](https://pleiades.io/help/pycharm/settings-http-proxy.html)
+```
+  1. 設定> 外観 > システム設定 > HTTPプロキシー を選択
+  2. 手動プロキシー構成で上記設定を行う。
+    HTTP: proxys.xxxx.jp  PORT: xxxx　プロキシなし：localhost等
+  3. 接続確認する：　https://pypi.org/
+```
 
 ## Tips:利用編
 
@@ -48,14 +57,7 @@
 2. インタープリタオプション欄に次の文字列を設定して起動: `-m streamlit run`
   - 上記設定により、次の実行と同じ意味になる：`python -m streamlit run <file-name>`
 
-### Proxy設定[設定> 外観 > システム設定]
-参考:PyCharm：[HTTP プロキシ](https://pleiades.io/help/pycharm/settings-http-proxy.html)
-```
-  1. 設定> 外観 > システム設定 > HTTPプロキシー を選択
-  2. 手動プロキシー構成で上記設定を行う。
-    HTTP: proxys.xxxx.jp  PORT: xxxx　プロキシなし：localhost等
-  3. 接続確認する：　https://pypi.org/
-```
+
 
 ### Proxy環境下のPycharm仮想環境でpipコマンドを実行する
 
