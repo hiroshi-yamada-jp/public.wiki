@@ -68,8 +68,10 @@ deactivate
 sudo apt install software-properties-common -y
 # 2.  Add the deadsnakes/ppa to your APT package source.
 sudo add-apt-repository ppa:deadsnakes/ppa -y
-# 3.  Install Python 3.x(3.7の例）
-sudo apt update && sudo apt install python3.7 -y
+# 3.  Install Python 3.x
+sudo apt update
+# 3.9の実施例(venvも一緒に入れておく)
+sudo apt install -y python3.9-venv python3.9
 # 4. インストール成功を確認
 python3.x -V
 which python3.x
