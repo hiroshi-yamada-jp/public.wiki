@@ -30,7 +30,7 @@
 
 ## 50番台：OS/Cloud/仮想環境/DB/WebServer
 - Windows：[[50_WinCommand]] | [[50_WinTool]] |
-- Linux/WSL2： [[51_LinuxCommand]] | [[52_WSL2_Install]] | [[52_WSL_Tips]]
+- Linux/WSL2： [[51_LinuxCommand]] | [[52_WSL2_Install]] | [[52_WSL_Tips_Command]]
 - Docker： [[52_DockerInstall]] | [[52_DockerCommand]] |
 - Cloud/仮想環境：[[53_AWS]] | [[53_Azure]] | [[53_GCP]] 
 - WebServer: [[57_nginx]] |
