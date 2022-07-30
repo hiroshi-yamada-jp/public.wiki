@@ -1,6 +1,6 @@
 ## 共通/Windows
 
-### Web Server(http.server)の起動
+### Web Server(http.server)の簡単な起動
 - [Python の http.server を使って簡単にWebサーバーを立てる](http://blog.serverworks.co.jp/tech/2020/02/11/python-http-server/)
 
 1. Web Serverを起動
@@ -16,7 +16,7 @@ echo '{"key": "value"}' | python -m json.tool
 ```
 
 ### ユーザ定義モジュールのパッケージ化
--HatenaBlog:Python入門[[モジュールとパッケージ]](http://python-works.hatenablog.com/entry/2017/01/23/022416)
+- TBD
 
 ### PythonでWindows実行ファイルを作成する方法 
 - [[pythonスクリプトをexeに変換する（つまづきポイントまとめ）]](https://qiita.com/pocket_kyoto/items/80a1ac0e46819d90737f)
@@ -29,7 +29,3 @@ echo '{"key": "value"}' | python -m json.tool
 ```
 
 ## Linux固有
-
-### WSL2(ubuntu: 20.04)で Jupyter notebook
-- [WSL2(ubuntu: 20.04)で Jupyter notebook インストールメモ](https://zenn.dev/akiyuu/articles/e6a8135858a26f2e5681)
-
