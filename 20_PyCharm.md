@@ -49,9 +49,10 @@
 #### Pipenv環境をPycharmで利用する: 下記資料を参照
 
 - pycharm:[Pipenv 環境を構成する](https://pleiades.io/help/pycharm/pipenv.html)
-<要点>
+
 ```
-1. Pipenvをインストールする。 (pip install pipenv)
+<要点>
+1. Pipenvのインストール (pip install pipenv)
 2. Pipenvのパスを通す(Path変数に環境変数を追加する)
 　　　`例：　C:\Users\xxxx\AppData\Local\Programs\Python\Python38\Scripts\`
 3. pycharmで新規プロジェクトダイアログでpipenv を設定する 
