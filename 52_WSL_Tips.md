@@ -78,25 +78,14 @@ https_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 ftp_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 ```
 
-### オフライン環境におけるWSL2インストール(Powershellコマンドによるインストール）
-- 公式サイト:[以前のバージョンの WSL の手動インストール手順](https://docs.microsoft.com/ja-jp/windows/wsl/install-manual)
-
-1. 対象ファイルを公式サイトからダウンロードする
-2. powershellを管理者モードで起動し、ファイルがあるディレクトリに移動して、インストールする
-```powershell
-# Syntax：Add-AppxPackage .\<app_name>.appx
-Add-AppxPackage .\Ubuntu.appx
-```
-
 ### WSL Distributionのtarファイルへのimport/export
-
-- ディストリビューションを TAR ファイルにエクスポート
+1. ディストリビューションを TAR ファイルにエクスポート
 ```powershell
 wsl --export <Distribution Name> <FileName>
 例：wsl --export Ubuntu-20.04 ./my_ubuntu20.tar
 ```
 
-- TAR ファイルからインポート
+2. TAR ファイルからインポート
 ```powershell
 wsl --import <Distribution Name> <InstallLocation> <FileName>
 mkdir ~/AppData/Local/test
