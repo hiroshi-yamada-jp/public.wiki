@@ -29,7 +29,45 @@ python3 -m venv -h
 ```
 
 ### Step3. 別バージョンのPythonインストール ※　必要な場合のみ実施
-- インストール作業は、下記Tips参照
+#### 方法1: sudo apt install xxxでインストール 
+- 参考：英:[How to Install Python 3.7 on Ubuntu 20.04 LTS](https://www.linuxcapable.com/how-to-install-python-3-7-on-ubuntu-20-04-lts/)
+
+```bash
+# 1.  Install the prerequisite for adding custom PPAs.
+sudo apt install software-properties-common -y
+# 2.  Add the deadsnakes/ppa to your APT package source.
+sudo add-apt-repository ppa:deadsnakes/ppa -y
+# 3.  Install Python 3.x
+sudo apt update
+# 3.9の実施例(venvも一緒に入れておく)
+sudo apt install -y python3.9-venv python3.9
+# 4. インストール成功を確認
+python3.x -V
+which python3.x
+```
+
+#### 方法2.  方法1が実施できない場合、ソースからmakeする
+- 参考：[Ubuntu - Python 3.9のインストール方法](https://codechacha.com/ja/ubuntu-install-python39/)
+
+```bash
+# 1. 必要パッケージの事前インストール
+$ sudo apt update
+$ sudo apt install build-essential zlib1g-dev libncurses5-dev libgdbm-dev libnss3-dev libssl-dev libreadline-dev libffi-dev libsqlite3-dev wget libbz2-dev
+
+# 2. pythonソースをgetし、make実行　※　かなり時間がかかる
+$ wget https://www.python.org/ftp/python/3.x.x/Python-3.x.x.tgz
+$ tar -xf Python-3.x.x.tgz
+$ cd Python-3.x.x
+$ ./configure --enable-optimizations
+$ make -j 12
+
+# 3. ビルド完了後にインストール
+$ sudo make altinstall
+# 4. インストール成功を確認
+$ python3.x -V
+$ which python3.x
+```
+
 
 ### Step4. 仮想環境を作成し、必要パッケージをインストール
 ```bash
