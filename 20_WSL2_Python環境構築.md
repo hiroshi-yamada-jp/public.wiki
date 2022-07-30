@@ -5,8 +5,9 @@
 
 ## WSL Ubuntu20.04 LTSの実施例
 
-### Step1. パッケージ更新
+### Step1. Ubuntu環境の初期設定
 ```bash
+# Proxyの設定は、必要に応じて事前実施
 # 各種パッケージの更新　※　必要に応じて実施
 sudo apt update && sudo apt upgrade -y
 # 不要となったパッケージ削除
@@ -15,13 +16,28 @@ sudo apt autoremove -y
 
 ### Step2. Ubuntu環境の初期設定
 ```bash
-# 各種パッケージの更新　※　必要に応じて実施
-sudo apt update && sudo apt upgrade -y
-# 不要となったパッケージ削除
-sudo apt autoremove -y
+# 1. OSバージョンの確認
+$ cat /etc/os-release
+$ cat /etc/lsb-release
+
+
+
+# 3. ロケールの確認・更新 
+$ localectl
+$ localectl list-locales
+# 日本語ロケールを追加し、更新
+$ sudo apt install -y language-pack-ja
+$ sudo localectl set-locale LANG=ja_JP.UTF-8
+$ localectl
+
+# 4. タイムゾーンの確認・更新
+$ timedatectl
+# タイムゾーンを日本時間(JST)に変更し、再確認
+$ sudo timedatectl set-timezone Asia/Tokyo
+$ timedatectl
 ```
 
-### Step3. Python関連パッケージのインストール
+### Step2. Pythonパッケージのインストール
 ```bash
 # 各種パッケージのインストール確認
 sudo apt update
@@ -36,7 +52,7 @@ pip -V
 python3 -m venv -h
 ```
 
-### Step4. 別バージョンのPythonインストール ※　必要な場合のみ実施
+### Step3. 別バージョンのPythonインストール ※　必要な場合のみ実施
 #### 方法1: sudo apt install xxxでインストール 
 - 参考：英:[How to Install Python 3.7 on Ubuntu 20.04 LTS](https://www.linuxcapable.com/how-to-install-python-3-7-on-ubuntu-20-04-lts/)
 
@@ -77,7 +93,7 @@ $ python3.x -V
 $ which python3.x
 ```
 
-### Step5. 仮想環境を作成し、必要パッケージをインストール
+### Step4. 仮想環境の作成と初期設定
 ```bash
 # 仮想環境を作成
 ## Case1. python3(3.8)で仮想環境を作る場合
