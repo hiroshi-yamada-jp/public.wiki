@@ -42,8 +42,9 @@ sudo apt update
 # 3.9の実施例(venvも一緒に入れておく)
 sudo apt install -y python3.9-venv python3.9
 # 4. インストール成功を確認
-python3.x -V
-which python3.x
+python3.9 -V
+which python3.9
+python3.9 -m venv -h
 ```
 
 #### 方法2.  方法1が実施できない場合、ソースからmakeする
@@ -72,14 +73,15 @@ $ which python3.x
 ### Step4. 仮想環境を作成し、必要パッケージをインストール
 ```bash
 # 仮想環境を作成
-## Case1. python3(python3.8)で仮想環境を作る場合
+## Case1. python3(3.8)で仮想環境を作る場合
 python3 -m venv py38_env
-## Case2. 追加インストールしたpython3.xで仮想環境を作る場合
-python3.x -m venv py3x_env
+## Case2. 追加インストールしたpython(例:3.9)で仮想環境を作る場合
+python3.9 -m venv py39_env
 
-# 仮想環境に入る
-source ./py38_env/bin/activate or source ./py3x_env/bin/activate
-# 念のため、pythonバージョンを確認
+# 仮想環境に入る: 以下のどちらを実施
+source ./py38_env/bin/activate
+source ./py39_env/bin/activate
+# 仮想環境のpythonバージョンを確認
 python -V
 pip list
 # 初期パッケージを更新
