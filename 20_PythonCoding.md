@@ -154,7 +154,7 @@ else:
     return val
 ```
 
-## Obsolete
+## Obsoleted
 ### シェバング（shebang）の書き方　※　現在は、記述不要
 **記述例**
 ```python
