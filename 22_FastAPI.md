@@ -1,20 +1,26 @@
-# FastAPI
+## FastAPI
 - 公式：[FastAPI](https://fastapi.tiangolo.com/ja/)
 - gitihub:[[fastapi]](https://github.com/tiangolo/fastapi)
 
-## 関連コンポーネント
+- 用語の参考:[FastAPI、uvicorn + gunicorn で デーモン化したWebサーバーの起動、確認、停止方法](https://qiita.com/hachicomb/items/39c83252c10b05a421f1)
+
+### pydantic
 - 公式(英)：[pydantic](https://pydantic-docs.helpmanual.io/)
   | [Models](https://pydantic-docs.helpmanual.io/usage/models/)
   | [Field Types](https://pydantic-docs.helpmanual.io/usage/types/) 
 <br>FastAPIの主要コンポーネント。Pythonの型ヒントを利用して動的なデータ型検証/serializationなどに利用
 
+<参考>
+- [FastAPIを使っていなくても、Pydanticは便利です](https://attsun1031.github.io/blog/pydantic-intro)
+- Qiita:[pydanticを使って実行時にも型情報が適用されるPythonコードを書く](https://qiita.com/koralle/items/93b094ddb6d3af917702)
+
+## Starlette
 - 公式(英)：[Starlette](https://www.starlette.io/)
 <br>FastAPIの主要コンポーネント。ASGI Framework/toolkitの役目をもつ
 
+## Uvicorn
 - 公式(英)：[Uvicorn](https://www.uvicorn.org/)
 <br>PythonのAsynchronous Server Gateway Interface(ASGI) を実装するwebサーバー
-
-- 用語の参考:[FastAPI、uvicorn + gunicorn で デーモン化したWebサーバーの起動、確認、停止方法](https://qiita.com/hachicomb/items/39c83252c10b05a421f1)
 
 ## 参考記事
 
