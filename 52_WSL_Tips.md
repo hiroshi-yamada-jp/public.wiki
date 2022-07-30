@@ -8,7 +8,12 @@
 
 ### Windows/WSL間のファイルアクセス
 1. windowsからWSL: エクスプローラで`\\wsl$`を入力
-2. WSLからWindows: ` /mnt/{ドライブ名}`でアクセス
+2. WSLからCドライブへアクセス: `/mnt/{ドライブ名}`でアクセス可能
+```bash
+# マウントを確認し、表示
+ls -lsa /mnt
+ls /mnt/c/
+```
 
 ### WSL内で起動したサーバーにWindowsから接続する(Curl/ブラウザ）
 下記参照
