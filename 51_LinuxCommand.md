@@ -20,20 +20,23 @@
 # 2. パッケージの更新
 $ sudo apt update && sudo apt upgrade -y
 
-# 3. ロケールの確認・更新 ※　文字化けするので以下はやらないほうが良い
-$ locale    or   localectl
+# 3. ロケールの確認・更新 ※　文字化けするので現時点ではやらないほうが良い
+$ locale
 LANG=C.UTF-8
-# 日本語環境を追加し、ロケール変更
+# 日本語環境を追加し、ロケール変更後に、再起動する
+$ sudo apt install -y language-pack-ja
+$ sudo localectl set-locale LANG=ja_JP.UTF-8
+# 補足：以下の方法は、WSL2環境では実行不可であった。
+$ localectl
 $ sudo apt install -y language-pack-ja
 $ sudo update-locale LANG=ja_JP.UTF8
-#    上記が使えない環境の場合は、以下を実行する
-$ sudo localectl set-locale LANG=ja_JP.UTF-8
 
 # 4. タイムゾーンの確認・更新
+# 以下のコマンドで「アジア」→「東京」を選択
+$ sudo dpkg-reconfigure tzdata
+# 補足：以下の方法は、WSL2環境では実行不可であった。
 $ timedatectl
-# タイムゾーンを日本時間(JST)に変更し、再確認
 $ sudo timedatectl set-timezone Asia/Tokyo
-$ timedatectl
 ```
 
 ## コマンド全般
