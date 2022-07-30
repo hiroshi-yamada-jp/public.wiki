@@ -15,26 +15,25 @@ ls -lsa /mnt
 ls /mnt/c/
 ```
 
-### WSL内で起動したサーバーにWindowsから接続する(Curl/ブラウザ）
+### WSL内で起動したサーバーにWindows(Curl/ブラウザ）から接続
 下記参照
 - Microsoft:[WSL を使用したネットワーク アプリケーションへのアクセス](https://docs.microsoft.com/ja-jp/windows/wsl/networking)
 
 ```bash
-# Step1. WSL側のIPアドレスを確認:eth0のinet情報を見る
-$ ifconfig
- or 
+# 1. WSL側: IPアドレス確認:eth0のinet情報を見る
 $ ip address show
-# WSL側でPythonサーバ(ポート番号例:8080)を立ち上げ、アクセス可能なことを確認する
+ or
+$ ifconfig
+# 2. WSL側: Pythonサーバ(サーバアドレス例：0.0.0.0:8080)を立ち上げ、起動確認
 python3 xxxx &
 curl localhost:8080
 
-# WindowsからpingでIPアドレスにアクセス確認後、サーバへアクセスする
+# 3. Windows側: サーバのIPアドレスにアクセス
 ping 17x.xx.xx.xx
-curl localhost:8080 or ブラウザでアクセス
+curl 17x.xx.xx.xx:8080 or ブラウザでアクセス
 ```
 
-### VSCode:Remote-WSLでVSCodeからWSL2にDockerなしで接続
-下記記事参照
+### VSCode:Remote-WSLでVSCodeからWSL2にDockerなしで接続:下記記事参照
 - [WSL2+Docker+VSCodeの開発環境構築とPythonでWebアプリを試すまで](https://zenn.dev/kcabo/articles/c4f9b7fecc503a)
 
 ## Tips:セットアップ編
