@@ -3,13 +3,12 @@
   | [ダウンロード](https://www.jetbrains.com/ja-jp/pycharm/download/)
   | [ガイド](https://pleiades.io/help/pycharm/quick-start-guide.html)
 
-## Tips:Pychrm設定
+## Tips:Pychrm初期設定
 
 ### 日本語化[設定 > プラグイン] 
-```
-  1. 設定 > プラグイン を選択
-  2. 検索窓で'japan'を入力し、'japanease Language Pack'をインストール
-```
+1. 設定 > プラグイン を選択
+2. 検索窓で'japan'を入力し、'japanease Language Pack'をインストール
+
 
 ### エンコードタイプ設定[設定 > エディター > ファイル・エンコーディング]
 設定方法：[ファイル・エンコード](https://pleiades.io/help/pycharm/configuring-individual-file-encoding.html)
