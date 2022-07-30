@@ -12,25 +12,22 @@ wsl ls -l
 
 ### Windows/WSL間のファイルアクセス
 1. windowsからWSLへのアクセスが、エクスプローラで左記を入力： `\\wsl$`
-2. WSLからCドライブへアクセスは、下記でアクセス可能：`/mnt/{ドライブ名}`
+2. WSLからCドライブへアクセスは、`/mnt/{ドライブ名}`でアクセス可能
 ```bash
 # マウントを確認し、Ｃドライブ以下を表示
 ls -lsa /mnt
 ls /mnt/c/
 ```
 
-### WSL内で起動したサーバーにWindows(Curl/ブラウザ）から接続
+### WSL内の起動サーバーにWindows(Curl/ブラウザ）から接続
 - 参考： Microsoft:[WSL を使用したネットワーク アプリケーションへのアクセス](https://docs.microsoft.com/ja-jp/windows/wsl/networking)
 
 ```bash
 # 1. WSL側: IPアドレス確認:eth0のinet情報を見る
-$ ip address show
- or
-$ ifconfig
+$ ip address show　or　ifconfig
 # 2. WSL側: Pythonサーバ(サーバアドレス例：0.0.0.0:8080)を立ち上げ、起動確認
 python3 xxxx &
 curl localhost:8080
-
 # 3. Windows側: サーバのIPアドレスにアクセス
 ping 17x.xx.xx.xx
 curl 17x.xx.xx.xx:8080 or ブラウザでアクセス
