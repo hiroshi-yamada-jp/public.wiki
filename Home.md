@@ -11,7 +11,7 @@
   - AutoML：[[21_AutoML ]]
 
 - Web Framework
-  - FastAPI: [[22_FastAPI]] |  [[22_pydantic]] |
+  - FastAPI: [[22_FastAPI]] |
   - Flask:  [[22_Flask]] | [[22_Flask-Restx]]
   - Django:  [[22_Django]] 
   - WSGI Server: [[22_WSGI_ASGI]]
