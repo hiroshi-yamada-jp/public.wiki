@@ -46,10 +46,20 @@
 - PyCharm公式:[Gitリポジトリをセットアップする](https://pleiades.io/help/pycharm/set-up-a-git-repository.html)
 - PyCharm公式:[GitHub でホストされているプロジェクトを管理する](https://pleiades.io/help/pycharm/manage-projects-hosted-on-github.html)
 
+#### Pipenv環境をPycharmで利用する: 下記資料を参照
+
+- pycharm:[Pipenv 環境を構成する](https://pleiades.io/help/pycharm/pipenv.html)
+<要点>
+```
+1. Pipenvをインストールする。 (pip install pipenv)
+2. Pipenvのパスを通す(Path変数に環境変数を追加する)
+　　　`例：　C:\Users\xxxx\AppData\Local\Programs\Python\Python38\Scripts\`
+3. pycharmで新規プロジェクトダイアログでpipenv を設定する 
+```
 #### 仮想環境ツール(Pipenv/poetry)環境をPycharmで利用する: 下記資料を参照
 
 - pycharm:[Pipenv 環境を構成する](https://pleiades.io/help/pycharm/pipenv.html)
-- pycharm:[Pipenv 環境を構成する](https://pleiades.io/help/pycharm/pipenv.html)
+- pycharm:[poetry 環境を構成する](https://pleiades.io/help/pycharm/poetry.html)
 
 
 ```
