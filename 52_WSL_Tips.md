@@ -7,13 +7,8 @@
 ### Linuxコマンドをコマンドプロンプトから直接利用する: `wsl <command>`
 
 ### Windows/WSL間のファイルアクセス
-```
-1. windowsからWSL: エクスプローラで下記パスを入力
-\\wsl$
-
-2. WSLからWindows:  /mnt/{ドライブ名}でアクセス
-/mnt/c　　　# cドライブの例
-```
+1. windowsからWSL: エクスプローラで`\\wsl$`を入力
+2. WSLからWindows: ` /mnt/{ドライブ名}`でアクセス
 
 ### WSL内で起動したサーバーにWindowsから接続する(Curl/ブラウザ）
 下記参照
