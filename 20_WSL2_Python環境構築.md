@@ -13,6 +13,14 @@ sudo apt update && sudo apt upgrade -y
 sudo apt autoremove -y
 ```
 
+### Step2. Ubuntu環境の初期設定
+```bash
+# 各種パッケージの更新　※　必要に応じて実施
+sudo apt update && sudo apt upgrade -y
+# 不要となったパッケージ削除
+sudo apt autoremove -y
+```
+
 ### Step3. Python関連パッケージのインストール
 ```bash
 # 各種パッケージのインストール確認
