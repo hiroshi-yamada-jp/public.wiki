@@ -60,7 +60,7 @@ deactivate
 # Tips
 
 ## Linux:別バージョンのPythonを追加インストールする方法
-### 方法1. sudo 
+### Step1-1: sudo apt install xxxでインストール 
 - 参考：英:[How to Install Python 3.7 on Ubuntu 20.04 LTS](https://www.linuxcapable.com/how-to-install-python-3-7-on-ubuntu-20-04-lts/)
 
 ```bash
@@ -77,7 +77,7 @@ python3.x -V
 which python3.x
 ```
 
-### 方法2. ソースからmakeして追加する方法
+### Step1-2.  1-1ができない場合、ソースからmakeして追加する
 - 参考：[Ubuntu - Python 3.9のインストール方法](https://codechacha.com/ja/ubuntu-install-python39/)
 
 ```bash
