@@ -4,7 +4,11 @@
 
 ## Tips:利用編
 
-### Linuxコマンドをコマンドプロンプトから直接利用する: `wsl <command>`
+### Linuxコマンドを直接利用する: `wsl <linux command>`
+```bash
+wsl pwd
+wsl ls -l
+```
 
 ### Windows/WSL間のファイルアクセス
 1. windowsからWSLへのアクセスが、エクスプローラで左記を入力： `\\wsl$`
