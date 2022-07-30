@@ -13,7 +13,7 @@ sudo apt update && sudo apt upgrade -y
 sudo apt autoremove -y
 ```
 
-### Step2. Python関連パッケージのインストール
+### Step3. Python関連パッケージのインストール
 ```bash
 # 各種パッケージのインストール確認
 sudo apt update
@@ -28,7 +28,7 @@ pip -V
 python3 -m venv -h
 ```
 
-### Step3. 別バージョンのPythonインストール ※　必要な場合のみ実施
+### Step4. 別バージョンのPythonインストール ※　必要な場合のみ実施
 #### 方法1: sudo apt install xxxでインストール 
 - 参考：英:[How to Install Python 3.7 on Ubuntu 20.04 LTS](https://www.linuxcapable.com/how-to-install-python-3-7-on-ubuntu-20-04-lts/)
 
@@ -69,8 +69,7 @@ $ python3.x -V
 $ which python3.x
 ```
 
-
-### Step4. 仮想環境を作成し、必要パッケージをインストール
+### Step5. 仮想環境を作成し、必要パッケージをインストール
 ```bash
 # 仮想環境を作成
 ## Case1. python3(3.8)で仮想環境を作る場合
