@@ -47,29 +47,17 @@
 - PyCharm公式:[GitHub でホストされているプロジェクトを管理する](https://pleiades.io/help/pycharm/manage-projects-hosted-on-github.html)
 
 #### Pipenv環境をPycharmで利用する: 下記資料を参照
-
-- pycharm:[Pipenv 環境を構成する](https://pleiades.io/help/pycharm/pipenv.html)
-
-```
-<要点>
-1. Pipenvのインストール: `pip install pipenv`
-2. Pipenvのパスを通す(Path変数に環境変数を追加する)
-　　　`例：　C:\Users\xxxx\AppData\Local\Programs\Python\Python38\Scripts\`
-3. pycharmで新規プロジェクトダイアログでpipenv を設定する 
-```
-#### 仮想環境ツール(Pipenv/poetry)環境をPycharmで利用する: 下記資料を参照
-
-- pycharm:[Pipenv 環境を構成する](https://pleiades.io/help/pycharm/pipenv.html)
-- pycharm:[poetry 環境を構成する](https://pleiades.io/help/pycharm/poetry.html)
-
+- pycharm公式:[Pipenv 環境を構成する](https://pleiades.io/help/pycharm/pipenv.html)
 
 ```
 <要点>
-  1. Pipenvをインストールする。 (pip install pipenv)
-  2. Pipenvのパスを通す(Path変数に環境変数を追加する)
-　　　`例：　C:\Users\xxxx\AppData\Local\Programs\Python\Python38\Scripts\`
-  3. pycharmで新規プロジェクトダイアログでpipenv を設定する 
+1. Pipenvのインストール: pip install pipenv
+2. Pipenvのパスを通す(Path変数の追加例)：　C:\Users\xxxx\AppData\Local\Programs\Python\Python38\Scripts\
+3. pycharmの新規プロジェクトダイアログでpipenv を設定する 
 ```
+
+#### poetry環境をPycharmで利用する: 下記資料を参照
+- pycharm公式:[poetry 環境を構成する](https://pleiades.io/help/pycharm/poetry.html)
 
 ## Tips:利用編
 
@@ -98,17 +86,16 @@ pip install fastapi[all]
 venv\Scripts\deactivate.bat
 ```
 
-#### リモート環境のPythonインタプリタを使ってデバッグする方法　※ 有償バージョンのみ利用可能
-概略手順 ※ Pro版のみ利用可能
-
+#### リモート環境(WSL等）のPythonインタプリタを使ってデバッグする　※ 有償バージョンのみ利用可能
+<概略>
 1. リモートサーバのSSH接続設定：　リモートサーバとSSH接続を有効にする設定を行う
-2. リモートサーバのpythonインタプリタを設定する：　リモートサーバ上のPythonインタプリタを利用する設定を行う
-3. リモートサーバへローカルファイルを転送する：　リモートサーバにローカル環境と同じディレクトリ構成になる様にファイル転送する
+2. リモートサーバのpythonインタプリタを設定：　リモートサーバ上のPythonインタプリタを利用する設定を行う
+3. リモートサーバへローカルファイルを転送、またはgit clone：　リモートサーバにローカル環境と同じディレクトリ構成になる様にファイル転送する
 4. 任意ファイルのデバッグを行う
 5. バグが出たら、ローカルファイルを修正し、再度3～4を繰り返す。
 
 <注意>
-- 現時点では、SSHサーバを設定する際に、二段階認証は、正規サポートしていない。（裏技はありそう）
+- 現時点では、SSHサーバの設定で二段階認証は、正規サポートしていない。（裏技はありそう）
 
 ### 1. リモートサーバへのSSH接続設定[ファイル > 設定 > ツール > SSH 設定]　
 
