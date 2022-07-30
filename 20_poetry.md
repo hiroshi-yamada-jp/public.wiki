@@ -18,12 +18,12 @@
 #### Step1. インストール
 
 ```bash
-# 以下のコマンドでインストール実行
+# 下記コマンドでインストール実行
 $ curl -sSL https://raw.githubusercontent.com/python-poetry/poetry/master/get-poetry.py | python3
 # インストール確認
 $ poetry -V or poetry --version
 Poetry version 1.1.14
-# Bash の補完を有効にする
+# poetryコマンドのBash補完を有効にする
 $ poetry completions bash | sudo tee /etc/bash_completion.d/poetry.bash-completion
 ```
 
