@@ -9,6 +9,13 @@
 1. 設定 > プラグイン を選択
 2. 検索窓で'japan'を入力し、`japanease Language Pack`をインストール
 
+### Proxy設定　[設定> 外観 > システム設定]
+参考:PyCharm：[HTTP プロキシ](https://pleiades.io/help/pycharm/settings-http-proxy.html)
+1. 設定> 外観 > システム設定 > HTTPプロキシー を選択
+2. 手動プロキシー構成で設定: ```HTTP: proxys.xxxx.jp  PORT: xxxx　プロキシなし：localhost等```
+3. 接続確認する：　https://pypi.org/
+
+
 ### エンコードタイプ設定[設定 > エディター > ファイル・エンコーディング]
 設定方法：[ファイル・エンコード](https://pleiades.io/help/pycharm/configuring-individual-file-encoding.html)
 
@@ -35,15 +42,6 @@
 ### コマンドターミナルの変更　[設定 > ツール > ターミナル]
 1. 設定 > ツール >  ターミナルを選択
 2. シェルパス欄で任意のものに変更する
-
-### Proxy設定　[設定> 外観 > システム設定]
-参考:PyCharm：[HTTP プロキシ](https://pleiades.io/help/pycharm/settings-http-proxy.html)
-```
-  1. 設定> 外観 > システム設定 > HTTPプロキシー を選択
-  2. 手動プロキシー構成で上記設定を行う。
-    HTTP: proxys.xxxx.jp  PORT: xxxx　プロキシなし：localhost等
-  3. 接続確認する：　https://pypi.org/
-```
 
 ## Tips:利用編
 
