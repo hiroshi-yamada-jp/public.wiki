@@ -28,7 +28,6 @@ val1: Optional[int] = 1  # int or Noneを許容
 val2: Union[int, None] = 1  # int or Noneを許容、Optional[int] と同じ意味
 val3: Union[int, float, None] = 1.0  # int or float,Noneを許容、Optional[int] と同じ意味
 
-
 def convert_to_int(val: Union[float, int, str]) -> Optional[int]:
     """入力内容を数値に変換する
     Args:
@@ -42,7 +41,7 @@ def convert_to_int(val: Union[float, int, str]) -> Optional[int]:
         return None
 
 
-# Python 3.10以降で変る記述方法（将来は、Tuple / List / Dict / Set / FrozenSetは非サポートなる予定）
+# Python 3.10以降で変る記述方法（近い将来にTuple/List/Dict/Set/FrozenSetは非サポートの予定）
 PY10 = False
 if PY10:
     # Python 3.10以降の記述方法
@@ -78,15 +77,13 @@ else:
 - 静的な定数パラメータの集合クラスを実装したい場合：@dataclassesでfrozen=Trueを使う
 
 ### pydantic: 動的な型検査等を行うクラス定義が可能なライブラリ
-**要点** : 参考文献参照
-
-**参考**
+**要点** : 下記文献参照
 -Qiita:[pydanticを使って実行時にも型情報が適用されるPythonコードを書く](https://qiita.com/koralle/items/93b094ddb6d3af917702)
 -[FastAPIを使っていなくても、Pydanticは便利です](https://attsun1031.github.io/blog/pydantic-intro)
 
 ### @dataclasses：3.7以降で導入されたクラス定義の進化版
 **要点** : 参考文献参照
-- コンストラクターが省略可能
+- コンストラクタが省略可能
 - イミュータブル(変更不可）なデータクラスを実現可能 (frozen=True)
 - 初期化後の処理(__post__init__())が記述可能
 - 便利なユーティリティ関数(asdict()/astuple()=クラスオブジェクトをdict/tuple変換)
@@ -96,9 +93,7 @@ else:
 - Qiita:[Python3.7からは「Data Classes」がクラス定義のスタンダードになるかもしれない](https://qiita.com/tag1216/items/13b032348c893667862a)
 
 ## import文：モジュールのインポート方法。
-**要点** : 参考文献参照
-
-**参考**
+**要点** : 下記文献参照
 - [Python from・importの基本的な使い方](https://pg-chain.com/python-from-import) 
 : 基本的な使い方を網羅
 - Qiita:[Python 3でのファイルのimportのしかたまとめ](https://qiita.com/karadaharu/items/37403e6e82ae4417d1b3)
@@ -112,13 +107,6 @@ else:
 - [Python: 関数のスコープは3層入れ子構造（ネスト）の具体例で理解しよう](https://snowtree-injune.com/2018/07/28/post-662/)
 - [Pythonのスコープ（グローバル変数とローカル変数）のルール](https://www.headboost.jp/python-scope-global-local-variables/)
 - [if __name__ == '__main__' の下にコードをダラダラと書く人、挙手しなさい](https://qiita.com/pashango2/items/57d8a08e53a4548fb5a)
-
-## ロギングの書き方
-**要点** : 参考文献参照
-
-**参考**
-- Qiita:[Pythonでロギングをきちんと](https://qiita.com/ryskiwt/items/3fe59abd1c92eaf5f85d)
-- Qiita:[ログ出力のための print と import logging はやめてほしい](https://qiita.com/amedama/items/b856b2f30c2f38665701)
 
 ## PyDoc
 **要点** : 参考文献参照
@@ -148,13 +136,12 @@ else:
  
     Returns:
         bool: Description of return value
- 
     """
     val = [1,2,3]
     return val
 ```
 
-## Obsoleted
+# Obsoleted 項目
 ### シェバング（shebang）の書き方　※　現在は、記述不要
 **記述例**
 ```python
