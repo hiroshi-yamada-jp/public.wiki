@@ -14,7 +14,7 @@
   - FastAPI: [[22_FastAPI]] |  [[22_pydantic]] |
   - Flask:  [[22_Flask]] | [[22_Flask-Restx]]
   - Django:  [[22_Django]] 
-  - WSGI Server: [[22_WSGI&ASGI]]
+  - WSGI Server: [[22_WSGI_ASGI]]
   - RestAPIガイド：[[22_RestAPI_Rule]] |
 
 - AI/機械学習/DeePLearning :[[25_AI_General]] | 
