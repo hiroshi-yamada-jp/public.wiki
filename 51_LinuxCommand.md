@@ -20,13 +20,14 @@
 # 2. パッケージの更新
 $ sudo apt update && sudo apt upgrade -y
 
-# 3. ロケールの確認・更新 
-$ localectl
-$ localectl list-locales
-# 日本語ロケールを追加し、更新
+# 3. ロケールの確認・更新 ※　文字化けするので以下はやらないほうが良い
+$ locale    or   localectl
+LANG=C.UTF-8
+# 日本語環境を追加し、ロケール変更
 $ sudo apt install -y language-pack-ja
+$ sudo update-locale LANG=ja_JP.UTF8
+#    上記が使えない環境の場合は、以下を実行する
 $ sudo localectl set-locale LANG=ja_JP.UTF-8
-$ localectl
 
 # 4. タイムゾーンの確認・更新
 $ timedatectl
