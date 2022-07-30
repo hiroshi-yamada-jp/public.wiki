@@ -12,7 +12,7 @@
 <br>FastAPIの主要コンポーネント。ASGI Framework/toolkitの役目をもつ
 
 - 公式(英)：[Uvicorn](https://www.uvicorn.org/)
-<br>PythonのWeb Server Gateway Interface（WSGI）を実装するHTTPサーバー
+<br>PythonのAsynchronous Server Gateway Interface(ASGI) を実装するwebサーバー
 
 - 用語の参考:[FastAPI、uvicorn + gunicorn で デーモン化したWebサーバーの起動、確認、停止方法](https://qiita.com/hachicomb/items/39c83252c10b05a421f1)
 
