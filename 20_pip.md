@@ -6,7 +6,7 @@
 
 ## pipコマンド
 
-### pip installコマンドのproxy設定　
+### pip のproxy設定　
 
 ```cmd
 # Windows環境の場合
@@ -20,69 +20,53 @@ set HTTPS_PROXY=http://user:pass@xxxx:8080
 ```bash
 # Linux環境の場合: 以下を.profileまたは.bashrcに追加する
 PROXY="http://xxxx:8080"
+or
+PROXY="http://user:pass@xxxx:8080"
 export HTTP_PROXY=$PROXY
 export HTTPS_PROXY=$PROXY
 export http_proxy=$PROXY
 export https_proxy=$PROXY
 ```
 
-### pip install/uninstall: パッケージインストール
+### pip install/uninstall
 ```bash
 1. パッケージのインストール
  pip install <パッケージ名==バージョン指定>
  # バージョン指定の場合
  pip install pandas==0.16.2
-
 2. パッケージの再インストール
- pip install -I [xxxxx]
-
+ pip install -I pandas
 3. パッケージの更新
- pip install -U [xxxxx]
-
+ pip install -U pip
 4. パッケージのアンインストール
- pip uninstall -y [xxxxx]
-
+ pip uninstall -y pandas
 5. パッケージのダウンロード
   pip download -d <download先> <パッケージ名>
   pip --proxy=<proxy.url> download -d <download先>　<パッケージ名>
-
 6. パッケージをローカルディレクトリにインストール
  pip install <パッケージ名> -t <インストール先ディレクトリ>
  pip install pandas -t . # カレントディレクトリにインストール
  pip install pandas -t ./lib # ./libディレクトリにインストール
 ```
 
-### requirements.txt でパッケージ一式をインストール/アンインストール
+### pip install -r requirements.txt: パッケージ一式をインストール/アンインストール
 ```
 1. パッケージ一式をインストール
- pip install -r "requirements.txt" 
-
+ pip install -r requirements.txt
 2. パッケージ一式をアンインストール
- pip uninstall -r "requirements.txt"
-
+ pip uninstall -r requirements.txt
 3.　requirements.txtの作成
  pip freeze > requirements.txt
 ```
 
-### pip list / pip show: パッケージの状態表示
+### pip list / pip show/pip check: パッケージの状態表示・依存関係の確認
 ```
-1. インストールパッケージの一覧表示
- pip list
-2. インストール済みパッケージの情報表示
- pip show [xxxx]
-```
-
-### pip check: パッケージの依存関係を確認
-```
-1.他パッケージから依存されていないパッケージのみ表示する。
-  出力内容はアンインストールしても依存関係が崩れないので、複数パッケージがインストールされた環境で不要パッケージをみつけるのに便利。
+1.他パッケージから依存されていないパッケージのみ表示:出力内容はアンインストールしても依存関係が崩れないので、不要パッケージをみつけるのに便利。
   pip list --not-required
-
 2.パッケージの依存関係情報等を表示する
   pip show <パッケージ名>
   pip show --verbose <パッケージ名>
-
-3.パッケージの依存関係等をチェックする
+3.パッケージの依存関係をチェックする
   pip check
 ```
 
