@@ -42,6 +42,26 @@
 1. 設定 > ツール >  ターミナルを選択
 2. シェルパス欄で任意のものに変更する
 
+#### Git連携
+下記資料を参照
+- [[Git リポジトリをセットアップする]](https://pleiades.io/help/pycharm/set-up-a-git-repository.html)
+- [[GitHub でホストされているプロジェクトを管理する]](https://pleiades.io/help/pycharm/manage-projects-hosted-on-github.html)
+
+#### Pipenv環境の構築
+
+参考：
+- pycharm:[Pipenv 環境を構成する](https://pleiades.io/help/pycharm/pipenv.html)
+- Qiita: [Windows環境でPycharmにPipenvをセットアップ](https://qiita.com/mairu/items/879ceaafcdce6e5e2e3e)
+
+```
+<要点>
+  1. Pipenvをインストールする。 (pip install pipenv)
+  2. Pipenvのパスを通す(Path変数に環境変数を追加する)
+　　　`例：　C:\Users\xxxx\AppData\Local\Programs\Python\Python38\Scripts\`
+  3. pycharmで新規プロジェクトダイアログでpipenv を設定する 
+```
+
+
 ## Tips:利用編
 
 #### 改行コードの一括変換
@@ -69,26 +89,7 @@ pip install fastapi[all]
 venv\Scripts\deactivate.bat
 ```
 
-## Tips:Git連携
-- [[Git リポジトリをセットアップする]](https://pleiades.io/help/pycharm/set-up-a-git-repository.html)
-- [[GitHub でホストされているプロジェクトを管理する]](https://pleiades.io/help/pycharm/manage-projects-hosted-on-github.html)
-
-## Tips:Pipenv環境の構築
-
-参考：
-- pycharm:[Pipenv 環境を構成する](https://pleiades.io/help/pycharm/pipenv.html)
-- Qiita: [Windows環境でPycharmにPipenvをセットアップ](https://qiita.com/mairu/items/879ceaafcdce6e5e2e3e)
-
-```
-<要点>
-  1. Pipenvをインストールする。 (pip install pipenv)
-  2. Pipenvのパスを通す(Path変数に環境変数を追加する)
-　　　`例：　C:\Users\xxxx\AppData\Local\Programs\Python\Python38\Scripts\`
-  3. pycharmで新規プロジェクトダイアログでpipenv を設定する 
-```
-
-
-## Tips:リモート環境のPythonインタプリタを使ってデバッグする方法　※ 有償バージョンのみ利用可能
+#### リモート環境のPythonインタプリタを使ってデバッグする方法　※ 有償バージョンのみ利用可能
 概略手順 ※ Pro版のみ利用可能
 
 1. リモートサーバのSSH接続設定：　リモートサーバとSSH接続を有効にする設定を行う
