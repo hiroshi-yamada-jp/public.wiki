@@ -6,10 +6,10 @@
 
 ## pipコマンド
 
-### pip のproxy設定　
+### proxy設定
 
+#### Windows環境
 ```cmd
-# Windows環境の場合
 set HTTP_PROXY=http://xxxx:8080
 set HTTPS_PROXY=http://xxxx:8080
  or
@@ -17,11 +17,13 @@ set HTTP_PROXY=http://user:pass@xxxx:8080
 set HTTPS_PROXY=http://user:pass@xxxx:8080
 ```
 
+#### Linux環境
 ```bash
-# Linux環境の場合: 以下を.profileまたは.bashrcに追加する
+# 以下を.profileまたは.bashrcに追加する
 PROXY="http://xxxx:8080"
 or
 PROXY="http://user:pass@xxxx:8080"
+
 export HTTP_PROXY=$PROXY
 export HTTPS_PROXY=$PROXY
 export http_proxy=$PROXY
