@@ -18,9 +18,9 @@
 - Cloud/仮想環境：[[53_AWS]] | [[53_Azure]] | [[53_GCP]] 
 - WebServer: [[57_nginx]] |
 - DB系：　[[58_PostgreSQL]] | [[58_MySQL]] | [[58_MongoDB]]　| 
-
-## 60番台：開発ツール
 - 開発ツール:[[60_VSCode]] | [[60_Git]] | [[60_Curl]] | [[60_SSH]]  
+
+## 60番台：管理ツール
 - チャット: [[65_Teams]] | [[65_Slack]] |
 - タスク管理: [[66_Trello]] | [[66_Jira]] | [[66_RedMine]]
 
@@ -33,4 +33,4 @@
 | 30番台| JavaScript/HTML/CSS ||
 | 40番台| Other Program Language/Format ||
 | 50番台| OS/Cloud/仮想環境 ||
-| 60番台| 開発Tool ||
+| 60番台| 管理Tool ||
