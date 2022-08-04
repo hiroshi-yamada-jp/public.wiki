@@ -56,21 +56,17 @@
 
 -------------------------
 
-## PlantUML（Markdown拡張)
-
-UML各種記法等をテキストベースの独自記述形式で記述可能にするツール。
-表示結果をHTML/PDF等に出力することも可能(画像表示画面でマウスを右クリックすると出力メニューが表示される）
+### PlantUML（Markdown拡張)
+UML各種記法をテキストベースで記述可能。表示結果をHTML/PDF等に出力も可能
 - UML:シーケンス図、状態遷移図、ユースケース図、クラス図、アクティビティ図、コンポーネント図等
 - ファイル形式：JSON、YAML等
 - その他：Network diagram、ワイヤーフレーム、仕様及び記述言語 (SDL)、ガントチャート、マインドマップ等
 
 <参考情報>
 - 公式：[PlantUML概要](https://plantuml.com/ja/)：　各種チャートの記述例を含む
-- Qiita:[PlantUML Cheat Sheet](https://qiita.com/ogomr/items/0b5c4de7f38fd1482a48)
 - PlanetUML記述例: [[30_MarkdownPlantUML]]参照
  
-### PlantUMLセットアップ
-
+#### セットアップ方法
 参考: [[Windows] PlantUMLの環境を設定する](https://qiita.com/koara-local/items/e7a7a7d68a4f99a91ab1)
 1. VSCode のインストール
 2. Java(Adopt OpenJDK Ver8)のインストール: [Download](https://adoptopenjdk.net/) 
@@ -80,11 +76,11 @@ UML各種記法等をテキストベースの独自記述形式で記述可能�
     - Markdown Preview Enhanced
     - PlantUML: PlantUML形式の表示：　PlantUMLサポート
 
-### 表示結果の印刷方法
+#### PlantUML:表示結果をHTML/PDFに出力する方法
 1. PlantUMLを表示させる
 2. 表示画面上で右クリックし、出力形式を選択する
 
-### MarkDownファイルにStyleシートを適用
+#### PlantUML:MarkDownファイルにStyleシートを適用する方法
 
 参考：[VSCodeのMarkdownPreviewEnhancedでPuppeteerを利用してPDF出力するとき用紙設定を行う方法](https://www.exceedsystem.net/2020/11/13/how-to-configure-pdf-export-options-in-mce-extension-of-vscode/)
 
@@ -106,7 +102,7 @@ yaml形式で記述されたOpenAPIをSwagger形式で表示するツール
 - Zenn: [VSCodeでSwaggerViewerを導入する](https://zenn.dev/nekoniki/articles/acd946cc349d1e)
 - Zenn: [VScodeでOpenAPIを書くために便利なプラグイン一覧](https://zenn.dev/s_t_pool/articles/954dfe51b950c18d08e9)
 
-#### Swagger Viewer利用方法
+#### 利用方法
 参考：　Zenn:[[VSCodeでSwaggerViewerを導入する]](https://zenn.dev/nekoniki/articles/acd946cc349d1e)
 1. VSCode のインストール
 2. VSCodeにSwagger Viewerアドオンを追加
@@ -126,3 +122,5 @@ YAML⇔JSON形式への相互変換を可能とするプラグイン
 
 <参考情報>
 - Qiita: [VSCodeでRESTクライアントを使って効率的にAPIを呼び出す](https://qiita.com/kawasukeeee/items/7bc5d948e3029c8a3a23)
+
+-------------------------
