@@ -1,4 +1,6 @@
-# VSCode拡張機能#1: Editor系
+# VSCode拡張機能
+
+## Editor/Tool系拡張機能
 
 ### Markdown拡張
 - [Markdown Extension Pack](https://marketplace.visualstudio.com/items?itemName=bat67.markdown-extension-pack)
@@ -86,4 +88,7 @@ YAML⇔JSON形式への相互変換を可能とするプラグイン
 
 <参考情報>
 - Qiita: [VSCodeでRESTクライアントを使って効率的にAPIを呼び出す](https://qiita.com/kawasukeeee/items/7bc5d948e3029c8a3a23)
+
+## 開発系拡張機能
+
 
