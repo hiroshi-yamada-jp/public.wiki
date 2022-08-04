@@ -41,4 +41,3 @@
 
 ## VSCode拡張機能
 - 一般系: [[60_VSCodeEX1]]
-- 開発系: [[60_VSCodeEX2]]
