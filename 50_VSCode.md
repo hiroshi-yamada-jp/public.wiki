@@ -40,4 +40,4 @@
 
 
 ## VSCode拡張機能
-- [[60_VSCodeEX1]]
+- [[50_VSCodeEX1]]
