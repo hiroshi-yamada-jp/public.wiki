@@ -2,7 +2,7 @@
 
 ## 公式
 - 公式：[[Visual Studio Code]](https://azure.microsoft.com/ja-jp/products/visual-studio-code/)
-　　- VSCodeでWSLを利用する方法:[WSLサブシステムでVSCodeの使用を開始する](https://docs.microsoft.com/ja-jp/windows/wsl/tutorials/wsl-vscode)
+　　- WSL利用方法:[WSLサブシステムでVSCodeの使用を開始する](https://docs.microsoft.com/ja-jp/windows/wsl/tutorials/wsl-vscode)
 
 - [Microsoft-Learn](https://docs.microsoft.com/ja-jp/learn/)
   - VSCodeでDockerコンテナーを開発環境として利用する方法:[VisualStudioCodeを使用してDockerコンテナーを開発環境として使用する](https://docs.microsoft.com/ja-jp/learn/modules/use-docker-container-dev-env-vs-code/)
