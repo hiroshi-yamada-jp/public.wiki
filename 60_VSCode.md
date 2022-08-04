@@ -38,8 +38,6 @@
     "http.proxy": "http://user:passwd@proxyserver:8080"
 ```
 
-## Tips
-
 
 ## VSCode拡張機能
 
