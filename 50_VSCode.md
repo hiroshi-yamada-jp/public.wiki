@@ -38,6 +38,17 @@
     "http.proxy": "http://user:passwd@proxyserver:8080"
 ```
 
+## Tips
+### VSCode:Remote-WSLでVSCodeからWSL2にDockerなしで接続:下記記事参照
+- 参考：[WSL2+Docker+VSCodeの開発環境構築とPythonでWebアプリを試すまで](https://zenn.dev/kcabo/articles/c4f9b7fecc503a)
+
+### VSCode:WSL上でVSCodeを起動する
+- 参考：[Visual Studio Code で WSL プロジェクトを開く](https://docs.microsoft.com/ja-jp/windows/wsl/tutorials/wsl-vscode#open-a-wsl-project-in-visual-studio-code)
+```bash
+# 1. WSLを起動し、以下のコマンドをたたく　※　事前に拡張パッケージをインストール済が前提条件
+$ code .
+# 2. VSCodeが起動されるので、任意ファイルの作成・編集を行う
+```
 
 ## VSCode拡張機能
 - [[50_VSCodeEX1]]
