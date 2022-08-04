@@ -10,7 +10,7 @@
 - SQL：[[41_SQL]] |
 - PHP: [[42_PHP]] |
 
-## 50番台：OS/Cloud/仮想環境/DB/WebServer
+## 50番台：OS/仮想環境/DB/WebServer/開発ツール
 - Windows：[[50_WinCommand]] | [[50_WinTool]] |
 - Linux： [[51_LinuxCommand]] 
 - WSL2：  [[52_WSL2]] | [[52_WSL_Tips]]
@@ -32,5 +32,5 @@
 | 20番台| Python ||
 | 30番台| JavaScript/HTML/CSS ||
 | 40番台| Other Program Language/Format ||
-| 50番台| OS/Cloud/仮想環境 ||
+| 50番台| OS/Cloud/仮想環境/開発ツール ||
 | 60番台| 管理Tool ||
