@@ -1,7 +1,5 @@
 ## 20番台：Python
 - 全般: [[20_Python]] 
-- 開発環境： [[20_PyCharm]] | [[20_WSL2_Python環境構築]] 
-- パッケージ管理・仮想環境：[[20_pip]] | [[20_pipenv]] | [[20_poetry]] | [[20_pyenv]]|
 - ライブラリ
   - 一般: [[21_MySelection]]
   - GUI： [[21_Streamlit]] |[[21_PyWebIO]] | [[21_PySimpleGUI]] | [[21_Pyscript]] 
