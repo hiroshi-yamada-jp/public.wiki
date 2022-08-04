@@ -1,4 +1,4 @@
-# 公式サイト
+# リファレンス
 
 ## PSF Python公式
 - PSF（英):[[Top]](https://www.python.org/)
@@ -22,3 +22,8 @@
  | [[応用編]](http://www.python.ambitious-engineer.com/application)
 - とほほのWWW入門:[[Top]](http://tohoho-web.com/www.htm) 
  | [[Python]](http://tohoho-web.com/python/index.html)
+
+# コーディング情報: [[20_PythonCoding]]
+
+# Tips情報:[[20_PythonTips]]
+
