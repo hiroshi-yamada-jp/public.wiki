@@ -29,4 +29,20 @@
 - Python 開発環境： [[20_PyCharm]] | [[20_VScode_for_Python]]
 - WSL2 Linux上のPython環境構築：[[20_WSL2_Python環境構築]] 
 - パッケージ管理・仮想環境：[[20_pip]] | [[20_pipenv]] | [[20_poetry]] | [[20_pyenv]]|
+- ライブラリ
+  - 一般: [[21_MySelection]]
+  - GUI： [[21_Streamlit]] |[[21_PyWebIO]] | [[21_PySimpleGUI]] | [[21_Pyscript]] 
+  - DB CRUD： [[21_sqlalchemy]] | [[21_peewee]]
+  - データ分析/グラフ： [[21_Pandas]] | [[21_DataScience]] | [[21_Graph]] 
+  - 機械学習/DP：[[21_Scikitlearn]] | [[21_Kears_TesorFlow]]
+  - AutoML：[[21_AutoML ]]
+
+- Web Framework
+  - FastAPI: [[22_FastAPI]] |
+  - Flask:  [[22_Flask]] | [[22_Flask-Restx]]
+  - Django:  [[22_Django]] 
+  - WSGI Server: [[22_WSGI_ASGI]]
+  - RestAPIガイド：[[22_RestAPI_Rule]] |
+
+- AI/機械学習/DeePLearning :[[25_AI_General]] | 
 
