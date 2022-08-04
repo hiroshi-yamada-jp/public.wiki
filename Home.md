@@ -18,7 +18,7 @@
 - Cloud/仮想環境：[[53_AWS]] | [[53_Azure]] | [[53_GCP]] 
 - WebServer: [[57_nginx]] |
 - DB系：　[[58_PostgreSQL]] | [[58_MySQL]] | [[58_MongoDB]]　| 
-- 開発ツール:[[60_VSCode]] | [[60_Git]] | [[60_Curl]] | [[60_SSH]]  
+- 開発ツール:[[50_VSCode]] | [[60_Git]] | [[60_Curl]] | [[60_SSH]]  
 
 ## 60番台：管理ツール
 - チャット: [[65_Teams]] | [[65_Slack]] |
