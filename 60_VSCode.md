@@ -38,7 +38,9 @@
     "http.proxy": "http://user:passwd@proxyserver:8080"
 ```
 
--------------------------
+## Tips
+
+
 ## VSCode拡張機能
 
 [[60_VSCodeEX1]]を参照
