@@ -23,7 +23,7 @@
 - とほほのWWW入門:[[Top]](http://tohoho-web.com/www.htm) 
  | [[Python]](http://tohoho-web.com/python/index.html)
 
-## 各種情報
+## 各種情報/Tips
 - [[20_PythonCoding]]
 - [[20_PythonTips]]
 
