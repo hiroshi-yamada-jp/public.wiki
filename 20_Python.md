@@ -26,7 +26,7 @@
 ## 各種情報/Tips
 - Python Tips:[[20_PythonTips]]
 - Python コーディング:[[20_PythonCoding]]
-- Python 開発環境： [[20_PyCharm]] | [[20_VScode_for_Python]]
+- Python 開発環境： [[20_PyCharm]] 
 - WSL2 Linux上のPython環境構築：[[20_WSL2_Python環境構築]] 
 - パッケージ管理・仮想環境：[[20_pip]] | [[20_pipenv]] | [[20_poetry]] | [[20_pyenv]]|
 - ライブラリ
