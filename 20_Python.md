@@ -24,6 +24,6 @@
  | [[Python]](http://tohoho-web.com/python/index.html)
 
 ## 各種情報/Tips
+- 各種利用Tips:[[20_PythonTips]]
 - コーディング情報:[[20_PythonCoding]]
-- 利用Tips:[[20_PythonTips]]
 
