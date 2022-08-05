@@ -1,5 +1,3 @@
-# Python環境の構築
-
 ## 参考文献
 - [WSL2上のUbuntuで最初にする作業まとめ](https://qiita.com/nab/items/18b5b6092ae0fc31a457)
 
