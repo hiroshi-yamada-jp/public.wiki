@@ -38,16 +38,16 @@ export https_proxy=$PROXY
  pip install -I pandas # パッケージの再インストール
  pip install -U pip  # パッケージの更新
  pip install -r requirements.txt # パッケージ一式をインストール
-2. パッケージのアンインストール
- pip uninstall -y pandas　　　# パッケージのアンインストール
- pip uninstall -r requirements.txt　# パッケージ一式をアンインストール
-8. パッケージのダウンロード
-  pip download -d <download先> <パッケージ名>
-  pip --proxy=<proxy.url> download -d <download先>　<パッケージ名>
-9. パッケージをローカルディレクトリにインストール
+1-9. パッケージをローカルディレクトリにインストール
  pip install <パッケージ名> -t <インストール先ディレクトリ>
  pip install pandas -t . # カレントディレクトリにインストール
  pip install pandas -t ./lib # ./libディレクトリにインストール
+2. パッケージのアンインストール
+ pip uninstall -y pandas　　　# パッケージのアンインストール
+ pip uninstall -r requirements.txt　# パッケージ一式をアンインストール
+3. パッケージのダウンロード
+  pip download -d <download先> <パッケージ名>
+  pip --proxy=<proxy.url> download -d <download先>　<パッケージ名>
 ```
 
 ### pip install -r requirements.txt: パッケージ一式をインストール/アンインストール
