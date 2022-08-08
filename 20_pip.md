@@ -32,20 +32,19 @@ export https_proxy=$PROXY
 
 ### pip install/uninstall
 ```bash
-1. パッケージのインストール
- pip install <パッケージ名==バージョン指定>
- # バージョン指定の場合
- pip install pandas==0.16.2
-2. パッケージの再インストール
- pip install -I pandas
-3. パッケージの更新
- pip install -U pip
-4. パッケージのアンインストール
- pip uninstall -y pandas
-5. パッケージのダウンロード
+1. パッケージのインストール・更新・再インストール
+ pip install pandas　# パッケージのインストール
+ pip install pandas==0.16.2　# バージョンを指定してインストール
+ pip install -I pandas # パッケージの再インストール
+ pip install -U pip  # パッケージの更新
+ pip install -r requirements.txt # パッケージ一式をインストール
+2. パッケージのアンインストール
+ pip uninstall -y pandas　　　# パッケージのアンインストール
+ pip uninstall -r requirements.txt　# パッケージ一式をアンインストール
+8. パッケージのダウンロード
   pip download -d <download先> <パッケージ名>
   pip --proxy=<proxy.url> download -d <download先>　<パッケージ名>
-6. パッケージをローカルディレクトリにインストール
+9. パッケージをローカルディレクトリにインストール
  pip install <パッケージ名> -t <インストール先ディレクトリ>
  pip install pandas -t . # カレントディレクトリにインストール
  pip install pandas -t ./lib # ./libディレクトリにインストール
@@ -63,16 +62,17 @@ export https_proxy=$PROXY
 
 ### pip list / pip show/pip check: パッケージの状態表示・依存関係の確認
 ```
-1.他パッケージから依存されていないパッケージのみ表示:出力内容はアンインストールしても依存関係が崩れないので、不要パッケージをみつけるのに便利。
-  pip list --not-required
-2.パッケージの依存関係情報等を表示する
-  pip show <パッケージ名>
-  pip show --verbose <パッケージ名>
-3.パッケージの依存関係をチェックする
-  pip check
+1. パッケージ一覧の表示: pip list
+  pip list　# 一覧表示
+  pip list --not-required　　# 他パッケージと依存関係のないパッケージのみ表示
+  ※　補足：上記出力内容はアンインストールしても依存関係が崩れないので、不要パッケージをみつけるのに便利。
+2.  指定パッケージの表示：pip show
+  pip show requests [--verbose] # パッケージ情報の表示
+3 . パッケージの依存関係をチェック：pip check
+  pip check  # パッケージの依存関係をチェックする
 ```
 
-## オフライン環境でのパッケージインストール
+## 補足：オフライン環境におけるパッケージインストール
 
 ``` 
 # Step1. パッケージの取得
