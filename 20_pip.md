@@ -33,10 +33,10 @@ export https_proxy=$PROXY
 ### pip install/uninstall
 ```bash
 1. パッケージのインストール・更新・再インストール
- pip install pandas　# パッケージのインストール
+ pip install requests　# パッケージのインストール
  pip install pandas==0.16.2　# バージョンを指定してインストール
- pip install -I pandas # パッケージの再インストール
- pip install -U pip  # パッケージの更新
+ pip install -I requests # パッケージの再インストール
+ pip install -U pip,setuptool  # パッケージの更新
  pip install -r requirements.txt # パッケージ一式をインストール
 1-9. パッケージをローカルディレクトリにインストール
  pip install <パッケージ名> -t <インストール先ディレクトリ>
@@ -70,6 +70,23 @@ export https_proxy=$PROXY
   pip show requests [--verbose] # パッケージ情報の表示
 3 . パッケージの依存関係をチェック：pip check
   pip check  # パッケージの依存関係をチェックする
+```
+
+### pip list: パッケージ一覧の表示
+```
+pip list　# 一覧表示
+pip list --not-required　　# 他パッケージと依存関係のないパッケージのみ表示
+※　補足：上記出力内容はアンインストールしても依存関係が崩れないので、不要パッケージをみつけるのに便利。
+```
+
+### pip sho: 指定パッケージの表示
+```
+pip show requests [--verbose] # パッケージ情報の表示
+```
+
+### pip check: パッケージの依存関係をチェック
+```
+pip check  # パッケージの依存関係をチェックする
 ```
 
 ## 補足：オフライン環境におけるパッケージインストール
