@@ -37,16 +37,15 @@ export https_proxy=$PROXY
  pip install -I requests # パッケージの再インストール
  pip install -U pip,setuptool  # パッケージの更新
  pip install -r requirements.txt # パッケージ一式をインストール
-1-9. パッケージをローカルディレクトリにインストール
+1-9. パッケージをローカルの指定ディレクトリにインストール
  pip install <パッケージ名> -t <インストール先ディレクトリ>
- pip install pandas -t . # カレントディレクトリにインストール
- pip install pandas -t ./lib # ./libディレクトリにインストール
+ pip install requests -t . # カレントディレクトリにインストール
+ pip install requests -t ./lib # ./libディレクトリにインストール
 2. パッケージのアンインストール
- pip uninstall -y pandas　　　# パッケージのアンインストール
+ pip uninstall -y requests　　　# パッケージのアンインストール
  pip uninstall -r requirements.txt　# パッケージ一式をアンインストール
 3. パッケージのダウンロード
-  pip download -d <download先> <パッケージ名>
-  pip --proxy=<proxy.url> download -d <download先>　<パッケージ名>
+ pip download -d <download先> <パッケージ名>
 ```
 
 ### pip install -r requirements.txt: パッケージ一式をインストール/アンインストール
@@ -56,18 +55,6 @@ pip uninstall -r requirements.txt # パッケージ一式をアンインスト�
 pip freeze > requirements.txt  # requirements.txtの作成
 ```
 
-### pip list / pip show/pip check: パッケージの状態表示・依存関係の確認
-```
-1. パッケージ一覧の表示: pip list
-  pip list　# 一覧表示
-  pip list --not-required　　# 他パッケージと依存関係のないパッケージのみ表示
-  ※　補足：上記出力内容はアンインストールしても依存関係が崩れないので、不要パッケージをみつけるのに便利。
-2.  指定パッケージの表示：pip show
-  pip show requests [--verbose] # パッケージ情報の表示
-3 . パッケージの依存関係をチェック：pip check
-  pip check  # パッケージの依存関係をチェックする
-```
-
 ### pip list: パッケージ一覧の表示
 ```
 pip list　# 一覧表示
@@ -75,7 +62,7 @@ pip list --not-required　　# 他パッケージと依存関係のないパッ�
 ※　補足：上記出力内容はアンインストールしても依存関係が崩れないので、不要パッケージをみつけるのに便利。
 ```
 
-### pip sho: 指定パッケージの表示
+### pip show: 指定パッケージの表示
 ```
 pip show requests [--verbose] # パッケージ情報の表示
 ```
