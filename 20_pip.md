@@ -32,10 +32,10 @@ export https_proxy=$PROXY
 ### pip install/uninstall/download
 ```bash
 1. パッケージのインストール・更新・再インストール
- pip install requests　# パッケージのインストール
+ pip install requests,numpy　# インストール
  pip install pandas==0.16.2　# バージョンを指定してインストール
- pip install -I requests # パッケージの再インストール
- pip install -U pip,setuptool  # パッケージの更新
+ pip install -I requests # 再インストール
+ pip install -U pip,setuptools  # 更新インストール
  pip install -r requirements.txt # パッケージ一式をインストール
 1-9. パッケージをローカルの指定ディレクトリにインストール
  pip install <パッケージ名> -t <インストール先ディレクトリ>
