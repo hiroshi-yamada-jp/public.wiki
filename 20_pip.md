@@ -6,9 +6,8 @@
 
 ## pipコマンド
 
-### proxy設定
+### proxy設定:Windows環境
 
-#### Windows環境
 ```cmd
 set HTTP_PROXY=http://xxxx:8080
 set HTTPS_PROXY=http://xxxx:8080
@@ -17,7 +16,7 @@ set HTTP_PROXY=http://user:pass@xxxx:8080
 set HTTPS_PROXY=http://user:pass@xxxx:8080
 ```
 
-#### Linux環境
+### proxy設定:Linux環境
 ```bash
 # 以下を.profileまたは.bashrcに追加する
 PROXY="http://xxxx:8080"
@@ -30,7 +29,7 @@ export http_proxy=$PROXY
 export https_proxy=$PROXY
 ```
 
-### pip install/uninstall
+### pip install/uninstall/download
 ```bash
 1. パッケージのインストール・更新・再インストール
  pip install requests　# パッケージのインストール
@@ -52,12 +51,9 @@ export https_proxy=$PROXY
 
 ### pip install -r requirements.txt: パッケージ一式をインストール/アンインストール
 ```
-1. パッケージ一式をインストール
- pip install -r requirements.txt
-2. パッケージ一式をアンインストール
- pip uninstall -r requirements.txt
-3.　requirements.txtの作成
- pip freeze > requirements.txt
+pip install -r requirements.txt # パッケージ一式をインストール
+pip uninstall -r requirements.txt # パッケージ一式をアンインストール
+pip freeze > requirements.txt  # requirements.txtの作成
 ```
 
 ### pip list / pip show/pip check: パッケージの状態表示・依存関係の確認
