@@ -156,7 +156,7 @@ Retype new UNIX password: xxxxxx
 passwd: password updated successfully
 ```
 
-## プロセス管理
+## プロセス管理（ps/jobs/kill)
 ```
 # プロセスの確認
 $ ps -e or ps -A　# 全プロセスの確認
