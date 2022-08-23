@@ -160,10 +160,21 @@ passwd: password updated successfully
 ```
 # プロセスの確認
 $ ps -e or ps -A　# 全プロセスの確認
-$ ps -aux　# 全プロセスの確認　こちらのほうが見やすい
+$ ps -aux or ps aux　# 全プロセスの確認　こちらのほうが見やすい
+$ ps aux | grep python　# 特定ジョブの確認
 $ jobs # 実行したターミナルで実行中のプロセスだけを表示
-# プロセスの強制終了
-$ kill [pid] 
+
+# 指定プロセスの終了
+$ kill -9 [pid] # 指定プロセスの強制終了(-9)
+$ pkill python　# 同じプロセス名をまとめてkill
+```
+
+## コマンド実行
+
+### nohup: ターミナルを閉じてもバックグラウンド処理を実行し続ける
+```
+$ nohup python app.py & # app.pyをバックグラウンドで実行。実行ログはデフォルトの`nohup.log`に出力
+$ nohup python app.py > server.log & # app.pyをバックグラウンドで実行。実行ログは`server.log`に出力
 ```
 
 ## マシン管理
