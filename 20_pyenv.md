@@ -1,5 +1,3 @@
-# pyenv
-
 ## 参考資料
 1. [pyenvで複数バージョンを管理する 【Ubuntu】](https://ai-can-fly.hateblo.jp/entry/how-to-use-pyenv)
 : 丁寧で分かりやすい
