@@ -1,4 +1,4 @@
-# pvenv
+# pyenv
 
 ## 参考資料
 1. [pyenvで複数バージョンを管理する 【Ubuntu】](https://ai-can-fly.hateblo.jp/entry/how-to-use-pyenv)
@@ -7,7 +7,7 @@
 ## Linux環境構築　(WSL2 Ubuntu 20.4の結果)
 - 参考資料1の記載手順通りでOK
 
-#### Step1. venvインストール
+#### Step1. pyenvインストール
 
 ```bash
 # 1. pyenv のソースコードをclone
