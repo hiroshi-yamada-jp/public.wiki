@@ -73,8 +73,4 @@ YAML⇔JSON形式への相互変換を可能とするプラグイン
 <参考情報>
 - Zenn: [YAML⇔JSON形式への相互変換が出来るVisual Studio Codeの便利なプラグインのご紹介](https://bsblog.casareal.co.jp/archives/4936)
 
-### [Rest Client](https://marketplace.visualstudio.com/items?itemName=humao.rest-client)
-
-<参考情報>
-- Qiita: [VSCodeでRESTクライアントを使って効率的にAPIを呼び出す](https://qiita.com/kawasukeeee/items/7bc5d948e3029c8a3a23)
 
