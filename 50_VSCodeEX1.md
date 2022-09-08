@@ -61,14 +61,9 @@ yaml形式で記述されたOpenAPIをSwagger形式で表示するツール
 - Zenn: [VScodeでOpenAPIを書くために便利なプラグイン一覧](https://zenn.dev/s_t_pool/articles/954dfe51b950c18d08e9)
 
 #### 利用方法
-参考：　Zenn:[[VSCodeでSwaggerViewerを導入する]](https://zenn.dev/nekoniki/articles/acd946cc349d1e)
-1. VSCode のインストール
-2. VSCodeにSwagger Viewerアドオンを追加
-3. VSCodeを再起動
-4. yamlファイルでopen APIを作成
-5. yamlファイルをSwagger Viewerで表示
-    - 表示 > コマンドパレットを開き、"Preview Swagger"を入力.
-    - または、ショートカットキー(Shift＋Alt+P)でも実行可能
+1. VSCodeにSwagger Viewerアドオンを追加し、VSCodeを再起動
+2. yamlファイルをSwagger Viewerで表示
+    - 表示 > コマンドパレットを開き、"Preview Swagger"を入力または、ショートカットキー(Shift＋Alt+P)でも実行可能
 
 ### YAML to JSON
 YAML⇔JSON形式への相互変換を可能とするプラグイン
@@ -82,5 +77,4 @@ YAML⇔JSON形式への相互変換を可能とするプラグイン
 - Qiita: [VSCodeでRESTクライアントを使って効率的にAPIを呼び出す](https://qiita.com/kawasukeeee/items/7bc5d948e3029c8a3a23)
 
 ## 開発系拡張機能
-
 
