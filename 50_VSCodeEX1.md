@@ -3,7 +3,7 @@
 ## Editor/Tool系拡張機能
 
 ### Markdown拡張
-- [Markdown Extension Pack](https://marketplace.visualstudio.com/items?itemName=bat67.markdown-extension-pack)
+- [Markdown All in One]
 ：評価：★★★　必須。下記パッケージ（一部省略）が一括インストールされ便利
   - Markdown All in One:All you need for Markdown (keyboard shortcuts, table of contents, auto preview and more)
   - markdownlint:  Markdown/CommonMark linting and style checking
