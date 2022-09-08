@@ -3,19 +3,15 @@
 ## Editor/Tool系拡張機能
 
 ### Markdown拡張
-- [Markdown All in One]
-：評価：★★★　必須。下記パッケージ（一部省略）が一括インストールされ便利
-  - Markdown All in One:All you need for Markdown (keyboard shortcuts, table of contents, auto preview and more)
-  - markdownlint:  Markdown/CommonMark linting and style checking
+- [Markdown All in One] ：評価：★★★　必須。 
 
-
-  - Excel to Markdown table
-：評価：★★★　必須。[ExcelやGoogleスプレッドシートをMarkdown出力するVS Codeの拡張機能「Excel to Markdown table」](https://dev.classmethod.jp/articles/excel-to-markdown-table/)参照
-  - Markdown PDF: Convert Markdown file to pdf, html, png or jpeg file.
+- [Excel to Markdown table](https://dev.classmethod.jp/articles/excel-to-markdown-table/)
+：評価：★★★　必須。 ExcelやGoogleスプレッドシートをMarkdown出力する参照
+- Markdown PDF: Convert Markdown file to pdf, html, png or jpeg file.
 ：評価：★★★　必須。
-  - [Markdown Preview Enhanced](https://marketplace.visualstudio.com/items?itemName=shd101wyy.markdown-preview-enhanced)
+- [Markdown Preview Enhanced](https://marketplace.visualstudio.com/items?itemName=shd101wyy.markdown-preview-enhanced)
 ：評価：★★★　必須。
-  - Markdown TOC: Generate TOC (table of contents) of headlines from parsed markdown file.
+- Markdown TOC: Generate TOC (table of contents) of headlines from parsed markdown file.
 ：評価：★★★　必須。
   - Markdown Table Prettifier: Makes tables more readable for humans.
   - Markdown Emoji: Adds :emoji: syntax support to VS Code's built-in Markdown preview.
