@@ -12,14 +12,16 @@ sudo apt autoremove -y
 # 2. OSバージョンの確認
 $ cat /etc/os-release   or  cat /etc/lsb-release
 # 3. ロケールの確認・更新 
+# Note: WSL2ではlocalectlは使えないので以下は実施しない
 $ locale or localectl
-$ localectl list-locales　　　　 　　　　　　　# WSL2では使えない
+$ localectl list-locales
 # 日本語ロケールを追加し、更新(日本語環境を使いたい場合のみ実施)
 $ sudo apt install -y language-pack-ja
-$ sudo localectl set-locale LANG=ja_JP.UTF-8 # WSL2では使えない
+$ sudo localectl set-locale LANG=ja_JP.UTF-8
 $ localectl
 
 # 4. タイムゾーンの確認・更新 ※　必要に応じて実施
+# Note: WSL2ではlocalectlは使えないので以下は実施しない
 $ date  or timedatectl
 # タイムゾーンを日本時間(JST)に変更し、再確認
 $ sudo timedatectl set-timezone Asia/Tokyo 　# WSL2では使えない
