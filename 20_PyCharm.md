@@ -86,6 +86,12 @@ pip install fastapi[all]
 venv\Scripts\deactivate.bat
 ```
 
+#### WSL2環境のPythonを使ってデバッグする
+下記資料を参照
+-[WSLを使用してインタープリターを構成する](https://pleiades.io/help/pycharm/using-wsl-as-a-remote-interpreter.html)
+
+
+### Remote Debug
 #### リモート環境(WSL等）のPythonインタプリタを使ってデバッグする　※ 有償バージョンのみ利用可能
 <概略>
 1. リモートサーバのSSH接続設定：　リモートサーバとSSH接続を有効にする設定を行う
