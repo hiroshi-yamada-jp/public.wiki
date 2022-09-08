@@ -13,16 +13,16 @@ sudo apt autoremove -y
 $ cat /etc/os-release   or  cat /etc/lsb-release
 # 3. ロケールの確認・更新 
 $ locale or localectl
-$ localectl list-locales
+$ localectl list-locales　　　　 　　　　　　　# WSL2では使えない
 # 日本語ロケールを追加し、更新(日本語環境を使いたい場合のみ実施)
 $ sudo apt install -y language-pack-ja
-$ sudo localectl set-locale LANG=ja_JP.UTF-8
+$ sudo localectl set-locale LANG=ja_JP.UTF-8 # WSL2では使えない
 $ localectl
 
 # 4. タイムゾーンの確認・更新 ※　必要に応じて実施
-$ date   or   timedatectl
+$ date  or timedatectl
 # タイムゾーンを日本時間(JST)に変更し、再確認
-$ sudo timedatectl set-timezone Asia/Tokyo
+$ sudo timedatectl set-timezone Asia/Tokyo 　# WSL2では使えない
 ```
 
 ### Step2. Pythonパッケージのインストール
