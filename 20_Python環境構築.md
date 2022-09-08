@@ -14,7 +14,7 @@ $ cat /etc/os-release   or  cat /etc/lsb-release
 # 3. ロケールの確認・更新 
 $ locale or localectl
 $ localectl list-locales
-# 日本語ロケールを追加し、更新
+# 日本語ロケールを追加し、更新(日本語環境を使いたい場合のみ実施)
 $ sudo apt install -y language-pack-ja
 $ sudo localectl set-locale LANG=ja_JP.UTF-8
 $ localectl
