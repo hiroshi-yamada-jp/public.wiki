@@ -86,7 +86,7 @@ pip install fastapi[all]
 venv\Scripts\deactivate.bat
 ```
 
-#### WSL2環境のPythonを使ってデバッグする
+#### WSL2環境のPythonを使ってデバッグする　※ 有償バージョンのみ利用可能
 下記資料を参照
 -[WSLを使用してインタープリターを構成する](https://pleiades.io/help/pycharm/using-wsl-as-a-remote-interpreter.html)
 
