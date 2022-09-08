@@ -65,6 +65,8 @@ yaml形式で記述されたOpenAPIをSwagger形式で表示するツール
 2. yamlファイルをSwagger Viewerで表示
     - 表示 > コマンドパレットを開き、"Preview Swagger"を入力または、ショートカットキー(Shift＋Alt+P)でも実行可能
 
+## 開発系拡張機能
+
 ### YAML to JSON
 YAML⇔JSON形式への相互変換を可能とするプラグイン
 
@@ -75,6 +77,4 @@ YAML⇔JSON形式への相互変換を可能とするプラグイン
 
 <参考情報>
 - Qiita: [VSCodeでRESTクライアントを使って効率的にAPIを呼び出す](https://qiita.com/kawasukeeee/items/7bc5d948e3029c8a3a23)
-
-## 開発系拡張機能
 
