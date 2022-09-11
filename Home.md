@@ -1,5 +1,5 @@
 ## 20番台：Python
-- 総合Index: [[20_Python]] 
+- 総合Index: [[20_Python]] | [[20_PyCharm]]
  
 ## 30番台：JavaScript/HTML/CSS/HTTP
 - 全般：[[30_JS/HTML/CSS]] |　
