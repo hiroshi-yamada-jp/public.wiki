@@ -25,8 +25,11 @@ Host bastion
   User user1
   # ローカル端末に保存した、踏み台サーバの秘密鍵の保管場所
   IdentityFile ~/.ssh/id_rsa
+　# 端末タイムアウト接続の防止
+  ServerAliveInterval 600
+  TCPKeepAlive yes
 
-# 接続先のホスト名(任意名)
+# 接続先のホスト名(任意名で複数設定も可能)
 Host svr1
   # 接続先ホストのプライベートIP
   HostName xxx.xxx.xxx.xxx
