@@ -91,13 +91,12 @@ pip install fastapi[all]
 venv\Scripts\deactivate.bat
 ```
 
-#### WSL2環境のPythonを使ってデバッグする　※ 有償バージョンのみ利用可能
+### Remote Debug　　※ 有償版のみ利用可能
+#### WSL2環境のPythonインタプリタを使った実行　　※ 有償版のみ利用可能
 下記資料を参照
 -[WSLを使用してインタープリターを構成する](https://pleiades.io/help/pycharm/using-wsl-as-a-remote-interpreter.html)
 
-
-### Remote Debug
-#### リモート環境(WSL等）のPythonインタプリタを使ってデバッグする　※ 有償バージョンのみ利用可能
+#### リモート環境(SSH接続したLinux等）のPythonインタプリタを使った実行　※ 有償版のみ利用可能
 <概略>
 1. リモートサーバのSSH接続設定：　リモートサーバとSSH接続を有効にする設定を行う
 2. リモートサーバのpythonインタプリタを設定：　リモートサーバ上のPythonインタプリタを利用する設定を行う
@@ -106,7 +105,7 @@ venv\Scripts\deactivate.bat
 5. バグが出たら、ローカルファイルを修正し、再度3～4を繰り返す。
 
 <注意>
-- 現時点では、SSHサーバの設定で二段階認証は、正規サポートしていない。（裏技はありそう）
+- 現時点では、SSHサーバの設定で二段階認証は、正規サポートしていない。（設定方法はある）
 
 ### 1. リモートサーバへのSSH接続設定[ファイル > 設定 > ツール > SSH 設定]　
 
