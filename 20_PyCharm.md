@@ -92,9 +92,22 @@ venv\Scripts\deactivate.bat
 ```
 
 ### Remote Debug　　※ 有償版のみ利用可能
+
 #### WSL2環境のPythonインタプリタを使った実行　　※ 有償版のみ利用可能
-下記資料を参照
--[WSLを使用してインタープリターを構成する](https://pleiades.io/help/pycharm/using-wsl-as-a-remote-interpreter.html)
+- 参考：[WSLを使用してインタープリターを構成する](https://pleiades.io/help/pycharm/using-wsl-as-a-remote-interpreter.html)
+
+<概略>
+1. WSL上の仮想インタプリタ環境を構築
+```
+1-1. 設定 > Pythonインタープリタ > インタープリタの追加でWSLを選択
+1-2. Linuxディストリビューションを確認し、次へを選択
+1-3. Virtualenv環境を選択し、基本インタープリタのバージョンを正しく選択後に新規インタプリタを作成
+```
+2. 仮想インタプリタ環境に必要パッケージをpipでインストール
+- 方法1. PycharmのGUIで必要パッケージを追加する
+- 方法2. WSLの仮想環境に入り、コマンドで必要パッケージを追加する
+3. Pychramから指定ファイルを実行する
+
 
 #### リモート環境(SSH接続したLinux等）のPythonインタプリタを使った実行　※ 有償版のみ利用可能
 <概略>
