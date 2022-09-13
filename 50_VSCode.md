@@ -31,9 +31,8 @@
 ### Remote-WSL:VSCodeからWSL2にDockerなしで接続:下記参照
 - 参考：[WSL2+Docker+VSCodeの開発環境構築とPythonでWebアプリを試すまで](https://zenn.dev/kcabo/articles/c4f9b7fecc503a)
 
-### Markdown PDFがProxy要因（chroniumのダウンロードエラー）で正常動作しない場合
-1. setting.jsonを開く
-2. setting.jsonにproxy設定を追加
+### Markdown PDFがProxy要因（chroniumダウンロードエラー）で正常動作しない場合の対応
+1. setting.jsonを開き、proxy設定を追加
 ```
     "http.proxy": "http://user:passwd@proxyserver:8080"
 ```
