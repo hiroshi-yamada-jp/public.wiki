@@ -28,21 +28,24 @@
 
 ## Tips
 
+### VScodeでファイル比較：コマンドパレット > Compare
+- 参考：[VS Codeでファイルを比較し、差分（diff）を表示するには](https://atmarkit.itmedia.co.jp/ait/articles/1806/08/news028.html)
+
 ### Remote-WSL:VSCodeからWSL2にDockerなしで接続:下記参照
 - 参考：[WSL2+Docker+VSCodeの開発環境構築とPythonでWebアプリを試すまで](https://zenn.dev/kcabo/articles/c4f9b7fecc503a)
+
+### Remote WSL: WSL上のファイルをVSCodeで操作する
+- 参考：[Linux 用 Windows サブシステムで Visual Studio Code の使用を開始する](https://docs.microsoft.com/ja-jp/windows/wsl/tutorials/wsl-vscode)
+```bash
+# 1. VSCodeにRemote WSL 拡張機能をインストールする
+# 2-1. WSLを起動し、WSL側で`code .`コマンドを入力しすると、VSCodeが起動されるので、任意ファイルの作成・編集を行う
+# 2-2  または、Windows上で直接WSL上のファイルを選択し、VSCodeで作成・編集を行う
+```
 
 ### Markdown PDFがProxy要因（chroniumダウンロードエラー）で正常動作しない場合の対応
 1. setting.jsonを開き、proxy設定を追加
 ```
     "http.proxy": "http://user:passwd@proxyserver:8080"
-```
-
-### WSL上でVSCodeを使ってファイル操作する
-- 参考：[Linux 用 Windows サブシステムで Visual Studio Code の使用を開始する](https://docs.microsoft.com/ja-jp/windows/wsl/tutorials/wsl-vscode)
-```bash
-# 1. VSCodeにRemote WSL 拡張機能をインストールする
-# 2-1. WSLを起動し、WSL側で`code .`コマンドを入力しすると、VSCodeが起動されるので、任意ファイルの作成・編集を行う
-# 2-2  または、windows上で直接WSL上のファイルを選択し、VSCodeで作成・編集を行う
 ```
 
 ## VSCode拡張機能
