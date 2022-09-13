@@ -18,17 +18,13 @@
 
 ### 日本語化
 1. メニューバーから view > command palette を選択
-2. configure display languageを入力
-3. install additional laugageを選択
-4. Japanese Language Pack for Visual Studio Codeをインストール
-5. 再起動する
+2. configure display languageを入力し、`install additional laugage`を選択
+3. Japanese Language Pack for Visual Studio Codeをインストールし、再起動
 
 ### UTF-8文字コードの文字化け対策（エンコード自動認識の設定)
 1. ファイル　＞　ユーザ設定　＞　設定　をクリック
 2. テキストボックスに「files」を入力
-3. 「Files: Auto Guess Encoding」項目のOnにする
-4. 再起動する
-
+3. 「Files: Auto Guess Encoding」項目のOnにして、再起動
 
 ## Tips
 
