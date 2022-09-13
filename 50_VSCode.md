@@ -37,12 +37,12 @@
     "http.proxy": "http://user:passwd@proxyserver:8080"
 ```
 
-### WSL上でVSCodeを起動する
-- 参考：[VSCodeでWSLプロジェクトを開く](https://docs.microsoft.com/ja-jp/windows/wsl/tutorials/wsl-vscode#open-a-wsl-project-in-visual-studio-code)
+### WSL上でVSCodeを使ってファイル操作する
+- 参考：[Linux 用 Windows サブシステムで Visual Studio Code の使用を開始する](https://docs.microsoft.com/ja-jp/windows/wsl/tutorials/wsl-vscode)
 ```bash
-# 1. WSLを起動し、以下のコマンドをたたく　※　事前に拡張パッケージのインストール済が前提条件
-$ code .
-# 2. VSCodeが起動されるので、任意ファイルの作成・編集を行う
+# 1. VSCodeにRemote WSL 拡張機能をインストールする
+# 2-1. WSLを起動し、WSL側で`code .`コマンドを入力しすると、VSCodeが起動されるので、任意ファイルの作成・編集を行う
+# 2-2  または、windows上で直接WSL上のファイルを選択し、VSCodeで作成・編集を行う
 ```
 
 ## VSCode拡張機能
