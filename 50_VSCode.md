@@ -14,10 +14,9 @@
 - [Visual Studio CodeでProxy(認証あり)を設定する方法](https://yun-craft.com/software-crafts/vscode/02)
 
 
-## 初期セットアップ
+## セットアップ
 
 ### 日本語化
-
 1. メニューバーから view > command palette を選択
 2. configure display languageを入力
 3. install additional laugageを選択
@@ -25,7 +24,6 @@
 5. 再起動する
 
 ### UTF-8文字コードの文字化け対策（エンコード自動認識の設定)
-
 1. ファイル　＞　ユーザ設定　＞　設定　をクリック
 2. テキストボックスに「files」を入力
 3. 「Files: Auto Guess Encoding」項目のOnにする
