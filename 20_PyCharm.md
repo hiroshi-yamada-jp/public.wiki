@@ -51,7 +51,7 @@
 - PyCharm公式:[Gitリポジトリをセットアップする](https://pleiades.io/help/pycharm/set-up-a-git-repository.html)
 - PyCharm公式:[GitHub でホストされているプロジェクトを管理する](https://pleiades.io/help/pycharm/manage-projects-hosted-on-github.html)
 
-#### Pipenv環境をPycharmで利用する: 下記資料を参照
+#### Pipenv環境をPyCharmで利用する: 下記資料を参照
 - pycharm公式:[Pipenv 環境を構成する](https://pleiades.io/help/pycharm/pipenv.html)
 
 ```
@@ -61,7 +61,7 @@
 3. pycharmの新規プロジェクトダイアログでpipenv を設定する 
 ```
 
-#### poetry環境をPycharmで利用する: 下記資料を参照
+#### poetry環境をPyCharmで利用する: 下記資料を参照
 - pycharm公式:[poetry 環境を構成する](https://pleiades.io/help/pycharm/poetry.html)
 
 ## Tips:利用編
@@ -71,12 +71,12 @@
 2. ファイル > ファイルプロパティ > 行セパレータ　を選択
 3. 変換したい改行コードを選択すると、指定フォルダー（またはファイル）の改行コードが一括変換される。
 
-#### pycharm からstreamlitアプリを直接実行　[実行ファイルを選択　> 実行構成の変更]
+#### PyCharm からstreamlitアプリを直接実行　[実行ファイルを選択　> 実行構成の変更]
 1. 実行ファイルを選択　> 実行構成の変更　を選択
 2. インタープリタオプション欄に次の文字列を設定して起動: `-m streamlit run`
   - 上記設定により、次の実行と同じ意味になる：`python -m streamlit run <file-name>`
 
-#### Proxy環境下のPycharm仮想環境でpipコマンドを実行する
+#### Proxy環境下のPyCharm仮想環境でpipコマンドを実行する
 
 ```bash
 # 1. Proxy環境の設定
