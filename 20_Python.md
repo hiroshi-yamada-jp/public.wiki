@@ -28,19 +28,21 @@
 - パッケージ管理・仮想環境：[[20_pip]] | [[20_venv]] | [[20_pipenv]] | [[20_poetry]] | 
 
 ## ライブラリ
-  - 一般: [[21_MySelection]]
-  - GUI： [[21_Streamlit]] |[[21_PyWebIO]] | [[21_PySimpleGUI]] | [[21_Pyscript]] 
-  - DB CRUD： [[21_sqlalchemy]] | [[21_peewee]]
-  - データ分析/グラフ： [[21_Pandas]] | [[21_DataScience]] | [[21_Graph]] 
-  - 機械学習/DP：[[21_Scikitlearn]] | [[21_Kears_TesorFlow]]
-  - AutoML：[[21_AutoML ]]
+- 一般: [[21_MySelection]]
+- GUI： [[21_Streamlit]] |[[21_PyWebIO]] | [[21_PySimpleGUI]] | [[21_Pyscript]] 
+- DB CRUD： [[21_sqlalchemy]] | [[21_peewee]]
+- データ分析/グラフ： [[21_Pandas]] | [[21_DataScience]] | [[21_Graph]] 
+- 機械学習/DP：[[21_Scikitlearn]] | [[21_Kears_TesorFlow]]
+- AutoML：[[21_AutoML ]]
 
-- Web Framework
-  - FastAPI: [[22_FastAPI]] |
-  - Flask:  [[22_Flask]] | [[22_Flask-Restx]]
-  - Django:  [[22_Django]] 
-  - WSGI Server: [[22_WSGI_ASGI]]
-  - RestAPIガイド：[[22_RestAPI_Rule]] |
 
-- AI/機械学習/DeePLearning :[[25_AI_General]] | 
+### Framework
+- FastAPI: [[22_FastAPI]] |
+- Flask:  [[22_Flask]] | [[22_Flask-Restx]]
+- Django:  [[22_Django]] 
+- WSGI Server: [[22_WSGI_ASGI]]
+- RestAPIガイド：[[22_RestAPI_Rule]] |
+
+## AI/機械学習/Deep Learning
+- [[25_AI_General]] | 
 
