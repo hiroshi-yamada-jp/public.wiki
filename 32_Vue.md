@@ -7,10 +7,12 @@
 
 ## 参考情報
 
+### 概要資料
 - 資料1: [Vue.js ライブラリ集](https://mebee.info/page-31427/)
 - 資料2: SEES: [Vue.jsを使ってできる12のこと｜その他のフレームワークとの比較](https://miraie-group.jp/sees/article/detail/Vue_framework_hikaku)
-- 資料3: [Vue.js 3 ハンズオン](https://handson.vuejs-jp.org/) 
-: 開発環境構築のハンズオン
+
+### 環境構築他
+- 資料2-1: [Vue.js 3 ハンズオン](https://handson.vuejs-jp.org/) : 開発環境構築のハンズオン
 - 資料4: [2022年の最新標準！ Vue 3の新しい開発体験に触れよう](https://ics.media/entry/220120/)
 
 ## Vue3インストール～プロジェクト作成: 資料3を参照
