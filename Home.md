@@ -8,7 +8,7 @@
 
 ## 40番台：Other Program Language/Format
 - MarkDown：[[40_Markdown]] | [[40_PlantUML]] |
-- SQL：[[41_SQL]] | [[58_PostgreSQL]] | [[58_MySQL]] | [[58_MongoDB]]
+- SQL：[[41_SQL]] | [[58_PostgreSQL]] | [[41_MySQL]] | [[41_MongoDB]]
 - PHP: [[42_PHP]] | [[42_Laravel]]
 
 ## 50番台：OS/仮想環境/DB/WebServer/開発ツール
