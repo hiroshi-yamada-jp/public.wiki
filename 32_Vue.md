@@ -11,21 +11,26 @@
   - [Vue.js ライブラリ集](https://mebee.info/page-31427/)
   - SEES: [Vue.jsを使ってできる12のこと｜その他のフレームワークとの比較](https://miraie-group.jp/sees/article/detail/Vue_framework_hikaku)
 
-## インストール・初期設定(Windowsへの開発環境構築)
+## Vue3インストール・初期設定
 
 - 参考：[Vue.js 3 ハンズオン](https://handson.vuejs-jp.org/) | [開発環境の構築](https://handson.vuejs-jp.org/setup.html)
 
-#### Node.jsインストール
+#### 1. Node.js のインストール
 - [Node公式サイト](https://nodejs.org/ja/download/)からインストーラをダウンロードし、インストーラを実行
 - インストール結果の確認(バージョン表示)
 ```console
-> npm -v
 > node -v
 ```
 
-#### VSCodeに拡張機能をインストール
+#### 2. VSCodeにVue拡張機能(Volar) をインストール
 
-
+#### 3. create-vue でのプロジェクト新規作成
+```console
+# プロジェクトディレクトリを作成する親ディレクトリに移動
+cd ~/<xxx>
+# create-vue でプロジェクトを新規作成し、各種質問に応答する
+npm init vue@3 xxxx  # xxxxxは、作成プロジェクト名
+```
 
 ## 利用方法
 
