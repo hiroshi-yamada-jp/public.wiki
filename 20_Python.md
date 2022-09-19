@@ -10,7 +10,7 @@
 - Anaconda Python（英）:[[Top]](https://www.anaconda.com/)
 | [[日本語翻訳版]](https://www.python.jp/install/anaconda/index.html)
 
-## よく使う優良サイト
+## 優良参考情報
 - note.nkmk.me:[[Top]](https://note.nkmk.me/python/)
  : 実装時の総合リファレンス
 - 自調自考の旅: [[サイトマップ]](https://own-search-and-study.xyz/%E3%82%B5%E3%82%A4%E3%83%88%E3%83%9E%E3%83%83%E3%83%97/)
@@ -26,7 +26,8 @@
 ## 各種情報/Tips
 - [[20_PythonTips]] | [[20_PythonCoding]] | [[20_PyCharm]] | [[20_Python環境構築]] 
 - パッケージ管理・仮想環境：[[20_pip]] | [[20_venv]] | [[20_pipenv]] | [[20_poetry]] | 
-- ライブラリ
+
+## ライブラリ
   - 一般: [[21_MySelection]]
   - GUI： [[21_Streamlit]] |[[21_PyWebIO]] | [[21_PySimpleGUI]] | [[21_Pyscript]] 
   - DB CRUD： [[21_sqlalchemy]] | [[21_peewee]]
