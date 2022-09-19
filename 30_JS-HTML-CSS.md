@@ -5,12 +5,11 @@
 | [CSS](https://developer.mozilla.org/ja/docs/Web/CSS)
 | [JavaScript](https://developer.mozilla.org/ja/docs/Web/JavaScript)
 | [JSON](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/JSON)
-<br>
 | [HTTP](https://developer.mozilla.org/ja/docs/Web/HTTP)
-| [HTTP レスポンスステータスコード](https://developer.mozilla.org/ja/docs/Web/HTTP/Status)
+| [HTTP response code](https://developer.mozilla.org/ja/docs/Web/HTTP/Status)
 
 
-- [とほほのWWW入門](https://www.tohoho-web.com/www.htm)
+- とほほのWWW入門:[Top](https://www.tohoho-web.com/www.htm)
 | [JSON入門](https://www.tohoho-web.com/ex/json.html) ：　わかりやすい
 
 - [HTMLクイックリファレンス](http://www.htmq.com/) : HTML/CSS総合サイト
