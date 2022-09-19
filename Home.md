@@ -7,10 +7,11 @@
 - [[32_Vue]]
 
 ## 40番台：Other Language/Format
+- PHP: [[40_PHP]] | [[40_Laravel]]
 - MarkDown：[[40_Markdown]] | [[40_PlantUML]] |
-- PHP: [[42_PHP]] | [[42_Laravel]]
 
 ## 50番台：OS/仮想環境/DB/WebServer/開発ツール
+- 開発ツール:[[50_VSCode]] | [[50_Git]] | [[50_Curl]] | [[50_SSH]]  
 - Windows：[[50_WinCommand]] | [[50_WinTool]] 
 - Linux： [[51_LinuxCommand]] 
 - WSL2：  [[52_WSL2]] | [[52_WSL_Tips]]
@@ -18,7 +19,7 @@
 - Cloud/仮想環境：[[53_AWS]] | [[53_Azure]] | [[53_GCP]] 
 - WebServer: [[57_nginx]] |
 - DB/SQL：[[41_SQL]] | [[41_PostgreSQL]] | [[58_MySQL]] | [[58_MongoDB]]
-- 開発ツール:[[50_VSCode]] | [[50_Git]] | [[50_Curl]] | [[50_SSH]]  
+
 
 ## 60番台：管理ツール
 - チャット: [[65_Teams]] | [[65_Slack]] |
