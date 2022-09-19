@@ -9,10 +9,7 @@
 
 - [サル先生のGit入門](https://backlog.com/ja/git-tutorial/)
 - [Gitコマンドの使い方を体系的に覚える【一覧あり】](https://kitsune.blog/git-command) : わかりやすい
-- 東京大学:[WSL2-Ubuntu での Git の基本](https://estuarine.jp/2020/10/git/): わかりやすい
-
-### TortoiseGit編
-- [TortoiseGit の基礎勉強 〜TortoiseGit によるバージョン管理を使う〜](https://tracpath.com/bootcamp/learning_tortoisegit.html)
+- 東京大学:[WSL2-UbuntuでのGitの基本](https://estuarine.jp/2020/10/git/): わかりやすい
 
 ## Git基本コマンド
 
@@ -94,3 +91,6 @@ $ git push origin local
 
 # git checkout [ブランチ名]     指定ブランチにチェックアウトする
 ```
+
+## TortoiseGit
+- [TortoiseGit の基礎勉強 〜TortoiseGit によるバージョン管理を使う〜](https://tracpath.com/bootcamp/learning_tortoisegit.html)
