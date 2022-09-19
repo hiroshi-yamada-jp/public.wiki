@@ -1,7 +1,7 @@
 ## 参考文献
 - [WSL2上のUbuntuで最初にする作業まとめ](https://qiita.com/nab/items/18b5b6092ae0fc31a457)
 
-## WSL2 Ubuntu18.04/20.04 LTS and Ubuntu 18.04/20.04 LTSの実施例
+## WSL2 Ubuntu20.04 / Ubuntu 18.04/20.04 実施例
 
 ### Step1. Ubuntu環境の初期設定
 
