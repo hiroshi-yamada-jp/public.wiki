@@ -40,8 +40,7 @@
 - Flask:  [[22_Flask]] | [[22_Flask-Restx]]
 - Django:  [[22_Django]] 
 - WSGI Server: [[22_WSGI_ASGI]]
+
+## 技術解説・設計ガイド
+- AI/ML/DL: [[25_AI_General]] | 
 - RestAPIガイド：[[22_RestAPI_Rule]] |
-
-## AI/機械学習/Deep Learning
-- [[25_AI_General]] | 
-
