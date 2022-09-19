@@ -1,14 +1,15 @@
-## PSF Python公式
+## 参考サイト
+### PSF Python公式
 - PSF（英):[[Top]](https://www.python.org/)
 - [[Python Japan]](https://www.python.jp/index.html)
 ｜ [[Python ドキュメント]](https://docs.python.jp/3/index.html)
 ｜  [[ライブラリリファレンス]](https://docs.python.jp/3/library/index.html)
 
-## Anaconda Python公式
+### Anaconda Python公式
 - Anaconda Python（英）:[[Top]](https://www.anaconda.com/)
 | [[日本語翻訳版]](https://www.python.jp/install/anaconda/index.html)
 
-## 優良な参考情報
+### 優良な一般サイト情報
 - note.nkmk.me:[[Top]](https://note.nkmk.me/python/)
  : 実装時の総合リファレンス
 - 自調自考の旅: [[サイトマップ]](https://own-search-and-study.xyz/%E3%82%B5%E3%82%A4%E3%83%88%E3%83%9E%E3%83%83%E3%83%97/)
