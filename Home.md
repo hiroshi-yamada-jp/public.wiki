@@ -8,7 +8,6 @@
 
 ## 40番台：Other Language/Format
 - MarkDown：[[40_Markdown]] | [[40_PlantUML]] |
-- SQL/DB：[[41_SQL]] | [[41_PostgreSQL]] | [[41_MySQL]] | [[41_MongoDB]]
 - PHP: [[42_PHP]] | [[42_Laravel]]
 
 ## 50番台：OS/仮想環境/DB/WebServer/開発ツール
@@ -18,6 +17,7 @@
 - Docker： [[52_DockerInstall]] | [[52_DockerCommand]] |
 - Cloud/仮想環境：[[53_AWS]] | [[53_Azure]] | [[53_GCP]] 
 - WebServer: [[57_nginx]] |
+- DB/SQL：[[41_SQL]] | [[41_PostgreSQL]] | [[58_MySQL]] | [[58_MongoDB]]
 - 開発ツール:[[50_VSCode]] | [[50_Git]] | [[50_Curl]] | [[50_SSH]]  
 
 ## 60番台：管理ツール
