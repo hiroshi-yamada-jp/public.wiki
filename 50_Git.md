@@ -60,7 +60,7 @@ git diff --cached    # ステージングエリアと直前のコミット（リ
 ```
 
 **リポジトリ操作**
-- 参考: [git fetch、git merge、git pullの違いについて](https://qiita.com/wann/items/688bc17460a457104d7d)
+
 
 - git clone -b <ブランチ名> <リモートURL> ：　リモートリポジトリの内容をローカルリポジトリにclone(コピー)する
 ```
@@ -69,6 +69,7 @@ git clone -b dev https://url/xxx.git　　　# リモートの指定ブランチ
 ```
 
 - git fetch/merge/pull
+  - 参考: [git fetch、git merge、git pullの違いについて](https://qiita.com/wann/items/688bc17460a457104d7d)
 ```
 # git fetch：リモートの「master」ブランチ内容を ローカルの「origin/master」ブランチに反映　※　更新情報の取得のみ
 # git merge: 特定ブランチやリビジョンを、ブランチに取り込む
