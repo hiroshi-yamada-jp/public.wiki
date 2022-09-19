@@ -19,8 +19,10 @@
 - [Node公式サイト](https://nodejs.org/ja/download/)からインストーラをダウンロードし、実行
 - インストール結果の確認(バージョン表示)
 ```console
-node -v
-npm -v
+> node -v
+v16.17.0
+> npm -v
+8.19.2
 ```
 
 #### 2. VSCodeにVue拡張機能(Volar) をインストール
