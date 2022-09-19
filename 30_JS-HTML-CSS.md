@@ -10,7 +10,7 @@
 
 
 - とほほのWWW入門:[Top](https://www.tohoho-web.com/www.htm)
-| [JSON入門](https://www.tohoho-web.com/ex/json.html) ：　わかりやすい
+  - [JSON入門](https://www.tohoho-web.com/ex/json.html) ：　わかりやすい
 
 - [HTMLクイックリファレンス](http://www.htmq.com/) : HTML/CSS総合サイト
 
