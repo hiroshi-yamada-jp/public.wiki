@@ -1,6 +1,7 @@
 ## 参考サイト
 
-- MDN:[TOP](https://developer.mozilla.org/ja/)
+### MDN
+- [TOP](https://developer.mozilla.org/ja/)
 | [HTML](https://developer.mozilla.org/ja/docs/Web/HTML)
 | [CSS](https://developer.mozilla.org/ja/docs/Web/CSS)
 | [JavaScript](https://developer.mozilla.org/ja/docs/Web/JavaScript)
@@ -8,16 +9,18 @@
 | [HTTP](https://developer.mozilla.org/ja/docs/Web/HTTP)
 | [HTTP response code](https://developer.mozilla.org/ja/docs/Web/HTTP/Status)
 
-
-- とほほのWWW入門:[Top](https://www.tohoho-web.com/www.htm)
-  - [JSON入門](https://www.tohoho-web.com/ex/json.html) ：　わかりやすい
-
-- [HTMLクイックリファレンス](http://www.htmq.com/) : HTML/CSS総合サイト
-
 ### Bootstrap
 - Bootstrap公式:[TOP](https://getbootstrap.jp/)
  | [Documents](https://getbootstrap.jp/docs/5.0/getting-started/introduction/)
  | [Examples](https://getbootstrap.jp/docs/5.0/examples/) 
 - BootstrapVue公式:[TOP](https://bootstrap-vue.org/)
 - React Bootstrap公式:[TOP](https://react-bootstrap.github.io/)
+
+### 一般サイト
+- とほほのWWW入門:[Top](https://www.tohoho-web.com/www.htm)
+| [JSON入門](https://www.tohoho-web.com/ex/json.html)
+
+- [HTMLクイックリファレンス](http://www.htmq.com/) : HTML/CSS総合サイト
+
+
 
