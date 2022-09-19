@@ -12,7 +12,7 @@
 ### 優良な一般サイト情報
 - [note.nkmk.me](https://note.nkmk.me/python/)
  : 実装時の総合リファレンス
-- 自調自考の旅: [[サイトマップ]](https://own-search-and-study.xyz/%E3%82%B5%E3%82%A4%E3%83%88%E3%83%9E%E3%83%83%E3%83%97/)
+- [自調自考の旅サイトマップ](https://own-search-and-study.xyz/%E3%82%B5%E3%82%A4%E3%83%88%E3%83%9E%E3%83%83%E3%83%97/)
  : Pandas系実装時の参考
 - [Python ヒッチハイク・ガイド](http://python-guideja.readthedocs.io/ja/latest/index.html)
  : 内容的に使える　(ライブラリ選定・開発環境・パッケージ等）
