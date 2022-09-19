@@ -7,11 +7,11 @@
 
 ## 参考情報
 
-- 入門書
+- 入門編
   - [Vue.js ライブラリ集](https://mebee.info/page-31427/)
   - SEES: [Vue.jsを使ってできる12のこと｜その他のフレームワークとの比較](https://miraie-group.jp/sees/article/detail/Vue_framework_hikaku)
 
-## インストール・初期設定
+## 開発環境構築
 Step1. xxx
 ```bash
  xxx
