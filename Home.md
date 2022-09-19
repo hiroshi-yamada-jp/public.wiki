@@ -12,7 +12,7 @@
 - PHP: [[42_PHP]] | [[42_Laravel]]
 
 ## 50番台：OS/仮想環境/DB/WebServer/開発ツール
-- Windows：[[50_WinCommand]] | [[50_WinTool]] |
+- Windows：[[50_WinCommand]] | [[50_WinTool]] | [[50_SSH]] |
 - Linux： [[51_LinuxCommand]] 
 - WSL2：  [[52_WSL2]] | [[52_WSL_Tips]]
 - Docker： [[52_DockerInstall]] | [[52_DockerCommand]] |
