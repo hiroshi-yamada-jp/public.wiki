@@ -1,5 +1,3 @@
-# リファレンス
-
 ## PSF Python公式
 - PSF（英):[[Top]](https://www.python.org/)
 - [[Python Japan]](https://www.python.jp/index.html)
@@ -10,7 +8,7 @@
 - Anaconda Python（英）:[[Top]](https://www.anaconda.com/)
 | [[日本語翻訳版]](https://www.python.jp/install/anaconda/index.html)
 
-## 優良参考情報
+## 優良な参考情報
 - note.nkmk.me:[[Top]](https://note.nkmk.me/python/)
  : 実装時の総合リファレンス
 - 自調自考の旅: [[サイトマップ]](https://own-search-and-study.xyz/%E3%82%B5%E3%82%A4%E3%83%88%E3%83%9E%E3%83%83%E3%83%97/)
@@ -23,8 +21,9 @@
 - とほほのWWW入門:[[Top]](http://tohoho-web.com/www.htm) 
  | [[Python]](http://tohoho-web.com/python/index.html)
 
-## 各種情報/Tips
-- [[20_PythonTips]] | [[20_PythonCoding]] | [[20_PyCharm]] | [[20_Python環境構築]] 
+## 利用方法/Tips
+- 利用方法/Tips:[[20_PythonTips]] | [[20_PythonCoding]]
+- 開発環境: [[20_PyCharm]] | [[20_Python環境構築]] 
 - パッケージ管理・仮想環境：[[20_pip]] | [[20_venv]] | [[20_pipenv]] | [[20_poetry]] | 
 
 ## ライブラリ
@@ -34,7 +33,6 @@
 - データ分析/グラフ： [[21_Pandas]] | [[21_DataScience]] | [[21_Graph]] 
 - 機械学習/DP：[[21_Scikitlearn]] | [[21_Kears_TesorFlow]]
 - AutoML：[[21_AutoML ]]
-
 
 ### Framework
 - FastAPI: [[22_FastAPI]] |
