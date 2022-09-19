@@ -15,16 +15,17 @@
 - peewee: sqlalchemyより扱いやすそうだが情報量が少し足りない。自動で作成日・更新日のデータ作成が組み込みではないらしい
 
 ### APIサーバ
-- API CRUDサーバ機能のみであれば、FastAPIが第一優先。
-- HTML連携やFORM連携も併用する場合は、Flask(+flask-restx+flask-wtf等を併用)
+- FastAPI: Rest APIサーバであれば、FastAPIが第一優先。
+- Flask(+flask-restx+flask-wtf+flask-login等を併用): APIに加え、HTML連携やWebフォーム・Web認証等が必要な場合に利用
+- Django: 本格的には未調査
 
 - ポイント
--- SwageerUIにより、ドキュメント性が非常に高い（※　API設計ドキュメントは、ソースにDocstringをちゃんと書けばほぼ不要）
--- SwageerUIにより、テストクライアントが作成不要で簡単に動作確認が可能
--- pydanticによりパラメータの型検査が適用可能なため、エラー処理が楽
+-- OpenAPI(Swagger UI) により、ドキュメント性が非常に高い（※　API設計ドキュメントは、ソースにDocstringをちゃんと書けばほぼ不要）
+-- OpenAPI(Swagger UI)がテストクライアントとなり、動作検証が容易
+-- pydanticによりAPIパラメータの厳密な型検証が可能
 
 ### Excel操作
-決め手はないがとりあえず以下を使う
+決め手はないが以下を使う
 - openpyxl: Excel操作
 - panadas: Excelファイルのデータ集計、集計結果の書き込み
 
@@ -32,5 +33,3 @@
 TBD
 - HTMLベース: Pyscript ?? : 実用には少し待ったほうがよさそう
 - Pure Python: streamlit/pywebio ??
-
-
