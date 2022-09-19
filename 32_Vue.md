@@ -50,6 +50,7 @@ npm run dev
   VITE v3.1.2  ready in 500 ms
   ➜  Local:   http://127.0.0.1:5173/
   ➜  Network: use --host to expose
+# 動作確認後に、Cntl-Cで起動したアプリを終了する
 ```
 
 #### 5. ブラウザで表示されたURLにアクセス
