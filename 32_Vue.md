@@ -20,6 +20,7 @@
 - インストール結果の確認(バージョン表示)
 ```console
 node -v
+npm -v
 ```
 
 #### 2. VSCodeにVue拡張機能(Volar) をインストール
