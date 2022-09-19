@@ -11,7 +11,7 @@
   - [Vue.js ライブラリ集](https://mebee.info/page-31427/)
   - SEES: [Vue.jsを使ってできる12のこと｜その他のフレームワークとの比較](https://miraie-group.jp/sees/article/detail/Vue_framework_hikaku)
 
-## 開発環境構築
+## インストール・初期設定(開発環境構築)
 
 ### Windows編
 1. Node.jsのインストール
