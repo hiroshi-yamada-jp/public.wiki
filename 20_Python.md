@@ -24,10 +24,7 @@
  | [[Python]](http://tohoho-web.com/python/index.html)
 
 ## 各種情報/Tips
-- Python Tips:[[20_PythonTips]]
-- Python コーディング:[[20_PythonCoding]]
-- Python開発環境： [[20_PyCharm]] 
-- Python環境構築：[[20_Python環境構築]] 
+- Python Tips:[[20_PythonTips]] | コーディング:[[20_PythonCoding]] | 開発環境： [[20_PyCharm]] | [[20_Python環境構築]] 
 - パッケージ管理・仮想環境：[[20_pip]] | [[20_venv]] | [[20_pipenv]] | [[20_poetry]] | 
 - ライブラリ
   - 一般: [[21_MySelection]]
