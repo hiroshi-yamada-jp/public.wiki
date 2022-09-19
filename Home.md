@@ -18,7 +18,7 @@
 - Docker： [[52_DockerInstall]] | [[52_DockerCommand]] |
 - Cloud/仮想環境：[[53_AWS]] | [[53_Azure]] | [[53_GCP]] 
 - WebServer: [[57_nginx]] |
-- DB/SQL：[[41_SQL]] | [[41_PostgreSQL]] | [[58_MySQL]] | [[58_MongoDB]]
+- DB/SQL：[[58_SQL]] | [[58_PostgreSQL]] | [[58_MySQL]] | [[58_MongoDB]]
 
 
 ## 60番台：管理ツール
