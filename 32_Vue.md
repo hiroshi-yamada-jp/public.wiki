@@ -33,10 +33,22 @@ v16.17.0
 #### 3. Vueプロジェクトの新規作成
 ```console
 # プロジェクトディレクトリを作成する親ディレクトリに移動
-cd ~/<xxx>
+cd ~
 # create-vue でプロジェクトを新規作成し、各種質問に応答する
-npm init vue@3 xxxx  # xxxxxは、作成プロジェクト名
+npm init vue@3 vue3-lab  # vue3-labは、任意の作成プロジェクト名
 ```
+
+#### 4. Vueプロジェクトの起動
+```console
+# 作成プロジェクトに移動
+cd ~/vue3-lab
+# 外部パッケージをインストール
+npm install
+# プロジェクトを起動
+npm run dev
+# ブラウザで表示されたURLにアクセス
+```
+
 
 ## 利用方法
 
