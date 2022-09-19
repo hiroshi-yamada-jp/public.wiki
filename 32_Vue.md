@@ -46,8 +46,13 @@ cd ~/vue3-lab
 npm install
 # プロジェクトを起動
 npm run dev
-# ブラウザで表示されたURLにアクセス
+
+  VITE v3.1.2  ready in 500 ms
+  ➜  Local:   http://127.0.0.1:5173/
+  ➜  Network: use --host to expose
 ```
+
+#### 5. ブラウザで表示されたURLにアクセス
 
 
 ## 利用方法
