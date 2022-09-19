@@ -11,7 +11,7 @@
 - MarkDown：[[40_Markdown]] | [[40_PlantUML]] |
 
 ## 50番台：OS/仮想環境/DB/WebServer/開発ツール
-- 開発ツール:[[50_VSCode]] | [[50_Git]] | [[50_Curl]] | [[50_SSH]]  
+- 開発ツール:[[50_VSCode]] | [[50_Git]] | [[50_SSH]]  | [[50_Curl]] 
 - Windows：[[50_WinCommand]] | [[50_WinTool]] 
 - Linux： [[51_LinuxCommand]] 
 - WSL2：  [[52_WSL2]] | [[52_WSL_Tips]]
