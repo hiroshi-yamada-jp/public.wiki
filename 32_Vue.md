@@ -26,13 +26,13 @@ v16.17.0
 ```
 
 
-
 ## 利用方法
 
 ### npm help
 ```console
 > npm -h
 npm <command>
+
 Usage:
 npm install        install all the dependencies in your project
 npm install <foo>  add the <foo> dependency to your project
