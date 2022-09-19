@@ -13,6 +13,8 @@
 
 ## インストール・初期設定(Windowsへの開発環境構築)
 
+- 参考：[Vue.js 3 ハンズオン](https://handson.vuejs-jp.org/) | [開発環境の構築](https://handson.vuejs-jp.org/setup.html)
+
 #### Node.jsのインストール
 - [Node公式サイト](https://nodejs.org/ja/download/)からインストーラをダウンロード
 - インストーラを実行し、インストール
