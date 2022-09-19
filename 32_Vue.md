@@ -12,10 +12,16 @@
   - SEES: [Vue.jsを使ってできる12のこと｜その他のフレームワークとの比較](https://miraie-group.jp/sees/article/detail/Vue_framework_hikaku)
 
 ## 開発環境構築
-Step1. xxx
-```bash
- xxx
+
+### Windows編
+1. Node.jsのインストール
+- []()からインストーラをダウンロード
+- インストーラを実行し、インストール
+- インストール結果確認
+```console
 ```
+
+
 
 ## 利用方法
 - []()
