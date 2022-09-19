@@ -19,8 +19,8 @@
 - [Python学習講座](http://www.python.ambitious-engineer.com/)
  | [入門編](http://www.python.ambitious-engineer.com/introduction-index)
  | [応用編](http://www.python.ambitious-engineer.com/application)
-- [とほほのWWW入門:Top](http://tohoho-web.com/www.htm) 
- | [[Python]](http://tohoho-web.com/python/index.html)
+- [とほほのWWW入門](http://tohoho-web.com/www.htm) 
+ | [Python](http://tohoho-web.com/python/index.html)
 
 ## 利用方法/Tips
 - 利用方法/Tips:[[20_PythonTips]] | [[20_PythonCoding]]
