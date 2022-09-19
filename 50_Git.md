@@ -79,12 +79,16 @@ git push origin local
 
 **ブランチ関連**
 
+
+- ブランチ表示
 ```
-# ブランチ表示
 git branch     # ローカルブランチ一覧表示
 git branch -r  # リモートブランチ一覧表示
 git branch -a  # リモート&ローカルブランチ一覧表示
-# ブランチ操作
+```
+
+- ブランチ操作
+```
 git branch <branch_name>     # 指定ブランチを作成
 git branch -d <branch_name>  # 指定ブランチの削除
 git checkout <branch_name>   # 指定ブランチにチェックアウト
