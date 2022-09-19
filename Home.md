@@ -2,7 +2,7 @@
 - 総合Index: [[20_Python]] | [[20_PyCharm]] | [[20_Python環境構築]]
  
 ## 30番台：JavaScript/HTML/CSS/HTTP
-- 全般：[[30_JS/HTML/CSS]] |　
+- 全般：[[30_JS/HTML/CSS]]
 - [[31_React]]
 - [[32_Vue]]
 
