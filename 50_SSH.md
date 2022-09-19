@@ -1,6 +1,8 @@
-# SSH接続
-
 ## WindowsからSSH接続
+
+### 参考情報
+- [Windows10に標準搭載されているOpenSSHクライアントを使う](https://4thsight.xyz/2783)
+- [SSH　踏み台サーバーを経由してSSH接続（多段SSH）](http://www.ajisaba.net/server/ssh/ssh_multistage.html)
 
 ### 接続手順
 
@@ -46,7 +48,12 @@ Host svr1
 > ssh svr1
 ```
 
-### 参考情報
-- [Windows10に標準搭載されているOpenSSHクライアントを使う](https://4thsight.xyz/2783)
-- [SSH　踏み台サーバーを経由してSSH接続（多段SSH）](http://www.ajisaba.net/server/ssh/ssh_multistage.html)
+## RloginによるSSH接続
+
+### 参考資料
+- 公式：[[RLogin]](https://kmiya-culti.github.io/RLogin/)
+
 - [RLoginで踏み台経由でログインする](https://nekodeki.com/rlogin%E3%81%A7%E8%B8%8F%E3%81%BF%E5%8F%B0%E7%B5%8C%E7%94%B1%E3%81%A7%E3%83%AD%E3%82%B0%E3%82%A4%E3%83%B3%E3%81%99%E3%82%8B/)
+- [WindowsからSSHでサーバに接続する方法(RLogin利用)](https://blog.proglus.jp/520/)
+- [pemファイルとppkファイルの相互変換](https://ryoheihey.com/pem-ppk-2/525/)
+- Qiita:[ssh公開鍵認証設定まとめ](https://qiita.com/ir-yk/items/af8550fea92b5c5f7fca)
