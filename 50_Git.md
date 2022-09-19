@@ -35,18 +35,20 @@ git remote add origin https://xxxx/xxx.git
 
 **状態確認**
 
+- git config設定状態の確認と設定解除
+```
+# 状態確認
+git config --global --list
+git config --list
+# 設定解除
+git config --global --unset <設定解除項目名>
+git config --unset <設定解除項目名>
+```
+
+- git 状態確認
 ```
 git status        # ファイルの更新状況を確認する
 git log           # コミット履歴を確認する
-
-# 設定状態の確認
-git config --global --list
-git config --list
-
-# 設定項目の解除
-git config --global --unset <設定解除項目名>
-git config --unset <設定解除項目名>
-
 # リモート設定の確認
 git remote -v
 ```
@@ -59,11 +61,15 @@ git diff --cached    # ステージングエリアと直前のコミット（リ
 
 **リポジトリ操作**
 - 参考: [git fetch、git merge、git pullの違いについて](https://qiita.com/wann/items/688bc17460a457104d7d)
+
+- git clone -b <ブランチ名> <リモートURL> ：　リモートリポジトリの内容をローカルリポジトリにclone(コピー)する
 ```
-# git clone -b <ブランチ名> <リモートURL> ：　リモートリポジトリの内容をローカルリポジトリにclone(コピー)する
 git clone https://url/xxx.git　　　# リモートから現ディレクトリにclone
 git clone -b dev https://url/xxx.git　　　# リモートの指定ブランチ(dev)から現ディレクトリにclone
+```
 
+- git fetch/merge/pull
+```
 # git fetch：リモートの「master」ブランチ内容を ローカルの「origin/master」ブランチに反映　※　更新情報の取得のみ
 # git merge: 特定ブランチやリビジョンを、ブランチに取り込む
 # git pull: 「git fetch」と「git merge」をまとめて実行するコマンド
@@ -78,7 +84,6 @@ git push origin local
 ```
 
 **ブランチ関連**
-
 
 - ブランチ表示
 ```
