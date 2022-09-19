@@ -16,7 +16,7 @@
 - 参考：[Vue.js 3 ハンズオン](https://handson.vuejs-jp.org/) | [開発環境の構築](https://handson.vuejs-jp.org/setup.html)
 
 #### 1. Node.js のインストール
-- [Node公式サイト](https://nodejs.org/ja/download/)からインストーラをダウンロードし、インストーラを実行
+- [Node公式サイト](https://nodejs.org/ja/download/)からインストーラをダウンロードし、実行
 - インストール結果の確認(バージョン表示)
 ```console
 node -v
