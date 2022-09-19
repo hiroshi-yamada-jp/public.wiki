@@ -95,5 +95,7 @@ $ git push origin local
 ## TortoiseGit
 
 ### 参考情報
-- [公式](https://tortoisegit.org/)
+- 公式:[Top](https://tortoisegit.org/)
+| [Download](https://tortoisegit.org/download/)
+
 - [TortoiseGit の基礎勉強 〜TortoiseGit によるバージョン管理を使う〜](https://tracpath.com/bootcamp/learning_tortoisegit.html)
