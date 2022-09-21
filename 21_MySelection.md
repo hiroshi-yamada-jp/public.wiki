@@ -8,8 +8,8 @@
 -- 簡単かつ使いやすく、ログのファイル保存やカラー表示も装備
 -- FastApiやFlaskでの使い方も簡単
 
-### DB Crud for SQLite MySQL PostgreSQL
-結論：決め手にかけるがsqlalchemy優先。次点がpeewee。以下の記事を参考に使い分けるべき。
+### DB ORM Crud
+結論：sqlalchemy優先で次点がpeewee。以下の記事を参考に場合により使い分けるべき
 - [Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/): 各ORM情報を掲載
 
 - sqlalchemy: 現時点では情報量が多く便利。Flask利用時はFlask-sqlalchemyで扱いやすくなっている。
