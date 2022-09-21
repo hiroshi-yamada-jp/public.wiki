@@ -9,11 +9,11 @@
 -- FastApiやFlaskでの使い方も簡単
 
 ### DB Crud for SQLite MySQL PostgreSQL
-結論：決め手にかけるがsqlalchemy優先。次点がpeewee。
+結論：決め手にかけるがsqlalchemy優先。次点がpeewee。以下の記事を参考に使い分けるべき。
+- [Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/): 各ORM情報を掲載
 
-- sqlalchemy: 現時点では情報量が多く便利。Flask-sqlalchemyも利用可能なので、falsk利用時はこちらを優先、
-- peewee: sqlalchemyよりシンプルで扱いやすいが利用情報が少し不足。自動で作成日・更新日のデータ作成がないので、これも選定ポイントの一つ
-- []に各ORMの情報を掲載
+- sqlalchemy: 現時点では情報量が多く便利。Flask利用時はFlask-sqlalchemyで扱いやすくなっている。
+- peewee: sqlalchemyよりシンプルで扱いやすい。自動で作成日・更新日のデータ作成がないため、これも選定ポイントとなる。
 
 ### APIサーバ
 - FastAPI: Rest APIサーバであれば、FastAPIが第一優先。
