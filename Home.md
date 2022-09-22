@@ -20,7 +20,7 @@
 ## 60番台：開発ツール/一般ツール
 - 開発文書Tool：[[60_Markdown]] | [[60_PlantUML]] |
 - 開発Tool： [[60_VSCode]] | [[60_Git]] | [[60_SSH]]  | [[60_Curl]] 
-- コミュニケーション: [[65_Teams]] | [[65_Slack]] |　[[65_Zoom]] | [[65_confluence]] 
+- コミュニケーション: [[65_Teams]] | [[65_Slack]] | [[65_Zoom]] | [[65_confluence]] 
 - タスク管理: [[66_Trello]] | [[66_Jira]] | [[66_RedMine]]
 
 
