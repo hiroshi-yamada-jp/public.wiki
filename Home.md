@@ -14,7 +14,7 @@
 - 開発Tool： [[50_VSCode]] | [[50_Git]] | [[50_SSH]]  | [[50_Curl]] 
 - Windows： [[50_WinCommand]] | [[50_WinTool]] 
 - Linux： [[51_LinuxCommand]] 
-- WSL2：  [[52_WSL2]] | [[52_WSL_Tips]]
+- WSL2：  [[52_WSL2]] | [[52_WSL_Tips]] | [[52_WSL2_Setup]]
 - Docker： [[52_DockerInstall]] | [[52_DockerCommand]] |
 - Cloud/仮想環境：[[53_AWS]] | [[53_Azure]] | [[53_GCP]] 
 - WebServer: [[57_nginx]] |
