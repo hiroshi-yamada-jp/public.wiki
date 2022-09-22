@@ -47,20 +47,28 @@ $ code .
 # 2. VSCodeが起動されるので、任意ファイルの作成・編集を行う
 ```
 
+## Tips:WSL Command編
+
+### よく利用するwslコマンド一覧
+```powershell
+#
+
+```
+
 ## Tips:セットアップ編
 
 ### WSLのProxy環境の設定
 
 #### /etc/apt/apt.conf: 以下を記載
 
-```bash
+```console
 Acquire::http::proxy "http://<user>:<pwd>@xxx.proxy.com:8080/";
 Acquire::https::proxy "http://<user>:<pwd>@xxx.proxy.com:8080/";
 ```
 
 #### ~/.bashrc: proxy設定を追加
 
-```bash
+```console
 function proxy_on(){
   # 認証が必要なプロキシ
   PROXY="http://<user>:<pwd>@xxx.proxy.com:8080/"
