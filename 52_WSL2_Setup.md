@@ -103,8 +103,49 @@ sudo service postgresql stop     # データベースの実行停止
 
 ## インストールTips
 
+### WSLのProxy環境の設定
+
+#### /etc/apt/apt.conf: 以下を記載
+
+```console
+Acquire::http::proxy "http://<user>:<pwd>@xxx.proxy.com:8080/";
+Acquire::https::proxy "http://<user>:<pwd>@xxx.proxy.com:8080/";
+```
+
+#### ~/.bashrc: proxy設定を追加
+
+```console
+function proxy_on(){
+  # 認証が必要なプロキシ
+  PROXY="http://<user>:<pwd>@xxx.proxy.com:8080/"
+  export http_proxy=$PROXY
+  export https_proxy=$PROXY
+  export ftp_proxy=$PROXY
+  export no_proxy="localhost,127.0.0.1"
+  # 大文字しか認識しないプログラム用設定
+  export HTTP_PROXY=$PROXY
+  export HTTPS_PROXY=$PROXY
+  export FTP_PROXY=$PROXY
+  export NO_PROXY="localhost,127.0.0.1"
+}
+proxy_on
+```
+
+#### ~/.curlrc: 以下を記載
+```console
+proxy="http://<user>:<pwd>@xxx.proxy.com:8080/"
+```
+
+#### ~/.wgetrc: 以下を記載
+```console
+http_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
+https_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
+ftp_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
+```
+
 ### インストールエラーが起きる場合
-[以前のバージョンの WSL の手動インストール手順](https://docs.microsoft.com/ja-jp/windows/wsl/install-manual)の手順4を参照し、Linux カーネル更新プログラム パッケージをダウンロードして実行する
+[以前のバージョンの WSL の手動インストール手順](https://docs.microsoft.com/ja-jp/windows/wsl/install-manual)
+の手順4を参照し、Linux カーネル更新プログラム パッケージをダウンロードして実行する
 
 ### Ubuntu20.04 LTSをUbuntu 22.04 LTSにOS更新する場合
 Zenn:[Ubuntu22.04 on WSL2(Windows10) 環境構築](https://zenn.dev/dynamitecoolguy/articles/adb71b21199cb9)を参照
