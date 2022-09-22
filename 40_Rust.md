@@ -9,12 +9,16 @@
 - []()
 - []()
 
-## セットアップ　※　公式ガイドのインストール参照
+## セットアップ
+- 参考：Zen:[RustをWindows10にインストールしてサンプルプログラムを走らせる](https://zenn.dev/seshat/articles/3cf91aeafd231f)
+上記資料ではVisual Studio2013以降のMicrosoft C ++ビルドツールのインストールが記載されているが、最新版ではこのインストールも行われるので、不要
 Step1. 公式サイトからインストーラをダウンロードし、実行
 Step2. メニュー選択し、インストールを実行
-Step3. インストール結果の確認
-```bash
- xxx
+Step3. インストール完了後に、PC再起動
+Step4. インストール結果の確認
+```powershell
+cargo -V]
+rustc -V
 ```
 
 ## 開発環境
