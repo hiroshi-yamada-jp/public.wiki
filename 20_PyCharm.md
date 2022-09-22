@@ -91,7 +91,7 @@ pip install fastapi[all]
 venv\Scripts\deactivate.bat
 ```
 
-## Remote環境のPythonを使って実行　※ 有償版のみ利用可能
+## WSL2環境のPythonを使って実行　※ 有償版のみ利用可能
 
 #### WSL環境のPythonを使った実行 ※　お手軽
 - 参考：[WSLを使用してインタープリターを構成する](https://pleiades.io/help/pycharm/using-wsl-as-a-remote-interpreter.html)
@@ -124,8 +124,9 @@ venv\Scripts\deactivate.bat
 - 方法2. WSLの仮想環境に入り、コマンドで必要パッケージを追加する
 3. Pychramから指定ファイルを実行する
 
+## Remote環境のPythonを使って実行　※ 有償版のみ利用可能
 
-#### リモート環境(SSH接続したLinux等）のPythonインタプリタを使った実行　※ 有償版のみ利用可能
+#### リモート環境(SSH接続したLinux等）のPythonインタプリタを使った実行
 <概略>
 1. リモートサーバのSSH接続設定：　リモートサーバとSSH接続を有効にする設定を行う
 2. リモートサーバのpythonインタプリタを設定：　リモートサーバ上のPythonインタプリタを利用する設定を行う
