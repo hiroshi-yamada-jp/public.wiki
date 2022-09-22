@@ -11,8 +11,7 @@
 - PHP: [[40_PHP]] | [[40_Laravel]] ※　Lalavelは少しかじったほうが良いかも
 
 
-## 50番台：OS/仮想環境/DB/WebServer/開発ツール
-- 開発Tool： [[50_VSCode]] | [[50_Git]] | [[50_SSH]]  | [[50_Curl]] 
+## 50番台：インフラ系(OS/仮想環境/DB/WebServer)
 - Windows： [[50_WinCommand]] | [[50_WinTool]] 
 - Linux： [[51_LinuxCommand]] 
 - WSL2：  [[52_WSL2]] | [[52_WSL2_Setup]]
@@ -20,10 +19,11 @@
 - Cloud/仮想環境：[[53_AWS]] | [[53_Azure]] | [[53_GCP]] 
 - WebServer: [[57_nginx]] |
 - DB/SQL：[[58_SQL]] | [[58_PostgreSQL]] | [[58_MySQL]] | [[58_MongoDB]]
+
+
+## 60番台：管理ツール/開発ツール
 - Markdown：[[50_Markdown]] | [[50_PlantUML]] |
-
-
-## 60番台：管理ツール
+- 開発Tool： [[50_VSCode]] | [[50_Git]] | [[50_SSH]]  | [[50_Curl]] 
 - チャット: [[65_Teams]] | [[65_Slack]] |
 - タスク管理: [[66_Trello]] | [[66_Jira]] | [[66_RedMine]]
 
