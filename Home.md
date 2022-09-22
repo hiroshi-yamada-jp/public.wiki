@@ -20,7 +20,7 @@
 - Cloud/仮想環境：[[53_AWS]] | [[53_Azure]] | [[53_GCP]] 
 - WebServer: [[57_nginx]] |
 - DB/SQL：[[58_SQL]] | [[58_PostgreSQL]] | [[58_MySQL]] | [[58_MongoDB]]
-- MarkDown：[[40_Markdown]] | [[40_PlantUML]] |
+- Markdown：[[50_Markdown]] | [[50_PlantUML]] |
 
 
 ## 60番台：管理ツール
