@@ -34,6 +34,7 @@ $ sudo timedatectl set-timezone Asia/Tokyo
 ```bash
 # 各種パッケージのインストール確認
 sudo apt update
+# pip venv 
 sudo apt install -y python3-pip python3-venv python3-dev
 # python-is-python3: python3をpythonとして扱う
 sudo apt install -y python-is-python3
