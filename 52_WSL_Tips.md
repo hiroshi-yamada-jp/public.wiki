@@ -86,12 +86,12 @@ proxy_on
 ```
 
 #### ~/.curlrc: 以下を記載
-```bash
+```console
 proxy="http://<user>:<pwd>@xxx.proxy.com:8080/"
 ```
 
 #### ~/.wgetrc: 以下を記載
-```bash
+```console
 http_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 https_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 ftp_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
