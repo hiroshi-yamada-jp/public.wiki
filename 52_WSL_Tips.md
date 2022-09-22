@@ -97,12 +97,19 @@ ftp_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 
 ### よく利用するwslコマンド一覧
 ```powershell
-#　1. インストールしたWSL一覧の表示
-> wsl -l -v
+#　インストールしたWSL一覧の表示
+> wsl -l -v | wsl --list --verbose
   NAME            STATE           VERSION
 * Ubuntu-20.04    Running         2
 
-# 2. WSL2をデフォルトに設定
+# インストール可能なディストリビューション一覧の表示
+> wsl -l -o | wsl --list --online
+NAME            FRIENDLY NAME
+Ubuntu          Ubuntu
+ ...(略)
+Ubuntu-20.04    Ubuntu 20.04 LTS
+
+# WSL2をデフォルトに設定
 wsl --set-default-version 2
 ```
 
