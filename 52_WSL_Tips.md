@@ -94,23 +94,35 @@ ftp_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 - [Linux GUI アプリのインストール サポート](https://docs.microsoft.com/ja-jp/windows/wsl/tutorials/gui-apps)
 
 ## Tips:WSL Command編
+参考
+- 公式:[WSL の基本的なコマンド](https://learn.microsoft.com/ja-jp/windows/wsl/basic-commands)
+- Zenn:[WSL2コマンドメモ](https://zenn.dev/s_ryuuki/articles/41514a18228c02)
 
-### よく利用するwslコマンド一覧
+### インストール・初期設定関係
 ```powershell
 #　インストールしたWSL一覧の表示
-> wsl -l -v | wsl --list --verbose
-  NAME            STATE           VERSION
-* Ubuntu-20.04    Running         2
+wsl -l -v | wsl --list --verbose
 
 # インストール可能なディストリビューション一覧の表示
-> wsl -l -o | wsl --list --online
-NAME            FRIENDLY NAME
-Ubuntu          Ubuntu
- ...(略)
-Ubuntu-20.04    Ubuntu 20.04 LTS
+wsl -l -o | wsl --list --online
+
+# 指定WSLのインストール
+ wsl --install -d Ubuntu-20.04
+
+# 指定WSLのアンインストール
+wsl --unregister Ubuntu-20.04
 
 # WSL2をデフォルトに設定
 wsl --set-default-version 2
+```
+
+### 状態確認
+```powershell
+# WSL の状態確認
+wsl --status
+
+# WSL のシャットダウン
+wsl --shutdown
 ```
 
 ### WSL環境のimport/export(Backup/Resotore)
