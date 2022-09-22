@@ -22,7 +22,7 @@
 
 
 ## 60番台：管理ツール/開発ツール
-- Markdown：[[50_Markdown]] | [[50_PlantUML]] |
+- 開発文書Tool：[[50_Markdown]] | [[50_PlantUML]] |
 - 開発Tool： [[50_VSCode]] | [[50_Git]] | [[50_SSH]]  | [[50_Curl]] 
 - チャット: [[65_Teams]] | [[65_Slack]] |
 - タスク管理: [[66_Trello]] | [[66_Jira]] | [[66_RedMine]]
