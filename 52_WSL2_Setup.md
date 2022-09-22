@@ -3,6 +3,7 @@
 ### 公式資料
 1. [WSL を使用して Windows に Linux をインストールする](https://docs.microsoft.com/ja-jp/windows/wsl/install)
 2. [以前のバージョンの WSL の手動インストール手順](https://docs.microsoft.com/ja-jp/windows/wsl/install-manual#step-3---enable-virtual-machine-feature)
+| ダウンロード可能な一覧をここに記載
 3. [WSL 開発環境を設定する](https://docs.microsoft.com/ja-jp/windows/wsl/setup/environment)
 4. [WSL の基本的なコマンド](https://docs.microsoft.com/ja-jp/windows/wsl/basic-commands)
 5. [Linux 用 Windows サブシステム上のデータベースの概要](https://docs.microsoft.com/ja-jp/windows/wsl/tutorials/wsl-database)
