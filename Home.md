@@ -7,7 +7,8 @@
 - Vue: [[32_Vue]]
 
 ## 40番台：Other Language
-- Rust:
+- Rust:[[40_Rust]]
+- Go:[[40_Go]]
 - PHP: [[40_PHP]] | [[40_Laravel]] ※　Lalavelは少しかじったほうが良いかも
 
 
