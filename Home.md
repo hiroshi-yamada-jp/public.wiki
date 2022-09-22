@@ -8,7 +8,6 @@
 - Rust/Go :[[40_Rust]] | [[40_Go]] ※　どちらかは、少しかじったほうが良いかも
 - PHP: [[40_PHP]] | [[40_Laravel]] ※　Lalavelは少しかじったほうが良いかも
 
-
 ## 50番台：インフラ系(OS/仮想環境/DB/WebServer)
 - Windows： [[50_WinCommand]] | [[50_WinTool]] 
 - Linux： [[51_LinuxCommand]] 
@@ -33,5 +32,5 @@
 | 20番台| Python ||
 | 30番台| JavaScript/HTML/CSS ||
 | 40番台| Other Program Language||
-| 50番台| OS/Cloud/仮想環境/開発ツール ||
-| 60番台| 管理Tool ||
+| 50番台| インフラ系(OS/仮想環境/DB/WebServer) ||
+| 60番台| 管理ツール/開発ツール ||
