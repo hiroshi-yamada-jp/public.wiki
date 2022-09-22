@@ -41,9 +41,9 @@ sudo apt install -y python-is-python3
 # buildに必要な環境のインストール
 sudo apt install build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev tk-dev libffi-dev liblzma-dev libgdbm-dev libdb-dev
 # 動作確認
-python -V
-pip -V
-python3 -m venv -h
+python -V　| python3 -V
+pip -V | pip3 -V
+python -m venv -h
 ```
 
 ### Step3. 別バージョンのPythonインストール ※　必要な場合のみ実施
