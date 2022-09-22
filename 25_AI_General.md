@@ -14,7 +14,7 @@
 - DeepAge:[Top](https://deepage.net/)
   - [機械学習](https://deepage.net/categories/machine_learning/)
 
-# 概要(Wikipediaより要約)
+# 概要(Wikipedia要約)
 
 - 教師あり学習: 目的変数(X)に対する正解(y)が与えられているモデル。以下が代表的タスク
   - 回帰(Regression)：入力(X)に対し、目的値(y)を予測
