@@ -6,4 +6,4 @@
 
 
 ## 利用方法
-- [TBD]()
+- [Slackの基本的な使い方＆便利な応用テクニック25選](https://blog.hubspot.jp/slack-tips)
