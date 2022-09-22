@@ -30,7 +30,7 @@ $ timedatectl
 $ sudo timedatectl set-timezone Asia/Tokyo
 ```
 
-### Step2. Pythonパッケージのインストール
+### Step2. Python環境の構築
 ```bash
 # 各種パッケージのインストール確認
 sudo apt update
