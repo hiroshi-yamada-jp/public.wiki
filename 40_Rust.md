@@ -19,7 +19,7 @@ Step2. メニュー選択(1番)し、インストールを実行
 Step3. インストール完了後に、PC再起動
 Step4. インストール結果の確認のため、下記コマンドを実行
 
-```powershell
+```console
 cargo -V
 rustc -V
 ```
