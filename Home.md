@@ -6,7 +6,7 @@
 - React: [[31_React]]
 - Vue: [[32_Vue]]
 
-## 40番台：Other Language
+## 40番台：Other Program Language
 - Rust/Go :[[40_Rust]] | [[40_Go]] ※　どちらかは、少しかじったほうが良いかも
 - PHP: [[40_PHP]] | [[40_Laravel]] ※　Lalavelは少しかじったほうが良いかも
 
@@ -34,6 +34,6 @@
 | 10番台| - |Reserved|
 | 20番台| Python ||
 | 30番台| JavaScript/HTML/CSS ||
-| 40番台| Other Program Language/Format ||
+| 40番台| Other Program Language||
 | 50番台| OS/Cloud/仮想環境/開発ツール ||
 | 60番台| 管理Tool ||
