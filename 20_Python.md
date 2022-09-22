@@ -42,5 +42,5 @@
 - WSGI Server: [[22_WSGI_ASGI]]
 
 ## 技術解説・設計ガイド
-- AI/ML/DL: [[25_機械学習]] | 
-- RestAPIガイド：[[22_RestAPI_Rule]] |
+- ML/DL: [[25_機械学習]] | [[25_Scikitlearn]]
+- RestAPIガイド：[[25_RestAPI_Rule]] |
