@@ -47,14 +47,6 @@ $ code .
 # 2. VSCodeが起動されるので、任意ファイルの作成・編集を行う
 ```
 
-## Tips:WSL Command編
-
-### よく利用するwslコマンド一覧
-```powershell
-#
-
-```
-
 ## Tips:セットアップ編
 
 ### WSLのProxy環境の設定
@@ -97,21 +89,36 @@ https_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 ftp_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 ```
 
-### WSL Distributionのtarファイルへのimport/export
-1. ディストリビューションを TAR ファイルにエクスポート
+### Linux GUI アプリを実行する　※　ビルド 22000 以降のWindows 11が必要
+以下の情報を参照
+- [Linux GUI アプリのインストール サポート](https://docs.microsoft.com/ja-jp/windows/wsl/tutorials/gui-apps)
+
+## Tips:WSL Command編
+
+### よく利用するwslコマンド一覧
 ```powershell
-wsl --export <Distribution Name> <FileName>
-例：wsl --export Ubuntu-20.04 ./my_ubuntu20.tar
+#　1. インストールしたWSL一覧の表示
+> wsl -l -v
+  NAME            STATE           VERSION
+* Ubuntu-20.04    Running         2
+
+# 2. WSL2をデフォルトに設定
+wsl --set-default-version 2
+```
+
+### WSL環境のimport/export(Backup/Resotore)
+
+1. WSL環境をTARファイルにエクスポート
+```powershell
+# 構文: wsl --export <Distribution Name> <TarFileName>
+# 実施例
+wsl --export Ubuntu-20.04 ./my_ubuntu20.tar
 ```
 
 2. TAR ファイルからインポート
 ```powershell
-wsl --import <Distribution Name> <InstallLocation> <FileName>
+# 構文: wsl --import <Distribution Name> <InstallLocation> <TarFileName>
+# 実施例
 mkdir ~/AppData/Local/test
 wsl --import my_ubuntu20 ~/AppData/Local/test ./my_ubuntu20.tar --version 2
 ```
-
-### Linux GUI アプリを実行する　※　ビルド 22000 以降Windows 11が必要
-以下の情報を参照
-- [Linux GUI アプリのインストール サポート](https://docs.microsoft.com/ja-jp/windows/wsl/tutorials/gui-apps)
-
