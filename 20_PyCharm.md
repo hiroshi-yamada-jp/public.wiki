@@ -94,14 +94,14 @@ venv\Scripts\deactivate.bat
 ## WSL2環境のPythonを使って実行　※ 有償版のみ利用可能
 
 #### WSL環境のPythonを使った実行 ※　お手軽
-- 参考：[WSLを使用してインタープリターを構成する](https://pleiades.io/help/pycharm/using-wsl-as-a-remote-interpreter.html)
+- 参考：公式:[WSLを使用してインタープリターを構成](https://pleiades.io/help/pycharm/using-wsl-as-a-remote-interpreter.html)
 
 <概略>
 1. WSL上にPython仮想環境を構築
 ```
 1-1. 設定 > Pythonインタープリタ > インタープリタの追加でWSLを選択
 1-2. Linuxディストリビューションを確認し、次へを選択
-1-3. Virtualenv環境を選択し、基本インタープリタのバージョンを正しく選択後に新規インタプリタを作成
+1-3. Virtualenv環境を選択し、基本インタープリタのバージョンを選択後に新規インタプリタを作成 ※　複数バージョンのPythonが存在しなければpython3でOK
 ```
 
 2. Python仮想環境に必要パッケージをインストール
@@ -109,20 +109,6 @@ venv\Scripts\deactivate.bat
 - 方法2. WSLのPython仮想環境に入り、必要パッケージを追加
 3. 環境構築完了後、Pychramから指定ファイルを実行する
 
-#### WSL2環境のPythonインタプリタを使った実行
-- 参考：[WSLを使用してインタープリターを構成する](https://pleiades.io/help/pycharm/using-wsl-as-a-remote-interpreter.html)
-
-<概略>
-1. WSL上の仮想インタプリタ環境を構築
-```
-1-1. 設定 > Pythonインタープリタ > インタープリタの追加でWSLを選択
-1-2. Linuxディストリビューションを確認し、次へを選択
-1-3. Virtualenv環境を選択し、基本インタープリタのバージョンを正しく選択後に新規インタプリタを作成
-```
-2. 仮想インタプリタ環境に必要パッケージをpipでインストール
-- 方法1. PycharmのGUIで必要パッケージを追加する
-- 方法2. WSLの仮想環境に入り、コマンドで必要パッケージを追加する
-3. Pychramから指定ファイルを実行する
 
 ## Remote環境のPythonを使って実行　※ 有償版のみ利用可能
 
