@@ -3,8 +3,8 @@
  
 ## 30番台：JavaScript/HTML/CSS/HTTP
 - 全般：[[30_JS/HTML/CSS]]
-- [[31_React]]
-- [[32_Vue]]
+- React: [[31_React]]
+- Vue: [[32_Vue]]
 
 ## 40番台：Other Language/Format
 - PHP: [[40_PHP]] | [[40_Laravel]]
