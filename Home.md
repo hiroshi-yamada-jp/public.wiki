@@ -6,9 +6,10 @@
 - React: [[31_React]]
 - Vue: [[32_Vue]]
 
-## 40番台：Other Language/Format
-- PHP: [[40_PHP]] | [[40_Laravel]]
-- MarkDown：[[40_Markdown]] | [[40_PlantUML]] |
+## 40番台：Other Language
+- Rust:
+- PHP: [[40_PHP]] | [[40_Laravel]] ※　Lalavelは少しかじったほうが良いかも
+
 
 ## 50番台：OS/仮想環境/DB/WebServer/開発ツール
 - 開発Tool： [[50_VSCode]] | [[50_Git]] | [[50_SSH]]  | [[50_Curl]] 
@@ -19,6 +20,7 @@
 - Cloud/仮想環境：[[53_AWS]] | [[53_Azure]] | [[53_GCP]] 
 - WebServer: [[57_nginx]] |
 - DB/SQL：[[58_SQL]] | [[58_PostgreSQL]] | [[58_MySQL]] | [[58_MongoDB]]
+- MarkDown：[[40_Markdown]] | [[40_PlantUML]] |
 
 
 ## 60番台：管理ツール
