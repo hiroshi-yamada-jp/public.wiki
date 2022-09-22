@@ -53,23 +53,16 @@
 ## scikit-learn
 
 - [公式サイト(英)](https://scikit-learn.org/stable/index.html)
+代表的なものは、以下をサポート
 
-1. 分類(Classification)
-  教師あり学習。データセットを学習して、新たな入力に対する出力ラベルを予測する手法
+1. 分類(Classification): 教師あり学習。データセットを学習して、新たな入力に対する出力ラベルを予測
+2. 回帰(Regression): 教師あり学習。データセットを学習し、新たな入力に対する出力の数値を予測
+3. Clustering: 教師なし学習。データの特徴から関連深いデータや類似データを見つけ、クラスター分類
+4. 次元削減(Dimensionality reduction): 教師なし学習の一種。データセットの特徴量同士の関係を学習し、より簡潔かつ効率的に特徴量の情報を表現するために、新たな特徴量を計算して特徴量の数（次元数）を削減する手法
 
-2. 回帰(Regression)
-  教師あり学習。データセットを学習し、新たな入力に対する出力の数値を予測する手法
-
-3. Clusttering
-  教師なし学習。データの特徴から関連深いデータや類似データを見つけ、クラスター分類する手法
-
-4. 次元削減(Dimensionality reduction):
-  教師なし学習の一種。データセットの特徴量同士の関係を学習し、より簡潔かつ効率的に特徴量の情報を表現するために、新たな特徴量を計算して特徴量の数（次元数）を削減する手法
-
-## 推定機の選択
+## 推定機の選択方法
 
 - [Choosing the right estimator](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
-
 - [Scikit-Learn のチート・シートに沿って機械学習](http://wisteriahill.sakura.ne.jp/CMS/WordPress/2019/06/20/scikit-learn-cheat-sheet-japanese/)
 
 ## タイタニック
@@ -77,7 +70,6 @@
 ### 前処理
 
 - [機械学習初心者がKaggleのTitanic課題でモデルを作る（決定木）](https://www.pep4.net/datascience/4280/)
-
 - [KaggleのTitanicデータに対してsklearnの決定木を試してみる](https://ossyaritoori.hatenablog.com/entry/2020/04/20/Kaggle%E3%81%AETitanic%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AB%E5%AF%BE%E3%81%97%E3%81%A6sklearn%E3%81%AE%E6%B1%BA%E5%AE%9A%E6%9C%A8%E3%82%92%E8%A9%A6%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B)
 
 ### 機械学習
@@ -90,8 +82,5 @@
 
 ## Pipeline
 
-# 勾配Boosting
-
+## 勾配Boosting
 - [LightGBMの仕組みとPythonでの実装を見ていこう](https://toukei-lab.com/light-gbm) ※　記事中のYouTubeがわかりやすい
-
-
