@@ -4,10 +4,12 @@
 - Wikipedia:[機械学習](https://ja.wikipedia.org/wiki/%E6%A9%9F%E6%A2%B0%E5%AD%A6%E7%BF%92)
 
 # 便利サイト
-- codExa:[Top](https://www.codexa.net/): 役に立ちそうな記事名
-  - 機械学習の評価指標 分類編：適合率や再現率、AUC（ROC曲線、PR曲線）を解説 
-  - ハイパーパラメータとは？チューニングの手法を徹底解説（XGBoost編）
-  - 欠損値とは？Pythonを使って欠損値の処理方法と実装を徹底解説【機械学習 入門編】
+- codExa:[Top](https://www.codexa.net/): 役に立ちそうな記事
+  - [scikit-learn 入門：6つの機能と分類・回帰の実装方法を徹底解説](https://www.codexa.net/scikit-learn-intro/)
+  - [機械学習の評価指標 分類編：適合率や再現率、AUC（ROC曲線、PR曲線）を解説](https://www.codexa.net/ml-evaluation-cls/)
+  - [機械学習の評価指標 分類編：適合率や再現率、AUC（ROC曲線、PR曲線）を解説 ]
+  - [ハイパーパラメータとは？チューニングの手法を徹底解説（XGBoost編）]
+  - [欠損値とは？Pythonを使って欠損値の処理方法と実装を徹底解説【機械学習 入門編】]
 
 - DeepAge:[Top](https://deepage.net/)
   - [機械学習](https://deepage.net/categories/machine_learning/)
@@ -47,4 +49,49 @@
   - ベイジアンネットワーク：　確率変数群とそれらの条件付き独立性を有向非巡回グラフ (DAG) で表した確率論的グラフィカルモデル。
 例えば、病気と症状の関係を確率的に表すことができ、そのネットワークに症状を入力すれば、考えられる病気の一覧を確率付きで出力できる。
 これを使って推論と学習を行う効率的アルゴリズムが存在する。
+
+## scikit-learn
+
+- [公式サイト(英)](https://scikit-learn.org/stable/index.html)
+
+1. 分類(Classification)
+  教師あり学習。データセットを学習して、新たな入力に対する出力ラベルを予測する手法
+
+2. 回帰(Regression)
+  教師あり学習。データセットを学習し、新たな入力に対する出力の数値を予測する手法
+
+3. Clusttering
+  教師なし学習。データの特徴から関連深いデータや類似データを見つけ、クラスター分類する手法
+
+4. 次元削減(Dimensionality reduction):
+  教師なし学習の一種。データセットの特徴量同士の関係を学習し、より簡潔かつ効率的に特徴量の情報を表現するために、新たな特徴量を計算して特徴量の数（次元数）を削減する手法
+
+## 推定機の選択
+
+- [Choosing the right estimator](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
+
+- [Scikit-Learn のチート・シートに沿って機械学習](http://wisteriahill.sakura.ne.jp/CMS/WordPress/2019/06/20/scikit-learn-cheat-sheet-japanese/)
+
+## タイタニック
+
+### 前処理
+
+- [機械学習初心者がKaggleのTitanic課題でモデルを作る（決定木）](https://www.pep4.net/datascience/4280/)
+
+- [KaggleのTitanicデータに対してsklearnの決定木を試してみる](https://ossyaritoori.hatenablog.com/entry/2020/04/20/Kaggle%E3%81%AETitanic%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AB%E5%AF%BE%E3%81%97%E3%81%A6sklearn%E3%81%AE%E6%B1%BA%E5%AE%9A%E6%9C%A8%E3%82%92%E8%A9%A6%E3%81%97%E3%81%A6%E3%81%BF%E3%82%8B)
+
+### 機械学習
+
+- [機械学習でタイタニックの生存者を予測する](https://ymgsapo.com/2019/09/10/ml-titanic/)
+
+### 評価指標
+
+- [【機械学習】モデル評価・指標についてのまとめと実行 w/Titanicデータセット](https://qiita.com/kenmatsu4/items/0a862a42ceb178ba7155)
+
+## Pipeline
+
+# 勾配Boosting
+
+- [LightGBMの仕組みとPythonでの実装を見ていこう](https://toukei-lab.com/light-gbm) ※　記事中のYouTubeがわかりやすい
+
 
