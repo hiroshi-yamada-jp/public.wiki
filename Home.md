@@ -2,10 +2,8 @@
 - 総合Index: [[20_Python]] | [[20_PyCharm]] | [[20_Python環境構築]]
  
 ## 30番台：JavaScript/HTML/CSS/HTTP
-- 全般：[[30_JS/HTML/CSS]]
-- React: [[31_React]]
-- Vue: [[32_Vue]]
-
+- [[30_JS_HTML_CSS_HTML]] | React: [[31_React]] | [[32_Vue]]
+ 
 ## 40番台：Other Program Language
 - Rust/Go :[[40_Rust]] | [[40_Go]] ※　どちらかは、少しかじったほうが良いかも
 - PHP: [[40_PHP]] | [[40_Laravel]] ※　Lalavelは少しかじったほうが良いかも
