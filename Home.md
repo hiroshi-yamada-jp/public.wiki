@@ -17,9 +17,9 @@
 - DB/SQL：[[58_SQL]] | [[58_PostgreSQL]] | [[58_MySQL]] | [[58_MongoDB]]
 
 
-## 60番台：管理ツール/開発ツール
+## 60番台：開発ツール/一般ツール
 - 開発文書Tool：[[60_Markdown]] | [[60_PlantUML]] |
-- 開発Tool： [[50_VSCode]] | [[50_Git]] | [[50_SSH]]  | [[50_Curl]] 
+- 開発Tool： [[60_VSCode]] | [[60_Git]] | [[60_SSH]]  | [[60_Curl]] 
 - チャット: [[65_Teams]] | [[65_Slack]] |
 - タスク管理: [[66_Trello]] | [[66_Jira]] | [[66_RedMine]]
 
@@ -32,4 +32,4 @@
 | 30番台| JavaScript/HTML/CSS ||
 | 40番台| Other Program Language||
 | 50番台| インフラ系(OS/仮想環境/DB/WebServer) ||
-| 60番台| 管理ツール/開発ツール ||
+| 60番台| 開発ツール/一般ツール ||
