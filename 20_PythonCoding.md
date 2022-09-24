@@ -119,7 +119,6 @@ else:
 
 **書き方**
 - [Example Google Style Python Docstrings](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_google.html)
-- [GoogleスタイルのPython Docstringsの例](http://www.sphinx-doc.org/ja/stable/ext/example_google.html)
 - [Example NumPy Style Python Docstrings](https://sphinxcontrib-napoleon.readthedocs.io/en/latest/example_numpy.html#example-numpy)
 
 **Googleスタイルの記載例**
