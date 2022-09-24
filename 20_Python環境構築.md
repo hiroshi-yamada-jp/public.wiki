@@ -6,15 +6,15 @@
 ### Step1. Ubuntu環境の初期設定
 
 ```bash
-# 1. OSバージョンの確認
+# 1. OSバージョン確認
 $ cat /etc/os-release   or  cat /etc/lsb-release
 # 2. 各種パッケージ更新 ※　Proxy設定は、必要に応じて事前実施
 sudo apt update && sudo apt upgrade -y
 sudo apt autoremove -y
 
-# 3. ロケールの確認・更新  ※　WSL2ではlocalectlは使えない
+# 3. ロケールの確認・更新
 $ locale
-#  WSL2ではlocalectlは使えないので以下は実施しない
+#  WSL2でlocalectlを使えない場合、以下は省略可
 $ localectl
 $ localectl list-locales
 # 日本語ロケールを追加し、更新(日本語環境を使いたい場合のみ実施)
@@ -22,9 +22,9 @@ $ sudo apt install -y language-pack-ja
 $ sudo localectl set-locale LANG=ja_JP.UTF-8
 $ localectl
 
-# 4. タイムゾーンの確認・更新 ※　WSL2ではlocalectlは使えない
+# 4. タイムゾーンの確認・更新
 $ date
-#  WSL2ではlocalectlは使えないので以下は実施しない
+#  WSL2でlocalectlを使えない場合、以下は省略可
 $ timedatectl
 # タイムゾーンを日本時間(JST)に変更し、再確認
 $ sudo timedatectl set-timezone Asia/Tokyo
@@ -34,7 +34,7 @@ $ sudo timedatectl set-timezone Asia/Tokyo
 ```bash
 # 各種パッケージのインストール確認
 sudo apt update
-# pip venv 
+# 必要なpython環境(pip/venv等)をインストールしておく
 sudo apt install -y python3-pip python3-venv python3-dev
 # python-is-python3: python3をpythonとして扱う
 sudo apt install -y python-is-python3
@@ -90,7 +90,7 @@ $ which python3.x
 ### Step4. 仮想環境の作成と初期設定
 ```bash
 # 仮想環境を作成
-## Case1. python3(3.8)で仮想環境を作る場合
+## Case1. システムデフォルトのpython3(例3.8)で仮想環境を作る場合
 python3 -m venv py38_env
 ## Case2. 追加インストールしたpython(例:3.9)で仮想環境を作る場合
 python3.9 -m venv py39_env
@@ -103,7 +103,7 @@ python -V
 pip list
 # 初期パッケージを更新
 pip install -U pip setuptools
-# 必要なパッケージをインストール
+# 必要パッケージをインストール
 pip install fastapi[all]
 pip install -r requirements.txt
 # 全パッケージのインストール完了後にfreeze
