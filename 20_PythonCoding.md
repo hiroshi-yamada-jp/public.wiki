@@ -1,6 +1,8 @@
 ## 基本構文の参考資料
 
 - 演算子: [とほほのPython入門 - 演算子](https://www.tohoho-web.com/python/operators.html)
+- [Pythonの辞書(dict)の基本的操作の全て](https://www.headboost.jp/python-everything-to-know-about-dict/)
+- [Pythonの三項演算子（条件演算子）でif文を一行で書く](https://note.nkmk.me/python-if-conditional-expressions/)
 
 
 ## PEP8:コーディングスタイル
