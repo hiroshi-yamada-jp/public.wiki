@@ -15,9 +15,9 @@
 ## Type Hint(Typingモジュール）：変数や戻り値の型の記述
 **要点** :  以下のような特殊な型定義も可能　※　バージョンにより進化しているため、注意
 - Any型：制約のない型を示す特別な型。すなわちどんな型でもOK
-- Optional 型: 指定型 or Noneを、許容する　※　下記例参照
-- Union 型: 指定の型のいずれかを許容する　※　下記例参照
-- Tuple / List / Dict / Set / FrozenSet: Python10以降は、組み込み型が拡張されこれらと同様な指定が可能になるので、将来削除予定　※　下記例参照
+- Optional型: 指定型 or Noneを許容 : val1: Optional[int] = None  Python3.10: val1: int | None = None
+- Union 型: 指定型のいずれかを許容: val2: Union[int, float] = 0  Python3.10: val2: int | float = 0
+- Tuple / List / Dict / Set / FrozenSet: ※　Python 3.10以降は、組み込み型が拡張での指定が可能となり、近い将来に削除予定
 
 ```python
 from typing import List, Tuple, Dict
@@ -28,36 +28,23 @@ val1: Optional[int] = 1  # int or Noneを許容
 val2: Union[int, None] = 1  # int or Noneを許容、Optional[int] と同じ意味
 val3: Union[int, float, None] = 1.0  # int or float,Noneを許容、Optional[int] と同じ意味
 
-def convert_to_int(val: Union[float, int, str]) -> Optional[int]:
-    """入力内容を数値に変換する
-    Args:
-        val: 数値または数字文字列
-    Returns:
-        数値またはNone
-    """
-    try:
-        return (int(val))
-    except Exception:
-        return None
-
-
-# Python 3.10以降で変る記述方法（近い将来にTuple/List/Dict/Set/FrozenSetは非サポートの予定）
-PY10 = False
-if PY10:
+PY310 = PY308 = False
+if PY310:
     # Python 3.10以降の記述方法
     l1: list[int] = [1, 2, 3]  # int型のリスト
     l2: list[int | str] = [1, "abc", 3]  # int or str型のリスト
     t1: tuple[int, int, int] = (1, 2, 3)  # int型3つのタプル
     t2: tuple[int, ...] = (1, 2, 3)  # int型が複数あるタプル
     d1: dict[str, int] = {"alice": 1, "bob": 2, "carol": 3}  # str型がkeyでint型をvalueとする辞書
-else:
+elif PY308:
     # Python 3.8の記述方法(その1)
     l1: List[int] = [1, 2, 3]  # int型のリスト
     l2: List[int or str] = [1, "abc", 3]  # int or str型のリスト
     t1: Tuple[int, int, int] = (1, 2, 3)  # int型3つのタプル
     t2: Tuple[int, ...] = (1, 2, 3)  # int型が複数あるタプル
     d1: Dict[str, int] = {"alice": 1, "bob": 2, "carol": 3}  # str型がkeyでint型をvalueとする辞書
-    # Python 3.8の記述方法(その2)※　厳密な指定を行わないようにする
+else:
+    # Python 3.8の記述方法(その2)※　厳密な指定を行わない
     l1: list = [1, 2, 3]  # int型のリスト
     l2: list = [1, "abc", 3]  # int or str型のリスト
     t1: tuple = (1, 2, 3)  # int型3つのタプル
@@ -67,16 +54,15 @@ else:
 
 **参考**
 - Qiita:[Pythonの型を完全に理解するためのtypingモジュール全解説(3.10対応)](https://qiita.com/nicco_mirai/items/5591c1c48b1422c324c9) : 3.10以降でつかえなくなるtypingなどの記述があり、内容が詳しい
-- Qiita:[型ヒントのお試し](https://qiita.com/terapyon/items/bd34763f78f2cb6f0131) : 少し古いが簡潔でわかりやすい
 
 
 ## クラス定義
 **要点** 
-- 動的なタイプチェックを導入したクラスを実装したい場合：pydanticを継承したクラスを使う
-- 以前より楽にクラスを実装したい場合：@dataclassesを使う
+- 動的な型検査を適用したクラス実装をしたい場合：pydanticを継承したクラスを使う
+- 以前より楽にクラス実装したい場合：@dataclassesを使う
 - 静的な定数パラメータの集合クラスを実装したい場合：@dataclassesでfrozen=Trueを使う
 
-### pydantic: 動的な型検査等を行うクラス定義が可能なライブラリ
+### pydantic: 動的な型検査等を行うクラス定義を可能にするライブラリ
 **要点** : 下記文献参照
 -Qiita:[pydanticを使って実行時にも型情報が適用されるPythonコードを書く](https://qiita.com/koralle/items/93b094ddb6d3af917702)
 -[FastAPIを使っていなくても、Pydanticは便利です](https://attsun1031.github.io/blog/pydantic-intro)
