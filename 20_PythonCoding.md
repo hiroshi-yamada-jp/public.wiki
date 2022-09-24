@@ -123,7 +123,7 @@ else:
 **Googleスタイルの記載例**
 
 ```Python3
- def func(arg1, arg2):
+ def func(arg1:int, arg2:str) -> bool:
     """Summary line.
  
     Extended description of function.
