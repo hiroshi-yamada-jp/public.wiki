@@ -4,7 +4,7 @@
 - [とほほのPython入門 - 演算子](https://www.tohoho-web.com/python/operators.html)
 - [Pythonの三項演算子（条件演算子）でif文を一行で書く](https://note.nkmk.me/python-if-conditional-expressions/)
 
-### 1行if文を使ったreturn文の書き方
+#### 1行if文を使ったreturn文の書き方
 ```python
 def func(x: bool, v: int) -> int | None:
     """1行if文を使ったreturn例"""
