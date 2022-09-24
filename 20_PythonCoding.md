@@ -119,7 +119,7 @@ else:
         arg2 (str): Description of arg2
  
     Returns:
-        bool: Description of return value
+        bool:  Description of return value. True for success, False otherwise.
     """
     val = [1,2,3]
     return val
