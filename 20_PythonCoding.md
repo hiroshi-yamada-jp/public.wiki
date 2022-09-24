@@ -106,7 +106,7 @@ else:
 **参考**
 - [Python: 関数のスコープは3層入れ子構造（ネスト）の具体例で理解しよう](https://snowtree-injune.com/2018/07/28/post-662/)
 - [Pythonのスコープ（グローバル変数とローカル変数）のルール](https://www.headboost.jp/python-scope-global-local-variables/)
-- [if __name__ == '__main__' の下にコードをダラダラと書く人、挙手しなさい](https://qiita.com/pashango2/items/57d8a08e53a4548fb5a)
+
 
 ## PyDoc
 **要点** : 参考文献参照
