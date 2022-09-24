@@ -1,7 +1,8 @@
 ## Python実装時によく忘れる構文
 
-### 演算子
+### 基本構文
 - [とほほのPython入門 - 演算子](https://www.tohoho-web.com/python/operators.html)
+- [とほほのPython入門 - 数値・文字列・型](https://www.tohoho-web.com/python/types.html)
 
 
 ### 三項演算子
