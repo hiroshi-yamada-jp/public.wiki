@@ -1,3 +1,8 @@
+## 基本構文の参考資料
+
+- 演算子: [とほほのPython入門 - 演算子](https://www.tohoho-web.com/python/operators.html)
+
+
 ## PEP8:コーディングスタイル
 
 **要点**
