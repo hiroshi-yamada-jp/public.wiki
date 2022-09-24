@@ -114,7 +114,6 @@ else:
 
 **参考記事**
 - [pydoc公式](https://docs.python.org/ja/3.7/library/pydoc.html)
-- 参考：[Python_ドキュメント生成](http://capm-network.com/?tag=Python_%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88%E7%94%9F%E6%88%90)
 - 参考：[Pythonでdocstringにテストコードを記述するdoctestの書き方、使い方](https://note.nkmk.me/python-doctest-example/)
 
 **書き方**
