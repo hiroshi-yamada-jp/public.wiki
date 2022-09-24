@@ -1,4 +1,5 @@
-##　実装時の参考資料（よく忘れるもの）
+
+## 実装時の参考資料（よく忘れるもの）
 
 ### Python基本構文:
 - [とほほのPython入門 - 演算子](https://www.tohoho-web.com/python/operators.html)
