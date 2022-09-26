@@ -19,8 +19,8 @@
 
 ### Q. データベースのセッション管理はどのように実装すべきか？
 **Ans.** 結論未定。
-1. FastAPIと連携する場合：公式サンプルの実装を参考にする
-2. Flaskと連携する場合：Flask_sqlalchemyを使う
+1. FastAPIと連携する場合：[公式サイト参照](https://fastapi.tiangolo.com/ja/tutorial/sql-databases/)
+2. Flaskと連携する場合：[Flask_sqlalchemy公式サイト参照](https://flask-sqlalchemy.palletsprojects.com/en/latest/)
 3. その他の場合:下記参考資料を参照
 
 - [[【SQLAlchemy】sessionの作成はどの方法がいいのか？考えてみた](https://lonely-solitary.hateblo.jp/entry/2020/01/22/214434)](https://lonely-solitary.hateblo.jp/entry/2020/01/22/214434)
