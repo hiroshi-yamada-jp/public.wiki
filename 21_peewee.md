@@ -1,6 +1,6 @@
 ## 公式
 - peewee(英)：[Top](http://docs.peewee-orm.com/) 
-  - [API_Doc](http://docs.peewee-orm.com/en/latest/peewee/api.html)
+| [API_Doc](http://docs.peewee-orm.com/en/latest/peewee/api.html)
 | [Fields](http://docs.peewee-orm.com/en/latest/peewee/api.html#fields-api)
 | [Field types table](http://docs.peewee-orm.com/en/latest/peewee/models.html#field-types-table)
 
