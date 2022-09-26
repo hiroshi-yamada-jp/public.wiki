@@ -18,7 +18,11 @@
 **Ans.** 可能。実装サンプル参照
 
 ### Q. データベースのセッション管理はどのように実装すべきか？
-**Ans.** 結論は未定。以下の参考資料を参照するとよい
+**Ans.** 結論未定。
+1. FastAPIと連携する場合：公式サンプルの実装を参考にする
+2. Flaskと連携する場合：Flask_sqlalchemyを使う
+3. その他の場合:下記参考資料を参照
+
 - [[【SQLAlchemy】sessionの作成はどの方法がいいのか？考えてみた](https://lonely-solitary.hateblo.jp/entry/2020/01/22/214434)](https://lonely-solitary.hateblo.jp/entry/2020/01/22/214434)
 - [SQLAlchemyのSession生成方法](https://qiita.com/tosizo/items/86d3c60a4bb70eb1656e)
 
