@@ -9,7 +9,6 @@
 ### 一般サイト
 - [Python で MySQL の操作が可能な ORM peewee](https://r17n.page/2019/07/29/python-sql-orm-peewee/)
 : MySQLを使ったサンプルだが、わかりやすい
-- LIFE WITH PYTHON:[ライブラリ: peewee](https://www.lifewithpython.com/2014/05/python-peewee.html)
 
 
 ## Tips
