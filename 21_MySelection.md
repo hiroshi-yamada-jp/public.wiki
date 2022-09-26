@@ -16,9 +16,9 @@
 - peewee: sqlalchemyよりシンプルで扱いやすい。自動で作成日・更新日のデータ作成がないため、これも選定ポイントとなる。
 
 ### APIサーバ
-- FastAPI: Rest APIサーバであれば、FastAPIが第一優先。
-- Flask(+flask-restx+flask-wtf+flask-login等を併用): APIに加え、HTML連携やWebフォーム・Web認証等が必要な場合に利用
-- Django: 本格的には未調査
+- FastAPI: RestAPIサーバの場合、FastAPIが第一優先。
+- Flask(+flask-restx+flask-wtf+flask-login等を併用): HTML表示が中心の場合やWeb認証が必要な場合、優先利用
+- Django: 本格的なプロダクト利用は未実施のためペンディング
 
 - ポイント
 -- OpenAPI(Swagger UI) により、ドキュメント性が非常に高い（※　API設計ドキュメントは、ソースにDocstringをちゃんと書けばほぼ不要）
