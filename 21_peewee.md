@@ -1,7 +1,7 @@
 ## 公式
 - peewee(英)：[Top](http://docs.peewee-orm.com/) 
-- [Fields](http://docs.peewee-orm.com/en/latest/peewee/api.html#fields-api)
-- [Field types table](http://docs.peewee-orm.com/en/latest/peewee/models.html#field-types-table)
+| [Fields](http://docs.peewee-orm.com/en/latest/peewee/api.html#fields-api)
+| [Field types table](http://docs.peewee-orm.com/en/latest/peewee/models.html#field-types-table)
 
 - 公式翻訳版?: [PythonのORM Peeweeの日本語ドキュメント](https://kurozumi.github.io/peewee/): 一部翻訳未了な模様。
 
