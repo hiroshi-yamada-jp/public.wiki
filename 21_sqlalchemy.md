@@ -17,6 +17,12 @@
 ### Q. データベーステーブル管理のクラス化は可能か？（Sampleではクラス化していない例が多い)
 **Ans.** 可能。実装サンプル参照
 
+### Q. データベースのセッション管理はどのように実装すべきか？
+**Ans.** 結論は未定。以下の参考資料を参照するとよい
+- [[【SQLAlchemy】sessionの作成はどの方法がいいのか？考えてみた](https://lonely-solitary.hateblo.jp/entry/2020/01/22/214434)](https://lonely-solitary.hateblo.jp/entry/2020/01/22/214434)
+- [SQLAlchemyのSession生成方法](https://qiita.com/tosizo/items/86d3c60a4bb70eb1656e)
+
+
 ### Q. CRUDをクラス化する場合の設計ポイントは？
 **Ans.** クラス化すべき。可能であれば、CRUDはクラスメソッドのみで作成し、オブジェクト化しなくても使えるようにすると実装が楽
 
