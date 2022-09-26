@@ -18,7 +18,7 @@
 **Ans.** 可能。実装サンプル参照
 
 ### Q. データベースのセッション管理はどのように実装すべきか？
-**Ans.** 結論未定。
+**Ans.** 一部未定。
 1. FastAPIと連携する場合：[公式サイト参照](https://fastapi.tiangolo.com/ja/tutorial/sql-databases/)
 2. Flaskと連携する場合：[Flask_sqlalchemy公式サイト参照](https://flask-sqlalchemy.palletsprojects.com/en/latest/)
 3. その他の場合:下記参考資料を参照
