@@ -19,6 +19,9 @@
 ### 一般サイト
 - とほほのWWW入門:[Top](https://www.tohoho-web.com/www.htm)
 | [JSON入門](https://www.tohoho-web.com/ex/json.html)
+| [JavaScriptリファレンス](https://www.tohoho-web.com/js/index.htm)
+| [HTMLリファレンス](https://www.tohoho-web.com/html/index.htm)
+
 
 - [HTMLクイックリファレンス](http://www.htmq.com/) : HTML/CSS総合サイト
 
