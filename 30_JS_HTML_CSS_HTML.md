@@ -25,5 +25,9 @@
 ### JavaScriptフレームワーク
 - [【2022年最新】JavaScriptフレームワーク・ライブラリのトレンド7選！それぞれの特徴を徹底比較](https://www.webstaff.jp/guide/trend/javascript%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%AF%E3%83%BC%E3%82%AF/)
 
+1. React + Next.js: フロントエンド用
+2. Vue.js + Nuxt.js: フロントエンド用
+
+
 
 
