@@ -2,7 +2,9 @@
 - 総合Index: [[20_Python]] | [[20_PyCharm]] | [[20_Python環境構築]]
  
 ## 30番台：JavaScript/HTML/CSS/HTTP
-- JavaScript: [[30_JS_HTML_CSS_HTML]] | [[30_React]] | [[30_Vue3]]
+- JavaScript: [[30_JS_HTML_CSS_HTML]] 
+- [[30_React]] 
+- [[30_Vue3]]
  
 ## 40番台：Other Program Language
 - Rust/Go :[[40_Rust]] | [[40_Go]] ※　どちらかを少し真面目にかじるべきか？
