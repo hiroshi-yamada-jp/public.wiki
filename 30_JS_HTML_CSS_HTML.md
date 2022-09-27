@@ -1,4 +1,4 @@
-## 参考サイト
+## 公式サイト
 
 ### MDN
 - [TOP](https://developer.mozilla.org/ja/)
@@ -16,13 +16,16 @@
 - BootstrapVue公式:[TOP](https://bootstrap-vue.org/)
 - React Bootstrap公式:[TOP](https://react-bootstrap.github.io/)
 
-### 一般サイト
+## 一般サイト
+
+### とほほのWWW入門
 - とほほのWWW入門:[Top](https://www.tohoho-web.com/www.htm)
 | [JavaScript](https://www.tohoho-web.com/js/index.htm)
 | [HTML](https://www.tohoho-web.com/html/index.htm)
 | [Bootstrap 5](https://www.tohoho-web.com/bootstrap5/index.html)
 | [JSON](https://www.tohoho-web.com/ex/json.html)
 
+### その他
 
 - [HTMLクイックリファレンス](http://www.htmq.com/) : HTML/CSS総合サイト
 
