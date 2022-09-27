@@ -18,10 +18,10 @@
 
 ### 一般サイト
 - とほほのWWW入門:[Top](https://www.tohoho-web.com/www.htm)
-  - 内容
-| [JSON入門](https://www.tohoho-web.com/ex/json.html)
-| [JavaScriptリファレンス](https://www.tohoho-web.com/js/index.htm)
-| [HTMLリファレンス](https://www.tohoho-web.com/html/index.htm)
+| [JavaScript](https://www.tohoho-web.com/js/index.htm)
+| [HTML](https://www.tohoho-web.com/html/index.htm)
+| [Bootstrap 5](https://www.tohoho-web.com/bootstrap5/index.html)
+| [JSON](https://www.tohoho-web.com/ex/json.html)
 
 
 - [HTMLクイックリファレンス](http://www.htmq.com/) : HTML/CSS総合サイト
