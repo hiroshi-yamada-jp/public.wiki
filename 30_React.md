@@ -3,7 +3,7 @@
  | [Docs](https://ja.reactjs.org/docs/getting-started.html)
  | [チュートリアル](https://ja.reactjs.org/tutorial/tutorial.html)
 
-- Framework:[Next.js](https://nextjs.org/)
+- Framework: [Next.js](https://nextjs.org/)
 
 ## 参考情報
 - 入門文書
