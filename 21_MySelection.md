@@ -31,10 +31,10 @@
 - panadas: Excelファイルのデータ集計、集計結果の書き込み
 
 ### HTTP通信　結論：現時点ではrequests
-- 公式:[requests](https://requests.readthedocs.io/en/latest/)
+- [requests公式](https://requests.readthedocs.io/en/latest/)
 | [日本語版](https://requests-docs-ja.readthedocs.io/en/latest/)
-- 公式:[httpx](https://www.python-httpx.org/)
-- 公式:[urllib3](https://urllib3.readthedocs.io/en/stable/)
+- [httpx公式](https://www.python-httpx.org/)
+- [urllib3公式](https://urllib3.readthedocs.io/en/stable/)
 
 代替候補: urllib3/httpx 下記記事参照
 - [PythonでHTTPリクエストを送信する5つの方法](https://www.twilio.com/blog/5-ways-http-requests-python-jp)
