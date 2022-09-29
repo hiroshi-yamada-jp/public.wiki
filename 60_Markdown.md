@@ -133,5 +133,5 @@ paths:
             format: int32
 ```
 
-## 
+## mermaid記法
 - [[60_MD_mermaid]]
