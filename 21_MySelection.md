@@ -29,7 +29,6 @@
 - openpyxl: Excel操作（テンプレートへのデータ読み込み、書き込み等)
 - panadas: Excelファイルのデータ集計、集計結果の書き込み
 
-### GUI
-TBD
+### GUI　結論未定
 - HTMLベース: Pyscript ?? : 実用には少し待ったほうがよさそう
 - Pure Python: streamlit/pywebio ??
