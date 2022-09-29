@@ -10,8 +10,9 @@
 ### DB ORM Crud　結論：sqlalchemy優先で次点がpeewee。
 - sqlalchemy: 情報量が多く便利。Flask利用時はFlask-sqlalchemyで扱いやすい。
 - peewee: シンプルで扱いやすい。sqlalchemyより情報量が少ないのが難点
-以下の記事を参考に使い分ける
-- [Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/): 各ORM情報を掲載
+下記記事が参考
+- [Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)
+: 各ORM情報を掲載
 
 
 ### APIサーバ　結論：FastAPIが第一優先
@@ -28,6 +29,13 @@
 ### Excel操作　結論：決め手はないがopenpyxl/pandasを使う
 - openpyxl: Excel操作（テンプレートへのデータ読み込み、書き込み等)
 - panadas: Excelファイルのデータ集計、集計結果の書き込み
+
+### HTTP通信　結論：現時点ではrequests
+- 代替候補: urllib3/httpx
+下記記事が参考
+- [PythonでHTTPリクエストを送信する5つの方法](https://www.twilio.com/blog/5-ways-http-requests-python-jp)
+: 主要ライブラリ情報を掲載
+
 
 ### GUI　結論：未定
 - HTMLベース: Pyscript ?? : 実用には少し待ったほうがよさそう
