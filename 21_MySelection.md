@@ -31,7 +31,8 @@
 - panadas: Excelファイルのデータ集計、集計結果の書き込み
 
 ### HTTP通信　結論：現時点ではrequests
-- 公式:[httpx](https://www.python-httpx.org/)
+- 公式:[requests](https://requests.readthedocs.io/en/latest/)
+| 日本版:[](https://requests-docs-ja.readthedocs.io/en/latest/)
 - 公式:[httpx](https://www.python-httpx.org/)
 - 公式:[urllib3](https://urllib3.readthedocs.io/en/stable/)
 
