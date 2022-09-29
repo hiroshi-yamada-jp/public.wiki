@@ -1,4 +1,4 @@
-## 実装時に利用すべきライブラリ
+## 実装時の選定ライブラリ
 
 ### ロギング　結論:loguru利用が優先
 - loguru:[公式](https://loguru.readthedocs.io/en/stable/api/logger.html) 
