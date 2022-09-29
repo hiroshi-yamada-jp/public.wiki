@@ -63,14 +63,3 @@ A->>B:リクエスト
     B -->> A:ログインフォーム遷移
   end
 ```
-
-## plantuml記法：直接表示不可
-
-```plantuml
-@startuml
-
-Bob -> Alice : hello
-Alice -> Bob : hi
-
-@enduml
-```
