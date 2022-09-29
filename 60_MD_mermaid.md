@@ -4,7 +4,7 @@
 ### mermaid表記(Gitlabの場合、以下をコピペすれば直接表示可能)
 
 #### Flowchart
-
+<pre>
 ```mermaid
 graph TD;
     A(開始)-->B(処理B);
