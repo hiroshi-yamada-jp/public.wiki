@@ -1,8 +1,7 @@
 ## mermaid記法
-Gitlabで直接表示可能
 公式サイト（英)：[About Mermaid](https://mermaid-js.github.io/mermaid/)
 
-### mermaid表示テスト
+### mermaid表記(Gitlabの場合、直接表示可能)
 
 #### Flowchart
 
@@ -65,7 +64,7 @@ A->>B:リクエスト
   end
 ```
 
-## platuml記法：Gitlabで直接表示不可
+## platuml記法：直接表示不可
 
 ```plantuml
 @startuml
