@@ -132,3 +132,6 @@ paths:
             type: integer
             format: int32
 ```
+
+## 
+- [[60_MD_mermaid]]
