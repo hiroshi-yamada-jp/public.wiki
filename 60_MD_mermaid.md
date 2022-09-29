@@ -1,7 +1,7 @@
 ## mermaid記法
 公式サイト（英)：[About Mermaid](https://mermaid-js.github.io/mermaid/)
 
-### mermaid表記(Gitlabの場合、直接表示可能)
+### mermaid表記(Gitlabの場合、以下をコピペすれば直接表示可能)
 
 #### Flowchart
 
