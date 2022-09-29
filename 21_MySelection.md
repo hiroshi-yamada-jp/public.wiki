@@ -15,17 +15,17 @@
 - peewee: sqlalchemyよりシンプルで扱いやすい。自動で作成日・更新日のデータ作成がないため、これも選定ポイントとなる。
 
 ### APIサーバ　結論：APIサーバの場合、FastAPIが第一優先。
+以下の用途で使い分ける
 - FastAPI: APIサーバ機能中心の場合は、これを使う
 - Flask(+flask-restx+flask-wtf+flask-login等を併用): HTML表示をや要する場合や高度なWeb認証が必要な場合、利用
 - Django: 本格的なプロダクト利用は未実施のためペンディング
 
-- ポイント
+- FastAPIポイント
 -- OpenAPI(Swagger UI) により、ドキュメント性が非常に高い（※　API設計ドキュメントは、ソースにDocstringをちゃんと書けばほぼ不要）
 -- OpenAPI(Swagger UI)がテストクライアントとなり、動作検証が容易
 -- pydanticによりAPIパラメータの厳密な型検証が可能
 
-### Excel操作
-決め手はないが以下を使う
+### Excel操作　結論：決め手はないがopenpyxl/pandasを使う
 - openpyxl: Excel操作
 - panadas: Excelファイルのデータ集計、集計結果の書き込み
 
