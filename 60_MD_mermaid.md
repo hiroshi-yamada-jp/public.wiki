@@ -64,7 +64,7 @@ A->>B:リクエスト
   end
 ```
 
-## platuml記法：直接表示不可
+## plantuml記法：直接表示不可
 
 ```plantuml
 @startuml
