@@ -2,10 +2,10 @@
 公式サイト（英)：[About Mermaid](https://mermaid-js.github.io/mermaid/)
 
 ### mermaid表記サンプル
-
-#### Flowchart
-<pre>
 Gitlabの場合、以下をコピペすれば表示可能
+
+<pre>
+#### Flowchart
 
 ```mermaid
 graph TD;
