@@ -8,11 +8,11 @@
 -- FastApiやFlaskでの使い方も簡単
 
 ### DB ORM Crud　結論：sqlalchemy優先で次点がpeewee。
+- sqlalchemy: 情報量が多く便利。Flask利用時はFlask-sqlalchemyで扱いやすい。
+- peewee: シンプルで扱いやすい。sqlalchemyより情報量が少ないのが難点
 以下の記事を参考に使い分ける
 - [Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/): 各ORM情報を掲載
 
-- sqlalchemy: 現時点では情報量が多く便利。Flask利用時はFlask-sqlalchemyで扱いやすくなっている。
-- peewee: sqlalchemyよりシンプルで扱いやすい。自動で作成日・更新日のデータ作成がないため、これも選定ポイントとなる。
 
 ### APIサーバ　結論：FastAPIが第一優先
 以下の用途で使い分ける
@@ -29,6 +29,6 @@
 - openpyxl: Excel操作（テンプレートへのデータ読み込み、書き込み等)
 - panadas: Excelファイルのデータ集計、集計結果の書き込み
 
-### GUI　結論未定
+### GUI　結論：未定
 - HTMLベース: Pyscript ?? : 実用には少し待ったほうがよさそう
 - Pure Python: streamlit/pywebio ??
