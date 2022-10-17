@@ -64,7 +64,7 @@ yaml形式で記述されたOpenAPIをSwagger形式で表示するツール
     - 表示 > コマンドパレットを開き、"Preview Swagger"を入力または、ショートカットキー(Shift＋Alt+P)でも実行可能
 
 
-## YAML to JSON
+## [YAML to JSON](https://marketplace.visualstudio.com/items?itemName=ahebrank.yaml2json)
 YAML⇔JSON形式への相互変換を可能とするプラグイン
 
 
