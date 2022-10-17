@@ -36,7 +36,7 @@
 ### VScodeでファイル比較：コマンドパレット > Compare
 - 参考：[VS Codeでファイルを比較し、差分（diff）を表示するには](https://atmarkit.itmedia.co.jp/ait/articles/1806/08/news028.html)
 
-### VScodeでJSONファイルを整形：コマンドパレット > Format Document 　(ショートカットキー:Shift + Alt + F)
+### VScodeでJSONファイルを整形：コマンドパレット > Format Document 　(Shift + Alt + F)
 - 参考：[[VS Code のフォーマッターで自動整形する](https://maku.blog/p/qcoz9ju/)
 
 
