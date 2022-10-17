@@ -36,8 +36,8 @@
 ### VScodeでファイル比較：コマンドパレット > Compare
 - 参考：[VS Codeでファイルを比較し、差分（diff）を表示するには](https://atmarkit.itmedia.co.jp/ait/articles/1806/08/news028.html)
 
-### VScodeでJSONファイルを整形：コマンドパレット > Format Document 　(Shift + Alt + F)
-- 参考：[[VS Code のフォーマッターで自動整形する](https://maku.blog/p/qcoz9ju/)
+### VScodeでJSONファイルを整形：コマンドパレット > 右クリックし"ドキュメントのフォーマット"を選択 　(Shift + Alt + F)
+- 参考：[VS CodeによるJSON整形](https://shigeo-t.hatenablog.com/entry/2018/03/02/050000)
 
 
 ### Remote-WSL:VSCodeからWSL2にDockerなしで接続:下記参照
