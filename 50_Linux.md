@@ -284,7 +284,7 @@ Usage: host [-aCdilrTvVw] [-c class] [-N ndots] [-t type] [-W time]
 $ sudo nmap -sTU localhost
 ```
 
-#### nping: ポート指定のping
+#### ping(ping/nping:ポート指定のping/traceroute:対象サーバまでのネットワーク経路表示)
 ```bash
 $ nping -p 80,443 <target-host>　　　# ポート番号を指定してping(nping)
 ```
