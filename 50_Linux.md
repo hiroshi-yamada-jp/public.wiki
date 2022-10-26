@@ -258,9 +258,11 @@ $ systemctl poweroff
 $ systemctl reboot
 ```
 
-### ホスト管理: hostname
-
+### ホスト管理:hostname/host
 ```bash
+$ hostname　　　　　# 自ホスト名
+$ hostname -I  # 自ホストのIP Address
+$ host localhost  # 自ホストのIP Address
 $ hostname -h
 Usage: hostname [-b] {hostname|-F file}         set host name (from file)
        hostname [-a|-A|-d|-f|-i|-I|-s|-y]       display formatted name
@@ -269,29 +271,22 @@ Usage: hostname [-b] {hostname|-F file}         set host name (from file)
        {yp,nis,}domainname                      display NIS domain name
        dnsdomainname                            display dns domain name
        hostname -V|--version|-h|--help          print info and exit
-
-Program options:
-    -a, --alias            alias names
-    -A, --all-fqdns        all long host names (FQDNs)
-    -b, --boot             set default hostname if none available
-    -d, --domain           DNS domain name
-    -f, --fqdn, --long     long host name (FQDN)
-    -F, --file             read host name or NIS domain name from given file
-    -i, --ip-address       addresses for the host name
-    -I, --all-ip-addresses all addresses for the host
-    -s, --short            short host name
-    -y, --yp, --nis        NIS/YP domain name
+$ host
+Usage: host [-aCdilrTvVw] [-c class] [-N ndots] [-t type] [-W time]
+            [-R number] [-m flag] hostname [server]
 ```
 
 ### ネットワーク管理
 
-nmapコマンド（ポートチェック）
+#### nmapコマンド
 ```bash
-### 必要に応じてnmapをインストール
-$ sudo apt update
-$ sudo apt install -y nmap
 # 自ホストの利用ポート一覧の表示
 $ sudo nmap -sTU localhost
+```
+
+#### nping: ポート指定のping
+```bash
+$ nping -p 80,443 <target-host>　　　# ポート番号を指定してping(nping)
 ```
 
 ifconfigコマンド
