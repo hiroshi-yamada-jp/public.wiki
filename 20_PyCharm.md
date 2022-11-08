@@ -47,10 +47,6 @@
 1. 設定 > ツール >  ターミナルを選択
 2. シェルパス欄で任意のものに変更する
 
-#### Git連携: 下記資料を参照
-- PyCharm公式:[Gitリポジトリをセットアップする](https://pleiades.io/help/pycharm/set-up-a-git-repository.html)
-- PyCharm公式:[GitHub でホストされているプロジェクトを管理する](https://pleiades.io/help/pycharm/manage-projects-hosted-on-github.html)
-
 #### Pipenv環境をPyCharmで利用する: 下記資料を参照
 - pycharm公式:[Pipenv 環境を構成する](https://pleiades.io/help/pycharm/pipenv.html)
 
@@ -63,6 +59,15 @@
 
 #### poetry環境をPyCharmで利用する: 下記資料を参照
 - pycharm公式:[poetry 環境を構成する](https://pleiades.io/help/pycharm/poetry.html)
+
+#### Git連携: 下記資料を参照
+- PyCharm公式:[Gitリポジトリをセットアップする](https://pleiades.io/help/pycharm/set-up-a-git-repository.html)
+- PyCharm公式:[GitHub でホストされているプロジェクトを管理する](https://pleiades.io/help/pycharm/manage-projects-hosted-on-github.html)
+
+## Gitリポジトリから環境構築
+### Step1. Git初期設定
+
+
 
 ## Tips:利用編
 
