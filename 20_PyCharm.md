@@ -66,13 +66,16 @@
 
 ## GitリポジトリからPycharmプロジェクト環境構築
 
-- Step1. Git初期設定][[60_Git]]を参照
-- Step2. Gitからクローンする
+- Step1. Git初期設定: [[60_Git]]を参照
+- Step2. GitHub(Gitlab)からクローンする
 
 ```cmd
 # Cloneしたい場所に移動(通常、PycharmプロジェクトのTopディレクトリ）し、git環境からCloneする。
 cd  C:\Users\xxxx\PycharmProjects
 git clone https://xxxxxx/xxxx/xxxx.git ※ user/pwd=e-mail/***
+ or
+git clone -b https://xxxxxx/xxxx/xxxx.git ※ user/pwd=e-mail/***
+
 ```
 
 -Step3. PycharmからCloneしたディレクトリを開き、動作環境を設定する(git連携先/Python環境など)
