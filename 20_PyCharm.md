@@ -72,10 +72,9 @@
 ```cmd
 # Cloneしたい場所に移動(通常、PycharmプロジェクトのTopディレクトリ）し、git環境からCloneする。
 cd  C:\Users\xxxx\PycharmProjects
-git clone https://xxxxxx/xxxx/xxxx.git ※ user/pwd=e-mail/***
+git clone https://url/xxx.git
  or
-git clone -b https://xxxxxx/xxxx/xxxx.git ※ user/pwd=e-mail/***
-
+git clone -b <branch_name> https://url/xxx.git
 ```
 
 -Step3. PycharmからCloneしたディレクトリを開き、動作環境を設定する(git連携先/Python環境など)
