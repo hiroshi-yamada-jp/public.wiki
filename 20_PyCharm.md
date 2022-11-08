@@ -64,10 +64,18 @@
 - PyCharm公式:[Gitリポジトリをセットアップする](https://pleiades.io/help/pycharm/set-up-a-git-repository.html)
 - PyCharm公式:[GitHub でホストされているプロジェクトを管理する](https://pleiades.io/help/pycharm/manage-projects-hosted-on-github.html)
 
-## Gitリポジトリから環境構築
-### Step1. Git初期設定
+## GitリポジトリからPycharmプロジェクト環境構築
 
+- Step1. Git初期設定][[60_Git]]を参照
+- Step2. Gitからクローンする
 
+```cmd
+# Cloneしたい場所に移動(通常、PycharmプロジェクトのTopディレクトリ）し、git環境からCloneする。
+cd  C:\Users\xxxx\PycharmProjects
+git clone https://xxxxxx/xxxx/xxxx.git ※ user/pwd=e-mail/***
+```
+
+-Step3. PycharmからCloneしたディレクトリを開き、動作環境を設定する(git連携先/Python環境など)
 
 ## Tips:利用編
 
