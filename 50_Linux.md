@@ -233,6 +233,10 @@ $ cat /proc/cpuinfo
 
 # ディスク容量
 $ df -h
+# ルート以下のディスク状況の利用例
+$ df -h /
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdb        251G  3.6G  235G   2% /
 ```
 
 ### システム管理: systemctl
