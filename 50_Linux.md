@@ -222,7 +222,7 @@ DISTRIB_DESCRIPTION="Ubuntu 22.04 LTS"
 - 参照：[https://www.utakata.work/entry/20180309/1520557200](https://www.utakata.work/entry/20180309/1520557200)
 
 ```bash
-# メモリ容量
+# メモリ利用状況
 $ free -h
               total        used        free      shared  buff/cache   available
 Mem:           24Gi        94Mi        24Gi       0.0Ki       109Mi        24Gi
@@ -231,7 +231,7 @@ Swap:         7.0Gi          0B       7.0Gi
 # CPUコア数
 $ cat /proc/cpuinfo
 
-# ディスク容量
+# ディスク利用状況
 $ df -h
 # ルート以下のディスク状況の利用例
 $ df -h /
