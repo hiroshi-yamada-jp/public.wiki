@@ -225,8 +225,8 @@ DISTRIB_DESCRIPTION="Ubuntu 22.04 LTS"
 # メモリ容量
 $ free -h
               total        used        free      shared  buff/cache   available
-Mem:          7.8Gi       2.2Gi       2.2Gi       1.0Mi       3.3Gi       5.3Gi
-Swap:         4.0Gi       157Mi       3.8Gi
+Mem:           24Gi        94Mi        24Gi       0.0Ki       109Mi        24Gi
+Swap:         7.0Gi          0B       7.0Gi
 
 # CPUコア数
 $ cat /proc/cpuinfo
