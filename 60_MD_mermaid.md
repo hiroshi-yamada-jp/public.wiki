@@ -4,9 +4,9 @@
 ## mermaid表記サンプル
 Gitlab wikiの場合、以下をコピペすれば表示可能
 
-<pre>
-### Flowchart
 
+#### Flowchart
+<pre>
 ```mermaid
 graph TD;
     A(開始)-->B(処理B);
@@ -15,9 +15,10 @@ graph TD;
     C-->D[(データベース)];
     C-->Z;
 ```
+</pre>
 
 #### Gantt diagram
-
+<pre>
 ```mermaid
 gantt
 dateFormat  YYYY-MM-DD
@@ -28,9 +29,10 @@ section タスクA
 実施中タスク    :active,  des2, 2022-01-09, 3d
 未了タスク      :         des3, after des2, 5d
 ```
+</pre>
 
 #### Sequence diagram
-
+<pre>
 ```mermaid
 sequenceDiagram
     participant Alice
