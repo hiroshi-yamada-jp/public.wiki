@@ -116,16 +116,14 @@ $ sudo deluser --remove-home <user_name>
 ```
 
 4. ユーザのパスワード更新
-4.1 自ユーザのパスワード更新
 ```bash
+# 自ユーザのパスワード更新
 $ passwd
 Enter new UNIX password: xxxxxx
 Retype new UNIX password: xxxxxx
 passwd: password updated successfully
-```
 
-4.2 指定ユーザのパスワード更新
-```bash
+# 指定ユーザのパスワード更新
 $ sudo passwd <user-name>
 Enter new UNIX password: xxxxxx
 Retype new UNIX password: xxxxxx
