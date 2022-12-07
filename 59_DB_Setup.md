@@ -23,7 +23,27 @@
 - 参考情報1: [WSL2 Ubuntu20.04にMySQLをインストールする](https://takake-blog.com/wsl2-ubuntu2004-mysql/)
 - 参考情報2: [MySQL 8.0 初期設定](https://qiita.com/ucan-lab/items/c80fb8a880679fa20162)
 - WSL2 Ubuntu20.04結果：上記参考情報1&2で成功
+```bash
+# 1. パッケージをインストールし、バージョン確認
+$ sudo apt update
+$ sudo apt -y install mysql-server mysql-client
+$ mysql --version
+mysql  Ver 8.0.31-0ubuntu0.20.04.2 for Linux on x86_64 ((Ubuntu))
+# 2. サービスを起動し状態確認
+$ sudo /etc/init.d/mysql start
+ * Starting MySQL database server mysqld
+$ sudo service mysql status
+# 3. rootパスワード設定他　
+$ sudo mysql_secure_installation
+# 4. mysql起動し、状態確認
+$ sudo mysql -u root -p     パスワードを設定していない状態では　$ sudo mysqlで起動可能
+Enter password:　xxxxxx
+Welcome to the MySQL monitor.  Commands end with ; or \g.
+mysql> SELECT user, host FROM mysql.user;
+....
 
+mysql>
+```
 
 #### MongoDB
 - 実行結果：未定
