@@ -40,6 +40,7 @@ $ sudo mysql_secure_installation
 $ sudo mysql -u root -p     パスワードを設定していない状態では　$ sudo mysqlで起動可能
 Enter password:　xxxxxx
 Welcome to the MySQL monitor.  Commands end with ; or \g.
+mysql> SHOW DATABASES;
 mysql> SELECT user, host FROM mysql.user;
 ....
 
