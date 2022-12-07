@@ -5,7 +5,8 @@
 | [ダウンロード](https://www.postgresql.jp/download)
 
 #### MySQL
-- TBD
+- 英公式：[MySQL](https://dev.mysql.com/doc/refman/8.0/en/)
+
 
 #### MongoDB
 - TBD
