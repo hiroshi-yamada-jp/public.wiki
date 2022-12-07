@@ -16,29 +16,28 @@
 - [Ubuntu 20.04LTSのWSL2上へのインストールと初期設定](https://www.aise.ics.saitama-u.ac.jp/~gotoh/HowToInstallUbuntu2004OnWSL2.html)
 
 ```bash
-# 1. Proxyの設定
-# 2. パッケージの更新
+# 1. Proxy設定
+# 2. パッケージ更新
 $ sudo apt update && sudo apt upgrade -y
 
-# 3. 日本語ロケールの確認・更新
-# 3-1: 現ロケールの確認
+# 3. ロケール確認・更新
 $ locale
 LANG=C.UTF-8
-# 3-2. WSLウインドウの利用フォントをMSゴシックに変更する
-# 3-3. 日本語環境を追加し、ロケール変更後に、再起動する
+# WSLウインドウの利用フォントをMSゴシックに変更
+# 日本語環境を追加し、ロケール変更後に、再起動する
 $ sudo apt install -y language-pack-ja
 $ sudo update-locale LANG=ja_JP.UTF8
-# 3-9. 失敗した場合は、以下に戻す
+# 失敗した場合は、以下に戻す
 $ sudo update-locale LANG=C.UTF-8
-# 補足：以下の方法は、WSL2環境では実行不可
+# 補足：localectlコマンドは、WSL2環境では実行不可のため、以下の方法は実行できない
 $ localectl
 $ sudo apt install -y language-pack-ja
 $ sudo localectl set-locale LANG=ja_JP.UTF-8
 
 # 4. タイムゾーンの確認・更新
-# 4-1. 以下のコマンドで「アジア」→「東京」を選択
+# 以下のコマンドで「アジア」→「東京」を選択
 $ sudo dpkg-reconfigure tzdata
-# 補足：以下の方法は、WSL2環境では実行不可であった。
+# 補足：timedatectlコマンドは、WSL2環境では実行不可のため、以下の方法は実行できない
 $ timedatectl
 $ sudo timedatectl set-timezone Asia/Tokyo
 ```
@@ -64,7 +63,7 @@ xxxx  --help or  -h
 ## パッケージ管理
 - 便利:[「apt-get」はもう古い？新しい「apt」コマンドを使ったUbuntuのパッケージ管理](https://linuxfan.info/package-management-ubuntu)
 
-1. パッケージの更新確認
+1. パッケージ更新確認
 ```bash
 # 更新可能なパッケージ一覧の表示
 sudo apt list --upgradable | grep  [xxx]
@@ -74,7 +73,6 @@ sudo apt list [xxxxx]
 
 2. パッケージインストール
 ```bash
-# 指定パッケージの更新(更新済の場合、更新されない)
 sudo apt install [xxx]
 ```
 
@@ -88,9 +86,9 @@ sudo apt autoremove
 
 4. パッケージの削除
 ```bash
-# パッケージの削除 - apt remove
+# パッケージの削除
 sudo apt remove パッケージ名
-# パッケージの完全削除 - apt purge
+# パッケージの完全削除
 sudo apt purge パッケージ名
 ```
 
@@ -102,35 +100,32 @@ sudo apt purge パッケージ名
 
 1. 新規ユーザ作成
 ```bash
-形式：adduser <user_name>
-# 実行例
-$ sudo adduser xxxxx
+$ sudo adduser <user_name>
 # 実行結果：ユーザとホームディレクトリが作成される
 ```
 
 2. 指定ユーザをsudoに追加
 ```bash
-形式：sudo gpasswd -a <user_name> sudo
-# 実行例
-$ sudo gpasswd -a xxxxx sudo
+$ sudo gpasswd -a <user_name> sudo
 ```
 
 3. ユーザ削除
 ```bash
-形式：deluser <user_name>
-# 実行例(ホームディレクトリも併せて削除する)
-$ sudo deluser --remove-home xxxxx
+$ sudo deluser --remove-home <user_name>
+# 実行結果：ユーザとホームディレクトリが削除される
 ```
 
 4. ユーザのパスワード更新
+4.1 自ユーザのパスワード更新
 ```bash
-# 自ユーザのパスワード更新
 $ passwd
 Enter new UNIX password: xxxxxx
 Retype new UNIX password: xxxxxx
 passwd: password updated successfully
+```
 
-# 指定ユーザのパスワード更新
+4.2 指定ユーザのパスワード更新
+```bash
 $ sudo passwd <user-name>
 Enter new UNIX password: xxxxxx
 Retype new UNIX password: xxxxxx
