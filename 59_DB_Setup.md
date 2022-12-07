@@ -16,16 +16,15 @@
 : WSLへの各DBセットアップ方法
 
 #### PostgreSQL
-- 実行結果：未定
+- WSL2 Ubuntu22.04実行結果：共通情報の手順通りで成功
+  - その後の手順: [Windows10のWSL(Ubuntu)にPostgreSQLをインストールしたときのメモ](https://qiita.com/syutaro/items/d08c5c7cc24cddf7694c)
 
 #### MySQL
 - WSL2 Ubuntu20.04実行結果：共通情報の手順通りでエラー発生。何度か試しているうちに成功
 - WSL2 Ubuntu22.04実行結果：共通情報の手順通りでエラー発生。こちらは失敗
 
 #### MongoDB
-- WSL2 Ubuntu22.04実行結果：共通情報の手順通りで成功
-  - その後の手順: [Windows10のWSL(Ubuntu)にPostgreSQLをインストールしたときのメモ](https://qiita.com/syutaro/items/d08c5c7cc24cddf7694c)
-
+- 実行結果：未定
 
 ## Linux(Ubuntu)への各DBインストール
 
@@ -40,7 +39,6 @@
 
 
 ## Windowsへのへの各DBインストール
-
 
 #### PostgreSQL
 - 実行結果：下記参考情報の手順でOK
