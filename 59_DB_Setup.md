@@ -12,7 +12,7 @@
 
 
 ## WSL2 Ubuntuへの各DBインストール
-- 共通情報:[Linux 用 Windows サブシステム上のデータベースの概要](Linux 用 Windows サブシステム上のデータベースの概要)
+- 共通情報:[Linux 用 Windows サブシステム上のデータベースの概要](https://learn.microsoft.com/ja-jp/windows/wsl/tutorials/wsl-database)
 : WSLへの各DBセットアップ方法
 
 #### PostgreSQL
