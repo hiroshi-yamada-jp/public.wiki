@@ -1,12 +1,12 @@
 ## 公式情報
-### PostgreSQL
+#### PostgreSQL
 - 英公式：[PostgreSQL](https://www.postgresql.org/)
 - [日本PostgreSQLユーザ会](https://www.postgresql.jp/)
 | [ダウンロード](https://www.postgresql.jp/download)
 
 
 ## WSL2 Ubuntuへの各DBインストール
-- [Linux 用 Windows サブシステム上のデータベースの概要](Linux 用 Windows サブシステム上のデータベースの概要)
+- 参考情報1: [Linux 用 Windows サブシステム上のデータベースの概要](Linux 用 Windows サブシステム上のデータベースの概要)
 : WSLへの各DBセットアップ方法が記載されている
 
 #### PostgreSQL
