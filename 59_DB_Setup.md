@@ -24,7 +24,7 @@
 
 #### MongoDB
 - WSL2 Ubuntu22.04実行結果：共通情報の手順通りで成功
-その後の手順: [Windows10のWSL(Ubuntu)にPostgreSQLをインストールしたときのメモ](https://qiita.com/syutaro/items/d08c5c7cc24cddf7694c)
+  - その後の手順: [Windows10のWSL(Ubuntu)にPostgreSQLをインストールしたときのメモ](https://qiita.com/syutaro/items/d08c5c7cc24cddf7694c)
 
 
 ## Linux(Ubuntu)への各DBインストール
