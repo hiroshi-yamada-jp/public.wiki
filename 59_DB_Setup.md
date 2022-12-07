@@ -20,8 +20,10 @@
   - その後の手順: [Windows10のWSL(Ubuntu)にPostgreSQLをインストールしたときのメモ](https://qiita.com/syutaro/items/d08c5c7cc24cddf7694c)
 
 #### MySQL
-- WSL2 Ubuntu20.04実行結果：共通情報の手順通りでエラー発生。何度か試しているうちに成功
-- WSL2 Ubuntu22.04実行結果：共通情報の手順通りでエラー発生。こちらは失敗
+- 参考情報1: [WSL2 Ubuntu20.04にMySQLをインストールする](https://takake-blog.com/wsl2-ubuntu2004-mysql/)
+- 参考情報2: [MySQL 8.0 初期設定](https://qiita.com/ucan-lab/items/c80fb8a880679fa20162)
+- WSL2 Ubuntu20.04結果：上記参考情報1&2で成功
+
 
 #### MongoDB
 - 実行結果：未定
