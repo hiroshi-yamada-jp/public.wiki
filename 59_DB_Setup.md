@@ -32,14 +32,14 @@
 
 
 ## Windowsへのへの各DBインストール
+<参考情報>
+1. [PostgreSQLをWindows にインストールするには](https://qiita.com/tom-sato/items/037b8f8cb4b326710f71)
 
 #### PostgreSQL
-- 参考：[PostgreSQLをWindows にインストールするには](https://qiita.com/tom-sato/items/037b8f8cb4b326710f71)
-- 実行結果：上記手順撮りでOK
+- 実行結果：参考情報1の手順でOK
 
 #### MySQL
 - 実行結果：未定
 
 #### MongoDB
 - 実行結果：未定
-
