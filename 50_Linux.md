@@ -142,16 +142,15 @@ $ kill -9 [pid] # 指定プロセスの強制終了(-9)
 $ pkill python　# 同じプロセス名をまとめてkill
 ```
 
-## コマンド実行
-
-### nohup: ターミナルを閉じてもバックグラウンド処理を実行し続ける
+## nohupコマンド: ターミナルを閉じてもバックグラウンド処理を実行し続ける
 - 参考:[[Linux] Terminalを閉じてもバックグラウンドの処理を実行し続ける](https://blog.katsubemakito.net/linux/nohup)
-```
+
+```bash
 $ nohup python app.py & # app.pyをバックグラウンドで実行。実行ログはデフォルトの`nohup.log`に出力
 $ nohup python app.py > server.log & # app.pyをバックグラウンドで実行。実行ログは`server.log`に出力
 ```
 
-## マシン管理
+## Platform情報
 
 ### OS情報
 1. uname コマンド
