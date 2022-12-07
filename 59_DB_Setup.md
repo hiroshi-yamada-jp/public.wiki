@@ -5,7 +5,7 @@
 | [ダウンロード](https://www.postgresql.jp/download)
 
 
-## WSL2 Ubuntuへの各DBインストール・初期設定
+## WSL2 Ubuntuへの各DBインストール
 - [Linux 用 Windows サブシステム上のデータベースの概要](Linux 用 Windows サブシステム上のデータベースの概要)
 : WSLへの各DBセットアップ方法が記載されている
 
@@ -19,7 +19,7 @@
 - 実行結果：未定
 
 
-### Linux(Ubuntu)への各DBインストール
+## Linux(Ubuntu)への各DBインストール
 
 #### PostgreSQL
 - 実行結果：未定
@@ -31,7 +31,7 @@
 - 実行結果：未定
 
 
-### Windowsへのへの各DBインストール
+## Windowsへのへの各DBインストール
 
 #### PostgreSQL
 - 参考：[PostgreSQLをWindows にインストールするには](https://qiita.com/tom-sato/items/037b8f8cb4b326710f71)
