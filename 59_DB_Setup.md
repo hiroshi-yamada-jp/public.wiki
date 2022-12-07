@@ -4,6 +4,12 @@
 - [日本PostgreSQLユーザ会](https://www.postgresql.jp/)
 | [ダウンロード](https://www.postgresql.jp/download)
 
+#### MySQL
+- TBD
+
+#### MongoDB
+- TBD
+
 
 ## WSL2 Ubuntuへの各DBインストール
 - 共通参考情報:[Linux 用 Windows サブシステム上のデータベースの概要](Linux 用 Windows サブシステム上のデータベースの概要)
