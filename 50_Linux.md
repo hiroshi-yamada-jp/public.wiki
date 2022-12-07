@@ -95,7 +95,6 @@ sudo apt purge パッケージ名
 ## ユーザ管理
 
 ### 参考
-- [【Ubuntu】ユーザ管理の方法について、ちゃんと調べてみた](https://thoames.hatenadiary.jp/entry/2020/05/22/143845)
 - Qiita:[Ubuntuでユーザーの確認・追加・削除・sudoに追加](https://qiita.com/RYOSKATE/items/81b564b2ab281ec7f27d)
 
 1. 新規ユーザ作成
@@ -157,7 +156,6 @@ $ nohup python app.py > server.log & # app.pyをバックグラウンドで実�
 ### OS情報
 1. uname コマンド
 ```
-## 実行例
 $ uname -a
 Linux vdi-win10-3-494 4.4.0-19041-Microsoft #488-Microsoft Mon Sep 01 13:43:00 PST 2020 x86_64 x86_64 x86_64 GNU/Linux
 
@@ -182,18 +180,15 @@ Usage: uname [OPTION]...
 ```
 $ cat /etc/os-release
 NAME="Ubuntu"
-VERSION="18.04.5 LTS (Bionic Beaver)"
 (以下略)
 
 $ cat /etc/lsb-release
 DISTRIB_ID=Ubuntu
 DISTRIB_RELEASE=22.04
-DISTRIB_CODENAME=jammy
-DISTRIB_DESCRIPTION="Ubuntu 22.04 LTS"
+(以下略)
 ```
 
 ### メモリサイズ・CPU情報・ディスク容量
-- 参照：[https://www.utakata.work/entry/20180309/1520557200](https://www.utakata.work/entry/20180309/1520557200)
 
 ```bash
 # メモリ利用状況
