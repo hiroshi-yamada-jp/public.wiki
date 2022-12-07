@@ -22,7 +22,8 @@
 #### MySQL
 - 参考情報1: [WSL2 Ubuntu20.04にMySQLをインストールする](https://takake-blog.com/wsl2-ubuntu2004-mysql/)
 - 参考情報2: [MySQL 8.0 初期設定](https://qiita.com/ucan-lab/items/c80fb8a880679fa20162)
-- WSL2 Ubuntu20.04結果：上記参考情報1&2で成功
+
+##### WSL2 Ubuntu20.04：下記参照(上記参考情報1&2を参考に実施)
 ```bash
 # 1. パッケージをインストールし、バージョン確認
 $ sudo apt update
