@@ -20,10 +20,9 @@
   - その後の手順: [Windows10のWSL(Ubuntu)にPostgreSQLをインストールしたときのメモ](https://qiita.com/syutaro/items/d08c5c7cc24cddf7694c)
 
 #### MySQL
-- 参考情報1: [WSL2 Ubuntu20.04にMySQLをインストールする](https://takake-blog.com/wsl2-ubuntu2004-mysql/)
 - 参考情報2: [MySQL 8.0 初期設定](https://qiita.com/ucan-lab/items/c80fb8a880679fa20162)
 
-##### WSL2 Ubuntu20.04：下記参照(上記参考情報1&2を参考に実施)
+##### WSL2 Ubuntu20.04：下記参照(共通情報手順でほぼ実施可能)
 ```bash
 # 1. パッケージをインストールし、バージョン確認
 $ sudo apt update
