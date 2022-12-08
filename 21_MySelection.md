@@ -7,13 +7,12 @@
 -- 簡単かつ使いやすく、ログのファイル保存やカラー表示設定も簡単に設定可能
 -- FastApiやFlaskでの使い方も簡単
 
-### DB ORM Crud　結論：sqlalchemy優先。次点がpeewee。
+### DB ORM Crud　結論：sqlalchemy優先
 - sqlalchemy: 情報量が多く便利。実装の仕方にある程度の習熟が必要な面もあるがORMもDB依存性を最低限にした実装も可能。
 - Flask利用時はFlask-sqlalchemyを使ったほうが簡単で扱いやすい。
-- peewee: シンプルで扱いやすい。sqlalchemyより情報量が少ないのが難点
+- peewee: シンプルで扱いやすい。sqlalchemyより情報量が少なく、最新版への追随速度がいまいちなのが難点
 下記記事が参考
-- [Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)
-: 各ORM情報を掲載
+- [Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)　: 各ORM情報を掲載
 
 
 ### APIサーバ　結論：FastAPIが第一優先
@@ -47,5 +46,7 @@
 - HTMLベース: Pyscript ?? : 実用レベルでは当面待ったほうがよさそう
 - Pure Python: streamlit/pywebio ??：サーバー
 
-## その他汎用ライブラリ
-### 
+## その他の便利ライブラリ
+### python-dotenv
+使い方は、下記記事を参照。秘匿情報をgitに公開しないようにできる点が便利
+- [.env ファイルで環境変数を設定する (python-dotenv)](https://maku77.github.io/python/env/dotenv.html)
