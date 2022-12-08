@@ -1,14 +1,15 @@
 ## 実装時の選定ライブラリ
 
-### ロギング　結論:loguru利用が優先
+### ロギング　結論:loguru優先
 - loguru:[公式](https://loguru.readthedocs.io/en/stable/api/logger.html) 
 
 - loguruポイント
 -- 簡単かつ使いやすく、ログのファイル保存やカラー表示設定も簡単に設定可能
 -- FastApiやFlaskでの使い方も簡単
 
-### DB ORM Crud　結論：sqlalchemy優先で次点がpeewee。
-- sqlalchemy: 情報量が多く便利。Flask利用時はFlask-sqlalchemyが扱いやすい。
+### DB ORM Crud　結論：sqlalchemy優先。次点がpeewee。
+- sqlalchemy: 情報量が多く便利。実装の仕方にある程度の習熟が必要な面もあるがORMもDB依存性を最低限にした実装も可能。
+- Flask利用時はFlask-sqlalchemyを使ったほうが簡単で扱いやすい。
 - peewee: シンプルで扱いやすい。sqlalchemyより情報量が少ないのが難点
 下記記事が参考
 - [Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)
@@ -45,3 +46,6 @@
 ### GUI　結論：未定
 - HTMLベース: Pyscript ?? : 実用レベルでは当面待ったほうがよさそう
 - Pure Python: streamlit/pywebio ??：サーバー
+
+## その他汎用ライブラリ
+### 
