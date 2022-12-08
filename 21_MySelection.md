@@ -4,11 +4,11 @@
 - loguru:[公式](https://loguru.readthedocs.io/en/stable/api/logger.html) 
 
 - loguruポイント
--- 簡単かつ使いやすく、ログのファイル保存やカラー表示も装備
+-- 簡単かつ使いやすく、ログのファイル保存やカラー表示設定も簡単に設定可能
 -- FastApiやFlaskでの使い方も簡単
 
 ### DB ORM Crud　結論：sqlalchemy優先で次点がpeewee。
-- sqlalchemy: 情報量が多く便利。Flask利用時はFlask-sqlalchemyで扱いやすい。
+- sqlalchemy: 情報量が多く便利。Flask利用時はFlask-sqlalchemyが扱いやすい。
 - peewee: シンプルで扱いやすい。sqlalchemyより情報量が少ないのが難点
 下記記事が参考
 - [Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)
@@ -19,12 +19,15 @@
 以下の用途で使い分ける
 - FastAPI: APIサーバ機能中心の場合は、これを使う
 - Flask(+flask-restx+flask-wtf+flask-login等を併用): HTML表示をや要する場合や高度なWeb認証が必要な場合、利用
-- Django: Full Stackの機能サポート。本格的なプロダクトでの利用は未実施のため選定基準はペンディング
+- Django: Full Stackの機能サポート。プロダクトで使えるレベルの本格的調査は未実施のため選定基準はペンディング
 
 - FastAPIポイント
 -- OpenAPI(Swagger UI) により、ドキュメント性が非常に高い（※　API設計ドキュメントは、ソースにDocstringをちゃんと書けばほぼ不要）
 -- OpenAPI(Swagger UI)がテストクライアントとなり、動作検証が容易
 -- pydanticによりAPIパラメータの厳密な型検証が可能
+-- Falsk/FastAPIで作られた既存サーバの統合もある条件を満たしていれば、比較的簡単に統合可能
+-- シンプルだがAPIを作る際の各種機能が豊富
+-- 認証系はFlaskエコシステムのほうが現時点ではよい
 
 ### Excel操作　結論：決め手はないがopenpyxl/pandasを使う
 - openpyxl: Excel操作（テンプレートへのデータ読み込み、書き込み等)
@@ -39,7 +42,6 @@
 代替候補: urllib3/httpx 下記記事参照
 - [PythonでHTTPリクエストを送信する5つの方法](https://www.twilio.com/blog/5-ways-http-requests-python-jp)
 
-
 ### GUI　結論：未定
-- HTMLベース: Pyscript ?? : 実用には少し待ったほうがよさそう
-- Pure Python: streamlit/pywebio ??
+- HTMLベース: Pyscript ?? : 実用レベルでは当面待ったほうがよさそう
+- Pure Python: streamlit/pywebio ??：サーバー
