@@ -52,8 +52,8 @@
 - PyCharm公式:[GitHub でホストされているプロジェクトを管理する](https://pleiades.io/help/pycharm/manage-projects-hosted-on-github.html)
 
 #### Git連携手順
-- Step1. Git初期設定: [[60_Git]]を参照
-- Step2. GitHub(Gitlab)からクローンする
+1. Git初期設定: [[60_Git]]を参照
+2. GitHub(Gitlab)からクローンする
 ```cmd
 # Cloneしたい場所に移動(通常、PycharmプロジェクトのTopディレクトリ）し、git環境からCloneする。
 cd  C:\Users\xxxx\PycharmProjects
@@ -62,7 +62,7 @@ git clone https://url/xxx.git
 git clone -b <branch_name> https://url/xxx.git
 ```
 
--Step3. PycharmからCloneしたディレクトリを開き、動作環境を設定する(git連携先/Python環境など)
+3. PycharmからCloneしたディレクトリを開き、動作環境を設定する(git連携先/Python環境など)
 
 ## Tips:利用編
 
