@@ -25,7 +25,6 @@
 1. 設定 > エディター > 一般 を選択
 2. マウスコントロール: On
 
-
 #### 全角・半角空白文字の表示[設定 > エディター > 外観]
 1. 設定 > エディター > 一般 > 外観 を選択
 2. 空白表示を`On`に設定
@@ -47,15 +46,14 @@
 1. 設定 > ツール >  ターミナルを選択
 2. シェルパス欄で任意のものに変更する
 
-
 ## GitリポジトリからPycharmプロジェクト環境構築
 #### Git連携: 下記資料を参照
 - PyCharm公式:[Gitリポジトリをセットアップする](https://pleiades.io/help/pycharm/set-up-a-git-repository.html)
 - PyCharm公式:[GitHub でホストされているプロジェクトを管理する](https://pleiades.io/help/pycharm/manage-projects-hosted-on-github.html)
 
+#### Git連携手順
 - Step1. Git初期設定: [[60_Git]]を参照
 - Step2. GitHub(Gitlab)からクローンする
-
 ```cmd
 # Cloneしたい場所に移動(通常、PycharmプロジェクトのTopディレクトリ）し、git環境からCloneする。
 cd  C:\Users\xxxx\PycharmProjects
