@@ -84,6 +84,15 @@ git clone -b <branch_name> https://url/xxx.git
 #### poetry環境をPyCharmで利用する: 下記資料を参照
 - pycharm公式:[poetry 環境を構成する](https://pleiades.io/help/pycharm/poetry.html)
 
+```
+<要点>
+1. poetryのインストール　(Powershell)
+(Invoke-WebRequest -Uri https://install.python-poetry.org -UseBasicParsing).Content | py -
+2.  poetryのパスを通す(Path変数の追加例)：　C:\Users\xxxx\AppData\Roaming\Python\Scripts\
+3.  poetryの確認：　poetry -V poetry --help
+4. pycharmの新規プロジェクトダイアログでpoetry を設定する 
+```
+
 #### PyCharm からstreamlitアプリを直接実行　[実行ファイルを選択　> 実行構成の変更]
 1. 実行ファイルを選択　> 実行構成の変更　を選択
 2. インタープリタオプション欄に次の文字列を設定して起動: `-m streamlit run`
