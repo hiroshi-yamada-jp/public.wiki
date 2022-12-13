@@ -47,11 +47,11 @@
 1. 設定 > ツール >  ターミナルを選択
 2. シェルパス欄で任意のものに変更する
 
+
+## GitリポジトリからPycharmプロジェクト環境構築
 #### Git連携: 下記資料を参照
 - PyCharm公式:[Gitリポジトリをセットアップする](https://pleiades.io/help/pycharm/set-up-a-git-repository.html)
 - PyCharm公式:[GitHub でホストされているプロジェクトを管理する](https://pleiades.io/help/pycharm/manage-projects-hosted-on-github.html)
-
-## GitリポジトリからPycharmプロジェクト環境構築
 
 - Step1. Git初期設定: [[60_Git]]を参照
 - Step2. GitHub(Gitlab)からクローンする
