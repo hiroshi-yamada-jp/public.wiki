@@ -47,19 +47,6 @@
 1. 設定 > ツール >  ターミナルを選択
 2. シェルパス欄で任意のものに変更する
 
-#### Pipenv環境をPyCharmで利用する: 下記資料を参照
-- pycharm公式:[Pipenv 環境を構成する](https://pleiades.io/help/pycharm/pipenv.html)
-
-```
-<要点>
-1. Pipenvのインストール: pip install pipenv
-2. Pipenvのパスを通す(Path変数の追加例)：　C:\Users\xxxx\AppData\Local\Programs\Python\Python38\Scripts\
-3. pycharmの新規プロジェクトダイアログでpipenv を設定する 
-```
-
-#### poetry環境をPyCharmで利用する: 下記資料を参照
-- pycharm公式:[poetry 環境を構成する](https://pleiades.io/help/pycharm/poetry.html)
-
 #### Git連携: 下記資料を参照
 - PyCharm公式:[Gitリポジトリをセットアップする](https://pleiades.io/help/pycharm/set-up-a-git-repository.html)
 - PyCharm公式:[GitHub でホストされているプロジェクトを管理する](https://pleiades.io/help/pycharm/manage-projects-hosted-on-github.html)
@@ -84,7 +71,20 @@ git clone -b <branch_name> https://url/xxx.git
 #### 改行コードの一括変換　[変換対象フォルダーを選択　> ファイル > ファイルプロパティ > 行セパレータ]
 1. 変換対象フォルダー（またはファイル）を選択
 2. ファイル > ファイルプロパティ > 行セパレータ　を選択
-3. 変換したい改行コードを選択すると、指定フォルダー（またはファイル）の改行コードが一括変換される。
+3. 変換したい改行コードを選択すると、指定フォルダー（またはファイル）の改行コードが一括変換される
+
+#### Pipenv環境をPyCharmで利用する: 下記資料を参照
+- pycharm公式:[Pipenv 環境を構成する](https://pleiades.io/help/pycharm/pipenv.html)
+
+```
+<要点>
+1. Pipenvのインストール: pip install pipenv
+2. Pipenvのパスを通す(Path変数の追加例)：　C:\Users\xxxx\AppData\Local\Programs\Python\Python38\Scripts\
+3. pycharmの新規プロジェクトダイアログでpipenv を設定する 
+```
+
+#### poetry環境をPyCharmで利用する: 下記資料を参照
+- pycharm公式:[poetry 環境を構成する](https://pleiades.io/help/pycharm/poetry.html)
 
 #### PyCharm からstreamlitアプリを直接実行　[実行ファイルを選択　> 実行構成の変更]
 1. 実行ファイルを選択　> 実行構成の変更　を選択
