@@ -35,7 +35,9 @@
 
 ### HTTP通信　結論：現時点ではrequests
 - [requests公式](https://requests.readthedocs.io/en/latest/)
+| [Exception一覧](https://requests.readthedocs.io/en/master/_modules/requests/exceptions/)
 | [日本語版](https://requests-docs-ja.readthedocs.io/en/latest/)
+
 - [httpx公式](https://www.python-httpx.org/)
 - [urllib3公式](https://urllib3.readthedocs.io/en/stable/)
 
