@@ -6,6 +6,9 @@
 
 ## MySQL
 - 英公式：[MySQL](https://dev.mysql.com/doc/refman/8.0/en/)
+### 参考
+- [MySQLの使い方](https://www.javadrive.jp/mysql/)
+: Windowsでの利用だが、SQLコマンドの使い方は参考になりそう
 
 ## MongoDB
 - TBD
@@ -19,7 +22,8 @@
 - その後の手順: [Windows10のWSL(Ubuntu)にPostgreSQLをインストールしたときのメモ](https://qiita.com/syutaro/items/d08c5c7cc24cddf7694c)
 
 ### MySQL Ubuntu20.04/22.04：
-- 参考情報2: [MySQL 8.0 初期設定](https://qiita.com/ucan-lab/items/c80fb8a880679fa20162)
+- [MySQL 8.0 初期設定](https://qiita.com/ucan-lab/items/c80fb8a880679fa20162)
+- [Ubuntu 20.04にMySQLをインストールする方法](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-20-04-ja)
 
 #### Install: 共通手順でほぼ実施可能：概要は下記参照(失敗したら、Uninstall実施後に再インストールする)
 ```bash
