@@ -46,24 +46,23 @@ sudo service postgresql stop     # データベースの実行停止
 ```
 
 ### MySQL Ubuntu20.04/22.04 Install: 共通手順でほぼ実施可能：概要は下記参照(失敗したら、Uninstall実施後に再インストールする)
+
+1. パッケージをインストールし、確認
 ```bash
-# 1. パッケージをインストールし、バージョン確認
 $ sudo apt update
 $ sudo apt -y install mysql-server
 $ mysql --version
 mysql  Ver 8.0.31-0ubuntu0.20.04.2 for Linux on x86_64 ((Ubuntu))
-
-# 2. サービスを起動し状態確認
+# サービスを起動し状態確認
 $ sudo /etc/init.d/mysql start     # start/stop/restartが利用可能
  * Starting MySQL database server mysqld
 $ sudo service mysql status
 # my sqlを起動（パスワードを設定していない場合、以下で起動可能)
 $ sudo mysql
 mysql> 
-
-# 3. rootパスワード設定
-$ sudo mysql_secure_installation
-
+```
+2.
+```bash
 # 4. mysql起動し、DB状態確認
 $ sudo mysql -u root -p　　　　　　# パスワード設定後は、ことらでき起動する
 Enter password:　xxxxxx
