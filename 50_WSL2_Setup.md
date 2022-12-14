@@ -81,7 +81,8 @@ sudo apt autoremove -y
 ## WSL UbuntuにPyhon環境構築
 - [[20_Python環境構築]]参照
 
-## WSLに各種DBセットアップ: [[59_RDB]]参照
+## WSLに各種DBセットアップ
+- [[59_RDB]]参照
 
 ## インストールTips
 
