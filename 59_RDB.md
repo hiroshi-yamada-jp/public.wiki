@@ -53,17 +53,21 @@ $ sudo apt update
 $ sudo apt -y install mysql-server mysql-client
 $ mysql --version
 mysql  Ver 8.0.31-0ubuntu0.20.04.2 for Linux on x86_64 ((Ubuntu))
+
 # 2. サービスを起動し状態確認
 $ sudo /etc/init.d/mysql start     # start/stop/restartが利用可能
  * Starting MySQL database server mysqld
 $ sudo service mysql status
-# 3. rootパスワード設定他　
-$ sudo mysql_secure_installation
-# 4. mysql起動し、状態確認
-$ sudo mysql -u root -p     パスワードを設定していない状態では　$ sudo mysqlで起動可能
-Enter password:　xxxxxx
-Welcome to the MySQL monitor.  Commands end with ; or \g.
+# my sqlを起動（パスワードを設定していない場合、以下で起動可能)
+$ sudo mysql
+mysql> 
 
+# 3. rootパスワード設定
+$ sudo mysql_secure_installation
+
+# 4. mysql起動し、DB状態確認
+$ sudo mysql -u root -p　　　　　　# パスワード設定後は、ことらでき起動する
+Enter password:　xxxxxx
 mysql> SHOW DATABASES;　　# databaseの一覧表示
 mysql> SELECT user, host, plugin FROM mysql.user;
 +------------------+-----------+-----------------------+
