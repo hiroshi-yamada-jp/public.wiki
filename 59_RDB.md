@@ -85,6 +85,7 @@ sudo rm -rf /etc/mysql
 sudo rm -rf /var/lib/mysql
 sudo apt remove --purge -y mysql-server* mysql-common* mysql-client*
 sudo apt autoremove
+sudo dpkg --configure -a
 ```
 
 ## Linux(Ubuntu)への各DBインストール
