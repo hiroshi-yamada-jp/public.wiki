@@ -81,10 +81,10 @@ mysql> CREATE DATABASE xxxxxx; Databaseの作成
 
 ### MySQL Ubuntu20.04/22.04 uninstall: 下記で成功
 ```
-sudo rm -r /etc/mysql
-sudo rm -r /var/lib/mysql
-sudo apt remove --purge -y mysql-server* mysql-common mysql-client
-sudo apt autoremove --purge
+sudo rm -rf /etc/mysql
+sudo rm -rf /var/lib/mysql
+sudo apt remove --purge -y mysql-server* mysql-common* mysql-client*
+sudo apt autoremove
 ```
 
 ## Linux(Ubuntu)への各DBインストール
