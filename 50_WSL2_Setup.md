@@ -46,7 +46,7 @@ wsl --install -d Ubuntu 　　　or      wsl --install -d Ubuntu-20.04
 # 4. 完了後、Ubuntuが自動起動されるので、初回はユーザとパスワードを設定する
 ```
 
-方法2:インストーラをダウンロードしてコマンドでインストール
+方法2-1:インストーラをダウンロードしてコマンドでインストール
 
 ```powershell
 # 1. powershellを管理者モードで起動
@@ -58,20 +58,19 @@ cd xxx
 Add-AppxPackage .\Ubuntu2004.appx
 ```
 
-方法3:インストーラをダウンロードしてインストール
+方法2-2:インストーラをダウンロードしてインストール
 
 ```powershell
-# 1. powershellを管理者モードで起動
-# 2. Ubuntuのダウンロード：ブラウザで以下のどれかのアドレスにアクセス
+# 1. Ubuntuのダウンロード：ブラウザで以下のどれかのアドレスにアクセス
 https://aka.ms/wslubuntu2004　# Ubuntu 20.04
 https://aka.ms/wslubuntu2204  # Ubuntu 22.04
-# 3. ダウンロードしたファイルをダブルクリックして実行
+# 2. ダウンロードしたファイルをダブルクリックして実行
 ```
 
 ## Ubuntu Setup ※公式資料#3を参照
 1. Ubuntuを起動　※　初回の場合は、ユーザとパスワードを設定
 2. windowsからWSLをアクセス可能にする: エクスプローラで`\\wsl$`を入力
-3. proxy設定: [[52_WSL_Tips]]参照　※　必要に応じて実施
+3. proxy設定: 下記Tips参照　※　必要に応じて実施
 4. パッケージの追加・更新
 ```bash
 sudo apt update && sudo apt upgrade -y
