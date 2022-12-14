@@ -2,18 +2,21 @@
 - 英公式：[PostgreSQL](https://www.postgresql.org/)
 - [日本PostgreSQLユーザ会](https://www.postgresql.jp/)
 | [ダウンロード](https://www.postgresql.jp/download)
-
+### 参考文献
+- []()
 
 ## MySQL
 - 英公式：[MySQL](https://dev.mysql.com/doc/refman/8.0/en/)
-### 参考
+### 参考文献
 - [MySQLの使い方](https://www.javadrive.jp/mysql/)
 : Windowsでの利用だが、SQLコマンドの使い方は参考になりそう
 
 ## MongoDB
 - TBD
+### 参考文献
+- []()
 
-## WSL2 Ubuntuへのインストール
+## WSL2 Ubunt上のインストール・初期設定
 - Microsoft:[Linux 用 Windows サブシステム上のデータベースの概要](https://learn.microsoft.com/ja-jp/windows/wsl/tutorials/wsl-database)
 : WSLへの各DBセットアップ方法
 
@@ -92,8 +95,6 @@ sudo apt autoremove --purge
 ### MySQL
 - 実行結果：未定
 
-### MongoDB
-- 実行結果：未定
 
 ## Windowsへのへの各DBインストール
 
