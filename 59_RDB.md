@@ -57,7 +57,7 @@ mysql> CREATE DATABASE xxxxxx; Databaseの作成
 
 #### unInstall: 下記で成功
 ```
-sudo apt remove --purge -y mysql-server* mysql-common
+sudo apt remove --purge -y mysql-server* mysql-common mysql-client
 sudo apt autoremove --purge
 sudo rm -r /etc/mysql
 sudo rm -r /var/lib/mysql
