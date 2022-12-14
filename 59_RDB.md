@@ -32,8 +32,8 @@ sudo passwd postgres
 sudo service postgresql start
 ```
 
+- 関連コマンド
 ```bash
-# 状態確認コマンド
 sudo service postgresql status    # データベースの状態確認
 sudo service postgresql start     # データベースの実行開始
 sudo service postgresql stop     # データベースの実行停止
