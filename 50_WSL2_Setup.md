@@ -42,7 +42,7 @@ Ubuntu          Ubuntu
 ....
 Ubuntu-20.04    Ubuntu 20.04 LTS  <-- 今回はこれを実施
 # 3. 指定ディストリビューションをインストール
-wsl --install -d Ubuntu or wsl --install -d Ubuntu-20.04
+wsl --install -d Ubuntu 　　　or      wsl --install -d Ubuntu-20.04
 # 4. 完了後、Ubuntuが自動起動されるので、初回はユーザとパスワードを設定する
 ```
 
