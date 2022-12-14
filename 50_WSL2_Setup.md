@@ -149,5 +149,19 @@ ftp_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 の手順4を参照し、Linux カーネル更新プログラム パッケージをダウンロードして実行する
 
 ### Ubuntu20.04 LTSをUbuntu 22.04 LTSにOS更新する場合
-Zenn:[Ubuntu22.04 on WSL2(Windows10) 環境構築](https://zenn.dev/dynamitecoolguy/articles/adb71b21199cb9)を参照
+Zenn:[【WSL2】Ubuntu 20.04.4 LTS を 22.04 LTS へアップグレードした](https://zenn.dev/ryuu/articles/upgrade-ubuntu2204-wsl)を参照
+
+#### 要点:下記操作で実行可能だった
+
+```bash
+# 事前準備
+cat /etc/os-release
+sudo apt update && sudo apt upgrade
+# ディストリビューションのアップグレードを確認するために必要なパッケージをインストール
+sudo apt dist-upgrade && sudo apt install update-manager-core
+# 以下のファイルでPrompt=ltsとなっていることを確認
+sudo cat /etc/update-manager/release-upgrades
+# Upgradeの実行（時間が少しかかる): 途中で実行確認メッセージがでるので、yで実行する
+sudo do-release-upgrade -d
+```
 
