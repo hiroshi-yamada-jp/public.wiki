@@ -25,7 +25,6 @@
 - [MySQL 8.0 初期設定](https://qiita.com/ucan-lab/items/c80fb8a880679fa20162)
 - [Ubuntu 20.04にMySQLをインストールする方法](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-20-04-ja)
 
-
 ### PostgreSQL Ubuntu22.04 Install: 共通情報の手順通りで成功 
 
 ```bash
@@ -73,6 +72,16 @@ mysql> CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';    # ユー�
 mysql> GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'localhost';   # ユーザに権限を付与
 mysql> SHOW GRANTS FOR 'username'@'localhost';　　　# ユーザ権限の確認
 ```
+
+3.　新規ユーザでログインし、データベースを作成
+```bash
+$ sudo mysql -u newuser -p
+mysql> SHOW DATABASES;　　# databaseの一覧表示
+mysql> CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';    # ユーザを新規作成
+mysql> GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'localhost';   # ユーザに権限を付与
+mysql> SHOW GRANTS FOR 'username'@'localhost';　　　# ユーザ権限の確認
+```
+
 
 ### MySQL Ubuntu20.04/22.04 uninstall: 下記で成功
 ```
