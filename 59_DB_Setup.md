@@ -47,7 +47,7 @@ mysql>
 
 - 完全なunInstall: 下記参照
 ```
-sudo apt remove --purge mysql-server* mysql-common
+sudo apt remove --purge -y mysql-server* mysql-common
 sudo apt autoremove --purge
 sudo rm -r /etc/mysql
 sudo rm -r /var/lib/mysql
