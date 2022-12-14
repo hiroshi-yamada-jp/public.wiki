@@ -44,7 +44,7 @@ sudo service postgresql start     # データベースの実行開始
 sudo service postgresql stop     # データベースの実行停止
 ```
 
-### MySQL Ubuntu20.04/22.04 Install: 共通手順でほぼ実施可能：概要は下記参照(失敗したら、Uninstall実施後に再インストールする)
+### MySQL Ubuntu20.04/22.04 Install: 共通手順で実施可能：概要は下記参照
 
 1. パッケージをインストールし、動作確認
 ```bash
@@ -66,7 +66,7 @@ mysql> SHOW DATABASES;　　# databaseの一覧表示
 ```bash
 $ sudo mysql 
 mysql> SHOW DATABASES;　　# databaseの一覧表示
-mysql> CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';    # ユーザを新規作成
+mysql> CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';    # ユーザを新規作成 パスワードは8文字以上のある程度複雑な文字列にしないと設定不可
 mysql> GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'localhost';   # ユーザに権限を付与
 mysql> SHOW GRANTS FOR 'username'@'localhost';　　　# ユーザ権限の確認
 ```
