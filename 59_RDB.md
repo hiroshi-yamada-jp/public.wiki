@@ -18,9 +18,9 @@
 : WSLへの各DBセットアップ方法
 
 ### PostgreSQL Ubuntu22.04
-- その後の手順: [Windows10のWSL(Ubuntu)にPostgreSQLをインストールしたときのメモ](https://qiita.com/syutaro/items/d08c5c7cc24cddf7694c)
 
 #### Install: 共通情報の手順通りで成功
+- その後の手順: [Windows10のWSL(Ubuntu)にPostgreSQLをインストールしたときのメモ](https://qiita.com/syutaro/items/d08c5c7cc24cddf7694c)
 
 ```bash
 sudo apt update
