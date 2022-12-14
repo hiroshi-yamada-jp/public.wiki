@@ -14,13 +14,14 @@
 - Microsoft:[Linux 用 Windows サブシステム上のデータベースの概要](https://learn.microsoft.com/ja-jp/windows/wsl/tutorials/wsl-database)
 : WSLへの各DBセットアップ方法
 
-### PostgreSQL Ubuntu22.04：共通情報の手順通りで成功
+### PostgreSQL Ubuntu22.04
+#### Install: 共通情報の手順通りで成功
 - その後の手順: [Windows10のWSL(Ubuntu)にPostgreSQLをインストールしたときのメモ](https://qiita.com/syutaro/items/d08c5c7cc24cddf7694c)
 
 ### MySQL Ubuntu20.04/22.04：
 - 参考情報2: [MySQL 8.0 初期設定](https://qiita.com/ucan-lab/items/c80fb8a880679fa20162)
 
-- 共通手順でほぼ実施可能：概要は下記参照(失敗したら、Uninstall実施後に再インストールする)
+#### Install: 共通手順でほぼ実施可能：概要は下記参照(失敗したら、Uninstall実施後に再インストールする)
 ```bash
 # 1. パッケージをインストールし、バージョン確認
 $ sudo apt update
@@ -50,7 +51,7 @@ mysql> SELECT user, host, plugin FROM mysql.user;
 mysql> CREATE DATABASE xxxxxx; Databaseの作成
 ```
 
-#### 完全なunInstall: 下記参照
+#### unInstall: 下記で成功
 ```
 sudo apt remove --purge -y mysql-server* mysql-common
 sudo apt autoremove --purge
