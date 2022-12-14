@@ -81,26 +81,7 @@ sudo apt autoremove -y
 ## WSL UbuntuにPyhon環境構築
 - [[20_Python環境構築]]参照
 
-## WSLに各種DBセットアップ
-詳細は公式資料5を参照。　以下に実際にためした実施方法を記載
-
-### PostgreSQL on Ubuntu20.4 
-```bash
-sudo apt update
-sudo apt install postgresql postgresql-contrib -y
-# インストール結果の確認
-psql --version
-# passwordの設定
-sudo passwd postgres
-sudo service postgresql start
-```
-
-```bash
-# 覚えておくべきコマンド
-sudo service postgresql status    # データベースの状態確認
-sudo service postgresql start     # データベースの実行開始
-sudo service postgresql stop     # データベースの実行停止
-```
+## WSLに各種DBセットアップ: [[59_RDB]]参照
 
 ## インストールTips
 
