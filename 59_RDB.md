@@ -1,13 +1,12 @@
-## 公式情報
-### PostgreSQL
+## PostgreSQL
 - 英公式：[PostgreSQL](https://www.postgresql.org/)
 - [日本PostgreSQLユーザ会](https://www.postgresql.jp/)
 | [ダウンロード](https://www.postgresql.jp/download)
 
-### MySQL
+## MySQL
 - 英公式：[MySQL](https://dev.mysql.com/doc/refman/8.0/en/)
 
-### MongoDB
+## MongoDB
 - TBD
 
 ## WSL2 Ubuntuへの各DBインストール
