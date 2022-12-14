@@ -22,7 +22,7 @@
 - 参考情報2: [MySQL 8.0 初期設定](https://qiita.com/ucan-lab/items/c80fb8a880679fa20162)
 
 #### WSL2 Ubuntu20.04
-- Install 下記参照(共通情報手順でほぼ実施可能)
+- Install: 下記参照(共通情報手順でほぼ実施可能)
 ```bash
 # 1. パッケージをインストールし、バージョン確認
 $ sudo apt update
@@ -43,6 +43,14 @@ mysql> SHOW DATABASES;
 mysql> SELECT user, host FROM mysql.user;
 ....
 mysql>
+```
+
+- 完全なunInstall: 下記参照
+```
+sudo apt remove --purge mysql-server* mysql-common
+sudo apt autoremove --purge
+sudo rm -r /etc/mysql
+sudo rm -r /var/lib/mysql
 ```
 
 #### MongoDB
