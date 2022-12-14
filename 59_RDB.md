@@ -58,9 +58,7 @@ $ sudo /etc/init.d/mysql start     # start/stop/restartが利用可能
 $ sudo service mysql status
 # my sqlを起動（パスワードを設定していない場合、以下で起動可能)
 $ sudo mysql
-mysql>
 mysql> SHOW DATABASES;　　# databaseの一覧表示
-mysql> SELECT user, host, plugin FROM mysql.user; 
 ```
 
 2.　mysql起動し、新規ユーザを作成し、権限を付与
@@ -76,10 +74,8 @@ mysql> SHOW GRANTS FOR 'username'@'localhost';　　　# ユーザ権限の確�
 3.　新規ユーザでログインし、データベースを作成
 ```bash
 $ sudo mysql -u newuser -p
+mysql> CREATE DATABASE my_db;
 mysql> SHOW DATABASES;　　# databaseの一覧表示
-mysql> CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';    # ユーザを新規作成
-mysql> GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'localhost';   # ユーザに権限を付与
-mysql> SHOW GRANTS FOR 'username'@'localhost';　　　# ユーザ権限の確認
 ```
 
 
