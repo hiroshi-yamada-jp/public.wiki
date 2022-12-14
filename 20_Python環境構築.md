@@ -57,12 +57,12 @@ sudo apt install software-properties-common -y
 sudo add-apt-repository ppa:deadsnakes/ppa -y
 # 3.  Install Python 3.x
 sudo apt update
-# 3.9の実施例(python3.9-venv/python3.9-devも一緒に入れる)
-sudo apt install -y python3.9 python3.9-venv python3.9-dev
+# 3.10の実施例(python3.10-venv/python3.10-devも一緒に入れる)
+sudo apt install -y python3.10 python3.10-venv python3.10-dev
 # 4. インストール成功を確認
-python3.9 -V
-which python3.9
-python3.9 -m venv -h
+python3.10 -V
+type python3.10
+python3.10 -m venv -h
 ```
 
 #### 方法2.  方法1が実施できない場合、ソースからmakeする
