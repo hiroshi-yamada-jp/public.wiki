@@ -104,6 +104,3 @@ sudo apt autoremove --purge
 
 ### MySQL
 - 実行結果：未定
-
-### MongoDB
-- 実行結果：未定
