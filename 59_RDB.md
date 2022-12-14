@@ -18,8 +18,26 @@
 : WSLへの各DBセットアップ方法
 
 ### PostgreSQL Ubuntu22.04
-#### Install: 共通情報の手順通りで成功
 - その後の手順: [Windows10のWSL(Ubuntu)にPostgreSQLをインストールしたときのメモ](https://qiita.com/syutaro/items/d08c5c7cc24cddf7694c)
+
+#### Install: 共通情報の手順通りで成功
+
+```bash
+sudo apt update
+sudo apt install postgresql postgresql-contrib -y
+# インストール結果の確認
+psql --version
+# passwordの設定
+sudo passwd postgres
+sudo service postgresql start
+```
+
+```bash
+# 状態確認コマンド
+sudo service postgresql status    # データベースの状態確認
+sudo service postgresql start     # データベースの実行開始
+sudo service postgresql stop     # データベースの実行停止
+```
 
 ### MySQL Ubuntu20.04/22.04：
 - [MySQL 8.0 初期設定](https://qiita.com/ucan-lab/items/c80fb8a880679fa20162)
