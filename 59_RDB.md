@@ -47,7 +47,7 @@ sudo service postgresql stop     # データベースの実行停止
 
 ### MySQL Ubuntu20.04/22.04 Install: 共通手順でほぼ実施可能：概要は下記参照(失敗したら、Uninstall実施後に再インストールする)
 
-1. パッケージをインストールし、確認
+1. パッケージをインストールし、動作確認
 ```bash
 $ sudo apt update
 $ sudo apt -y install mysql-server
@@ -59,23 +59,19 @@ $ sudo /etc/init.d/mysql start     # start/stop/restartが利用可能
 $ sudo service mysql status
 # my sqlを起動（パスワードを設定していない場合、以下で起動可能)
 $ sudo mysql
-mysql> 
-```
-2.
-```bash
-# 4. mysql起動し、DB状態確認
-$ sudo mysql -u root -p　　　　　　# パスワード設定後は、ことらでき起動する
-Enter password:　xxxxxx
+mysql>
 mysql> SHOW DATABASES;　　# databaseの一覧表示
-mysql> SELECT user, host, plugin FROM mysql.user;
-+------------------+-----------+-----------------------+
-| user             | host      | plugin                |
-+------------------+-----------+-----------------------+
-| debian-sys-maint | localhost | caching_sha2_password |
-..中略
-| root             | localhost | auth_socket           |
-+------------------+-----------+-----------------------+
-mysql> CREATE DATABASE xxxxxx; Databaseの作成
+mysql> SELECT user, host, plugin FROM mysql.user; 
+```
+
+2.　mysql起動し、新規ユーザを作成し、権限を付与
+- [MySQLで新しいユーザーを作成して権限を付与する方法](https://www.digitalocean.com/community/tutorials/how-to-create-a-new-user-and-grant-permissions-in-mysql-ja)
+```bash
+$ sudo mysql 
+mysql> SHOW DATABASES;　　# databaseの一覧表示
+mysql> CREATE USER 'newuser'@'localhost' IDENTIFIED BY 'password';    # ユーザを新規作成
+mysql> GRANT ALL PRIVILEGES ON * . * TO 'newuser'@'localhost';   # ユーザに権限を付与
+mysql> SHOW GRANTS FOR 'username'@'localhost';　　　# ユーザ権限の確認
 ```
 
 ### MySQL Ubuntu20.04/22.04 uninstall: 下記で成功
