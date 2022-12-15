@@ -36,6 +36,6 @@
 .envに記載した秘匿情報の読み込み可能。github/gitlabに秘匿情報を非公開にできる点が便利。詳細は下記記事を参照
 - [.env ファイルで環境変数を設定する (python-dotenv)](https://maku77.github.io/python/env/dotenv.html)
 
-### python-dotenv: .envに記載した秘匿情報の読み込み
-.envに記載した秘匿情報の読み込み可能。github/gitlabに秘匿情報を非公開にできる点が便利。詳細は下記記事を参照
-- [.env ファイルで環境変数を設定する (python-dotenv)](https://maku77.github.io/python/env/dotenv.html)
+### python-jsonschema: jsonスキーマファイルによるjsonファイルの検証が可能
+- 公式:[python-jsonschema](https://python-jsonschema.readthedocs.io/en/stable/)
+- 参考：[JSON Schemaのすゝめ](https://qiita.com/g0e/items/9a4f886897fd46f107a8)
