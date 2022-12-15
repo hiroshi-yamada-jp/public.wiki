@@ -9,17 +9,15 @@
 - peewee: シンプルで扱いやすい。sqlalchemyより情報量が少なく、最新版への追随速度がいまいちなのが難点
 - 参考:[Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)　: 各ORM情報を掲載
 
-
-### APIサーバ　結論：FastAPI優先
-以下の用途で使い分ける
+### APIサーバ　結論：FastAPI優先だが、アプリの用途で使い分ける
 - FastAPI: APIサーバ機能メインの場合は、これを使う
-- Flask(+flask-restx+flask-wtf+flask-login等を併用): HTML表示を要する場合や高度なWeb認証が必要な場合、利用
-- Django: Full Stackの機能サポート。プロダクトで使えるレベルの本格的調査は未実施のためペンディング
+- Flask(+flask-restx+flask-wtf+flask-login等を併用): HTML表示中心でや高度なWeb認証が必要な場合、こちらを利用
+- Django: Full Stackの機能サポート。プロダクトレベルの本格調査は未実施のためペンディング
 
 - FastAPIポイント
--- OpenAPI(Swagger UI) により、ドキュメント性が非常に高い（※　API設計ドキュメントは、ソースにDocstringをちゃんと書けばほぼ不要）
+-- OpenAPI(SwaggerUI) により、ドキュメント性が非常に高い（※　API設計ドキュメントは、ソースにDocstringをちゃんと書けばほぼ不要）
 -- OpenAPI(Swagger UI)がテストクライアントとなり、動作検証が容易
--- pydanticによりAPIパラメータの厳密な型検証が可能
+-- pydanticによりAPIパラメータの厳密な型検証が可能で、
 -- Falsk/FastAPIで作られた既存サーバ統合もある条件を満たしていれば、簡単に統合可能
 -- 認証系のプラグインはFlaskエコシステムのほうが豊富
 
