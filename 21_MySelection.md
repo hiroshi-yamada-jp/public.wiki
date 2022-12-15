@@ -15,8 +15,8 @@
 - Django: Full Stackの機能サポート。プロダクトレベルの本格調査は未実施のためペンディング
 
 ### Excel操作　結論：決め手はないがopenpyxl/pandasを使う
-- openpyxl: Excel操作（テンプレートへのデータ読み込み、書き込み等)
-- [[panadas]]: Excelファイルのデータ集計、集計結果の書き込み
+- openpyxl: Excel操作（Excelテンプレートへのセル単位のデータ読み込み、書き込み他)
+- [[21_Pandas]]: Excelファイルのデータ集計、集計結果のエクセルファイルへの書き込みはpandasが簡単
 
 ### HTTP通信　結論：現時点ではrequests優先で代替候補:はurllib3/httpx
 - 参考:[PythonでHTTPリクエストを送信する5つの方法](https://www.twilio.com/blog/5-ways-http-requests-python-jp)
