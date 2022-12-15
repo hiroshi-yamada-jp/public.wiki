@@ -17,16 +17,13 @@
 - openpyxl: Excel操作（テンプレートへのデータ読み込み、書き込み等)
 - panadas: Excelファイルのデータ集計、集計結果の書き込み
 
-### HTTP通信　結論：現時点ではrequests
+### HTTP通信　結論：現時点ではrequests優先で代替候補:はurllib3/httpx
+- 参考:[PythonでHTTPリクエストを送信する5つの方法](https://www.twilio.com/blog/5-ways-http-requests-python-jp)
 - [requests公式](https://requests.readthedocs.io/en/latest/)
 | [Exception一覧](https://requests.readthedocs.io/en/master/_modules/requests/exceptions/)
 | [日本語版](https://requests-docs-ja.readthedocs.io/en/latest/)
-
 - [httpx公式](https://www.python-httpx.org/)
 - [urllib3公式](https://urllib3.readthedocs.io/en/stable/)
-
-代替候補: urllib3/httpx 下記記事参照
-- [PythonでHTTPリクエストを送信する5つの方法](https://www.twilio.com/blog/5-ways-http-requests-python-jp)
 
 ### GUI　結論：未定
 - HTMLベース: Pyscript ?? : 実用レベルでは当面待ったほうがよさそう
