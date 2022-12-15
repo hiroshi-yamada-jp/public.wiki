@@ -150,7 +150,7 @@ venv\Scripts\deactivate.bat
 1-1. SSHサーバ設定
 - 参考：[SSH構成を作成する](https://pleiades.io/help/pycharm/create-ssh-configurations.html)
 ```
-  1. ファイル > 設定 > ツール > SSH 設定を選択
+  1. ファイル > 設定 > ツール > SSH 構成を選択
   2. +クリックで設定を新規作成
   3. 接続パラメータを設定
     ホスト名：IP address
