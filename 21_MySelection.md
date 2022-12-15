@@ -26,10 +26,10 @@
 - [urllib3公式](https://urllib3.readthedocs.io/en/stable/)
 
 ### GUI　結論：未定
-- HTMLベース: Pyscript ?? : 実用レベルでは当面待ったほうがよさそう
-- Pure Python: streamlit/pywebio ??：サーバー
+- 候補: [[21_Streamlit]] | [[21_PyWebIO]] | [[21_PySimpleGUI]]
+- HTMLベース: Pyscript ?? : 実用レベルまで進化すれば考慮対象になるが当面待ったほうがよさそう
 
-## その他の便利ライブラリ
+## 便利ライブラリ
 ### python-dotenv
-使い方は、下記記事を参照。秘匿情報をgitに公開しないようにできる点が便利
+下記記事を参照。秘匿情報をgitに公開しないようにできる点が便利
 - [.env ファイルで環境変数を設定する (python-dotenv)](https://maku77.github.io/python/env/dotenv.html)
