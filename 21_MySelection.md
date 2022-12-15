@@ -1,4 +1,4 @@
-## 実装時の選定ライブラリ
+## 選定ライブラリ
 
 ### ロギング　結論:loguru優先
 - [loguru](https://pypi.org/project/loguru/)
