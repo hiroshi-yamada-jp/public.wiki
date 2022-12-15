@@ -30,6 +30,6 @@
 - HTMLベース: Pyscript ?? : 実用レベルまで進化すれば考慮対象になるが当面待ったほうがよさそう
 
 ## 便利ライブラリ
-### python-dotenv
-下記記事を参照。秘匿情報をgitに公開しないようにできる点が便利
+### python-dotenv: .envに秘匿情報を記載しそれを読み込むことが可能。gitに秘匿情報を公開しないようにできる点が便利
+詳細は下記記事を参照
 - [.env ファイルで環境変数を設定する (python-dotenv)](https://maku77.github.io/python/env/dotenv.html)
