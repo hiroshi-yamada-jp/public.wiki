@@ -2,10 +2,7 @@
 
 ### ロギング　結論:loguru優先
 - loguru:[公式](https://loguru.readthedocs.io/en/stable/api/logger.html) 
-
-- loguruポイント
--- 簡単かつ使いやすく、ログのファイル保存やカラー表示設定も簡単に設定可能
--- FastApiやFlaskでの使い方も簡単
+-- 簡単かつ使いやすく、ログのファイル保存やカラー表示設定も簡単に設定可能でFastApiやFlaskとの組み合わせた使い方も標準より簡単
 
 ### DB ORM Crud　結論：sqlalchemy優先
 - sqlalchemy: 情報量が多く便利。実装の仕方にある程度の習熟が必要な面もあるがORMもDB依存性を最低限にした実装も可能。
