@@ -1,7 +1,8 @@
 ## 実装時の選定ライブラリ
 
 ### ロギング　結論:loguru優先
-- loguru:ログのファイル保存やカラー表示設定も簡単に設定可能で使いやすく、FastApiやFlaskとの組み合わせも標準より簡単
+- [loguru](https://pypi.org/project/loguru/)
+:ログのファイル保存やカラー表示設定も簡単に設定可能で使いやすく、FastApiやFlaskとの組み合わせも標準より簡単
 
 ### DB ORM Crud　結論：sqlalchemy優先
 - 参考:[Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)　: 各ORM情報を掲載
