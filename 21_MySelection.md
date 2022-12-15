@@ -6,7 +6,7 @@
 ### DB ORM Crud　結論：sqlalchemy優先
 - 参考:[Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)　: 各ORM情報を掲載
 - sqlalchemy: 情報量が多く便利。実装には多少の習熟が必要だがDB依存性を最低限にしたORM実装も可能:[[21_sqlalchemy]]
-- peewee: シンプルで扱いやすい。sqlalchemyより情報量が少なく、最新版への追随速度がいまいちなのが難点:[[[21_peewee]]
+- peewee: シンプルで扱いやすい。sqlalchemyより情報量が少ないのが難点:[[21_peewee]]
 
 ### APIサーバ　結論：FastAPI優先。アプリの用途で使い分ける
 - FastAPI: APIサーバ機能メインの場合は、これを使う: [[22_FastAPI]]
