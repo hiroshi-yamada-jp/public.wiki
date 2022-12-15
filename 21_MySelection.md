@@ -5,12 +5,12 @@
 
 ### DB ORM Crud　結論：sqlalchemy優先
 - 参考:[Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)　: 各ORM情報を掲載
-- sqlalchemy: 情報量が多く便利。実装には多少の習熟が必要だがDB依存性を最低限にしたORM実装も可能:[[21_sqlalchemy]]
-- peewee: シンプルで扱いやすい。sqlalchemyより情報量が少ないのが難点:[[21_peewee]]
+- [[21_sqlalchemy]]: 情報量が多く便利。実装には多少の習熟が必要だがDB依存性を最低限にしたORM実装も可能
+- [[21_peewee]]: シンプルで扱いやすい。sqlalchemyより情報量が少ないのが難点
 
 ### APIサーバ　結論：FastAPI優先。アプリの用途で使い分ける
-- FastAPI: APIサーバ機能メインの場合は、これを使う: [[22_FastAPI]]
-- Flask(+flask-restx+flask-wtf+flask-login等を併用): HTML表示も必要で高度な認証が必要な場合、利用:[[22_Flask]]
+- [[22_FastAPI]]: APIサーバ機能メインの場合は、これを使う 
+- [[22_Flask]]:Flask(+flask-restx+flask-wtf+flask-login等を併用): HTML表示も必要で高度な認証が必要な場合、利用
 - Django: Full Stackの機能サポート。プロダクトレベルの本格調査は未実施のためペンディング
 
 ### Excel操作　結論：決め手はないがopenpyxl/pandasを使う
