@@ -34,13 +34,9 @@
 - データ分析/グラフ： [[21_Pandas]] | [[21_DataScience]] | [[21_Graph]] 
 - 機械学習/DP：[[21_Scikitlearn]] | [[21_Kears_TesorFlow]]
 - AutoML：[[21_AutoML ]]
-
-### Framework
-- FastAPI: [[22_FastAPI]] |
-- Flask:  [[22_Flask]] | [[22_Flask-Restx]]
-- Django:  [[22_Django]] 
-- WSGI Server: [[22_WSGI_ASGI]]
+- Web Framework: [[22_FastAPI]] | [[22_Flask]] + [[22_Flask-Restx]] | [[22_Django]] 
 
 ## 技術解説・設計ガイド
 - ML/DL: [[25_機械学習]] | [[25_Scikitlearn]]
+- WSGI Server: [[22_WSGI_ASGI]]
 - RestAPIガイド：[[25_RestAPI_Rule]] |
