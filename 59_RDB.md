@@ -7,7 +7,8 @@
 
 ## MySQL
 - 英公式：[MySQL](https://dev.mysql.com/doc/refman/8.0/en/)
-  - [データ型のストレージ要件](https://dev.mysql.com/doc/refman/8.0/ja/storage-requirements.htmlhttps://dev.mysql.com/doc/refman/8.0/ja/storage-requirements.html)
+  - [データ型](https://dev.mysql.com/doc/refman/8.0/ja/data-types.html)
+    - [データ型のストレージ要件](https://dev.mysql.com/doc/refman/8.0/ja/storage-requirements.htmlhttps://dev.mysql.com/doc/refman/8.0/ja/storage-requirements.html)
 
 ### 参考文献
 - [MySQLの使い方](https://www.javadrive.jp/mysql/)
