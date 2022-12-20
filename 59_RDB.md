@@ -10,6 +10,18 @@
 ### 参考文献
 - [MySQLの使い方](https://www.javadrive.jp/mysql/)
 : Windowsでの利用だが、SQLコマンドの使い方は参考になりそう
+### データ制限値
+- データ型のサイズ要件
+[データ型のストレージ要件](https://dev.mysql.com/doc/refman/8.0/ja/storage-requirements.htmlhttps://dev.mysql.com/doc/refman/8.0/ja/storage-requirements.html)
+- DBにデータを入れる場合のパケット最大容量の確認方法
+```
+mysql> SHOW VARIABLES LIKE 'max_allowed_packet';
++--------------------+----------+
+| Variable_name      | Value    |
++--------------------+----------+
+| max_allowed_packet | 67108864 |
++--------------------+----------+
+```
 
 ## MongoDB
 - TBD
