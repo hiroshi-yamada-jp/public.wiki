@@ -13,7 +13,6 @@
 - [MySQLの使い方](https://www.javadrive.jp/mysql/)
 : Windowsでの利用だが、SQLコマンドの使い方は参考になりそう
 ### データ制限値
-- データ型のサイズ要件
 - DBにデータを入れる場合のパケット最大容量の確認方法
 ```
 mysql> SHOW VARIABLES LIKE 'max_allowed_packet';
