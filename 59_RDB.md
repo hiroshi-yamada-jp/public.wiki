@@ -13,19 +13,11 @@
 ### 参考文献
 - [MySQLの使い方](https://www.javadrive.jp/mysql/)
 : Windowsでの利用だが、SQLコマンドの使い方は参考になりそう
-### データ制限値
-- DBにデータを入れる場合のパケット最大容量の確認方法
-```
-mysql> SHOW VARIABLES LIKE 'max_allowed_packet';
-+--------------------+----------+
-| Variable_name      | Value    |
-+--------------------+----------+
-| max_allowed_packet | 67108864 |
-+--------------------+----------+
-```
+
 
 ## MongoDB
 - TBD
+
 ### 参考文献
 - []()
 
@@ -91,7 +83,6 @@ mysql> CREATE DATABASE my_db;
 mysql> SHOW DATABASES;　　# databaseの一覧表示
 ```
 
-
 ### MySQL Ubuntu20.04/22.04 uninstall: 下記で成功
 ```
 sudo rm -rf /etc/mysql
@@ -99,6 +90,19 @@ sudo rm -rf /var/lib/mysql
 sudo apt remove --purge -y mysql-server* mysql-common* mysql-client*
 sudo apt autoremove
 sudo dpkg --configure -a
+```
+
+## Tips
+
+### データ制限値
+- DBにデータを入れる場合のパケット最大容量の確認方法
+```
+mysql> SHOW VARIABLES LIKE 'max_allowed_packet';
++--------------------+----------+
+| Variable_name      | Value    |
++--------------------+----------+
+| max_allowed_packet | 67108864 |
++--------------------+----------+
 ```
 
 ## Linux(Ubuntu)への各DBインストール
