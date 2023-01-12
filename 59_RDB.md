@@ -11,9 +11,6 @@
     - [データ型のストレージ要件](https://dev.mysql.com/doc/refman/8.0/ja/storage-requirements.htmlhttps://dev.mysql.com/doc/refman/8.0/ja/storage-requirements.html)
 
 ### 参考文献
-- [MySQLの使い方](https://www.javadrive.jp/mysql/)
-: Windowsでの利用だが、SQLコマンドの使い方は参考になりそう
-
 
 ## MongoDB
 - TBD
@@ -21,7 +18,7 @@
 ### 参考文献
 - []()
 
-# 各DBのOS別Install方法
+# 各DBのOS別Install
 
 ## WSL2 Ubuntu
 - Microsoft:[Linux 用 Windows サブシステム上のデータベースの概要](https://learn.microsoft.com/ja-jp/windows/wsl/tutorials/wsl-database)
@@ -92,26 +89,13 @@ sudo apt autoremove
 sudo dpkg --configure -a
 ```
 
-## Tips
+## よく使うコマンド
+- [MySQLの使い方](https://www.javadrive.jp/mysql/)　: Windows利用だが、SQLコマンドの使い方は参考になる
 
-### データ制限値
-- DBにデータを入れる場合のパケット最大容量の確認方法
+### データ制限値の確認: DBにデータを入れる場合のパケット最大容量の確認
 ```
 mysql> SHOW VARIABLES LIKE 'max_allowed_packet';
-+--------------------+----------+
-| Variable_name      | Value    |
-+--------------------+----------+
-| max_allowed_packet | 67108864 |
-+--------------------+----------+
 ```
-
-## Linux(Ubuntu)への各DBインストール
-
-### PostgreSQL
-- 実行結果：未定
-
-### MySQL
-- 実行結果：未定
 
 
 ## Windowsへのへの各DBインストール
