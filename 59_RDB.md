@@ -2,23 +2,17 @@
 - 英公式：[PostgreSQL](https://www.postgresql.org/)
 - [日本PostgreSQLユーザ会](https://www.postgresql.jp/)
 | [ダウンロード](https://www.postgresql.jp/download)
-### 参考文献
-- []()
 
 ## MySQL
 - 英公式：[MySQL](https://dev.mysql.com/doc/refman/8.0/en/)
   - [データ型](https://dev.mysql.com/doc/refman/8.0/ja/data-types.html)
     - [データ型のストレージ要件](https://dev.mysql.com/doc/refman/8.0/ja/storage-requirements.htmlhttps://dev.mysql.com/doc/refman/8.0/ja/storage-requirements.html)
 
-### 参考文献
-
 ## MongoDB
 - TBD
 
-### 参考文献
-- []()
 
-# 各DBのOS別Install
+# 各DBのOS別Setup
 
 ## WSL2 Ubuntu
 - Microsoft:[Linux 用 Windows サブシステム上のデータベースの概要](https://learn.microsoft.com/ja-jp/windows/wsl/tutorials/wsl-database)
