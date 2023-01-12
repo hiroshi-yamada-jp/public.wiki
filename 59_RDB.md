@@ -120,6 +120,13 @@ mysql>
 mysql> quit / exit
 ```
 
+### timezoneの設定
+```
+# linux
+$ /usr/bin/mysql_tzinfo_to_sql /usr/share/zoneinfo > ~/timezone.sql
+$ mysql -u root -p -Dmysql < ~/timezone.sql
+```
+
 ### データ制限値の確認: DBにデータを入れる場合のパケット最大容量の確認
 ```
 mysql> SHOW VARIABLES LIKE 'max_allowed_packet';
