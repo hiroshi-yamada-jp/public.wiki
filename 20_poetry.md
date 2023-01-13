@@ -10,9 +10,8 @@
 
 ## 初期設定
 
-### Linux環境 (Ubuntu22.04)
-
-#### Step1. poetryインストール
+### Linux環境(Ubuntu22)
+Step1. poetryインストール
 
 ```bash
 $ curl -sSL https://raw.githubusercontent.com/python-poetry/poetry/master/get-poetry.py | python -
@@ -21,8 +20,7 @@ $ poetry -V or poetry --version
 $ poetry completions bash | sudo tee /etc/bash_completion.d/poetry.bash-completion
 ```
 
-#### Step2. 仮想環境構築
-
+Step2. 仮想環境構築
 ```bash
 # パターン1. 仮想環境の新規作成
 poetry new <project>
