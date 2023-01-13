@@ -38,6 +38,7 @@ export https_proxy=$PROXY
  pip install -I requests # 再インストール
  pip install requests==2.28.2　# 指定バージョンのインストール
  pip install -U 'sqlalchemy<2' # version2以下の最新版をインストール
+ pip install requests== # 指定パッケージに対してインストール可能なバージョン一覧の表示
 2. パッケージのアンインストール
  pip uninstall -y requests　　　# パッケージのアンインストール
 3. パッケージのダウンロード
