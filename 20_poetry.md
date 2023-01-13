@@ -1,6 +1,8 @@
 # poetry
 - 公式：[Doc](https://python-poetry.org/docs/)
-- 公式日本語訳:[Poetry documentation](https://cocoatomo.github.io/poetry-ja/)
+- 公式:日本語訳:[documentation](https://cocoatomo.github.io/poetry-ja/)
+| [基本的な使い方](https://cocoatomo.github.io/poetry-ja/basic-usage/)
+| [コマンド](https://cocoatomo.github.io/poetry-ja/cli/)
 
 ## 参考文献
 - [パッケージ管理のPoetryの使い方](https://self-methods.com/python-poetry/)
