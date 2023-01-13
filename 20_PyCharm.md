@@ -21,11 +21,11 @@
 1. 設定 > エディター > ファイル・エンコーディング を選択
 2. エンコーディングを設定: 通常は、`UTF-8`
 
-#### マウス操作でフォントサイズを変更[設定 > エディター > 一般]
+#### マウス操作でフォントサイズを変更[設定 > エディター > 一般 >  マウスコントロール: On]
 1. 設定 > エディター > 一般 を選択
 2. マウスコントロール: On
 
-#### 全角・半角空白文字の表示[設定 > エディター > 外観]
+#### 全角・半角空白文字の表示[設定 > エディター > 外観 > 空白表示を`On`]
 1. 設定 > エディター > 一般 > 外観 を選択
 2. 空白表示を`On`に設定
 
@@ -37,12 +37,12 @@
 1. 設定 > エディター > コードスタイル を選択
 2. 一般タブで`改行コード`を設定
 
-#### Docstring をgoogle形式に設定　[設定 > ツール > Python 統合ツール]
+#### Docstring をgoogle形式に設定　[設定 > ツール > Python 統合ツール > Docstring 形式で`google`]
 1. 設定 > ツール > Python 統合ツールを選択
 2. Docstring 形式で`google`を選択
 3. 関数定義等のでdoc　Stringを挿入すると自動でひな型を作成してくれる
 
-#### コマンドターミナルの変更　[設定 > ツール > ターミナル]
+#### コマンドターミナルの変更　[設定 > ツール > ターミナル >  シェルパス欄で任意のものに変更]
 1. 設定 > ツール >  ターミナルを選択
 2. シェルパス欄で任意のものに変更する
 
@@ -61,8 +61,7 @@ git clone https://url/xxx.git
  or
 git clone -b <branch_name> https://url/xxx.git
 ```
-
-3. PycharmからCloneしたディレクトリを開き、動作環境を設定する(git連携先/Python環境など)
+3. PycharmからCloneしたディレクトリを開き、動作環境を設定(git連携先の確認/Python環境など)
 
 ## Tips:利用編
 
@@ -71,15 +70,6 @@ git clone -b <branch_name> https://url/xxx.git
 2. ファイル > ファイルプロパティ > 行セパレータ　を選択
 3. 変換したい改行コードを選択すると、指定フォルダー（またはファイル）の改行コードが一括変換される
 
-#### Pipenv環境をPyCharmで利用する: 下記資料を参照
-- pycharm公式:[Pipenv 環境を構成する](https://pleiades.io/help/pycharm/pipenv.html)
-
-```
-<要点>
-1. Pipenvのインストール: pip install pipenv
-2. Pipenvのパスを通す(Path変数の追加例)：　C:\Users\xxxx\AppData\Local\Programs\Python\Python38\Scripts\
-3. pycharmの新規プロジェクトダイアログでpipenv を設定する 
-```
 
 #### poetry環境をPyCharmで利用する: 下記資料を参照
 - pycharm公式:[poetry 環境を構成する](https://pleiades.io/help/pycharm/poetry.html)
@@ -128,9 +118,8 @@ venv\Scripts\deactivate.bat
 
 2. Python仮想環境に必要パッケージをインストール
 - 方法1. PycharmのGUIで必要パッケージを追加
-- 方法2. WSLのPython仮想環境に入り、必要パッケージを追加
+- 方法2. WSLのPython仮想環境に入り、必要パッケージをコマンドで追加　※　こちらが楽で安全
 3. 環境構築完了後、Pychramから指定ファイルを実行する
-
 
 ## Remote環境のPythonを使って実行　※ 有償版のみ利用可能
 
@@ -198,5 +187,3 @@ venv\Scripts\deactivate.bat
 
 ## FAQ
 
-### Q. import文で自作モジュール内のファイルが認識されずにimportエラーになる。
-Ans. 該当パッケージに`__init__.py`を追加し、再実行してみる
