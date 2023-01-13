@@ -8,19 +8,15 @@
 - LIFE WITH PYTHON:[ライブラリ: Poetry](https://www.lifewithpython.com/2018/12/poetry.html)
 : 初心者にもわかりやすい
 
-
-## 仮想環境の構築
+## 初期設定
 
 ### Linux環境 (Ubuntu22.04)
 
-#### Step1. インストール
+#### Step1. poetryインストール
 
 ```bash
-# 下記コマンドでインストール実行
 $ curl -sSL https://raw.githubusercontent.com/python-poetry/poetry/master/get-poetry.py | python3
-# インストール確認
 $ poetry -V or poetry --version
-Poetry version 1.1.14
 # poetryコマンドのBash補完を有効にする
 $ poetry completions bash | sudo tee /etc/bash_completion.d/poetry.bash-completion
 ```
@@ -94,5 +90,4 @@ AVAILABLE COMMANDS
   update                 Update the dependencies as according to the pyproject.toml file.
   version                Shows the version of the project or bumps it when a valid bump rule is provided.
 
-$
 ```
