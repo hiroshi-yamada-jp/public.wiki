@@ -9,7 +9,6 @@
 ## 40番台：Other Program Language
 - Rust/Go :[[40_Rust]] | [[40_Go]] ※　どちらかを少し真面目にかじるべきか？
 - PHP: [[40_PHP]] | [[40_Laravel]] ※　Laravelは、少しかじったほうが良いかも
-- RubyOnRails: [[40_RubyOnRails]] ※　今更感があるが、根強い人気が...
 
 ## 50番台：インフラ系(OS/仮想環境/DB/WebServer)
 - Windows： [[50_WinCommand]] | [[50_WinTool]] 
