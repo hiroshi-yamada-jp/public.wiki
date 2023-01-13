@@ -32,12 +32,17 @@ export https_proxy=$PROXY
 
 ### pip install/uninstall/download package-name
 ```bash
+0. 基本形式
+ python -m pip <command> xxxxx   # pythonコマンド経由でのpip実行 ※　pipコマンドパスが使えない場合、これを使う
+ pip install <command> xxxxx
 1. パッケージのインストール・更新・再インストール
- pip install requests
- pip install -U pip,setuptools  # 更新インストール(存在しない場合は新規インストール)
- pip install -I requests # 再インストール
+ pip install requests           # 最新版インストール
+ pip install -U pip,setuptools  # 最新版の更新インストール(存在しない場合は最新版の新規インストール)
+ pip install -I requests # 現在のインストールを無視して再インストール
  pip install requests==2.28.2　# 指定バージョンのインストール
  pip install -U 'sqlalchemy<2' # version2未満の最新版をインストール
+ pip install -U 'sqlalchemy>=1.4' # version1.4以上の最新版をインストール
+ pip install -U 'sqlalchemy>=1.4, <2.0' # version1.4以上の2.0未満の最新版をインストール
  pip install requests== # 指定パッケージに対してインストール可能なバージョン一覧の表示
 2. パッケージのアンインストール
  pip uninstall -y requests　　　# パッケージのアンインストール
