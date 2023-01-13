@@ -30,7 +30,7 @@ export http_proxy=$PROXY
 export https_proxy=$PROXY
 ```
 
-### pip install/uninstall/download xxx
+### pip install/uninstall/download package-name
 ```bash
 1. パッケージのインストール・更新・再インストール
  pip install requests
@@ -55,7 +55,7 @@ pip uninstall -r requirements.txt # パッケージ一式をアンインスト�
 pip freeze > requirements.txt  # requirements.txtの作成
 ```
 
-### pip list: パッケージ一覧の表示
+### pip list/pip show: パッケージ一覧/指定パッケージの表示
 ```
 pip list　     # 一覧表示
 pip list -h　　# ヘルプ表示
@@ -65,18 +65,17 @@ pip list --not-required　　# 他パッケージと依存関係のないパッ�
 ※　補足：上記コマンドで出力されたパッケージはアンインストールしても依存関係が崩れないので、不要パッケージをみつけるのに便利。
 ```
 
-### pip show: 指定パッケージの表示
 ```
 pip show requests [--verbose] # パッケージ情報の表示
 pip show  -h  # ヘルプ表示
 ```
 
-### pip check: パッケージの依存関係をチェック
+### その他pipコマンド
 ```
-pip check  # パッケージの依存関係をチェックする
+pip check  # パッケージの依存関係の確認
 ```
 
-## 補足：オフライン環境におけるパッケージインストール
+## オフライン環境におけるパッケージインストール方法
 
 ``` 
 # Step1. パッケージの取得
