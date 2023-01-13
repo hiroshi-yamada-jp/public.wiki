@@ -6,8 +6,9 @@
 
 ## pipコマンド
 
-### proxy設定:Windows環境
+### proxy設定
 
+1. Windows環境
 ```cmd
 set HTTP_PROXY=http://xxxx:8080
 set HTTPS_PROXY=http://xxxx:8080
@@ -16,9 +17,9 @@ set HTTP_PROXY=http://user:pass@xxxx:8080
 set HTTPS_PROXY=http://user:pass@xxxx:8080
 ```
 
-### proxy設定:Linux環境
+2. Linux環境
 ```bash
-# 以下を.profileまたは.bashrcに追加する
+# 以下を.profile(または.bashrc)に追加する
 PROXY="http://xxxx:8080"
 or
 PROXY="http://user:pass@xxxx:8080"
@@ -29,23 +30,22 @@ export http_proxy=$PROXY
 export https_proxy=$PROXY
 ```
 
-### pip install/uninstall/download
+### pip install/uninstall/download xxx
 ```bash
 1. パッケージのインストール・更新・再インストール
- pip install requests,numpy　# インストール
- pip install pandas==0.16.2　# バージョンを指定してインストール
+ pip install requests
+ pip install -U pip,setuptools  # 更新インストール(存在しない場合は新規インストール)
  pip install -I requests # 再インストール
- pip install -U pip,setuptools  # 更新インストール
- pip install -r requirements.txt # パッケージ一式をインストール
-1-9. パッケージをローカルの指定ディレクトリにインストール
+ pip install requests==2.28.2　# 指定バージョンのインストール
+ pip install -U 'sqlalchemy<2' # version2以下の最新版をインストール
+2. パッケージのアンインストール
+ pip uninstall -y requests　　　# パッケージのアンインストール
+3. パッケージのダウンロード
+ pip download -d <download先> <パッケージ名>
+9. パッケージをローカルの指定ディレクトリにインストール
  pip install <パッケージ名> -t <インストール先ディレクトリ>
  pip install requests -t . # カレントディレクトリにインストール
  pip install requests -t ./lib # ./libディレクトリにインストール
-2. パッケージのアンインストール
- pip uninstall -y requests　　　# パッケージのアンインストール
- pip uninstall -r requirements.txt　# パッケージ一式をアンインストール
-3. パッケージのダウンロード
- pip download -d <download先> <パッケージ名>
 ```
 
 ### pip install -r requirements.txt: パッケージ一式をインストール/アンインストール
@@ -57,12 +57,12 @@ pip freeze > requirements.txt  # requirements.txtの作成
 
 ### pip list: パッケージ一覧の表示
 ```
-pip list　# 一覧表示
+pip list　     # 一覧表示
 pip list -h　　# ヘルプ表示
 pip list -u　　# 現時点の最新バージョンパッケージの一覧表示
 pip list -o　　# 更新版があるパッケージの一覧表示
 pip list --not-required　　# 他パッケージと依存関係のないパッケージのみ表示
-※　補足：上記出力内容はアンインストールしても依存関係が崩れないので、不要パッケージをみつけるのに便利。
+※　補足：上記コマンドで出力されたパッケージはアンインストールしても依存関係が崩れないので、不要パッケージをみつけるのに便利。
 ```
 
 ### pip show: 指定パッケージの表示
