@@ -3,8 +3,8 @@
  
 ## 30番台：JavaScript/HTML/CSS/HTTP
 - JavaScript: [[30_JS_HTML_CSS_HTML]] 
-- [[30_React]] 
-- [[30_Vue3]]
+| [[30_React]] 
+| [[30_Vue3]]
  
 ## 40番台：Other Program Language
 - Rust/Go :[[40_Rust]] | [[40_Go]] ※　どちらかを少し真面目にかじるべきか？
