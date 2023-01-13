@@ -5,9 +5,6 @@
 | [コマンド](https://cocoatomo.github.io/poetry-ja/cli/)
 
 ## 参考文献
-- [パッケージ管理のPoetryの使い方](https://self-methods.com/python-poetry/)
-: 情報が整理されており、わかりやすそう
-
 - LIFE WITH PYTHON:[ライブラリ: Poetry](https://www.lifewithpython.com/2018/12/poetry.html)
 : 初心者にもわかりやすい
 
