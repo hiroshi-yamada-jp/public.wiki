@@ -9,9 +9,6 @@
 - LIFE WITH PYTHON:[ライブラリ: Poetry](https://www.lifewithpython.com/2018/12/poetry.html)
 : 初心者にもわかりやすい
 
-- Zenn:[Poetry実践入門](https://zenn.dev/t4aru/articles/fdc73127b895a5)
-: 応用的な記載が使えそう
-
 
 ## 仮想環境の構築
 
