@@ -10,7 +10,7 @@
 
 ## 初期設定
 
-### Linux環境(Ubuntu22)
+### Linux環境(Ubuntu 22.04実施例)
 Step1. poetryインストール
 
 ```bash
@@ -29,8 +29,7 @@ cd <project>
 poetry init
 ```
 
-#### Step3. 仮想環境に入り必要パッケージのインストール
-
+Step3. 仮想環境に入り必要パッケージのインストール
 ```bash
 cd <project>
 poetry shell # 仮想環境に入る
@@ -39,6 +38,28 @@ $ poetry add fastapi[all] # fastapi一式の新規追加
 $ poetry add flask # flaskの新規追加
 $ poetry update pip # pipの更新
 ```
+
+### Windows環境(Pycharm併用)
+Step1. poetryインストール:[Poetry 環境を構成する](https://pleiades.io/help/pycharm/poetry.html)
+
+```bash
+# powershellを起動し、以下を実行
+(Invoke-WebRequest -Uri https://install.python-poetry.org -UseBasicParsing).Content | py -
+$ poetry -V or poetry --version
+# パスの設定
+$Env:Path += ";C:\Users\xxxxx\AppData\Roaming\Python\Scripts"; setx PATH "$Env:Path"
+```
+
+Step2. 仮想環境構築
+pycharmで実施可能
+
+Step3. 仮想環境に入り必要パッケージのインストール
+```bash
+# Pythonパッケージの個別インストール
+$ poetry add flask # flaskの新規追加
+$ poetry update pip # pipの更新
+```
+
 
 ## コマンド
 
