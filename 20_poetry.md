@@ -2,6 +2,7 @@
 - 公式：[Doc](https://python-poetry.org/docs/)
 - 公式日本語訳:[Poetry documentation](https://cocoatomo.github.io/poetry-ja/)
 
+## 参考文献
 - [パッケージ管理のPoetryの使い方](https://self-methods.com/python-poetry/)
 : 情報が整理されており、わかりやすそう
 
