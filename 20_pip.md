@@ -58,11 +58,12 @@ pip freeze > requirements.txt  # requirements.txtの作成
 
 ### pip list/pip show: パッケージ一覧/指定パッケージの表示
 ```
-pip list　     # 一覧表示
-pip list -h　　# ヘルプ表示
-pip list -u　　# 現時点の最新バージョンパッケージの一覧表示
-pip list -o　　# 更新版があるパッケージの一覧表示
-pip list --not-required　　# 他パッケージと依存関係のないパッケージのみ表示
+pip list　           # 一覧表示
+pip list --verbose OR -v    # 一覧表示
+pip list --help OR -h　　   # ヘルプ表示
+pip list --uptodate OR -u　 # 最新バージョンのパッケージ一覧表示
+pip list --outdated OR -o   # 最新版でないパッケージ一覧表示　※　依存関係があるので、むやみに最新版にしないこと
+pip list --not-required             # 他パッケージと依存関係のないパッケージのみ表示
 ※　補足：上記コマンドで出力されたパッケージはアンインストールしても依存関係が崩れないので、不要パッケージをみつけるのに便利。
 ```
 
