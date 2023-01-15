@@ -19,7 +19,7 @@ SELECT name,count FROM default.athena_t01 WHERE name LIKE '%川%'
 ## DDL
 
 ```sql
-\CREATE DATABASE IF NOT EXISTS db;
+CREATE DATABASE IF NOT EXISTS db;
 DROP DATABASE IF EXISTS db;
 CREATE EXTERNAL TABLE IF NOT EXISTS db.msfstable (
          ID int,
