@@ -10,7 +10,7 @@
 ## DML
 
 ```sql
-< DML >
+/* DML */ 
 SELECT * FROM default.athena_t01 WHERE id > 3 and id < 10
 SELECT id,name  FROM default.athena_t01 WHERE id > 3 and id < 10
 SELECT name,count FROM default.athena_t01 WHERE name LIKE '%川%'
