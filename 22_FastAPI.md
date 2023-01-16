@@ -23,10 +23,11 @@
 : PythonのAsynchronous Server Gateway Interface(ASGI) を実装するwebサーバー
 
 ## FastAPIポイント
-- OpenAPI(SwaggerUI) により、ドキュメント性が非常に高い（※　API設計ドキュメントは、ソースにDocstringをちゃんと書けば不要）
-- OpenAPI(Swagger UI)が、そんままテストクライアントとなり、動作検証が容易
-- pydanticによりAPIパラメータの厳密な型検証が可能で、パラメータチェックの実装が最低限で済む
-- Falsk/FastAPIで作られた既存サーバ統合もある条件を満たしていれば、比較的容易に機能統合可能
+- OpenAPI (Swagger UI) により、ドキュメント性が非常に高い ※ API設計文書は、ソースにDocstringをきっちり書けばほぼ不要
+- OpenAPI (Swagger UI)が、そのままテストクライアントとなり、動作検証が容易
+- pydantic によりAPIパラメータの厳密な型検証が可能。　このため、パラメータチェックの実装が必要最低限で済む
+- 既存APIサーバ(FastAPI / Flask)もある条件を満たせしていれば、比較的容易にAPI機能統合が可能
+- 非同期型のAPI実装も比較的容易。
 - 認証系のプラグインはFlaskエコシステムのほうが豊富
 
 ## 参考記事
@@ -55,5 +56,7 @@
 <br>　動作結果：OK。　Fileアップロードの実装の参考
 
 ## Tips
-### fastAPIの一括インストール方法：　`pip install fastapi[all]`
+### fastAPIのインストール方法
+1. 一括インストール: `pip install fastapi[all]`　
+2. 公式サイトの記載: `pip install fastapi` ; `pip install "uvicorn[standard]"`
 
