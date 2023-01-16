@@ -16,17 +16,17 @@
 
 ## Starlette
 - 公式(英)：[Starlette](https://www.starlette.io/)
-<br>FastAPIの主要コンポーネント。ASGI Framework/toolkitの役目をもつ
+: FastAPIの主要コンポーネント。ASGI Framework/toolkitの役割をもつ
 
 ## Uvicorn
 - 公式(英)：[Uvicorn](https://www.uvicorn.org/)
-<br>PythonのAsynchronous Server Gateway Interface(ASGI) を実装するwebサーバー
+: PythonのAsynchronous Server Gateway Interface(ASGI) を実装するwebサーバー
 
 ## FastAPIポイント
 - OpenAPI(SwaggerUI) により、ドキュメント性が非常に高い（※　API設計ドキュメントは、ソースにDocstringをちゃんと書けば不要）
 - OpenAPI(Swagger UI)が、そんままテストクライアントとなり、動作検証が容易
 - pydanticによりAPIパラメータの厳密な型検証が可能で、パラメータチェックの実装が最低限で済む
-- Falsk/FastAPIで作られた既存サーバ統合もある条件を満たしていれば、比較的容易に機能統合可能（※性能考慮は除く)
+- Falsk/FastAPIで作られた既存サーバ統合もある条件を満たしていれば、比較的容易に機能統合可能
 - 認証系のプラグインはFlaskエコシステムのほうが豊富
 
 ## 参考記事
