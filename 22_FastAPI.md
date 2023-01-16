@@ -32,7 +32,6 @@
 
 ## 参考記事
 
-### 総合的な使い方
 - Zenn:[FastAPI入門](https://zenn.dev/sh0nk/books/537bb028709ab9): 入門本のWeb版。CRUDサンプルを含め一通りの記載が書いてある。
   - Zenn:[FastAPI を使い始める](https://buildersbox.corp-sansan.com/entry/2021/02/10/110000)
   - Zenn:[早引き FastAPI](https://zenn.dev/chanyou0311/articles/fast-api-intro): よく使うパターンがわかりやすく、参考になる
