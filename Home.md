@@ -7,9 +7,8 @@
 | [[30_Vue3]]
  
 ## 40番台：Other Program Language
-- RustGo : [[40_Rust]] ※　少し真面目にかじるべきか？
-- Go : [[40_Go]] ※　少し真面目にかじるべきか？
-- PHP: [[40_PHP]] | [[40_Laravel]] ※　Laravelは、少しかじったほうが良いかも
+- Rust/Go : [[40_Rust]] | [[40_Go]] ※　まずはどちらかを少し真面目にかじるべきかも
+- PHP: [[40_PHP]] | [[40_Laravel]] ※　Laravelは、少しかじるべきかも
 
 ## 50番台：インフラ系(OS/仮想環境/DB/WebServer)
 - Windows： [[50_WinCommand]] | [[50_WinTool]] 
