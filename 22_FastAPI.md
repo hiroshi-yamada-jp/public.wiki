@@ -45,11 +45,13 @@
 - Qiita: [FastAPI 色々なレスポンスまとめ](https://qiita.com/aKuad/items/d213dc1f7075ab2dd69a)
 <br> 動作結果：OK。　FastAPIで各種(Json/HTMLText等)のレスポンスを返す書き方の参考
 
-- (英)：[How to Save Uploaded Files in FastAPI](https://levelup.gitconnected.com/how-to-save-uploaded-files-in-fastapi-90786851f1d3)
-<br>　動作結果：OK。　Fileアップロードの実装の参考
 
 ## Tips
+
 ### fastAPIのインストール方法
 1. 一括インストール: `pip install fastapi[all]`　
 2. 公式サイトの記載: `pip install fastapi` ; `pip install "uvicorn[standard]"`
+
+### fastAPIのFileアップロードの実装方法:下記記事参照
+- (英)：[How to Save Uploaded Files in FastAPI](https://levelup.gitconnected.com/how-to-save-uploaded-files-in-fastapi-90786851f1d3)
 
