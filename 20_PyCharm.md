@@ -53,15 +53,17 @@
 
 #### Git連携手順
 1. Git初期設定: [[60_Git]]を参照
-2. GitHub(Gitlab)からクローンする
+2. PyCharmのプロキシ設定　※　必要な場合のみ実施
+3. GitHub(Gitlab)からクローンする
 ```cmd
 # Cloneしたい場所に移動(通常、PycharmプロジェクトのTopディレクトリ）し、git環境からCloneする。
 cd  C:\Users\xxxx\PycharmProjects
-git clone https://url/xxx.git
+git clone https://url/xxx.git 　　
  or
-git clone -b <branch_name> https://url/xxx.git
+git clone -b <branch_name> https://url/xxx.git　　　# 特定ブランチを利用する場合
 ```
-3. PycharmからCloneしたディレクトリを開き、動作環境を設定(git連携先の確認/Python環境など)
+
+4. PycharmからCloneしたディレクトリを開き、動作環境を設定(git連携先の確認/Python環境など)
 
 ## Tips:利用編
 
