@@ -6,60 +6,44 @@
 ## Tips:初期設定編
 
 #### 日本語化: 設定 > プラグイン　>  検索窓で'japan'を入力し、`japanease Language Pack`をインストール
-1. 設定 > プラグイン を選択し、検索窓で'japan'を入力し、`japanease Language Pack`をインストール
 
 #### Proxy設定: 設定> 外観 > システム設定 >HTTPプロキシを選択し、Proxyサーバを設定
-参考:PyCharm：[HTTP プロキシ](https://pleiades.io/help/pycharm/settings-http-proxy.html)
+- 参考:PyCharm：[HTTP プロキシ](https://pleiades.io/help/pycharm/settings-http-proxy.html)
 1. 設定> 外観 > システム設定 > HTTPプロキシ を選択
 2. Proxyサーバを設定: 例：手動プロキシー構成で設定: ```HTTP: proxy.xxx.com  PORT: 8008　プロキシなし：localhost等```
 3. 接続確認ボタンで接続確認：　接続先例 `https://pypi.org/`
 
-#### エンコードタイプ設定[設定 > エディター > ファイル・エンコーディング]
-設定方法：[ファイル・エンコード](https://pleiades.io/help/pycharm/configuring-individual-file-encoding.html)
+#### エンコードタイプ設定: 設定 > エディター > ファイル・エンコーディングで通常は`UTF-8`を設定
+- 設定方法：[ファイル・エンコード](https://pleiades.io/help/pycharm/configuring-individual-file-encoding.html)
 
-1. 設定 > エディター > ファイル・エンコーディング を選択し、設定: 通常は、`UTF-8`
+#### マウス操作でフォントサイズを変更: 設定 > エディター > 一般 >  マウスコントロール: On
 
-#### マウス操作でフォントサイズを変更[設定 > エディター > 一般 >  マウスコントロール: On]
-1. 設定 > エディター > 一般 を選択し、マウスコントロール: On
+#### 全角・半角空白文字の表示: 設定 > エディター > 外観 > 空白表示を`On`
 
-#### 全角・半角空白文字の表示[設定 > エディター > 外観 > 空白表示を`On`]
-1. 設定 > エディター > 一般 > 外観 を選択
-2. 空白表示を`On`に設定
+#### タブ入力をスペース文字に設定: 設定 > エディター > コードスタイル > Pythonを選択し、タブとインデント欄で`タブ`を選択
 
-#### タブ入力をスペース文字に設定　[設定 > エディター > コードスタイル > Python]
-1. 設定 > エディター > コードスタイル > Python を選択
-2. タブとインデント欄で`タブ`を選択
+#### 改行コード設定: 設定 > エディター> コードスタイル> 一般タブで`改行コード`を設定　※　複数OS環境ではLinux形式に統一する
 
-#### 改行コード設定[設定 > エディター> コードスタイル]　※　複数OS環境ではLinux形式に統一する
-1. 設定 > エディター > コードスタイル を選択
-2. 一般タブで`改行コード`を設定
+#### Docstring をgoogle形式に設定: 設定 > ツール > Python 統合ツールを選択し、Docstring 形式で`google`を選択
+- 関数定義でDocstringを挿入すると自動で指定形式のひな型を作成してくれる
 
-#### Docstring をgoogle形式に設定　[設定 > ツール > Python 統合ツール > Docstring 形式で`google`]
-1. 設定 > ツール > Python 統合ツールを選択
-2. Docstring 形式で`google`を選択
-3. 関数定義等のでdoc　Stringを挿入すると自動でひな型を作成してくれる
-
-#### コマンドターミナルの変更　[設定 > ツール > ターミナル >  シェルパス欄で任意のものに変更]
-1. 設定 > ツール >  ターミナルを選択
-2. シェルパス欄で任意のものに変更する
+#### コマンドターミナルの変更: 設定 > ツール > ターミナル >  シェルパス欄で任意のものに変更
 
 ## GitリポジトリからPycharmプロジェクト環境構築
-#### Git連携: 下記資料を参照
 - PyCharm公式:[Gitリポジトリをセットアップする](https://pleiades.io/help/pycharm/set-up-a-git-repository.html)
 - PyCharm公式:[GitHub でホストされているプロジェクトを管理する](https://pleiades.io/help/pycharm/manage-projects-hosted-on-github.html)
 
 #### Git連携手順
 1. Git初期設定: [[60_Git]]を参照
 2. PyCharmのプロキシ設定　※　必要な場合のみ実施
-3. GitHub(Gitlab)からクローンする
-```cmd
-# Cloneしたい場所に移動(通常、PycharmプロジェクトのTopディレクトリ）し、git環境からCloneする。
+3. GitHub(GitLab)からリポジトリを、pycharm用のディレクトリ以下にクローンする
+```
+# git Cloneしたい場所に移動(通常、PycharmプロジェクトのTopディレクトリ）し、git環境からCloneする。
 cd  C:\Users\xxxx\PycharmProjects
 git clone https://url/xxx.git 　　
  or
 git clone -b <branch_name> https://url/xxx.git　　　# 特定ブランチを利用する場合
 ```
-
 4. PycharmからCloneしたディレクトリを開き、動作環境を設定(git連携先の確認/Python環境など)
 
 ## Tips:利用編
