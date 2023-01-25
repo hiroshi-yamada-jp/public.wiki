@@ -5,10 +5,10 @@
 
 ## Tips:初期設定編
 
-#### 日本語化[設定 > プラグイン　>  検索窓で'japan'を入力
+#### 日本語化: 設定 > プラグイン　>  検索窓で'japan'を入力し、`japanease Language Pack`をインストール
 1. 設定 > プラグイン を選択し、検索窓で'japan'を入力し、`japanease Language Pack`をインストール
 
-#### Proxy設定　[設定> 外観 > システム設定 >HTTPプロキシ]
+#### Proxy設定: 設定> 外観 > システム設定 >HTTPプロキシを選択し、Proxyサーバを設定
 参考:PyCharm：[HTTP プロキシ](https://pleiades.io/help/pycharm/settings-http-proxy.html)
 1. 設定> 外観 > システム設定 > HTTPプロキシ を選択
 2. Proxyサーバを設定: 例：手動プロキシー構成で設定: ```HTTP: proxy.xxx.com  PORT: 8008　プロキシなし：localhost等```
