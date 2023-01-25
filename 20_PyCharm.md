@@ -38,7 +38,7 @@
 2. PyCharmのプロキシ設定　※　必要な場合のみ実施
 3. GitHub(GitLab)からリポジトリを、pycharm用のディレクトリ以下にクローンする
 ```
-# git Cloneしたい場所に移動(通常、PycharmプロジェクトのTopディレクトリ）し、git環境からCloneする。
+# 保管したい場所に移動(通常、PycharmプロジェクトのTopディレクトリ）し、git clone
 cd  C:\Users\xxxx\PycharmProjects
 git clone https://url/xxx.git 　　
  or
@@ -48,11 +48,10 @@ git clone -b <branch_name> https://url/xxx.git　　　# 特定ブランチを�
 
 ## Tips:利用編
 
-#### 改行コードの一括変換　[変換対象フォルダーを選択　> ファイル > ファイルプロパティ > 行セパレータ]
+#### 改行コードの一括変換: 変換対象フォルダーを選択　> ファイル > ファイルプロパティ > 行セパレータ
 1. 変換対象フォルダー（またはファイル）を選択
 2. ファイル > ファイルプロパティ > 行セパレータ　を選択
 3. 変換したい改行コードを選択すると、指定フォルダー（またはファイル）の改行コードが一括変換される
-
 
 #### poetry環境をPyCharmで利用する: 下記資料を参照
 - pycharm公式:[poetry 環境を構成する](https://pleiades.io/help/pycharm/poetry.html)
@@ -81,14 +80,12 @@ set HTTPS_PROXY=http://user:pwd@proxy.com:8080
 venv\Scripts\activate.bat
 # 3. pipコマンドを仮想環境で実行する
 pip install -r requirements.txt
-pip install fastapi[all]
+pip install -U numpy
 # 4. 仮想環境から抜け出す
 venv\Scripts\deactivate.bat
 ```
 
-## WSL2環境のPythonを使って実行　※ 有償版のみ利用可能
-
-#### WSL環境のPythonを使った実行 ※　お手軽
+## WSL2環境のPythonインタプリタを使って実行　※ 有償版のみ可能
 - 参考：公式:[WSLを使用してインタープリターを構成](https://pleiades.io/help/pycharm/using-wsl-as-a-remote-interpreter.html)
 
 <概略>
@@ -101,10 +98,10 @@ venv\Scripts\deactivate.bat
 
 2. Python仮想環境に必要パッケージをインストール
 - 方法1. PycharmのGUIで必要パッケージを追加
-- 方法2. WSLのPython仮想環境に入り、必要パッケージをコマンドで追加　※　こちらが楽で安全
+- 方法2. WSLのPython仮想環境に入り、必要パッケージをコマンドで追加　※　こちらの手順のほうが楽かも
 3. 環境構築完了後、Pychramから指定ファイルを実行する
 
-## Remote環境のPythonを使って実行　※ 有償版のみ利用可能
+## Remote環境のPythonを使って実行　※ 有償版のみ可能
 
 #### リモート環境(SSH接続したLinux等）のPythonインタプリタを使った実行
 <概略>
@@ -117,7 +114,7 @@ venv\Scripts\deactivate.bat
 <注意>
 - SSHサーバの二段階認証を使う場合は、.sshファイルを設定する
 
-### 1. リモートサーバへのSSH接続設定[ファイル > 設定 > ツール > SSH 設定]　
+### 1. リモートサーバへのSSH接続設定: ファイル > 設定 > ツール > SSH 設定
 
 1-1. SSHサーバ設定
 - 参考：[SSH構成を作成する](https://pleiades.io/help/pycharm/create-ssh-configurations.html)
@@ -169,4 +166,5 @@ venv\Scripts\deactivate.bat
 ```
 
 ## FAQ
+- None
 
