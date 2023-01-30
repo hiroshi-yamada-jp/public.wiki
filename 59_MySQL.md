@@ -77,6 +77,16 @@ mysql> show databases;
 mysql> status;
 ```
 
+### DBのテーブル削除
+```bash
+# データベースの選択
+mysql> show databases;
+mysql> use db_xxxx;
+mysql> show tables;
+mysql> drop table table_xx,table_xx2;
+mysql> show tables;
+```
+
 ### Login/exit
 ```bash
 # login
