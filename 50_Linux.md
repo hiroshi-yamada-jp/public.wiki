@@ -291,11 +291,14 @@ systemd-timesyncd.service active: yes
 ## SSH設定(Linux Server)
 - [[Ubuntu server 18.04 SSH]](http://www.yamamo10.jp/yamamoto/comp/home_server/WEB_server3/ssh/index.php)
 
-## Editor:vim/vi
-- 参考
-  - Qiita:[Vim初心者に捧ぐ実践的入門](https://qiita.com/okamos/items/c97970ab34ff55ff3167)
+## Editor:vim
+- 参考: Qiita:[Vim初心者に捧ぐ実践的入門](https://qiita.com/okamos/items/c97970ab34ff55ff3167)
 
-## Edotor:VScode (WSL2の場合)
+## Editor:nano
+- 参考:[Vimより簡単なエディタ「nano」を使ってみよう](https://news.mynavi.jp/techplus/article/liunx_win-23/)
+
+
+## Editor:VSCode (WSL2の場合)
 ```cmd
 1. VSCodeの起動
 $ code
