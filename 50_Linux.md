@@ -58,16 +58,17 @@ xxxx  --help or  -h
 
 ### ディレクトリ操作
 1. 指定ディレクトリの強制削除: $ rm -rf xxx
+1. 指定ディレクトリ以下のオーナー一括変更: $ sudo chown -R <user> <dir-name>
 
 --------------------------
 ## パッケージ管理
 - 参考:[「apt-get」はもう古い？新しい「apt」コマンドを使ったUbuntuのパッケージ管理](https://linuxfan.info/package-management-ubuntu)
 
-
 ```bash
 1. パッケージ更新確認
 # 更新可能なパッケージ一覧の表示
 sudo apt list --upgradable | grep  [xxx]
+
 # 指定パッケージの更新有無確認表示
 sudo apt list [xxxxx]
 
@@ -81,10 +82,8 @@ sudo apt update && sudo apt upgrade -y
 sudo apt autoremove
 
 4. パッケージの削除
-# パッケージの削除
 sudo apt remove パッケージ名
-# パッケージの完全削除
-sudo apt purge パッケージ名
+sudo apt purge パッケージ名         # パッケージの完全削除
 ```
 
 ## ユーザ管理
