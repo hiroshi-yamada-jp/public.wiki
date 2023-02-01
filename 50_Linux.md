@@ -92,25 +92,18 @@ sudo apt purge パッケージ名
 ### 参考
 - Qiita:[Ubuntuでユーザーの確認・追加・削除・sudoに追加](https://qiita.com/RYOSKATE/items/81b564b2ab281ec7f27d)
 
-1. 新規ユーザ作成
+
 ```bash
-$ sudo adduser <user_name>
-# 実行結果：ユーザとホームディレクトリが作成される
-```
+1. 新規ユーザ作成
+$ sudo adduser <user_name>            # 実行結果：ユーザとホームディレクトリが作成される
 
 2. 指定ユーザをsudoに追加
-```bash
 $ sudo gpasswd -a <user_name> sudo
-```
 
 3. ユーザ削除
-```bash
-$ sudo deluser --remove-home <user_name>
-# 実行結果：ユーザとホームディレクトリが削除される
-```
+$ sudo deluser --remove-home <user_name>       # 実行結果：ユーザとホームディレクトリが削除される
 
 4. ユーザのパスワード更新
-```bash
 # 自ユーザのパスワード更新
 $ passwd
 Enter new UNIX password: xxxxxx
