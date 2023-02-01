@@ -58,7 +58,7 @@ xxxx  --help or  -h
 
 ### ディレクトリ操作
 1. 指定ディレクトリの強制削除: $ rm -rf xxx
-1. 指定ディレクトリ以下のオーナー一括変更: $ sudo chown -R <user> <dir-name>
+1. 指定ディレクトリ以下のオーナー一括変更: $ sudo chown -R new-owner dir-name
 
 --------------------------
 ## パッケージ管理
