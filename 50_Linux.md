@@ -61,31 +61,26 @@ xxxx  --help or  -h
 
 --------------------------
 ## パッケージ管理
-- 便利:[「apt-get」はもう古い？新しい「apt」コマンドを使ったUbuntuのパッケージ管理](https://linuxfan.info/package-management-ubuntu)
+- 参考:[「apt-get」はもう古い？新しい「apt」コマンドを使ったUbuntuのパッケージ管理](https://linuxfan.info/package-management-ubuntu)
 
-1. パッケージ更新確認
+
 ```bash
+1. パッケージ更新確認
 # 更新可能なパッケージ一覧の表示
 sudo apt list --upgradable | grep  [xxx]
 # 指定パッケージの更新有無確認表示
 sudo apt list [xxxxx]
-```
 
 2. パッケージインストール
-```bash
 sudo apt install [xxx]
-```
 
 3. パッケージの全更新
-```bash
 # アップグレード可能な全パッケージの一括更新
 sudo apt update && sudo apt upgrade -y
 # 他パッケージ削除で不要となったパッケージを削除
 sudo apt autoremove
-```
 
 4. パッケージの削除
-```bash
 # パッケージの削除
 sudo apt remove パッケージ名
 # パッケージの完全削除
