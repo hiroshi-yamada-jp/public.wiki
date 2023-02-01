@@ -216,10 +216,17 @@ Filesystem      Size  Used Avail Use% Mounted on
 # サービス起動・再起動
 $ systemctl start xxxxx
 $ systemctl restart xxxxx
+# サービスの再読み込み
+$ systemctl reload xxxxx
 # サービス停止
 $ systemctl stop xxxxx
 # サービス状態表示
 $ systemctl status xxxxx
+
+# 現在起動しているサービスの状態確認
+$ systemctl list-units -t service | grep xxx
+# 全サービスの自動起動可否を確認
+$ systemctl list-unit-files -t service | grep xxx
 
 # サービス自動起動の設定・停止
 $ systemctl enable xxxxx
