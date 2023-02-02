@@ -1,4 +1,6 @@
 ## 参考
+
+###公式サイト
 - 英公式：[MySQL](https://dev.mysql.com/doc/refman/8.0/en/)
   - [データ型](https://dev.mysql.com/doc/refman/8.0/ja/data-types.html)
     - [データ型のストレージ要件](https://dev.mysql.com/doc/refman/8.0/ja/storage-requirements.htmlhttps://dev.mysql.com/doc/refman/8.0/ja/storage-requirements.html)
@@ -9,7 +11,10 @@
 - [MySQL 8.0 初期設定](https://qiita.com/ucan-lab/items/c80fb8a880679fa20162)
 - [Ubuntu 20.04にMySQLをインストールする方法](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-20-04-ja)
 
-### MySQL Ubuntu20.04/22.04 Install: Microsoftサイトの手順で実施可能：概要は下記参照
+### その他参考
+- [MySQLの使い方](https://www.javadrive.jp/mysql/)　: Windows利用だが、SQLコマンドの使い方は参考になる
+
+### Install MySQL @Ubuntu20.04/22.04: Microsoftサイトの手順通りで可能：概要は下記参照
 
 1. パッケージをインストールし、動作確認
 ```bash
@@ -40,7 +45,7 @@ mysql> CREATE DATABASE my_db;
 mysql> SHOW DATABASES;　　# databaseの一覧表示
 ```
 
-### MySQL Ubuntu20.04/22.04 uninstall: 下記で成功
+### Uninstall MySQL @Ubuntu20.04/22.04: 下記で成功
 ```
 sudo rm -rf /etc/mysql
 sudo rm -rf /var/lib/mysql
@@ -50,7 +55,6 @@ sudo dpkg --configure -a
 ```
 
 ## よく使うコマンド
-- [MySQLの使い方](https://www.javadrive.jp/mysql/)　: Windows利用だが、SQLコマンドの使い方は参考になる
 
 ### DB作成からユーザ登録、権限不要、状態確認
 ```bash
@@ -69,7 +73,7 @@ mysql> show grants for 'username'@'localhost';　　　        # ユーザ権限
 # 全ての権限をリロードし、設定を反映する
 mysql> flush privileges;
 
-# データベースの削除
+# データベース削除
 drop database if exists db_name;
 # データベースの表示
 mysql> show databases;
