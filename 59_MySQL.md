@@ -55,28 +55,20 @@ sudo dpkg --configure -a
 
 ## よく使うコマンド
 
-### DB作成からユーザ登録、権限不要、状態確認
+### 初期設定:DB作成～ユーザ登録、権限付与、状態確認まで
 
 ```sql
 # 新規ユーザを指定パスワードで登録(%はワイルドカード) パスワードは8文字以上のある程度複雑な文字列
-mysql> create user 'username'@'localhost' identified by 'password'; # localhostのusername
-mysql> create user 'username'@'%' identified by 'password'; 　　　　# localhost以外のusername
-
-# 新規データベースの作成
-mysql> create database db_name
-mysql> create database if not exists db_name character set utf8;
-
+mysql> create user 'username'@'localhost' identified by 'password'; # localhostのみ利用可能なユーザ
+mysql> create user 'username'@'%' identified by 'password'; 　　　　# localhost以外でも利用可能なユーザ
+mysql> create database if not exists db_name character set utf8;    # 新規データベースの作成
 # 登録ユーザに指定データベースへの権限設定
-mysql> grant all on db_name.* to 'username'@'localhost';  # localhostのusername
-mysql> grant all on db_name.* to 'username'@'%';           # localhost以外のusername
+mysql> grant all on db_name.* to 'username'@'localhost';  # localhostのみ利用可能なユーザ
+mysql> grant all on db_name.* to 'username'@'%';           # localhost以外でも利用可能なユーザ
 mysql> show grants for 'username'@'localhost';　　　        # ユーザ権限の確認
-# 全ての権限をリロードし、設定を反映する
-mysql> flush privileges;
-
-# データベースの表示
-mysql> show databases;
-# データベースの状態確認
-mysql> status;
+mysql> flush privileges;        # 全ての権限をリロードし、設定を反映する
+mysql> show databases;      # データベースの表示
+mysql> status;   # データベースの状態確認
 ```
 
 ### データベース操作
