@@ -1,6 +1,5 @@
-## 参考
+## 参考文献
 
-### 公式サイト
 - 英公式：[MySQL](https://dev.mysql.com/doc/refman/8.0/en/)
   - [データ型](https://dev.mysql.com/doc/refman/8.0/ja/data-types.html)
     - [データ型のストレージ要件](https://dev.mysql.com/doc/refman/8.0/ja/storage-requirements.htmlhttps://dev.mysql.com/doc/refman/8.0/ja/storage-requirements.html)
@@ -57,7 +56,8 @@ sudo dpkg --configure -a
 ## よく使うコマンド
 
 ### DB作成からユーザ登録、権限不要、状態確認
-```bash
+
+```sql
 # 新規ユーザを指定パスワードで登録(%はワイルドカード) パスワードは8文字以上のある程度複雑な文字列
 mysql> create user 'username'@'localhost' identified by 'password'; # localhostのusername
 mysql> create user 'username'@'%' identified by 'password'; 　　　　# localhost以外のusername
@@ -73,36 +73,52 @@ mysql> show grants for 'username'@'localhost';　　　        # ユーザ権限
 # 全ての権限をリロードし、設定を反映する
 mysql> flush privileges;
 
-# データベース削除
-drop database if exists db_name;
 # データベースの表示
 mysql> show databases;
 # データベースの状態確認
 mysql> status;
 ```
 
-### DBのテーブル削除
-```bash
-# データベースの選択
+### データベース操作
+
+```sql
+# データベース一覧表示
 mysql> show databases;
+# データベースの新規作成
+mysql> create database db_name;
+mysql> create database if not exists db_name character set utf8;
+# データベースの削除
+mysql> drop database db_name;
+mysql> drop database if exists db_name;
+# 利用するデータベースの選択
 mysql> use db_xxxx;
+```
+
+### テーブル操作
+```bash
+mysql> use db_xxxx;
+# テーブル一覧表示
 mysql> show tables;
+# テーブル構造の表示
+mysql> desc table_xx;
+# テーブルの中身表示
+mysql> select * from table_xx;
+# テーブルの削除
 mysql> drop table table_xx,table_xx2;
-mysql> show tables;
 ```
 
 ### Login/exit
 ```bash
 # login
 $ sudo mysql -u root -p # rootの場合
-$sudo mysql -u username -p # その他のユーザの場青
+$ sudo mysql -u username -p # その他のユーザの場青
 Enter password:xxxxxx
-mysql>
 # 終了
 mysql> quit / exit
 ```
 
 ### timezoneの設定
+
 ```
 # linux
 $ /usr/bin/mysql_tzinfo_to_sql /usr/share/zoneinfo > ~/timezone.sql
