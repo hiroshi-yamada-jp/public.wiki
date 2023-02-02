@@ -1,17 +1,17 @@
 ## 参考
 
-###公式サイト
+### 公式サイト
 - 英公式：[MySQL](https://dev.mysql.com/doc/refman/8.0/en/)
   - [データ型](https://dev.mysql.com/doc/refman/8.0/ja/data-types.html)
     - [データ型のストレージ要件](https://dev.mysql.com/doc/refman/8.0/ja/storage-requirements.htmlhttps://dev.mysql.com/doc/refman/8.0/ja/storage-requirements.html)
 
-### Setup参考
+### Setup
 - Microsoft:[Linux 用 Windows サブシステム上のデータベースの概要](https://learn.microsoft.com/ja-jp/windows/wsl/tutorials/wsl-database)
 : WSLへの各DBセットアップ方法
 - [MySQL 8.0 初期設定](https://qiita.com/ucan-lab/items/c80fb8a880679fa20162)
 - [Ubuntu 20.04にMySQLをインストールする方法](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-20-04-ja)
 
-### その他参考
+### その他
 - [MySQLの使い方](https://www.javadrive.jp/mysql/)　: Windows利用だが、SQLコマンドの使い方は参考になる
 
 ### Install MySQL @Ubuntu20.04/22.04: Microsoftサイトの手順通りで可能：概要は下記参照
