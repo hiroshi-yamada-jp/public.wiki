@@ -1,11 +1,15 @@
-## 公式サイト
+## 参考文献
 
 ### Redis
-- [Redis](https://redis.io/)
+- 公式サイト:[Redis](https://redis.io/)
+| [DOCS](https://redis.io/docs/)
+| [COMMAND](https://redis.io/commands/)
+
+- [redisドキュメント日本語訳](http://redis.shibu.jp/index.html)
+| [コマンドリファレンス](http://redis.shibu.jp/commandreference/index.html)
 
 ### MongoDB
-- [MongoDB](https://www.mongodb.com/)
-
+- 公式サイト:[MongoDB](https://www.mongodb.com/)
 
 ## Install
 
