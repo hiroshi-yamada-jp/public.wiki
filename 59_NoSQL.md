@@ -20,6 +20,11 @@ $ redis-server --version
 # サービスを起動し状態確認
 $ sudo service redis-server restart     # start/stop/restartが利用可能
 $ sudo service redis-server status
+
+# redis-cliw起動し、動作確認
+$ redis-cli
+127.0.0.1:6379> ping
+PONG
 ```
 
 
