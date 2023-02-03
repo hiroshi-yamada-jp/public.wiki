@@ -18,8 +18,8 @@ $ sudo apt update && sudo apt -y install redis-server
 $ redis-server --version
 
 # サービスを起動し状態確認
-$ sudo service redis-server start     # start/stop/restartが利用可能
-$ sudo service mysql status
+$ sudo service redis-server restart     # start/stop/restartが利用可能
+$ sudo service redis-server status
 ```
 
 
