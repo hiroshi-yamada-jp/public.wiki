@@ -14,7 +14,8 @@
 
 1. パッケージをインストールし、動作確認
 ```bash
-$ sudo apt update && sudo apt -y install redis-server
+$ sudo apt update
+$ sudo apt -y install redis-server
 $ redis-server --version
 
 # サービスを起動しサービス起動状態を確認
