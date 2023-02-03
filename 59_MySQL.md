@@ -28,7 +28,7 @@ $ sudo service mysql status
 $ sudo mysql
 ```
 
-2.　mysql起動し、新規ユーザを作成し、権限を付与
+2.　DB起動後に新規ユーザを作成し、権限を付与
 ```bash
 $ sudo mysql 
 # localhostのusernameを新規作成 パスワードは8文字以上のある程度複雑な文字列
