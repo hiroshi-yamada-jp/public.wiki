@@ -295,7 +295,8 @@ $ code <file>
 ```
 
 ## FAQ
-### `gpg: no valid OpenPGP data found`でパッケージがインストールできない場合の対応
+
+#### `gpg: no valid OpenPGP data found`でパッケージがインストールできない場合の対応
 Ans. 以下を試す
 ```
 # エラーが発生するケース
