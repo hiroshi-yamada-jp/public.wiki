@@ -14,7 +14,8 @@
 - Docker：[[52_Docker]] | [[52_DockerSetup]]  |
 - Cloud/仮想環境：[[53_AWS]] | [[53_Azure]] | [[53_GCP]] 
 - WebServer: [[57_nginx]] |
-- DB/SQL：[[58_SQL]] |  [[59_MySQL]] | [[59_PostgreSQL]]| [[59_NoSQL]]
+- DB/SQL：[[58_SQL]] |  [[59_MySQL]] | [[59_PostgreSQL]]| [[59_NoSQL]] | [[59_DB_Setup]] 
+
 
 
 ## 60番台：開発ツール/一般ツール
