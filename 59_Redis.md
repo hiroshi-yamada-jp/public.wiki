@@ -3,7 +3,7 @@
 | [DOCS](https://redis.io/docs/)
 | [COMMAND](https://redis.io/commands/)
 
-##　参考文献
+## 参考文献
 - [redisドキュメント日本語訳](http://redis.shibu.jp/index.html)
 | [コマンドリファレンス](http://redis.shibu.jp/commandreference)
 
