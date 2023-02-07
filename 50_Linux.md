@@ -294,3 +294,13 @@ $ code
 $ code <file>
 ```
 
+## FAQ
+### `gpg: no valid OpenPGP data found`でパッケージがインストールできない場合の対応
+Ans. 以下を試す
+```
+# エラーが発生するケース
+$ wget -O - https://debian.neo4j.com/neotechnology.gpg.key | sudo apt-key add -
+# 対応策: wget に--no-check-certificate を追加する
+$ wget --no-check-certificate -O  - https://debian.neo4j.com/neotechnology.gpg.key | sudo apt-key add -
+```
+
