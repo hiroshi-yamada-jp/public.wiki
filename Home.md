@@ -3,7 +3,7 @@
  
 ## 30番台：JavaScript/HTML/CSS/HTTP
 - JavaScript: [[30_JS_HTML_CSS]] | [[30_React]] | [[30_Vue3]] |
-- ServerSide: [[31_Express]] 
+- Backend: [[31_Express]] 
  
 ## 40番台：Other Program Language
 - Rust/Go : [[40_Rust]] | [[40_Go]] ※　まずはどちらかを少し真面目にかじるべきかも
