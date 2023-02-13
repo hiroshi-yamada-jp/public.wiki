@@ -30,7 +30,7 @@
 ## ライブラリ
 - 一般: [[21_MySelection]]
 - GUI： [[21_Streamlit]] |[[21_PyWebIO]] | [[21_PySimpleGUI]] | [[21_Pyscript]] 
-- DB CRUD： [[21_sqlalchemy]] | [[21_peewee]]
+- DB CRUD： [[21_sqlalchemy]] | [[21_peewee]]| [[21_sqlmodel]]
 - データ分析/グラフ： [[21_Pandas]] | [[21_DataScience]] | [[21_Graph]] 
 - 機械学習/DP：[[21_Scikitlearn]] | [[21_Kears_TesorFlow]]
 - AutoML：[[21_AutoML ]]
