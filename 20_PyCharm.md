@@ -29,22 +29,22 @@
 
 #### コマンドターミナルの変更: 設定 > ツール > ターミナル >  シェルパス欄で任意のものに変更
 
-## GitリポジトリからPycharmプロジェクト環境構築
+## GitリポジトリからPycharmプロジェクト環境の構築
 - PyCharm公式:[Gitリポジトリをセットアップする](https://pleiades.io/help/pycharm/set-up-a-git-repository.html)
 - PyCharm公式:[GitHub でホストされているプロジェクトを管理する](https://pleiades.io/help/pycharm/manage-projects-hosted-on-github.html)
 
 #### Git連携手順
 1. Git初期設定: [[60_Git]]を参照
 2. PyCharmのプロキシ設定　※　必要な場合のみ実施
-3. GitHub(GitLab)からリポジトリを、pycharm用のディレクトリ以下にクローンする
+3. GitHub(GitLab)からリポジトリを、pycharmプロジェクトのTopディレクトリ以下にクローンする
 ```
-# 保管したい場所に移動(通常、PycharmプロジェクトのTopディレクトリ）し、git clone
+# 保管場所に移動(通常、PycharmプロジェクトのTopディレクトリ以下）し、git clone
 cd  C:\Users\xxxx\PycharmProjects
 git clone https://url/xxx.git 　　
  or
 git clone -b <branch_name> https://url/xxx.git　　　# 特定ブランチを利用する場合
 ```
-4. PycharmからCloneしたディレクトリを開き、動作環境を設定(git連携先の確認/Python環境など)
+4. PycharmからCloneしたディレクトリを開き、動作環境を設定する(git連携先の確認/Python環境など)
 
 ## Tips:利用編
 
