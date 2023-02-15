@@ -85,6 +85,13 @@ pip install -U numpy
 venv\Scripts\deactivate.bat
 ```
 
+#### Pycharmで相対インポートを使うとワーニングがでる。回避のため、絶対パス指定を行うとpycharmでエラーと認識される（実際には実行可能)
+- 問題の参考:[relative imports of a subfolder package from a non-package script are not recognized by PyCharm](https://youtrack.jetbrains.com/issue/PY-30044)
+- Ans1: 実行するソースのTopディレクトリをソースルートとしてマーキングする（指定フォルダーを選択し、右クリックでディレクトリをマーキング）
+これにより上位からの絶対パス指定のimport文がpycharmでエラー認識されなくなる
+- Ans2: Pychramのワーニングを無視する。
+
+
 ## WSL2環境のPythonインタプリタを使って実行　※ 有償版のみ可能
 - 参考：公式:[WSLを使用してインタープリターを構成](https://pleiades.io/help/pycharm/using-wsl-as-a-remote-interpreter.html)
 
@@ -158,12 +165,4 @@ venv\Scripts\deactivate.bat
   1. アップロード対象のファイルまたは、ディレクトリを選択し、右クリックする
   2. 次に、デプロイ > アップロード を選択する。
   3. 次に、アップロード先のメニューが表示されるので、アップロード先のサーバを選択する
-
-
-## FAQ
-
-#### Q. Pycharmで相対インポートを使うとワーニングがでるが、回避すると動作しなくなる
-- 参考:[relative imports of a subfolder package from a non-package script are not recognized by PyCharm](https://youtrack.jetbrains.com/issue/PY-30044)
-- Ans1: PychramのソースのTopディレクトリをソースルートとしてマーキングすると、上位からの絶対パス指定のimport文pycharmのエラー表示がなくなり、相対インポートを使う必要がなくなる。
-- Ans2: Pychramのワーニングを無視して、相対importを使う
 
