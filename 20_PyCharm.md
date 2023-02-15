@@ -161,5 +161,9 @@ venv\Scripts\deactivate.bat
 
 
 ## FAQ
-- None
+
+#### Q. Pycharmで相対インポートを使うとワーニングがでるが、回避すると動作しなくなる
+- 参考:[relative imports of a subfolder package from a non-package script are not recognized by PyCharm](https://youtrack.jetbrains.com/issue/PY-30044)
+- Ans1: PychramのソースのTopディレクトリをソースルートとしてマーキングすると、上位からのimportでエラー表示がなくなり、相対インポートを使う必要がなくなる。
+- Ans2: Pychramのワーニングを無視して、相対importを使う
 
