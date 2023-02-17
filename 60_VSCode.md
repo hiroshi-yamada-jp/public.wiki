@@ -9,8 +9,6 @@
 
 ## 参考情報
 - Qiita: [VSCode に必ず入れておきたい拡張機能](https://qiita.com/ucan-lab/items/e85931bf8276da43cc97)
-- [Visual Studio CodeでProxy(認証あり)を設定する方法](https://yun-craft.com/software-crafts/vscode/02)
-
 
 ## セットアップ
 
