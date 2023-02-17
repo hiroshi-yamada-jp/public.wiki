@@ -19,7 +19,9 @@
 
 ### Express公式:[TOP](https://expressjs.com)
 
-### 一般:とほほのWWW入門
+### 一般サイト
+
+#### とほほのWWW入門
 - :[Top](https://www.tohoho-web.com/www.htm)
 | [HTML](https://www.tohoho-web.com/html/index.htm)
 | [Bootstrap 5](https://www.tohoho-web.com/bootstrap5/index.html)
@@ -29,8 +31,7 @@
 | [Vue.js](https://www.tohoho-web.com/ex/vuejs.html)
 | [React](https://www.tohoho-web.com/ex/react.html)
 
-### その他
-- [HTMLクイックリファレンス](http://www.htmq.com/) : HTML/CSS総合サイト
+#### [HTMLクイックリファレンス](http://www.htmq.com/) : HTML/CSS総合サイト
 
 ## FAQ / Tips
 ### Q. JavaScriptフレームワークは、何を習得すべき？
