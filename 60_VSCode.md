@@ -8,8 +8,6 @@
   - Dockerコンテナーの利用方法:[VisualStudioCodeを使用してDockerコンテナーを開発環境として使用する](https://docs.microsoft.com/ja-jp/learn/modules/use-docker-container-dev-env-vs-code/)
 
 ## 参考情報
-
-- Qiita: [Visual Studio Code(VSCode)の初期設定](https://qiita.com/ucan-lab/items/daba38a597ab9c982de2)
 - Qiita: [VSCode に必ず入れておきたい拡張機能](https://qiita.com/ucan-lab/items/e85931bf8276da43cc97)
 - [Visual Studio CodeでProxy(認証あり)を設定する方法](https://yun-craft.com/software-crafts/vscode/02)
 
