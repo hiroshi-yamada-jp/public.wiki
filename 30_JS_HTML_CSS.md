@@ -1,6 +1,6 @@
-## 公式サイト
+## 参考
 
-### MDN
+### MDN公式サイト
 - [TOP](https://developer.mozilla.org/ja/)
 | [HTML](https://developer.mozilla.org/ja/docs/Web/HTML)
 | [CSS](https://developer.mozilla.org/ja/docs/Web/CSS)
@@ -9,17 +9,15 @@
 | [HTTP](https://developer.mozilla.org/ja/docs/Web/HTTP)
 | [HTTP response code](https://developer.mozilla.org/ja/docs/Web/HTTP/Status)
 
-### Bootstrap
-- Bootstrap公式:[TOP](https://getbootstrap.jp/)
+### Bootstrap公式サイト
+- [TOP](https://getbootstrap.jp/)
  | [Documents](https://getbootstrap.jp/docs/5.0/getting-started/introduction/)
  | [Examples](https://getbootstrap.jp/docs/5.0/examples/) 
-- BootstrapVue公式:[TOP](https://bootstrap-vue.org/)
-- React Bootstrap公式:[TOP](https://react-bootstrap.github.io/)
+ | [BootstrapVue](https://bootstrap-vue.org/)
+ | [React Bootstrap](https://react-bootstrap.github.io/)
 
-## 一般サイト
-
-#### とほほのWWW入門
-- とほほのWWW入門:[Top](https://www.tohoho-web.com/www.htm)
+### 一般:とほほのWWW入門
+- :[Top](https://www.tohoho-web.com/www.htm)
 | [HTML](https://www.tohoho-web.com/html/index.htm)
 | [Bootstrap 5](https://www.tohoho-web.com/bootstrap5/index.html)
 | [JSON](https://www.tohoho-web.com/ex/json.html)
