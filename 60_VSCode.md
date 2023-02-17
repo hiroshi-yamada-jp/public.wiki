@@ -7,9 +7,6 @@
 - [Microsoft-Learn](https://docs.microsoft.com/ja-jp/learn/)
   - Dockerコンテナーの利用方法:[VisualStudioCodeを使用してDockerコンテナーを開発環境として使用する](https://docs.microsoft.com/ja-jp/learn/modules/use-docker-container-dev-env-vs-code/)
 
-## 参考情報
-- Qiita: [VSCode に必ず入れておきたい拡張機能](https://qiita.com/ucan-lab/items/e85931bf8276da43cc97)
-
 ## セットアップ
 
 ### 日本語化
