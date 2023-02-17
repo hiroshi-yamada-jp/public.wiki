@@ -49,8 +49,11 @@ xxxx  --help or  -h
 ```
 
 ### sudoコマンド
--[【 sudo 】コマンド――スーパーユーザー（rootユーザー）の権限でコマンドを実行する](https://atmarkit.itmedia.co.jp/ait/articles/1611/28/news036.html)
-- sudo -E: 現在の環境変数を保持してコマンドを実行: sudo-E pip install xxx
+- 参考: [【 sudo 】コマンド――スーパーユーザー（rootユーザー）の権限でコマンドを実行する](https://atmarkit.itmedia.co.jp/ait/articles/1611/28/news036.html)
+```bash
+# sudo -E xxxx: 現在の環境変数を保持してコマンドを実行
+$ sudo-E pip install xxx
+```
 
 ### passwd: passwordを変更する
 
