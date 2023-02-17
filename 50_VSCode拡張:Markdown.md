@@ -1,5 +1,3 @@
-# VSCode拡張機能
-
 ### Markdown拡張
 - [Markdown Extension Pack](https://marketplace.visualstudio.com/items?itemName=bat67.markdown-extension-pack)
 ：下記パッケージ（一部省略）が一括インストールされ便利
