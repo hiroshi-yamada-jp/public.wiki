@@ -20,10 +20,9 @@
 
 ### Markdown拡張:[[50_VSCode拡張:Markdown]]
 
-### JavaScript拡張
-<参考記事>
-- []()
-- []()
+### Python拡張:[[50_VSCode拡張:Python]]　※　pycharmを使ったほうが便利
+
+### JavaScript拡張:[[50_VSCode拡張:JavaScript]]
 
 ## Tips
 
