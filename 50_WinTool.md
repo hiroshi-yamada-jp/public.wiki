@@ -1,5 +1,5 @@
-## ファイル比較:[[WinMerge 日本語版]](https://winmergejp.bitbucket.io/)
+### ファイル比較:[[WinMerge 日本語版]](https://winmergejp.bitbucket.io/)
 - 参考:[[ファイルの比較もできる「Winmerge」の使い方]](https://hep.eiz.jp/winmerge/)
 
-## BinaryEditor
+### BinaryEditor
 -参考:[[Windows10 でも使えるフリーソフトのシンプルなバイナリエディタ2種「Stirling」「Bz」]](https://helpsupport.blog.fc2.com/blog-entry-47.html)
