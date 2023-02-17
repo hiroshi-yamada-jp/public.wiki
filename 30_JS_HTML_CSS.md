@@ -18,7 +18,7 @@
 
 ## 一般サイト
 
-### とほほのWWW入門
+#### とほほのWWW入門
 - とほほのWWW入門:[Top](https://www.tohoho-web.com/www.htm)
 | [HTML](https://www.tohoho-web.com/html/index.htm)
 | [Bootstrap 5](https://www.tohoho-web.com/bootstrap5/index.html)
