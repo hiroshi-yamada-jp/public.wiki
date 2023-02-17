@@ -39,9 +39,9 @@
 
 ## FAQ / Tips
 ### Q. JavaScriptフレームワークは、何を習得すべき？
-1. React + Next.js: フロントエンド
-2. Vue.js + Nuxt.js: フロントエンド
-3. Node.js + (Express.js or Koa.js )??? : バックエンド
+1. React + Next.js
+2. Vue.js + Nuxt.js
+3. Node.js + Express.js : バックエンド
 
 - [【2022年最新】JavaScriptフレームワーク・ライブラリのトレンド7選！それぞれの特徴を徹底比較](https://www.webstaff.jp/guide/trend/javascript%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%AF%E3%83%BC%E3%82%AF/)
 - [2022年に使いたいJavaScriptフレームワーク・完全ガイド](https://appmaster.io/ja/blog/2022nian-nishi-itaijavascripthuremuwakuwan-quan-gaido)
