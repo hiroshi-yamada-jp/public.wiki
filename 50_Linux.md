@@ -160,9 +160,8 @@ Filesystem      Size  Used Avail Use% Mounted on
 ```
 
 ### システム管理・サービス状態確認: systemctl
-- 参考: 
-  - Qiita:[systemctl コマンド](https://qiita.com/sinsengumi/items/24d726ec6c761fc75cc9)
-  - [systemdとsystemctlコマンド：サービスの自動起動、停止、再起動](https://office54.net/iot/linux/linux-systemd-systemctl)
+- 参考: Qiita:[systemctl コマンド](https://qiita.com/sinsengumi/items/24d726ec6c761fc75cc9)
+- 参考: [systemdとsystemctlコマンド：サービスの自動起動、停止、再起動](https://office54.net/iot/linux/linux-systemd-systemctl)
 
 ```bash
 # サービス起動・再起動
