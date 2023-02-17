@@ -1,13 +1,11 @@
 ## 参考
 - 公式：[[Visual Studio Code]](https://azure.microsoft.com/ja-jp/products/visual-studio-code/)
   - WSL利用:[WSLサブシステムでVSCodeの使用を開始する](https://docs.microsoft.com/ja-jp/windows/wsl/tutorials/wsl-vscode)
-
 - [Microsoft-Learn](https://docs.microsoft.com/ja-jp/learn/)
-  - Dockerコンテナーの利用方法:[VisualStudioCodeを使用してDockerコンテナーを開発環境として使用する](https://docs.microsoft.com/ja-jp/learn/modules/use-docker-container-dev-env-vs-code/)
 
 ## 拡張機能
 
-#### 日本語化:Japanese Language Pack for Visual Studio Codeをインストール
+#### Japanese Language Pack for Visual Studio Code:日本語化
 
 #### Remote-WSL:VSCodeからWSL2にDockerなしで接続
 - 参考：[WSL2+Docker+VSCodeの開発環境構築とPythonでWebアプリを試すまで](https://zenn.dev/kcabo/articles/c4f9b7fecc503a)
@@ -20,7 +18,7 @@
 
 #### Markdown拡張:[[50_VSCode拡張:Markdown]]
 
-#### Python拡張:[[50_VSCode拡張:Python]]　※　pycharmを使ったほうが便利
+#### Python拡張:[[50_VSCode拡張:Python]]　※　pycharmを使ったほうが開発効率が良い
 
 #### JavaScript拡張:[[50_VSCode拡張:JavaScript]]
 
