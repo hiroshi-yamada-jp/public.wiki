@@ -176,7 +176,7 @@ Mem:           24Gi        94Mi        24Gi       0.0Ki       109Mi        24Gi
 Swap:         7.0Gi          0B       7.0Gi
 ```
 
-- CPUコア数: `cat /proc/cpuinfo`
+- CPU詳細情報(コア数): `cat /proc/cpuinfo`
 
 - ディスク利用状況 `df -h`
 ```bash
