@@ -44,15 +44,11 @@
     "http.proxy": "http://user:passwd@proxyserver:8080"
 ```
 
-### [Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer)
-: yaml形式のOpenAPIの表示ツール
-
-<利用方法>
+### Swagger Viewer: OpenAPIファイルの表示
 1. VSCodeにSwagger Viewerアドオンを追加し、VSCodeを再起動
 2. yamlファイルをSwagger Viewerで表示: 表示 > コマンドパレットを開き、"Preview Swagger"を入力
 
-### [YAML to JSON](https://marketplace.visualstudio.com/items?itemName=ahebrank.yaml2json)
-: YAML⇔JSON形式への相互変換を可能とするプラグイン
+### YAML to JSON: YAML⇔JSON形式への相互変換
 
 ## JavaScript関連の拡張
 <参考記事>
