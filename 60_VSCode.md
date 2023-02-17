@@ -45,7 +45,7 @@
 2. WSLを起動し、WSL側で`code .`コマンドを入力すると、VSCodeが起動されるので、任意ファイルの作成・編集を行う
 ※　Windows上で直接WSL上のファイルを選択し、VSCodeで作成・編集を行うことも可能
 
-### Markdown PDFがProxy要因（chroniumダウンロードエラー）で正常動作しない場合の対応
+#### Markdown PDFがProxy要因（chroniumダウンロードエラー）で正常動作しない場合の対応
 1. setting.jsonを開き、proxy設定を追加
 ```
     "http.proxy": "http://user:passwd@proxyserver:8080"
