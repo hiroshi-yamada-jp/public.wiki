@@ -1,7 +1,6 @@
 ## 参考
 
-### MDN公式
-- [TOP](https://developer.mozilla.org/ja/)
+### MDN公式: [TOP](https://developer.mozilla.org/ja/)
 | [HTML](https://developer.mozilla.org/ja/docs/Web/HTML)
 | [CSS](https://developer.mozilla.org/ja/docs/Web/CSS)
 | [JavaScript](https://developer.mozilla.org/ja/docs/Web/JavaScript)
