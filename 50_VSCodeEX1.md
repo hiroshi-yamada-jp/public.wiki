@@ -2,7 +2,7 @@
 
 ### Markdown拡張
 - [Markdown Extension Pack](https://marketplace.visualstudio.com/items?itemName=bat67.markdown-extension-pack)
-：評価：★★★　必須。下記パッケージ（一部省略）が一括インストールされ便利
+：下記パッケージ（一部省略）が一括インストールされ便利
   - Markdown All in One:All you need for Markdown (keyboard shortcuts, table of contents, auto preview and more)
   - markdownlint:  Markdown/CommonMark linting and style checking
   - Markdown PDF: Convert Markdown file to pdf, html, png or jpeg file.
@@ -52,14 +52,14 @@ puppeteer:
 -------------------------
 
 ### [Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer)
-yaml形式で記述されたOpenAPIをSwagger形式で表示するツール
+: yaml形式のOpenAPIの表示ツール
 
 <利用方法>
 1. VSCodeにSwagger Viewerアドオンを追加し、VSCodeを再起動
 2. yamlファイルをSwagger Viewerで表示: 表示 > コマンドパレットを開き、"Preview Swagger"を入力
 
 ## [YAML to JSON](https://marketplace.visualstudio.com/items?itemName=ahebrank.yaml2json)
-YAML⇔JSON形式への相互変換を可能とするプラグイン
+: YAML⇔JSON形式への相互変換を可能とするプラグイン
 
 
 
