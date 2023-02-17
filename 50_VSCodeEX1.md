@@ -1,6 +1,6 @@
 # VSCode拡張機能
 
-## Markdown拡張
+### Markdown拡張
 - [Markdown Extension Pack](https://marketplace.visualstudio.com/items?itemName=bat67.markdown-extension-pack)
 ：評価：★★★　必須。下記パッケージ（一部省略）が一括インストールされ便利
   - Markdown All in One:All you need for Markdown (keyboard shortcuts, table of contents, auto preview and more)
@@ -12,7 +12,7 @@
   - Markdown Emoji: Adds :emoji: syntax support to VS Code's built-in Markdown preview.
   - Markdown Checkboxes - Adds support for Github's - [ ] and - [x] checkbox syntax to VS Code's built-in markdown preview.
 
-## PlantUML（Markdown拡張)
+### PlantUML（Markdown拡張)
 UML各種記法をテキストベースで記述可能。表示結果をHTML/PDF等に出力も可能
 - UML:シーケンス図、状態遷移図、ユースケース図、クラス図、アクティビティ図、コンポーネント図等
 - ファイル形式：JSON、YAML等
@@ -51,18 +51,12 @@ puppeteer:
 
 -------------------------
 
-## [Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer)
+### [Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer)
 yaml形式で記述されたOpenAPIをSwagger形式で表示するツール
 
-<参考情報>
-- Zenn: [VSCodeでSwaggerViewerを導入する](https://zenn.dev/nekoniki/articles/acd946cc349d1e)
-- Zenn: [VScodeでOpenAPIを書くために便利なプラグイン一覧](https://zenn.dev/s_t_pool/articles/954dfe51b950c18d08e9)
-
-#### 利用方法
+<利用方法>
 1. VSCodeにSwagger Viewerアドオンを追加し、VSCodeを再起動
-2. yamlファイルをSwagger Viewerで表示
-    - 表示 > コマンドパレットを開き、"Preview Swagger"を入力または、ショートカットキー(Shift＋Alt+P)でも実行可能
-
+2. yamlファイルをSwagger Viewerで表示: 表示 > コマンドパレットを開き、"Preview Swagger"を入力
 
 ## [YAML to JSON](https://marketplace.visualstudio.com/items?itemName=ahebrank.yaml2json)
 YAML⇔JSON形式への相互変換を可能とするプラグイン
