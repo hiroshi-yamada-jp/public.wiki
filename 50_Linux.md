@@ -21,7 +21,7 @@ $ sudo apt update && sudo apt upgrade -y
 # 3. ロケール確認・更新
 $ locale
 LANG=C.UTF-8
-# WSLウインドウの利用フォントをMSゴシックに変更
+# WSL環境の場合、WSLコマンドウインドウの利用フォントをMSゴシックに変更する
 # 日本語環境を追加し、ロケール変更後に、再起動する
 $ sudo apt install -y language-pack-ja
 $ sudo update-locale LANG=ja_JP.UTF8
