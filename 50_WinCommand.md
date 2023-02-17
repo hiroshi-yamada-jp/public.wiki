@@ -6,25 +6,25 @@
 
 ## Tips
 
-### Proxy環境変数の設定
+#### Proxy環境変数の設定
 ```cmd
 set HTTP_PROXY=proxy.xxx.com:8080
 set HTTPS_PROXY=proxy.xxx.com:8080
 ```
 
-### 文字化け対策のエンコード設定: chcp xxx   
+#### 文字化け対策のエンコード設定: chcp xxx   
 ```cmd
 chcp 65001  // UTF8 表示モードに変更
 chcp 932    //  Shift-JIS 表示モードに戻す
 ```
 
-### ドライブの変更
+#### ドライブの変更
 ```cmd
 cd /d d:¥www  //  Dドライブの\wwwに変更する
 d:            // Dドライブに変更する
 ```
 
-### フォルダ構造の図式表示: tree xxx
+#### フォルダ構造の図式表示: tree xxx
 ```cmd
 形式：tree[/A] [/F] [<directory>]
 tree <directory>
