@@ -47,5 +47,14 @@ puppeteer:
 @import "xxx_style.less"
 </pre>
 
+## Tips
+
+#### Markdown PDFがProxy要因（chroniumダウンロードエラー）で正常動作しない場合の対応
+1. setting.jsonを開き、proxy設定を追加
+```
+    "http.proxy": "http://user:passwd@proxyserver:8080"
+```
+
+
 
 
