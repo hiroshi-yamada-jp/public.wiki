@@ -12,11 +12,6 @@
 ### Remote-WSL:VSCodeからWSL2にDockerなしで接続
 - 参考：[WSL2+Docker+VSCodeの開発環境構築とPythonでWebアプリを試すまで](https://zenn.dev/kcabo/articles/c4f9b7fecc503a)
 
-### Remote WSL: WSL上のファイルをVSCodeで操作
-1. Remote WSL 拡張機能をインストール
-2. WSLを起動し、WSL側で`code .`コマンドを入力すると、VSCodeが起動されるので、任意ファイルの作成・編集を行う
-※　Windows上で直接WSL上のファイルを選択し、VSCodeで作成・編集を行うことも可能
-
 ### Swagger Viewer: OpenAPIファイルの表示
 1. VSCodeにSwagger Viewerアドオンを追加し、VSCodeを再起動
 2. yamlファイルをSwagger Viewerで表示: 表示 > コマンドパレットを開き、"Preview Swagger"を入力
@@ -46,6 +41,11 @@
 - 参考：[VS Codeでファイルを比較し、差分（diff）を表示するには](https://atmarkit.itmedia.co.jp/ait/articles/1806/08/news028.html)
 
 #### ファイル整形：JSONファイルを開いた状態で"ドキュメントのフォーマット"を選択
+
+#### Remote WSL: WSL上のファイルをVSCodeで操作
+1. Remote WSL 拡張機能をインストール
+2. WSLを起動し、WSL側で`code .`コマンドを入力すると、VSCodeが起動されるので、任意ファイルの作成・編集を行う
+※　Windows上で直接WSL上のファイルを選択し、VSCodeで作成・編集を行うことも可能
 
 ### Markdown PDFがProxy要因（chroniumダウンロードエラー）で正常動作しない場合の対応
 1. setting.jsonを開き、proxy設定を追加
