@@ -1,22 +1,20 @@
-# Linux(Ubuntu) Command
-
-## 参考
-### Linuxコマンド一覧
+## CLI参考
+### コマンド一覧
 - UNIX入門:[Linuxコマンド一覧](http://taku.adachi-navi.com/sankou/RedHat/command_linux/~mms/unix/linux_com/index.html)
 - Qiita:[Linux コマンド一覧表](https://qiita.com/savaniased/items/d2c5c699188a0f1623ef)
 - LinuxMaster.JP:[Linuxコマンド一覧](https://www.linuxmaster.jp/linux_skill/2009/12/linux-5.html) ※　広告がうざい
 
-### Linuxコマンド備忘録
+### コマンド備忘録
 - Qiita:[ubuntu rpm,yumコマンド対応表](https://qiita.com/yasu26@github/items/d0713afe15727ac807c1)
 - Qiita:[Linux圧縮/解凍コマンド](https://qiita.com/t-kubo0325/items/158e02aa6b8e62b76242)
-- [Ubuntu 18.04 LTS に Docker をインストールする](https://www.softek.co.jp/SID/support/sidfmvm/guide/install-docker-ubuntu1804.html) :未検証
 
 ------------------------------------
 ### 初期設定
 - [Ubuntu 20.04LTSのWSL2上へのインストールと初期設定](https://www.aise.ics.saitama-u.ac.jp/~gotoh/HowToInstallUbuntu2004OnWSL2.html)
 
 ```bash
-# 1. Proxy設定
+# 1. Proxy設定 ※必要な場合に実施
+
 # 2. パッケージ更新
 $ sudo apt update && sudo apt upgrade -y
 
