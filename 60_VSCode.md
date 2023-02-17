@@ -7,17 +7,16 @@
 
 ## 拡張機能
 
-### 日本語化:Japanese Language Pack for Visual Studio Codeをインストール
+#### 日本語化:Japanese Language Pack for Visual Studio Codeをインストール
 
-### Remote-WSL:VSCodeからWSL2にDockerなしで接続
+#### Remote-WSL:VSCodeからWSL2にDockerなしで接続
 - 参考：[WSL2+Docker+VSCodeの開発環境構築とPythonでWebアプリを試すまで](https://zenn.dev/kcabo/articles/c4f9b7fecc503a)
 
-### Swagger Viewer: OpenAPIファイルの表示
+#### Swagger Viewer: OpenAPIファイルの表示
 1. VSCodeにSwagger Viewerアドオンを追加し、VSCodeを再起動
 2. yamlファイルをSwagger Viewerで表示: 表示 > コマンドパレットを開き、"Preview Swagger"を入力
 
 ### YAML to JSON: YAML⇔JSON形式への相互変換
-
 
 ### Markdown拡張:[[50_VSCode拡張:Markdown]]
 
