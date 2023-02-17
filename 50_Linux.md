@@ -59,8 +59,8 @@ xxxx  --help or  -h
 1. 指定ディレクトリ以下のオーナー一括変更: $ sudo chown -R new-owner dir-name
 
 --------------------------
-## パッケージ管理
-- 参考:[「apt-get」はもう古い？新しい「apt」コマンドを使ったUbuntuのパッケージ管理](https://linuxfan.info/package-management-ubuntu)
+### パッケージ管理
+- 参考:Qiita:[「apt-get」はもう古い？新しい「apt」コマンドを使ったUbuntuのパッケージ管理](https://linuxfan.info/package-management-ubuntu)
 
 ```bash
 1. パッケージ更新確認
@@ -84,11 +84,8 @@ sudo apt remove パッケージ名
 sudo apt purge パッケージ名         # パッケージの完全削除
 ```
 
-## ユーザ管理
-
-### 参考
-- Qiita:[Ubuntuでユーザーの確認・追加・削除・sudoに追加](https://qiita.com/RYOSKATE/items/81b564b2ab281ec7f27d)
-
+### ユーザ管理
+- 参考:Qiita:[Ubuntuでユーザーの確認・追加・削除・sudoに追加](https://qiita.com/RYOSKATE/items/81b564b2ab281ec7f27d)
 
 ```bash
 1. 新規ユーザ作成
@@ -114,7 +111,7 @@ Retype new UNIX password: xxxxxx
 passwd: password updated successfully
 ```
 
-## プロセス管理（ps/jobs/kill)
+### プロセス管理（ps/jobs/kill)
 ```
 # プロセスの確認
 $ ps -e or ps -A　# 全プロセスの確認
@@ -127,7 +124,7 @@ $ kill -9 [pid] # 指定プロセスの強制終了(-9)
 $ pkill python　# 同じプロセス名をまとめてkill
 ```
 
-## nohupコマンド: ターミナルを閉じてもバックグラウンド処理を実行し続ける
+### nohup: ターミナルを閉じてもバックグラウンド処理を実行し続ける
 - 参考:[[Linux] Terminalを閉じてもバックグラウンドの処理を実行し続ける](https://blog.katsubemakito.net/linux/nohup)
 
 ```bash
@@ -135,9 +132,9 @@ $ nohup python app.py & # app.pyをバックグラウンドで実行。実行ロ
 $ nohup python app.py > server.log & # app.pyをバックグラウンドで実行。実行ログは`server.log`に出力
 ```
 
-## Platform情報
+### Platform情報
 
-### OS情報
+#### OS情報
 1. uname コマンド
 ```
 $ uname -a
@@ -172,8 +169,7 @@ DISTRIB_RELEASE=22.04
 (以下略)
 ```
 
-### メモリサイズ・CPU情報・ディスク容量
-
+#### メモリサイズ・CPU情報・ディスク容量
 ```bash
 # メモリ利用状況
 $ free -h
