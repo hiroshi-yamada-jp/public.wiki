@@ -50,11 +50,10 @@
 
 ### YAML to JSON: YAML⇔JSON形式への相互変換
 
-## JavaScript関連の拡張
+
+## Markdown拡張:[[50_VSCode拡張:Markdown]]
+
+###JavaScript拡張
 <参考記事>
 - []()
 - []()
-
-
-## Markdown関連の拡張機能
-- [[50_VSCodeEX1]]
