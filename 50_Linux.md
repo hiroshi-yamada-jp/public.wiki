@@ -134,39 +134,15 @@ $ nohup python app.py > server.log & # app.pyをバックグラウンドで実�
 
 ### Platform情報
 
-- OS情報:uname コマンド
+- OS情報:uname
 ```
 $ uname -a
 Linux vdi-win10-3-494 4.4.0-19041-Microsoft #488-Microsoft Mon Sep 01 13:43:00 PST 2020 x86_64 x86_64 x86_64 GNU/Linux
-
-## オプション
-$ uname --help
-Usage: uname [OPTION]...
-  -a, --all                print all information, in the following order,
-                             except omit -p and -i if unknown:
-  -s, --kernel-name        print the kernel name
-  -n, --nodename           print the network node hostname
-  -r, --kernel-release     print the kernel release
-  -v, --kernel-version     print the kernel version
-  -m, --machine            print the machine hardware name
-  -p, --processor          print the processor type (non-portable)
-  -i, --hardware-platform  print the hardware platform (non-portable)
-  -o, --operating-system   print the operating system
-      --help     display this help and exit
-      --version  output version information and exit
 ```
 
-- OS情報: `cat /etc/os-release`
-```
-$ cat /etc/os-release
-NAME="Ubuntu"
-(以下略)
+- OS情報: `cat /etc/os-release` or `cat /etc/lsb-release`
+- CPU情報(コア数): `cat /proc/cpuinfo`
 
-$ cat /etc/lsb-release
-DISTRIB_ID=Ubuntu
-DISTRIB_RELEASE=22.04
-(以下略)
-```
 
 - メモリ状況: free -h
 ```bash
@@ -176,12 +152,9 @@ Mem:           24Gi        94Mi        24Gi       0.0Ki       109Mi        24Gi
 Swap:         7.0Gi          0B       7.0Gi
 ```
 
-- CPU詳細情報(コア数): `cat /proc/cpuinfo`
-
 - ディスク利用状況 `df -h`
 ```bash
-# ルート以下のディスク状況の利用例
-$ df -h /
+$ df -h /    # ルート以下のディスク状況の利用例
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sdb        251G  3.6G  235G   2% /
 ```
