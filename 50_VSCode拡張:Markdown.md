@@ -47,23 +47,5 @@ puppeteer:
 @import "xxx_style.less"
 </pre>
 
--------------------------
-
-### [Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer)
-: yaml形式のOpenAPIの表示ツール
-
-<利用方法>
-1. VSCodeにSwagger Viewerアドオンを追加し、VSCodeを再起動
-2. yamlファイルをSwagger Viewerで表示: 表示 > コマンドパレットを開き、"Preview Swagger"を入力
-
-### [YAML to JSON](https://marketplace.visualstudio.com/items?itemName=ahebrank.yaml2json)
-: YAML⇔JSON形式への相互変換を可能とするプラグイン
-
-## JavaScript拡張
-<参考記事>
-- []()
-- []()
-
-
 
 
