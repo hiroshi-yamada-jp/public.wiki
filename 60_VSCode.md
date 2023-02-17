@@ -5,26 +5,9 @@
 - [Microsoft-Learn](https://docs.microsoft.com/ja-jp/learn/)
   - Dockerコンテナーの利用方法:[VisualStudioCodeを使用してDockerコンテナーを開発環境として使用する](https://docs.microsoft.com/ja-jp/learn/modules/use-docker-container-dev-env-vs-code/)
 
-## Tips
+## 拡張機能
 
-### 日本語化
-1. メニューバーから view > command palette を選択
-2. configure display languageを入力し、`install additional laugage`を選択
-3. Japanese Language Pack for Visual Studio Codeをインストールし、再起動
-
-### UTF-8文字コードの文字化け対策（エンコード自動認識の設定)
-1. ファイル　＞　ユーザ設定　＞　設定　をクリック
-2. テキストボックスに「files」を入力
-3. 「Files: Auto Guess Encoding」項目のOnにして、再起動
-
-### プロキシーの設定
-1. ファイル　＞　ユーザ設定　＞　設定　をクリック
-2. テキストボックスに「proxy」を入力し、必要な設定を行う
-
-### ファイル比較：コマンドパレット > Compare
-- 参考：[VS Codeでファイルを比較し、差分（diff）を表示するには](https://atmarkit.itmedia.co.jp/ait/articles/1806/08/news028.html)
-
-### ファイル整形：JSONファイルを開いた状態で"ドキュメントのフォーマット"を選択 　(Shift + Alt + F)
+### 日本語化:Japanese Language Pack for Visual Studio Codeをインストール
 
 ### Remote-WSL:VSCodeからWSL2にDockerなしで接続
 - 参考：[WSL2+Docker+VSCodeの開発環境構築とPythonでWebアプリを試すまで](https://zenn.dev/kcabo/articles/c4f9b7fecc503a)
@@ -34,12 +17,6 @@
 2. WSLを起動し、WSL側で`code .`コマンドを入力すると、VSCodeが起動されるので、任意ファイルの作成・編集を行う
 ※　Windows上で直接WSL上のファイルを選択し、VSCodeで作成・編集を行うことも可能
 
-### Markdown PDFがProxy要因（chroniumダウンロードエラー）で正常動作しない場合の対応
-1. setting.jsonを開き、proxy設定を追加
-```
-    "http.proxy": "http://user:passwd@proxyserver:8080"
-```
-
 ### Swagger Viewer: OpenAPIファイルの表示
 1. VSCodeにSwagger Viewerアドオンを追加し、VSCodeを再起動
 2. yamlファイルをSwagger Viewerで表示: 表示 > コマンドパレットを開き、"Preview Swagger"を入力
@@ -47,9 +24,31 @@
 ### YAML to JSON: YAML⇔JSON形式への相互変換
 
 
-## Markdown拡張:[[50_VSCode拡張:Markdown]]
+### Markdown拡張:[[50_VSCode拡張:Markdown]]
 
-###JavaScript拡張
+### JavaScript拡張
 <参考記事>
 - []()
 - []()
+
+## Tips
+
+#### UTF-8文字コードの文字化け対策（エンコード自動認識の設定)
+1. ファイル　＞　ユーザ設定　＞　設定　をクリック
+2. テキストボックスに「files」を入力
+3. 「Files: Auto Guess Encoding」項目のOnにして、再起動
+
+#### プロキシーの設定
+1. ファイル　＞　ユーザ設定　＞　設定　をクリック
+2. テキストボックスに「proxy」を入力し、必要な設定を行う
+
+#### ファイル比較：コマンドパレット > Compare
+- 参考：[VS Codeでファイルを比較し、差分（diff）を表示するには](https://atmarkit.itmedia.co.jp/ait/articles/1806/08/news028.html)
+
+#### ファイル整形：JSONファイルを開いた状態で"ドキュメントのフォーマット"を選択
+
+### Markdown PDFがProxy要因（chroniumダウンロードエラー）で正常動作しない場合の対応
+1. setting.jsonを開き、proxy設定を追加
+```
+    "http.proxy": "http://user:passwd@proxyserver:8080"
+```
