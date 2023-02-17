@@ -16,13 +16,13 @@
 1. VSCodeにSwagger Viewerアドオンを追加し、VSCodeを再起動
 2. yamlファイルをSwagger Viewerで表示: 表示 > コマンドパレットを開き、"Preview Swagger"を入力
 
-### YAML to JSON: YAML⇔JSON形式への相互変換
+#### YAML to JSON: YAML⇔JSON形式への相互変換
 
-### Markdown拡張:[[50_VSCode拡張:Markdown]]
+#### Markdown拡張:[[50_VSCode拡張:Markdown]]
 
-### Python拡張:[[50_VSCode拡張:Python]]　※　pycharmを使ったほうが便利
+#### Python拡張:[[50_VSCode拡張:Python]]　※　pycharmを使ったほうが便利
 
-### JavaScript拡張:[[50_VSCode拡張:JavaScript]]
+#### JavaScript拡張:[[50_VSCode拡張:JavaScript]]
 
 ## Tips
 
