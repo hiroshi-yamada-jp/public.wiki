@@ -48,7 +48,7 @@ man [xxx]
 xxxx  --help or  -h
 ```
 
-### sudoコマンドのオプション
+### sudoコマンド
 -[【 sudo 】コマンド――スーパーユーザー（rootユーザー）の権限でコマンドを実行する](https://atmarkit.itmedia.co.jp/ait/articles/1611/28/news036.html)
 - sudo -E: 現在の環境変数を保持してコマンドを実行: sudo-E pip install xxx
 
@@ -59,7 +59,7 @@ xxxx  --help or  -h
 1. 指定ディレクトリ以下のオーナー一括変更: $ sudo chown -R new-owner dir-name
 
 --------------------------
-### パッケージ管理
+### パッケージ管理: apt xxx
 - 参考:Qiita:[「apt-get」はもう古い？新しい「apt」コマンドを使ったUbuntuのパッケージ管理](https://linuxfan.info/package-management-ubuntu)
 
 ```bash
@@ -134,8 +134,7 @@ $ nohup python app.py > server.log & # app.pyをバックグラウンドで実�
 
 ### Platform情報
 
-#### OS情報
-1. uname コマンド
+- OS情報:uname コマンド
 ```
 $ uname -a
 Linux vdi-win10-3-494 4.4.0-19041-Microsoft #488-Microsoft Mon Sep 01 13:43:00 PST 2020 x86_64 x86_64 x86_64 GNU/Linux
@@ -157,7 +156,7 @@ Usage: uname [OPTION]...
       --version  output version information and exit
 ```
 
-2. /etc下の情報(os-release/lsb-release)を確認する。
+- OS情報: `cat /etc/os-release`
 ```
 $ cat /etc/os-release
 NAME="Ubuntu"
@@ -169,19 +168,18 @@ DISTRIB_RELEASE=22.04
 (以下略)
 ```
 
-#### メモリサイズ・CPU情報・ディスク容量
+- メモリ状況: free -h
 ```bash
-# メモリ利用状況
 $ free -h
               total        used        free      shared  buff/cache   available
 Mem:           24Gi        94Mi        24Gi       0.0Ki       109Mi        24Gi
 Swap:         7.0Gi          0B       7.0Gi
+```
 
-# CPUコア数
-$ cat /proc/cpuinfo
+- CPUコア数: `cat /proc/cpuinfo`
 
-# ディスク利用状況
-$ df -h
+- ディスク利用状況 `df -h`
+```bash
 # ルート以下のディスク状況の利用例
 $ df -h /
 Filesystem      Size  Used Avail Use% Mounted on
