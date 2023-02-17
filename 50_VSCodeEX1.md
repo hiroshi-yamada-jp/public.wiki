@@ -12,7 +12,7 @@
   - Markdown Emoji: Adds :emoji: syntax support to VS Code's built-in Markdown preview.
   - Markdown Checkboxes - Adds support for Github's - [ ] and - [x] checkbox syntax to VS Code's built-in markdown preview.
 
-### PlantUML（Markdown拡張)
+### Markdown拡張:PlantUML
 UML各種記法をテキストベースで記述可能。表示結果をHTML/PDF等に出力も可能
 - UML:シーケンス図、状態遷移図、ユースケース図、クラス図、アクティビティ図、コンポーネント図等
 - ファイル形式：JSON、YAML等
@@ -58,8 +58,13 @@ puppeteer:
 1. VSCodeにSwagger Viewerアドオンを追加し、VSCodeを再起動
 2. yamlファイルをSwagger Viewerで表示: 表示 > コマンドパレットを開き、"Preview Swagger"を入力
 
-## [YAML to JSON](https://marketplace.visualstudio.com/items?itemName=ahebrank.yaml2json)
+### [YAML to JSON](https://marketplace.visualstudio.com/items?itemName=ahebrank.yaml2json)
 : YAML⇔JSON形式への相互変換を可能とするプラグイン
+
+## JavaScript拡張
+<参考記事>
+- []()
+- []()
 
 
 
