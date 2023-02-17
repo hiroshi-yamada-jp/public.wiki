@@ -58,8 +58,8 @@ $ sudo-E pip install xxx
 ### passwd: passwordを変更する
 
 ### ディレクトリ操作
-1. 指定ディレクトリの強制削除: $ rm -rf xxx
-1. 指定ディレクトリ以下のオーナー一括変更: $ sudo chown -R new-owner dir-name
+1. 指定ディレクトリの強制削除: `rm -rf xxx`
+1. 指定ディレクトリ以下の全てのファイルのオーナーを一括変更: `sudo chown -R new-owner dir-name`
 
 --------------------------
 ### パッケージ管理: apt xxx
