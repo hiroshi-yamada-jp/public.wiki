@@ -11,15 +11,13 @@
   - Markdown Checkboxes - Adds support for Github's - [ ] and - [x] checkbox syntax to VS Code's built-in markdown preview.
 
 ### Markdown拡張:PlantUML
-UML各種記法をテキストベースで記述可能。表示結果をHTML/PDF等に出力も可能
+- 公式：[PlantUML概要](https://plantuml.com/ja/)：　各種チャートの記述例を含む
+
+UML各種記法をテキストベースで記述でき、その表示結果をHTML/PDF等に出力可能
 - UML:シーケンス図、状態遷移図、ユースケース図、クラス図、アクティビティ図、コンポーネント図等
 - ファイル形式：JSON、YAML等
 - その他：Network diagram、ワイヤーフレーム、仕様及び記述言語 (SDL)、ガントチャート、マインドマップ等
 
-<参考情報>
-- 公式：[PlantUML概要](https://plantuml.com/ja/)：　各種チャートの記述例を含む
-- PlanetUML記述例: [[30_MarkdownPlantUML]]参照
- 
 #### セットアップ方法
 参考: [[Windows] PlantUMLの環境を設定する](https://qiita.com/koara-local/items/e7a7a7d68a4f99a91ab1)
 1. VSCode のインストール
@@ -30,22 +28,6 @@ UML各種記法をテキストベースで記述可能。表示結果をHTML/PDF
     - Markdown Preview Enhanced
     - PlantUML: PlantUML形式の表示：　PlantUMLサポート
 
-#### PlantUML:表示結果をHTML/PDFに出力する方法
-1. PlantUMLを表示させる
-2. 表示画面上で右クリックし、出力形式を選択する
-
-#### PlantUML:MarkDownファイルにStyleシートを適用する方法
-
-参考：[VSCodeのMarkdownPreviewEnhancedでPuppeteerを利用してPDF出力するとき用紙設定を行う方法](https://www.exceedsystem.net/2020/11/13/how-to-configure-pdf-export-options-in-mce-extension-of-vscode/)
-
-ファイルの先頭に以下を記述する。xxx_style.lessは、自分で定義する。
-<pre>
-id: "xxx_style"
-puppeteer:
-  format: "A4"
----
-@import "xxx_style.less"
-</pre>
 
 ## Tips
 
@@ -55,6 +37,17 @@ puppeteer:
     "http.proxy": "http://user:passwd@proxyserver:8080"
 ```
 
+#### PlantUML:表示結果をHTML/PDFに出力する方法
+- 図を表示させ、その表示画面上で右クリックし、出力形式を選択する
 
+#### 使い方:MarkDownファイルにStyleシートを適用する方法
+- 参考：[VSCodeのMarkdownPreviewEnhancedでPuppeteerを利用してPDF出力するとき用紙設定を行う方法](https://www.exceedsystem.net/2020/11/13/how-to-configure-pdf-export-options-in-mce-extension-of-vscode/)
 
-
+ファイルの先頭に以下を記述。xxx_style.lessは、自分で定義する。
+<pre>
+id: "xxx_style"
+puppeteer:
+  format: "A4"
+---
+@import "xxx_style.less"
+</pre>
