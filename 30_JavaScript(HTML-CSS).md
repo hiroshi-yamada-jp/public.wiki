@@ -30,7 +30,7 @@
 | [Vue.js](https://www.tohoho-web.com/ex/vuejs.html)
 | [React](https://www.tohoho-web.com/ex/react.html)
 
-#### HTML/CSS総合サイト:[HTMLクイックリファレンス](http://www.htmq.com/) 
+#### HTMLクイックリファレンス:[TOP](http://www.htmq.com/) 
 
 ## FAQ / Tips
 ### Q. JavaScriptフレームワークは、何を習得すべき？
