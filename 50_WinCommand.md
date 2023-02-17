@@ -1,10 +1,8 @@
-## 参考
+## DOS
 - [コマンドプロンプト](https://www.k-tanaka.net/cmd/) ※　便利そう
 - [基本コマンドプロンプト25選！逆引きコマンド一覧](https://proengineer.internous.co.jp/content/columnfeature/5007)
 - Programming Field:[DOS コマンド一覧](https://www.pg-fl.jp/program/dos/doscmd/)
 - [[管理者必見！ ネットワーク・コマンド集]](https://xtech.nikkei.com/it/article/COLUMN/20060224/230618/)
-
-## Tips
 
 #### Proxy環境変数の設定
 ```cmd
@@ -29,3 +27,7 @@ d:            // Dドライブに変更する
 形式：tree[/A] [/F] [<directory>]
 tree <directory>
 ```
+
+## POWERSHELL
+
+
