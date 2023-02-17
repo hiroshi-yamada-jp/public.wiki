@@ -37,5 +37,4 @@
 
 - [【2022年最新】JavaScriptフレームワーク・ライブラリのトレンド7選！それぞれの特徴を徹底比較](https://www.webstaff.jp/guide/trend/javascript%E3%83%95%E3%83%AC%E3%83%BC%E3%83%A0%E3%83%AF%E3%83%BC%E3%82%AF/)
 - [2022年に使いたいJavaScriptフレームワーク・完全ガイド](https://appmaster.io/ja/blog/2022nian-nishi-itaijavascripthuremuwakuwan-quan-gaido)
-- [【入門】Node.jsフレームワークの選び方とおすすめ10選](https://www.kagoya.jp/howto/it-glossary/develop/node-js/)
 
