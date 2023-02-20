@@ -16,7 +16,9 @@
 
 #### [Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer): OpenAPI(Swagger)ファイル表示
 - 参考:Zenn:[VSCodeでSwaggerViewerを導入する](https://zenn.dev/nekoniki/articles/acd946cc349d1e)
-- 利用方法: openAPIファイルを開いた状態で 表示 > コマンドパレット > "Preview Swagger"を入力
+
+#### VS Code+WSL2でPythonのvenv環境を構築する
+- 参考:[VS CodeとWSL2でPythonのローカル開発環境](https://snowtree-injune.com/2022/04/30/vscode-sl2-dj020/)
 
 #### YAML to JSON: YAML⇔JSON形式への相互変換
 
