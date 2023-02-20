@@ -25,7 +25,10 @@
 #### [HEX Editor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.hexeditor): バイナリファイル編集
 - 参考: [【VS Code】バイナリエディタプラグイン](https://tonkun-tech.com/vscode-binary-editor/)
 
-#### Markdown拡張:[[50_VSCode拡張:Markdown]]
+#### [Markdown Extension Pack](https://marketplace.visualstudio.com/items?itemName=bat67.markdown-extension-pack):Markdown拡張一式
+
+#### PlantUML:PlantUMLのMarkdown記法サポート
+- [[]]を参照
 
 #### Python拡張　※　個人的にはPyCharmのほうが開発効率が良い
 - 参考:Qiita:[Python+VSCodeにおすすめの拡張機能](https://qiita.com/momotar47279337/items/73157407ae824751afc4)
