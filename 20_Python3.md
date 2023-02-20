@@ -30,10 +30,10 @@
 ## ライブラリ
 - 一般: [[21_MySelection]]
 - GUI： [[21_Streamlit]] |[[21_PyWebIO]] | [[21_PySimpleGUI]] | [[21_Pyscript]] 
-- DB CRUD： [[21_sqlalchemy]] | [[21_peewee]]| [[21_sqlmodel]]
-- データ分析/グラフ： [[21_Pandas]] | [[21_DataScience]] | [[21_Graph]] 
+- DB CRUD： [[21_sqlalchemy]] | [[21_peewee]] | [[21_sqlmodel]]
+- データ分析/グラフ： [[21_Pandas]] | [[21_DataScience]] | [[21_Graph]] |[[]]
 - 機械学習/DP：[[21_Scikitlearn]] | [[21_Kears_TesorFlow]]
-- AutoML：[[21_AutoML ]]
+- AutoML：[[21_AutoML]]
 - Web Framework: [[22_FastAPI]] | [[22_Flask]] + [[22_Flask-Restx]] | [[22_Django]] 
 
 ## 技術解説・設計ガイド
