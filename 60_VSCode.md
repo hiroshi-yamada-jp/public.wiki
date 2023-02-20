@@ -25,7 +25,8 @@
 
 #### Markdown拡張:[[50_VSCode拡張:Markdown]]
 
-#### Python拡張:[[50_VSCode拡張:Python]]　※　個人的にはPyCharmのほうが開発効率が良い
+#### Python拡張　※　個人的にはPyCharmのほうが開発効率が良い
+- 参考:Qiita:[Python+VSCodeにおすすめの拡張機能](https://qiita.com/momotar47279337/items/73157407ae824751afc4)
 
 #### JavaScript拡張:[[50_VSCode拡張:JavaScript]]
 
