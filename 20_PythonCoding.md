@@ -18,9 +18,9 @@
 ## Type Hint(Typingモジュール）：変数や戻り値の型の記述
 **要点** :  以下のような特殊な型定義も可能　※　バージョンにより進化しているため、注意
 - Any型：制約のない型を示す特別な型。すなわちどんな型でもOK
-- Optional型: 指定型 or Noneを許容 : val1: Optional[int] = None  Python3.10: val1: int | None = None
-- Union 型: 指定型のいずれかを許容: val2: Union[int, float] = 0  Python3.10: val2: int | float = 0
-- Tuple / List / Dict / Set / FrozenSet: ※　Python 3.10以降は、組み込み型が拡張での指定が可能となり、近い将来に削除予定
+- Optional型: 指定型 or Noneを許容 : val1: Optional[int] = None  Python3.10以後: val1: int | None = None
+- Union 型: 指定型のいずれかを許容: val2: Union[int, float] = 0  Python3.10以後: val2: int | float = 0
+- Tuple / List / Dict / Set / FrozenSet: ※　Python 3.10以降は、組み込み型による指定が可能となり、近い将来に削除される予定
 
 ```python
 from typing import List, Tuple, Dict
