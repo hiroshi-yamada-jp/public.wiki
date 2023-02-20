@@ -14,7 +14,8 @@
 #### Git拡張プラグイン(Git Lens/Git Graph/Git History等)
 - 参考: [VSCodeでGitソース管理時におすすめのプラグイン3選](https://codelikes.com/vscode-git-plugin/)
 
-#### [Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer): OpenAPI(swagger)ファイルの表示
+#### [Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer): OpenAPI(Swagger)ファイル表示
+- 参考:Zenn:[VSCodeでSwaggerViewerを導入する](https://zenn.dev/nekoniki/articles/acd946cc349d1e)
 - 利用方法: openAPIファイルを開いた状態で 表示 > コマンドパレット > "Preview Swagger"を入力
 
 #### YAML to JSON: YAML⇔JSON形式への相互変換
