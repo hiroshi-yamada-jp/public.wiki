@@ -11,25 +11,25 @@
 #### Remote-WSL:VSCodeからWSL2にDockerなしで接続
 - 参考：[WSL2+Docker+VSCodeの開発環境構築とPythonでWebアプリを試すまで](https://zenn.dev/kcabo/articles/c4f9b7fecc503a)
 
-#### Swagger Viewer: OpenAPIファイルの表示
-- 使い方: openAPIファイルを開き、表示 > コマンドパレットを開き、"Preview Swagger"を入力
+#### Swagger Viewer: OpenAPI(swagger)ファイルの表示
+- 利用方法: openAPIファイルを開いた状態で 表示 > コマンドパレット > "Preview Swagger"を入力
 
 #### YAML to JSON: YAML⇔JSON形式への相互変換
 
-#### Markdown拡張:[[50_VSCode拡張:Markdown]]
+#### Markdown拡張各種:[[50_VSCode拡張:Markdown]]
 
-#### Python拡張:[[50_VSCode拡張:Python]]　※　個人的にはPyCharmのほうが開発効率が良い
+#### Python拡張各種:[[50_VSCode拡張:Python]]　※　個人的にはPyCharmのほうが開発効率が良い
 
-#### JavaScript拡張:[[50_VSCode拡張:JavaScript]]
+#### JavaScript拡張各種:[[50_VSCode拡張:JavaScript]]
 
 ## Tips
 
-#### UTF-8文字コードの文字化け対策（エンコード自動認識の設定)
+#### UTF-8文字コードの文字化け対策（エンコード自動認識の設定):ファイル　＞　ユーザ設定　＞　設定
 1. ファイル　＞　ユーザ設定　＞　設定　をクリック
 2. テキストボックスに「files」を入力
-3. 「Files: Auto Guess Encoding」項目のOnにして、再起動
+3. 「Files: Auto Guess Encoding」項目をOnにして、再起動
 
-#### プロキシーの設定
+#### Proxyの設定: ファイル　＞　ユーザ設定　＞　設定
 1. ファイル　＞　ユーザ設定　＞　設定　をクリック
 2. テキストボックスに「proxy」を入力し、必要な設定を行う
 
@@ -38,8 +38,8 @@
 
 #### ファイル整形：JSONファイルを開いた状態で"ドキュメントのフォーマット"を選択
 
-#### Remote WSL: WSL上のファイルをVSCodeで操作
-1. Remote WSL 拡張機能をインストール
+#### WSL上のファイルをVSCodeで操作
+1. 「WSL」 拡張機能をインストール
 2. WSLを起動し、WSL側で`code .`コマンドを入力すると、VSCodeが起動されるので、任意ファイルの作成・編集を行う
 ※　Windows上で直接WSL上のファイルを選択し、VSCodeで作成・編集を行うことも可能
 
