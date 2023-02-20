@@ -11,6 +11,9 @@
 #### [Remote Development](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack):Remote開発一式
 - 参考：[WSL2+Docker+VSCodeの開発環境構築とPythonでWebアプリを試すまで](https://zenn.dev/kcabo/articles/c4f9b7fecc503a)
 
+#### Git拡張プラグイン(Git Lens/Git Graph/Git History等)
+- 参考: [VSCodeでGitソース管理時におすすめのプラグイン3選](https://codelikes.com/vscode-git-plugin/)
+
 #### [Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer): OpenAPI(swagger)ファイルの表示
 - 利用方法: openAPIファイルを開いた状態で 表示 > コマンドパレット > "Preview Swagger"を入力
 
@@ -18,10 +21,6 @@
 
 #### [HEX Editor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.hexeditor): バイナリファイル編集
 - 参考: [【VS Code】バイナリエディタプラグイン](https://tonkun-tech.com/vscode-binary-editor/)
-
-#### Gitプラグイン(Git Lens/Git Graph/Git History等): Git用プラグイン
-- 参考: [VSCodeでGitソース管理時におすすめのプラグイン3選](https://codelikes.com/vscode-git-plugin/)
-
 
 #### Markdown拡張:[[50_VSCode拡張:Markdown]]
 
