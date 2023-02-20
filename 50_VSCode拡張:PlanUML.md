@@ -1,4 +1,5 @@
-## PlantUML公式：[PlantUML概要](https://plantuml.com/ja/)：　各種チャートの記述例を含む
+## 概要
+- 公式[PlantUML概要](https://plantuml.com/ja/)：　各種チャートの記述例を含む
 
 ### 概要: UML各種記法をテキストベースで記述でき、その表示結果をHTML/PDF等に出力可能
 - UML:シーケンス図、状態遷移図、ユースケース図、クラス図、アクティビティ図、コンポーネント図等
