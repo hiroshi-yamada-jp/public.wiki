@@ -8,7 +8,7 @@
 
 #### Japanese Language Pack for Visual Studio Code:日本語化
 
-#### Remote-WSL:VSCodeからWSL2にDockerなしで接続
+#### WSL(旧Remote-WSL):VSCodeからWSL2にDockerなしで接続
 - 参考：[WSL2+Docker+VSCodeの開発環境構築とPythonでWebアプリを試すまで](https://zenn.dev/kcabo/articles/c4f9b7fecc503a)
 
 #### Swagger Viewer: OpenAPI(swagger)ファイルの表示
