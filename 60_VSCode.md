@@ -11,7 +11,7 @@
 #### [Remote Development](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack):Remote開発一式
 - 参考：[WSL2+Docker+VSCodeの開発環境構築とPythonでWebアプリを試すまで](https://zenn.dev/kcabo/articles/c4f9b7fecc503a)
 
-#### Swagger Viewer: OpenAPI(swagger)ファイルの表示
+#### [Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer): OpenAPI(swagger)ファイルの表示
 - 利用方法: openAPIファイルを開いた状態で 表示 > コマンドパレット > "Preview Swagger"を入力
 
 #### YAML to JSON: YAML⇔JSON形式への相互変換
