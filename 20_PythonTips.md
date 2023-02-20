@@ -27,5 +27,3 @@ echo '{"key": "value"}' | python -m json.tool
  pyinstaller file-name.py  --onefile
  --onefile: exeを一つのファイルにまとめるオプション
 ```
-
-## Linux固有
