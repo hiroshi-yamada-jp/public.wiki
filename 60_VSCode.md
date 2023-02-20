@@ -16,6 +16,9 @@
 
 #### YAML to JSON: YAML⇔JSON形式への相互変換
 
+#### HEX Editor: バイナリファイルの編集
+- 参考: [【VS Code】バイナリエディタプラグイン](https://tonkun-tech.com/vscode-binary-editor/)
+
 #### Markdown拡張各種:[[50_VSCode拡張:Markdown]]
 
 #### Python拡張各種:[[50_VSCode拡張:Python]]　※　個人的にはPyCharmのほうが開発効率が良い
