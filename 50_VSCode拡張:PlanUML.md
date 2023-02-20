@@ -1,15 +1,3 @@
-### Markdown拡張
-- [Markdown Extension Pack](https://marketplace.visualstudio.com/items?itemName=bat67.markdown-extension-pack)
-：下記パッケージ（一部省略）が一括インストールされ便利
-  - Markdown All in One:All you need for Markdown (keyboard shortcuts, table of contents, auto preview and more)
-  - markdownlint:  Markdown/CommonMark linting and style checking
-  - Markdown PDF: Convert Markdown file to pdf, html, png or jpeg file.
-  - Markdown Preview Enhanced:
-  - Markdown TOC: Generate TOC (table of contents) of headlines from parsed markdown file.
-  - Markdown Table Prettifier: Makes tables more readable for humans.
-  - Markdown Emoji: Adds :emoji: syntax support to VS Code's built-in Markdown preview.
-  - Markdown Checkboxes - Adds support for Github's - [ ] and - [x] checkbox syntax to VS Code's built-in markdown preview.
-
 ### Markdown拡張:PlantUML
 - 公式：[PlantUML概要](https://plantuml.com/ja/)：　各種チャートの記述例を含む
 
@@ -27,7 +15,6 @@ UML各種記法をテキストベースで記述でき、その表示結果をHT
 4. VSCに以下のアドオンを追加
     - Markdown Preview Enhanced
     - PlantUML: PlantUML形式の表示：　PlantUMLサポート
-
 
 ## Tips
 
