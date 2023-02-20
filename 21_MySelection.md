@@ -27,7 +27,7 @@
 - [httpx公式](https://www.python-httpx.org/)
 - [urllib3公式](https://urllib3.readthedocs.io/en/stable/)
 
-### GUI 結論：未定
+#### GUI 結論：未定
 - 候補: [[21_Streamlit]] | [[21_PyWebIO]] | [[21_PySimpleGUI]]
 
 ## 便利ライブラリ
