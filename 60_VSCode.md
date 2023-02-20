@@ -19,11 +19,15 @@
 #### [HEX Editor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.hexeditor): バイナリファイル編集
 - 参考: [【VS Code】バイナリエディタプラグイン](https://tonkun-tech.com/vscode-binary-editor/)
 
-#### Markdown拡張各種:[[50_VSCode拡張:Markdown]]
+#### Gitプラグイン(Git Lens/Git Graph/Git History等): Git用プラグイン
+- 参考: [VSCodeでGitソース管理時におすすめのプラグイン3選](https://codelikes.com/vscode-git-plugin/)
 
-#### Python拡張各種:[[50_VSCode拡張:Python]]　※　個人的にはPyCharmのほうが開発効率が良い
 
-#### JavaScript拡張各種:[[50_VSCode拡張:JavaScript]]
+#### Markdown拡張:[[50_VSCode拡張:Markdown]]
+
+#### Python拡張:[[50_VSCode拡張:Python]]　※　個人的にはPyCharmのほうが開発効率が良い
+
+#### JavaScript拡張:[[50_VSCode拡張:JavaScript]]
 
 ## Tips
 
