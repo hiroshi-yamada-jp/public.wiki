@@ -61,3 +61,15 @@
 ```
     "http.proxy": "http://user:passwd@proxyserver:8080"
 ```
+
+#### 使い方:MarkDownファイルにStyleシートを適用する方法
+- 参考：[VSCodeのMarkdownPreviewEnhancedでPuppeteerを利用してPDF出力するとき用紙設定を行う方法](https://www.exceedsystem.net/2020/11/13/how-to-configure-pdf-export-options-in-mce-extension-of-vscode/)
+
+ファイルの先頭に以下を記述。xxx_style.lessは、自分で定義する。
+<pre>
+id: "xxx_style"
+puppeteer:
+  format: "A4"
+---
+@import "xxx_style.less"
+</pre>
