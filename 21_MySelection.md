@@ -1,24 +1,25 @@
 ## 選定ライブラリ
 
-### ロギング　結論:loguru優先
+#### ロギング　結論:loguru優先
 - [loguru](https://pypi.org/project/loguru/)
 :ログファイル保存やカラー表示も簡単に設定可能で使いやすい。FastApi/Flaskとの組み合わせも標準より簡単
 
-### DB ORM Crud　結論：sqlalchemy優先
+#### DB ORM Crud　結論：sqlalchemy優先
 - 参考:[Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)　: 各ORM情報を掲載
 - [[21_sqlalchemy]]: 情報量が多く便利。実装には多少の習熟が必要だがDB依存性を最低限にしたORM実装も可能
 - [[21_peewee]]: シンプルで扱いやすい。sqlalchemyより情報量が少ないのが難点
+- [[21_sqlmodel]]: 今後の進展具合による
 
-### APIサーバ　結論：FastAPI優先。アプリの用途で使い分ける
+#### APIサーバ　結論：FastAPI優先。用途で使い分ける
 - [[22_FastAPI]]: APIサーバ機能メインの場合は、これを使う 
 - [[22_Flask]]:Flask(+flask-restx+flask-wtf+flask-login等を併用): HTML表示も必要で高度な認証が必要な場合、利用
 - Django: Full Stackの機能サポート。プロダクトレベルの本格的利用は未実施のためペンディング
 
-### Excel操作　結論：決め手はないがopenpyxl/pandasを使う
+#### Excel操作　結論：決め手はないがopenpyxl/pandasを使う
 - openpyxl: Excel操作（Excelテンプレートへのセル単位のデータ読み込み、書き込み他)
 - [[21_Pandas]]: データ集計、集計結果のエクセルファイルへの書き込みはpandasが簡単
 
-### HTTP通信　結論：現時点ではrequests優先で代替候補:はurllib3/httpx
+#### HTTP通信　結論：requests優先。今後の代替候補:はurllib3/httpx
 - 参考:[PythonでHTTPリクエストを送信する5つの方法](https://www.twilio.com/blog/5-ways-http-requests-python-jp)
 - [requests公式](https://requests.readthedocs.io/en/latest/)
 | [Exception一覧](https://requests.readthedocs.io/en/master/_modules/requests/exceptions/)
@@ -26,16 +27,15 @@
 - [httpx公式](https://www.python-httpx.org/)
 - [urllib3公式](https://urllib3.readthedocs.io/en/stable/)
 
-### GUI　結論：未定
+### GUI 結論：未定
 - 候補: [[21_Streamlit]] | [[21_PyWebIO]] | [[21_PySimpleGUI]]
-- HTMLベース: Pyscript ?? : 実用レベルまで進化すれば考慮対象になるが当面待ったほうがよさそう
 
 ## 便利ライブラリ
 
-### python-dotenv: .envに記載した秘匿情報の読み込み
+#### python-dotenv: .envに記載した秘匿情報の読み込み
 .envに記載した秘匿情報の読み込み可能。github/gitlabに秘匿情報を非公開にできる点が便利。詳細は下記記事を参照
 - [.env ファイルで環境変数を設定する (python-dotenv)](https://maku77.github.io/python/env/dotenv.html)
 
-### python-jsonschema: jsonスキーマファイルによるjsonファイルの検証が可能
+#### python-jsonschema: jsonスキーマファイルによるjsonファイルの検証が可能
 - 公式:[python-jsonschema](https://python-jsonschema.readthedocs.io/en/stable/)
 - 参考：[JSON Schemaのすゝめ](https://qiita.com/g0e/items/9a4f886897fd46f107a8)
