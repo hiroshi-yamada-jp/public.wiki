@@ -3,8 +3,7 @@
 | [Docs](https://code.visualstudio.com/docs)
 
 - MS：[[Visual Studio Code]](https://azure.microsoft.com/ja-jp/products/visual-studio-code/)
-  - WSL利用:[WSLサブシステムでVSCodeの使用を開始する](https://docs.microsoft.com/ja-jp/windows/wsl/tutorials/wsl-vscode)
-- [Microsoft-Learn](https://docs.microsoft.com/ja-jp/learn/)
+| WSL利用:[WSLサブシステムでVSCodeの使用を開始する](https://docs.microsoft.com/ja-jp/windows/wsl/tutorials/wsl-vscode)
 
 ## 拡張機能
 
