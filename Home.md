@@ -5,7 +5,8 @@
 - JavaScript: [[30_JavaScript_HTM_ CSS]] | [[30_React]] | [[30_Vue.js]] 
 
 ## 40番台：Other Program Language
-- Rust/Go : [[40_Rust]] | [[40_Go]] ※　まずはどちらかを少し真面目にかじるべきかも
+- Rust : [[40_Rust]] 
+- GO :  [[40_Go]] 
 - PHP: [[40_PHP]] | [[40_Laravel]] ※　Laravelは、少しかじるべきかも
 
 ## 50番台：インフラ系(OS/仮想環境/DB/WebServer)
