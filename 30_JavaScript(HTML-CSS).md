@@ -8,6 +8,16 @@
 | [HTTP](https://developer.mozilla.org/ja/docs/Web/HTTP)
 | [HTTP response code](https://developer.mozilla.org/ja/docs/Web/HTTP/Status)
 
+### とほほのWWW入門: [Top](https://www.tohoho-web.com/www.htm)
+| [HTML](https://www.tohoho-web.com/html/index.htm)
+| [Bootstrap 5](https://www.tohoho-web.com/bootstrap5/index.html)
+| [JSON](https://www.tohoho-web.com/ex/json.html)
+| [JavaScript](https://www.tohoho-web.com/js/index.htm)
+| [Node.js](https://www.tohoho-web.com/ex/nodejs.html)
+| [Vue.js](https://www.tohoho-web.com/ex/vuejs.html)
+| [React](https://www.tohoho-web.com/ex/react.html)
+
+
 ## JS
 
 ### Node.js/Express公式
@@ -24,15 +34,6 @@
  | [Docs](https://ja.reactjs.org/docs/getting-started.html)
  | [チュートリアル](https://ja.reactjs.org/tutorial/tutorial.html)
 - [Next.js](https://nextjs.org/)
-
-#### とほほのWWW入門: [Top](https://www.tohoho-web.com/www.htm)
-| [HTML](https://www.tohoho-web.com/html/index.htm)
-| [Bootstrap 5](https://www.tohoho-web.com/bootstrap5/index.html)
-| [JSON](https://www.tohoho-web.com/ex/json.html)
-| [JavaScript](https://www.tohoho-web.com/js/index.htm)
-| [Node.js](https://www.tohoho-web.com/ex/nodejs.html)
-| [Vue.js](https://www.tohoho-web.com/ex/vuejs.html)
-| [React](https://www.tohoho-web.com/ex/react.html)
 
 ### HTML/CSS系
 
