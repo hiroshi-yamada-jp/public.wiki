@@ -11,6 +11,7 @@
 | [CSS](https://developer.mozilla.org/ja/docs/Web/CSS)
 | [HTTP](https://developer.mozilla.org/ja/docs/Web/HTTP)
 | [HTTP response code](https://developer.mozilla.org/ja/docs/Web/HTTP/Status)
+- [Web API](https://developer.mozilla.org/ja/docs/Web/API) ※　直接実行可能で便利
 
 ### とほほのWWW入門
 - [Top](https://www.tohoho-web.com/www.htm)
