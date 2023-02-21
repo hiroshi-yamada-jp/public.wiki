@@ -30,11 +30,11 @@ ubuntu         18.04        6526a1858e5d    2 months ago    64.2MB
 
 docker rmi <イメージID>      # 取得イメージの削除
 docker history <イメージID>  # イメージの履歴表示
-docker inspect <コンテナID>  # コンテナ詳細情報を表示
 ```
 
 ### コンテナ管理系
 ```
+docker inspect <コンテナID>  # コンテナ詳細情報を表示
 docker run -it <イメージID> /bin/bash  # コンテナを作成し、そのコンテナを起動する
  # -itを付けると、コンテナ起動後に自動的にターミナルに入り、付けないとコンテナ起動だけで処理が終了する
  #  /bin/bash をつけるとlinuxの場合、bashが起動される
@@ -46,9 +46,9 @@ docker ps -a                # コンテナ一覧表示
 CONTAINER ID   IMAGE         COMMAND        CREATED         STATUS  PORTS     NAMES
 c9a7bb46181f   python:3.8    "/bin/bash"    2 days ago      Up 8 minutes      py38
 
-docker rm <CONTAINER ID>      # コンテナ削除 ※　停止状態にあること
-docker start/stop/restart　<CONTAINER ID> or <NAMES>  # コンテナを起動/再開/停止
-docker exec -it <CONTAINER ID> /bin/bash      #  起動中コンテナにログインし、bash起動
+docker rm <コンテナID>      # コンテナ削除 ※　停止状態にあること
+docker start/stop/restart　<コンテナID> or <NAMES>  # コンテナを起動/再開/停止
+docker exec -it <コンテナID> /bin/bash      #  起動中コンテナにログインし、bash起動
 ```
 
 ## Docker コンテナ/ホスト間のコピー
