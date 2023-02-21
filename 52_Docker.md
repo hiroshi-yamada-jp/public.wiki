@@ -3,11 +3,9 @@
 |　[逆引きガイド](https://docs.docker.jp/guide.html)
 |  [DockerDesktop](https://docs.docker.jp/desktop/toc.html)
 
-## 参考文献
+## Docker コマンド
 - Qiita: [dockerコマンド一覧](https://qiita.com/suzukihi724/items/961112f6578a60dd6266)
 - [Dockerコマンドの一覧（オリジナルな実例付き](https://www.memotansu.jp/docker/642/)
-
-## Docker コマンド抜粋
 
 ### 汎用
 ```
@@ -92,7 +90,6 @@ docker cp OSTest reverent_shaw:/home/runner/
 > docker create -it --init --name testvm ubuntu
 > docker start testvm
 ```
-
 
 ## Docker コンテナ起動(起動済コンテナの再起動までの一連の操作）
 
