@@ -39,8 +39,7 @@
 
 #### HTMLクイックリファレンス:[TOP](http://www.htmq.com/) 
 
-#### Bootstrap公式
-- [TOP](https://getbootstrap.jp/)
+#### Bootstrap公式[TOP](https://getbootstrap.jp/)
 | [Documents](https://getbootstrap.jp/docs/5.0/getting-started/introduction/)
 | [Examples](https://getbootstrap.jp/docs/5.0/examples/) 
 | [BootstrapVue](https://bootstrap-vue.org/)
