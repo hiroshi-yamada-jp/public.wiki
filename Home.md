@@ -23,7 +23,7 @@
 - 開発Tool： [[60_VSCode]] | [[60_Git]] | [[60_SSH]]  | [[60_Curl]] 
 - コミュニケーション: [[65_Teams]] | [[65_Slack]] | [[65_Zoom]] 
 - タスク管理: [[66_Trello]] | [[66_Jira]] | [[66_RedMine]]
-- 文書リポジトリ: [[67_confluence]] | [[67_SharePoint]]
+- 文書リポジトリ: [[67_Confluence]] | [[67_SharePoint]]
 
 # 番号メモ
 | 番号 | 分類 | 備考 | 
