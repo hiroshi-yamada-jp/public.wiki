@@ -18,31 +18,24 @@
 | [React](https://www.tohoho-web.com/ex/react.html)
 
 
-## JS
+### Node.js公式[TOP](https://nodejs.org)　| [Docs](https://nodejs.org/en/docs/)
+#### Express公式:[TOP](https://expressjs.com)
 
-### Node.js/Express公式
+### Vue.js公式:[TOP](https://ja.vuejs.org/)
+#### Nuxt公式:[TOP](https://nuxtjs.org/)
 
-#### Node.js公式[TOP](https://nodejs.org)　| [Docs](https://nodejs.org/en/docs/)
+### React公式
+- [TOP](https://ja.reactjs.org/)
+| [Docs](https://ja.reactjs.org/docs/getting-started.html)
+| [チュートリアル](https://ja.reactjs.org/tutorial/tutorial.html)
 
-#### Express:[TOP](https://expressjs.com)
+#### [Next.js](https://nextjs.org/)
 
-### Vue.js/Nuxt公式
-
-#### Vue.js:[TOP](https://ja.vuejs.org/)
-#### Nuxt:[TOP](https://nuxtjs.org/)
-
-### React/Next.js公式
-- [React](https://ja.reactjs.org/)
- | [Docs](https://ja.reactjs.org/docs/getting-started.html)
- | [チュートリアル](https://ja.reactjs.org/tutorial/tutorial.html)
-- [Next.js](https://nextjs.org/)
-
-### HTML/CSS系
-
+### HTML/CSS
 #### HTMLクイックリファレンス: [TOP](http://www.htmq.com/) 
 
 #### Bootstrap公式
-- [TOP](https://getbootstrap.jp/)
+-[TOP](https://getbootstrap.jp/)
 | [Documents](https://getbootstrap.jp/docs/5.0/getting-started/introduction/)
 | [Examples](https://getbootstrap.jp/docs/5.0/examples/) 
 | [BootstrapVue](https://bootstrap-vue.org/)
@@ -53,5 +46,4 @@
 - Qiita:[[Pug] HTMLを効率よくコーディングする](https://qiita.com/yun_bow/items/d21586b51f87d781a857)
 
 ## FAQ / Tips
-### Q. JavaScriptフレームワークは、何を習得すべき？
-React + Next.js or Vue.js + Nuxt.js or Node.js + Express.js : バックエンド
+
