@@ -25,12 +25,6 @@
  | [チュートリアル](https://ja.reactjs.org/tutorial/tutorial.html)
 - [Next.js](https://nextjs.org/)
 
-### Bootstrap公式:[TOP](https://getbootstrap.jp/)
- | [Documents](https://getbootstrap.jp/docs/5.0/getting-started/introduction/)
- | [Examples](https://getbootstrap.jp/docs/5.0/examples/) 
- | [BootstrapVue](https://bootstrap-vue.org/)
- | [React Bootstrap](https://react-bootstrap.github.io/)
-
 #### とほほのWWW入門: [Top](https://www.tohoho-web.com/www.htm)
 | [HTML](https://www.tohoho-web.com/html/index.htm)
 | [Bootstrap 5](https://www.tohoho-web.com/bootstrap5/index.html)
@@ -41,6 +35,7 @@
 | [React](https://www.tohoho-web.com/ex/react.html)
 
 ### HTML/CSS系
+
 #### HTMLクイックリファレンス:[TOP](http://www.htmq.com/) 
 
 #### Bootstrap公式:[TOP](https://getbootstrap.jp/)
@@ -49,6 +44,9 @@
 | [BootstrapVue](https://bootstrap-vue.org/)
 | [React Bootstrap](https://react-bootstrap.github.io/)
 
+#### pug公式:[TOP](https://pugjs.org/)
+- [「Pug(パグ)」って何？ HTMLと見比べながら7つのメリットを紹介](https://and-ha.com/coding/what-is-pug/)
+- Qiita:[[Pug] HTMLを効率よくコーディングする](https://qiita.com/yun_bow/items/d21586b51f87d781a857)
 
 ## FAQ / Tips
 ### Q. JavaScriptフレームワークは、何を習得すべき？
