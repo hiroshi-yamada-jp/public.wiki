@@ -9,7 +9,7 @@
 
 ## Docker コマンド抜粋
 
-### 管理コマンド
+### 汎用
 ```
 docker version          # バージョン情報の表示
 docker system info      # Docker 実行環境の表示
@@ -17,7 +17,7 @@ docker system df        # 各Dockerイメージのディスク利用状況の表
 docker info             # Docker インストールに関するシステム情報を表示
 ```
 
-### イメージ管理コマンド
+### イメージ管理系
 ```
 docker pull [オプション] イメージ名[:タグ名]  # リポジトリよりDockerイメージをローカル環境に取得する
 > docker pull python:3.8        # python3.8 のイメージを取得
@@ -33,7 +33,7 @@ docker history <イメージID>  # イメージの履歴表示
 docker inspect <コンテナID>  # コンテナ詳細情報を表示
 ```
 
-### コンテナ管理コマンド
+### コンテナ管理系
 ```
 docker run -it <イメージID> /bin/bash  # コンテナを作成し、そのコンテナを起動する
  # -itを付けると、コンテナ起動後に自動的にターミナルに入り、付けないとコンテナ起動だけで処理が終了する
@@ -47,7 +47,7 @@ CONTAINER ID   IMAGE         COMMAND        CREATED         STATUS  PORTS     NA
 c9a7bb46181f   python:3.8    "/bin/bash"    2 days ago      Up 8 minutes      py38
 
 docker rm <CONTAINER ID>      # コンテナ削除 ※　停止状態にあること
-docker start/stop　<CONTAINER ID> or <NAMES>  # コンテナを起動/再開/停止
+docker start/stop/restart　<CONTAINER ID> or <NAMES>  # コンテナを起動/再開/停止
 docker exec -it <CONTAINER ID> /bin/bash      #  起動中コンテナにログインし、bash起動
 ```
 
