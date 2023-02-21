@@ -17,14 +17,11 @@
 | [Vue.js](https://www.tohoho-web.com/ex/vuejs.html)
 | [React](https://www.tohoho-web.com/ex/react.html)
 
-
 ### Node.js公式[TOP](https://nodejs.org)　| [Docs](https://nodejs.org/en/docs/)
-#### Express公式:[TOP](https://expressjs.com)
+- Express公式:[TOP](https://expressjs.com)
 
-### Vue.js公式:[TOP](https://ja.vuejs.org/)
-#### Nuxt公式:[TOP](https://nuxtjs.org/)
-
-### [[30_React]]
+### Vue.js:[[30_Vue.js]]
+### React:[[30_React]]
 
 ### HTML/CSS
 #### HTMLクイックリファレンス: [TOP](http://www.htmq.com/) 
