@@ -19,9 +19,9 @@
 - DB/SQL：[[58_SQL]] |  [[59_MySQL]] | [[59_PostgreSQL]]| [[59_Redis]] | [[59_NoSQL]] 
 
 ## 60番台：開発ツール/一般ツール
-- 開発文書Tool：[[60_Markdown]] | [[60_MD_mermaid]] | [[60_PlantUML]] |
+- 開発文書Tool：[[60_Markdown]] | [[60_MD_mermaid]] | [[60_PlantUML]] | [[65_confluence]] 
 - 開発Tool： [[60_VSCode]] | [[60_Git]] | [[60_SSH]]  | [[60_Curl]] 
-- コミュニケーション: [[65_Teams]] | [[65_Slack]] | [[65_Zoom]] | [[65_confluence]] 
+- コミュニケーション: [[65_Teams]] | [[65_Slack]] | [[65_Zoom]] 
 - タスク管理: [[66_Trello]] | [[66_Jira]] | [[66_RedMine]]
 
 # 番号メモ
