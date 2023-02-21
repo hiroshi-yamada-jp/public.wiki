@@ -2,6 +2,8 @@
 
 ### MDN
 - [TOP](https://developer.mozilla.org/ja/)
+| [References](https://developer.mozilla.org/ja/docs/orphaned/Web)
+| [Guides](https://developer.mozilla.org/ja/docs/orphaned/Learn)
 | [HTML](https://developer.mozilla.org/ja/docs/Web/HTML)
 | [CSS](https://developer.mozilla.org/ja/docs/Web/CSS)
 | [JavaScript](https://developer.mozilla.org/ja/docs/Web/JavaScript)
