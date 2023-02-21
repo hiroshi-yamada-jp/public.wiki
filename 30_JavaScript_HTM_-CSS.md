@@ -24,12 +24,7 @@
 ### Vue.js公式:[TOP](https://ja.vuejs.org/)
 #### Nuxt公式:[TOP](https://nuxtjs.org/)
 
-### React公式
-- [TOP](https://ja.reactjs.org/)
-| [Docs](https://ja.reactjs.org/docs/getting-started.html)
-| [チュートリアル](https://ja.reactjs.org/tutorial/tutorial.html)
-
-#### [Next.js](https://nextjs.org/)
+### [[30_React]]
 
 ### HTML/CSS
 #### HTMLクイックリファレンス: [TOP](http://www.htmq.com/) 
