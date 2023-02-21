@@ -20,8 +20,7 @@ docker info             # Docker インストールに関するシステム情�
 docker pull [オプション] イメージ名[:タグ名]  # リポジトリよりDockerイメージをローカル環境に取得する
 $ docker pull python:3.8        # python3.8 のイメージを取得
 
-docker images  # 取得イメージを一覧表示
-$ docker images
+$ docker images        # 取得イメージを一覧表示     
 REPOSITORY      TAG         IMAGE ID        CREATED         SIZE
 python         latest       a7cda474cef4    7 weeks ago     882MB
 ubuntu         18.04        6526a1858e5d    2 months ago    64.2MB
