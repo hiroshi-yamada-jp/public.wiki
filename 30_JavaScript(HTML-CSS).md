@@ -8,6 +8,8 @@
 | [HTTP](https://developer.mozilla.org/ja/docs/Web/HTTP)
 | [HTTP response code](https://developer.mozilla.org/ja/docs/Web/HTTP/Status)
 
+## JS
+
 ### Node.js/Express公式
 - Node.js:[TOP](https://nodejs.org)
 | [Docs](https://nodejs.org/en/docs/)
@@ -28,8 +30,6 @@
  | [Examples](https://getbootstrap.jp/docs/5.0/examples/) 
  | [BootstrapVue](https://bootstrap-vue.org/)
  | [React Bootstrap](https://react-bootstrap.github.io/)
-
-### 参考
 
 #### とほほのWWW入門: [Top](https://www.tohoho-web.com/www.htm)
 | [HTML](https://www.tohoho-web.com/html/index.htm)
