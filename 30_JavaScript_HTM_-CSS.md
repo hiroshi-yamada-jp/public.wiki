@@ -1,6 +1,7 @@
 ## 参考
 
-### MDN: [TOP](https://developer.mozilla.org/ja/)
+### MDN
+- [TOP](https://developer.mozilla.org/ja/)
 | [HTML](https://developer.mozilla.org/ja/docs/Web/HTML)
 | [CSS](https://developer.mozilla.org/ja/docs/Web/CSS)
 | [JavaScript](https://developer.mozilla.org/ja/docs/Web/JavaScript)
@@ -8,7 +9,8 @@
 | [HTTP](https://developer.mozilla.org/ja/docs/Web/HTTP)
 | [HTTP response code](https://developer.mozilla.org/ja/docs/Web/HTTP/Status)
 
-### とほほのWWW入門: [Top](https://www.tohoho-web.com/www.htm)
+### とほほのWWW入門
+- [Top](https://www.tohoho-web.com/www.htm)
 | [HTML](https://www.tohoho-web.com/html/index.htm)
 | [Bootstrap 5](https://www.tohoho-web.com/bootstrap5/index.html)
 | [JSON](https://www.tohoho-web.com/ex/json.html)
