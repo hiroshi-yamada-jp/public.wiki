@@ -4,11 +4,11 @@
 - [TOP](https://developer.mozilla.org/ja/)
 | [References](https://developer.mozilla.org/ja/docs/orphaned/Web)
 | [Guides](https://developer.mozilla.org/ja/docs/orphaned/Learn)
-- テーマ別リファレンス
-| [HTML](https://developer.mozilla.org/ja/docs/Web/HTML)
-| [CSS](https://developer.mozilla.org/ja/docs/Web/CSS)
+- テーマ別リファレンス:
 | [JavaScript](https://developer.mozilla.org/ja/docs/Web/JavaScript)
 | [JSON](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference/Global_Objects/JSON)
+| [HTML](https://developer.mozilla.org/ja/docs/Web/HTML)
+| [CSS](https://developer.mozilla.org/ja/docs/Web/CSS)
 | [HTTP](https://developer.mozilla.org/ja/docs/Web/HTTP)
 | [HTTP response code](https://developer.mozilla.org/ja/docs/Web/HTTP/Status)
 
