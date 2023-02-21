@@ -1,6 +1,6 @@
 ## 参考
 
-### MDN公式: [TOP](https://developer.mozilla.org/ja/)
+### MDN: [TOP](https://developer.mozilla.org/ja/)
 | [HTML](https://developer.mozilla.org/ja/docs/Web/HTML)
 | [CSS](https://developer.mozilla.org/ja/docs/Web/CSS)
 | [JavaScript](https://developer.mozilla.org/ja/docs/Web/JavaScript)
@@ -17,8 +17,8 @@
 | [Vue.js](https://www.tohoho-web.com/ex/vuejs.html)
 | [React](https://www.tohoho-web.com/ex/react.html)
 
-### Node.js公式[TOP](https://nodejs.org)　| [Docs](https://nodejs.org/en/docs/)
-- Express公式:[TOP](https://expressjs.com)
+### Node.js:[TOP](https://nodejs.org)　| [Docs](https://nodejs.org/en/docs/)
+- Express:[TOP](https://expressjs.com)
 
 ### Vue.js:[[30_Vue.js]]
 ### React:[[30_React]]
@@ -33,7 +33,7 @@
 | [BootstrapVue](https://bootstrap-vue.org/)
 | [React Bootstrap](https://react-bootstrap.github.io/)
 
-#### pug公式:[TOP](https://pugjs.org/)
+#### pug:[TOP](https://pugjs.org/)
 - [「Pug(パグ)」って何？ HTMLと見比べながら7つのメリットを紹介](https://and-ha.com/coding/what-is-pug/)
 - Qiita:[[Pug] HTMLを効率よくコーディングする](https://qiita.com/yun_bow/items/d21586b51f87d781a857)
 
