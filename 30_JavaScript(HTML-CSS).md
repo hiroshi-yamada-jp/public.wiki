@@ -21,13 +21,15 @@
 ## JS
 
 ### Node.js/Express公式
-- Node.js:[TOP](https://nodejs.org)
-| [Docs](https://nodejs.org/en/docs/)
-- Express:[TOP](https://expressjs.com)
+
+#### Node.js公式[TOP](https://nodejs.org)　| [Docs](https://nodejs.org/en/docs/)
+
+#### Express:[TOP](https://expressjs.com)
 
 ### Vue.js/Nuxt公式
-- Vue.js:[TOP](https://ja.vuejs.org/)
-- Nuxt:[TOP](https://nuxtjs.org/)
+
+#### Vue.js:[TOP](https://ja.vuejs.org/)
+#### Nuxt:[TOP](https://nuxtjs.org/)
 
 ### React/Next.js公式
 - [React](https://ja.reactjs.org/)
