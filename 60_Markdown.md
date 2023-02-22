@@ -5,8 +5,8 @@
 - mermaid記法:[[60_MD_mermaid]]
 
 ### GitHub Mark Down:[GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
-- [GitHub 上での執筆とフォーマットについて](https://docs.github.com/ja/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/about-writing-and-formatting-on-github)
-- [基本的な書き方とフォーマットの構文](https://docs.github.com/ja/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+- [基本的な書き方とフォーマットの構文](https://docs.github.com/ja/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+
 
 ### GitLab Mark Down記法
 - [GitLab Flavored Markdown](https://docs.gitlab.com/ee/user/markdown.html)
