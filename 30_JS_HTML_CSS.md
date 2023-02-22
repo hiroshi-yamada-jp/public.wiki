@@ -22,6 +22,7 @@
 | [Node.js](https://www.tohoho-web.com/ex/nodejs.html)
 | [Vue.js](https://www.tohoho-web.com/ex/vuejs.html)
 | [React](https://www.tohoho-web.com/ex/react.html)
+| [TypeScript](https://www.tohoho-web.com/ex/typescript.html)
 
 ### Node.js:[TOP](https://nodejs.org) | [Docs](https://nodejs.org/en/docs/)
 - Express:[TOP](https://expressjs.com)
