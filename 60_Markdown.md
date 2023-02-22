@@ -5,14 +5,18 @@
 
 - GitHub:[GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
 | [基本的な書き方とフォーマットの構文](https://docs.github.com/ja/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+  - Qiita:[GitHubのMarkdownファイルでMermaid記法がサポートされたので作図まとめてみました](https://qiita.com/narita1980/items/2cc69fc1d481e4ee6b08)
 
 - GitLab:[GitLab Flavored Markdown](https://docs.gitlab.com/ee/user/markdown.html)
 | [Mermaid diagrams](https://about.gitlab.com/handbook/tools-and-tips/mermaid/)
   - Qiita:[Gitlab：10.3でサポートされたmermaidを使ってシーケンス図を書いてみる](https://qiita.com/k-shimoji/items/27ebf55975838379fa0c)
 
-### Chart
-- [Mermaid公式](https://mermaid-js.github.io/mermaid/) |   [[60_MD_mermaid]] 
-- [PlantUML公式](https://plantuml.com/ja/) |   [[60_PlantUML]] 
+###  [[60_MD_mermaid]] 
+- [Mermaid公式](https://mermaid-js.github.io/mermaid/) 
+
+
+### [[60_PlantUML]]
+- [PlantUML公式](https://plantuml.com/ja/)   
 
 
 ## 忘れがちな構文
