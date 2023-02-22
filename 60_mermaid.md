@@ -7,7 +7,7 @@
 - 公式サイト（英)：[About Mermaid](https://mermaid-js.github.io/mermaid/)
 
 ### mermaid記法サンプル
-- Gitlab wikiの場合、以下をコピペすれば表示可能
+- Gitlab wikiでは、以下をコピペすれば直接表示可能
 
 #### Flowchart
 <pre>
