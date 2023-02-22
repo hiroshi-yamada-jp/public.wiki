@@ -1,6 +1,6 @@
 ## 参考
 
-### MDN
+#### MDN
 - [TOP](https://developer.mozilla.org/ja/)
 | [References](https://developer.mozilla.org/ja/docs/orphaned/Web)
 | [Guides](https://developer.mozilla.org/ja/docs/orphaned/Learn)
@@ -13,7 +13,7 @@
 | [HTTP response code](https://developer.mozilla.org/ja/docs/Web/HTTP/Status)
 - [JavaScript-Reference](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference) ※　直接実行可能で便利
 
-### とほほのWWW入門
+#### とほほのWWW入門
 - [Top](https://www.tohoho-web.com/www.htm)
 | [HTML](https://www.tohoho-web.com/html/index.htm)
 | [Bootstrap 5](https://www.tohoho-web.com/bootstrap5/index.html)
@@ -29,6 +29,14 @@
 
 ### Vue.js:[[30_Vue.js]]
 ### React:[[30_React]]
+### TypeScript
+- [TOP](https://www.typescriptlang.org/ja/)
+| [Docs](https://www.typescriptlang.org/ja/docs/)
+| [Playground](https://www.typescriptlang.org/play)
+| [Tools](https://www.typescriptlang.org/tools)
+
+- 参考:[仕事ですぐに使えるTypeScript](https://future-architect.github.io/typescript-guide/index.html)
+- 参考:[TypeScriptの特徴とは？JavaScriptとの違いを交えて解説](https://hnavi.co.jp/knowledge/blog/typescript/)
 
 ## HTML/CSS参考
 #### HTMLクイックリファレンス: [TOP](http://www.htmq.com/) 
