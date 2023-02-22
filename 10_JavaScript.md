@@ -35,6 +35,11 @@
 ### Vue.js/Nuxt.js: [[10_Vue.js]]
 
 ### React/Next.js: [[10_React]]
+- React:[TOP](https://ja.reactjs.org/)
+ | [Docs](https://ja.reactjs.org/docs/getting-started.html)
+ | [チュートリアル](https://ja.reactjs.org/tutorial/tutorial.html)
+
+- Next.js:[TOP](https://nextjs.org/)
 
 ### TypeScript
 - [TOP](https://www.typescriptlang.org/ja/)
