@@ -1,12 +1,13 @@
+
 ## 利用方法
 - [[60_VSCode]]を参照
 
+
 ## mermaid記法
-公式サイト（英)：[About Mermaid](https://mermaid-js.github.io/mermaid/)
+- 公式サイト（英)：[About Mermaid](https://mermaid-js.github.io/mermaid/)
 
 ### mermaid記法サンプル
-Gitlab wikiの場合、以下をコピペすれば表示可能
-
+- Gitlab wikiの場合、以下をコピペすれば表示可能
 
 #### Flowchart
 <pre>
