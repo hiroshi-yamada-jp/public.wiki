@@ -5,10 +5,10 @@
 - JavaScript: [[30_JS_HTML]] | [[30_JS開発環境構築]]
 - Framework: [[30_React]] | [[30_Vue.js]] 
 
-## 40番台：Other Program Language
+## 40番台：Other Language
 - Rust : [[40_Rust]] 
 - GO :  [[40_Go]] 
-- PHP: [[40_PHP]] | [[40_Laravel]] ※　Laravelは、少しかじるべきかも
+- PHP: [[40_PHP_Laravel]] ※　Laravelは、少しかじるべきかも
 
 ## 50番台：インフラ系(OS/仮想環境/DB/WebServer)
 - Windows： [[50_WinCLI]] | [[50_WinTool]] 
