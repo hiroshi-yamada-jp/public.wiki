@@ -1,7 +1,8 @@
 ## Mark Down記法まとめ
 
 - Qiita:[Markdown記法サンプル集](https://qiita.com/tbpgr/items/989c6badefff69377da7) 
-- [ emoji-cheat-sheet/README.md ](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md)
+- [emoji-cheat-sheet/README.md ](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md)
+- mermaid記法:[[60_MD_mermaid]]
 
 ## GitHub Mark Down記法
 - [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
@@ -127,6 +128,3 @@ paths:
             type: integer
             format: int32
 ```
-
-## mermaid記法
-- [[60_MD_mermaid]]
