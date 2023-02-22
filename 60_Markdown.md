@@ -12,7 +12,7 @@
 
 ### Chart
 - [Mermaid](https://mermaid-js.github.io/mermaid/) |   [[60_MD_mermaid]] 
-- [PlantUML](https://plantuml.com/ja/) |   [[60_]] 
+- [PlantUML](https://plantuml.com/ja/) |   [[60_PlantUML]] 
 
 
 ## 忘れがちな構文
