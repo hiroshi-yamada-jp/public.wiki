@@ -4,12 +4,11 @@
 - [emoji-cheat-sheet/README.md ](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md)
 - mermaid記法:[[60_MD_mermaid]]
 
-## GitHub Mark Down記法
-- [GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
+### GitHub Mark Down:[GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
 - [GitHub 上での執筆とフォーマットについて](https://docs.github.com/ja/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/about-writing-and-formatting-on-github)
-  - [基本的な書き方とフォーマットの構文](https://docs.github.com/ja/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+- [基本的な書き方とフォーマットの構文](https://docs.github.com/ja/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
-## GitLab Mark Down記法
+### GitLab Mark Down記法
 - [GitLab Flavored Markdown](https://docs.gitlab.com/ee/user/markdown.html)
   - [Mermaid diagrams](https://about.gitlab.com/handbook/tools-and-tips/mermaid/)
 - Qiita:[Gitlab：10.3でサポートされたmermaidを使ってシーケンス図を書いてみる](https://qiita.com/k-shimoji/items/27ebf55975838379fa0c)
