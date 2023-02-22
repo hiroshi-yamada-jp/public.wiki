@@ -2,14 +2,8 @@
 
 - Qiita:[Markdown記法サンプル集](https://qiita.com/tbpgr/items/989c6badefff69377da7) 
 - [emoji-cheat-sheet/README.md ](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md)
+- [Mermaid](https://mermaid-js.github.io/mermaid/) |   [[60_MD_mermaid]] 
 
-### Markdownの各種チャート記法
-
-#### [Mermaid](https://mermaid-js.github.io/mermaid/)
-- まとめ： [[60_MD_mermaid]] 
-
-#### [Mermaid](https://mermaid-js.github.io/mermaid/)
-- まとめ： [[60_MD_mermaid]] 
 
 
 ### GitHub Mark Down:[GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
