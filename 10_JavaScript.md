@@ -9,7 +9,7 @@
 | [HTML](https://developer.mozilla.org/ja/docs/Web/HTML)
 | [CSS](https://developer.mozilla.org/ja/docs/Web/CSS)
 | [HTTP](https://developer.mozilla.org/ja/docs/Web/HTTP)
-| [HTTP response code](https://developer.mozilla.org/ja/docs/Web/HTTP/Status)
+| [HTTP ResponseCode](https://developer.mozilla.org/ja/docs/Web/HTTP/Status)
 - [JavaScript-Reference](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference) ※　直接実行可能で便利
 
 #### とほほのWWW入門
