@@ -26,15 +26,15 @@
 ## JavaScript
 
 ### Node.js/Express
-- Node.js:[TOP](https://nodejs.org)
+- Node.js: [TOP](https://nodejs.org)
 | [Docs](https://nodejs.org/en/docs/)
 
-- Express:[TOP](https://expressjs.com)
+- Express: [TOP](https://expressjs.com)
 | [API](https://expressjs.com/en/4x/api.html)
 
-### Vue.js/Nuxt.js:[[30_Vue.js]]
+### Vue.js/Nuxt.js: [[30_Vue.js]]
 
-### React/Next.js:[[30_React]]
+### React/Next.js: [[30_React]]
 
 ### TypeScript
 - [TOP](https://www.typescriptlang.org/ja/)
