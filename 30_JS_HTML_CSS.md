@@ -35,8 +35,9 @@
 | [Playground](https://www.typescriptlang.org/play)
 | [Tools](https://www.typescriptlang.org/tools)
 
-- 参考:[仕事ですぐに使えるTypeScript](https://future-architect.github.io/typescript-guide/index.html)
-- 参考:[TypeScriptの特徴とは？JavaScriptとの違いを交えて解説](https://hnavi.co.jp/knowledge/blog/typescript/)
+#### 参考
+- [仕事ですぐに使えるTypeScript](https://future-architect.github.io/typescript-guide/index.html)
+- [TypeScriptの特徴とは？JavaScriptとの違いを交えて解説](https://hnavi.co.jp/knowledge/blog/typescript/)
 
 ## HTML/CSS参考
 #### HTMLクイックリファレンス: [TOP](http://www.htmq.com/) 
