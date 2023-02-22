@@ -3,15 +3,15 @@
 - Qiita:[Markdown記法サンプル集](https://qiita.com/tbpgr/items/989c6badefff69377da7) 
 - [emoji-cheat-sheet/README.md ](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md)
 - mermaid記法:[[60_MD_mermaid]]
+- Qiita:[Gitlab：10.3でサポートされたmermaidを使ってシーケンス図を書いてみる](https://qiita.com/k-shimoji/items/27ebf55975838379fa0c)
+
 
 ### GitHub Mark Down:[GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
 - [基本的な書き方とフォーマットの構文](https://docs.github.com/ja/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
-
-### GitLab Mark Down記法
+### GitLab Mark Down
 - [GitLab Flavored Markdown](https://docs.gitlab.com/ee/user/markdown.html)
-  - [Mermaid diagrams](https://about.gitlab.com/handbook/tools-and-tips/mermaid/)
-- Qiita:[Gitlab：10.3でサポートされたmermaidを使ってシーケンス図を書いてみる](https://qiita.com/k-shimoji/items/27ebf55975838379fa0c)
+| [Mermaid diagrams](https://about.gitlab.com/handbook/tools-and-tips/mermaid/)
 
 ## 忘れがちな記述例
 
