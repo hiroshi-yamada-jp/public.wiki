@@ -11,8 +11,8 @@
 
 ## GitLab Mark Down記法
 
-- 英文:[GitLab Flavored Markdown](https://docs.gitlab.com/ee/user/markdown.html)
-- 重要：[Mermaid diagrams](https://about.gitlab.com/handbook/tools-and-tips/mermaid/)
+- [GitLab Flavored Markdown](https://docs.gitlab.com/ee/user/markdown.html)
+  - [Mermaid diagrams](https://about.gitlab.com/handbook/tools-and-tips/mermaid/)
 - Qiita:[Gitlab：10.3でサポートされたmermaidを使ってシーケンス図を書いてみる](https://qiita.com/k-shimoji/items/27ebf55975838379fa0c)
 
 ## 忘れがちな記述例
