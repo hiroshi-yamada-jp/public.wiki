@@ -1,7 +1,7 @@
 ## 20番台：Python
 - 総合Index: [[20_Python3]] | [[20_PyCharm]] | [[20_Python環境構築]]
  
-## 30番台：JavaScript/HTML/CSS
+## 10番台：JavaScript/HTML/CSS
 - JavaScript: [[30_JS_HTML]] | [[30_JS開発環境構築]]
 - Framework: [[30_React]] | [[30_Vue.js]] 
 
@@ -28,9 +28,9 @@
 # 番号メモ
 | 番号 | 分類 | 備考 | 
 |:---|:---|:---|
-| 10番台| - |Reserved|
+| 10番台| JavaScript ||
 | 20番台| Python ||
-| 30番台| JavaScript/HTML/CSS ||
+| 30番台| - |Reserved|
 | 40番台| Other Program Language||
 | 50番台| インフラ系(OS/仮想環境/DB/WebServer) ||
 | 60番台| 開発ツール/一般ツール ||
