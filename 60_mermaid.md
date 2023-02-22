@@ -1,7 +1,10 @@
+## 利用方法
+- [[]]を参照
+
 ## mermaid記法
 公式サイト（英)：[About Mermaid](https://mermaid-js.github.io/mermaid/)
 
-## mermaid表記サンプル
+### mermaid記法サンプル
 Gitlab wikiの場合、以下をコピペすれば表示可能
 
 
