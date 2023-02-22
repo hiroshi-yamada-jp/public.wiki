@@ -4,10 +4,12 @@
 - [emoji-cheat-sheet/README.md ](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md)
 
 ### Markdownの各種チャート記法
-- 公式：[Mermaid](https://mermaid-js.github.io/mermaid/)
-| [[60_MD_mermaid]] 
 
-- Qiita:[Gitlab：10.3でサポートされたmermaidを使ってシーケンス図を書いてみる](https://qiita.com/k-shimoji/items/27ebf55975838379fa0c)
+#### [Mermaid](https://mermaid-js.github.io/mermaid/)
+- まとめ： [[60_MD_mermaid]] 
+
+#### [Mermaid](https://mermaid-js.github.io/mermaid/)
+- まとめ： [[60_MD_mermaid]] 
 
 
 ### GitHub Mark Down:[GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
@@ -16,6 +18,9 @@
 ### GitLab Mark Down
 - [GitLab Flavored Markdown](https://docs.gitlab.com/ee/user/markdown.html)
 | [Mermaid diagrams](https://about.gitlab.com/handbook/tools-and-tips/mermaid/)
+
+- Qiita:[Gitlab：10.3でサポートされたmermaidを使ってシーケンス図を書いてみる](https://qiita.com/k-shimoji/items/27ebf55975838379fa0c)
+
 
 ## 忘れがちな記述例
 
