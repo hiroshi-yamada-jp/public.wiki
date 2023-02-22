@@ -11,11 +11,11 @@
 | [Mermaid diagrams](https://about.gitlab.com/handbook/tools-and-tips/mermaid/)
   - Qiita:[Gitlab：10.3でサポートされたmermaidを使ってシーケンス図を書いてみる](https://qiita.com/k-shimoji/items/27ebf55975838379fa0c)
 
-###  [Mermaid](https://mermaid-js.github.io/mermaid/)
+### [Mermaid](https://mermaid-js.github.io/mermaid/)
 - 使い方:[[60_MD_mermaid]] 
 - ポイント: Github/Gitlab共通で使えるチャート
 
-###　[PlantUML](https://plantuml.com/ja/)   
+### [PlantUML](https://plantuml.com/ja/)   
 - 使い方: [[60_PlantUML]] 
 - ポイント: UMLが使える
 
