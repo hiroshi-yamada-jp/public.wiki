@@ -6,9 +6,8 @@
 - GitHub:[GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
 | [基本的な書き方とフォーマットの構文](https://docs.github.com/ja/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
-- [GitLab Flavored Markdown](https://docs.gitlab.com/ee/user/markdown.html)
+- GitLab:[GitLab Flavored Markdown](https://docs.gitlab.com/ee/user/markdown.html)
 | [Mermaid diagrams](https://about.gitlab.com/handbook/tools-and-tips/mermaid/)
-
   - Qiita:[Gitlab：10.3でサポートされたmermaidを使ってシーケンス図を書いてみる](https://qiita.com/k-shimoji/items/27ebf55975838379fa0c)
 
 ### Chart
