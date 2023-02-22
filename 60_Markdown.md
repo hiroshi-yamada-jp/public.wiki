@@ -1,22 +1,22 @@
-## Mark Down記法まとめ
+## Mark Down記法集
 
 - Qiita:[Markdown記法サンプル集](https://qiita.com/tbpgr/items/989c6badefff69377da7) 
 - [emoji-cheat-sheet/README.md ](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md)
-- [Mermaid](https://mermaid-js.github.io/mermaid/) |   [[60_MD_mermaid]] 
 
+- GitHub:[GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
+| [基本的な書き方とフォーマットの構文](https://docs.github.com/ja/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
 
-
-### GitHub Mark Down:[GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
-- [基本的な書き方とフォーマットの構文](https://docs.github.com/ja/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
-
-### GitLab Mark Down
 - [GitLab Flavored Markdown](https://docs.gitlab.com/ee/user/markdown.html)
 | [Mermaid diagrams](https://about.gitlab.com/handbook/tools-and-tips/mermaid/)
 
-- Qiita:[Gitlab：10.3でサポートされたmermaidを使ってシーケンス図を書いてみる](https://qiita.com/k-shimoji/items/27ebf55975838379fa0c)
+  - Qiita:[Gitlab：10.3でサポートされたmermaidを使ってシーケンス図を書いてみる](https://qiita.com/k-shimoji/items/27ebf55975838379fa0c)
+
+### Chart
+- [Mermaid](https://mermaid-js.github.io/mermaid/) |   [[60_MD_mermaid]] 
+- [PlantUML](https://plantuml.com/ja/) |   [[60_]] 
 
 
-## 忘れがちな記述例
+## 忘れがちな構文
 
 #### 表
 
