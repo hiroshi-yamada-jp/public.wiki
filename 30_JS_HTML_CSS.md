@@ -1,5 +1,4 @@
-## 参考
-
+## 総合
 #### MDN
 - [TOP](https://developer.mozilla.org/ja/)
 | [References](https://developer.mozilla.org/ja/docs/orphaned/Web)
@@ -24,6 +23,8 @@
 | [React](https://www.tohoho-web.com/ex/react.html)
 | [TypeScript](https://www.tohoho-web.com/ex/typescript.html)
 
+## JavaScript
+
 ### Node.js
 - [TOP](https://nodejs.org)
 | [Docs](https://nodejs.org/en/docs/)
@@ -46,7 +47,7 @@
 - 言語リファレンス:[仕事ですぐに使えるTypeScript](https://future-architect.github.io/typescript-guide/index.html)
 - [TypeScriptの特徴とは？JavaScriptとの違いを交えて解説](https://hnavi.co.jp/knowledge/blog/typescript/)
 
-## HTML/CSS参考
+## HTML/CSS
 #### HTMLクイックリファレンス: [TOP](http://www.htmq.com/) 
 
 #### Bootstrap公式
