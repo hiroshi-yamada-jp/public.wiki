@@ -1,13 +1,10 @@
 ## 公式
-- V3公式(日):[Vue.js](https://v3.ja.vuejs.org/)
+- Vue.js: [Top](https://vuejs.org/)
+| [Examples](https://vuejs.org/examples)
+- V3日本版: [Vue.js](https://v3.ja.vuejs.org/)
 | [API](https://v3.ja.vuejs.org/api/)
 
-- 公式(英語):[Vue.js](https://vuejs.org/)
-| [Examples](https://vuejs.org/examples)
-
-- Framework: [Nuxt.js](https://nuxtjs.org/ja/)
-
-## 参考情報
+- Nuxt.js: [Top](https://nuxtjs.org/ja/)
 
 ### 概要資料
 - 資料1: [Vue.js ライブラリ集](https://mebee.info/page-31427/)
