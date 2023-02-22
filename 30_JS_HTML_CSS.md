@@ -25,12 +25,11 @@
 
 ## JavaScript
 
-### Node.js
-- [TOP](https://nodejs.org)
+### Node.js/Express
+- Node.js:[TOP](https://nodejs.org)
 | [Docs](https://nodejs.org/en/docs/)
 
-#### Express
-- [TOP](https://expressjs.com)
+- Express:[TOP](https://expressjs.com)
 | [API](https://expressjs.com/en/4x/api.html)
 
 ### Vue.js:[[30_Vue.js]]
@@ -43,8 +42,7 @@
 | [Playground](https://www.typescriptlang.org/play)
 | [Tools](https://www.typescriptlang.org/tools)
 
-#### 参考
-- 言語リファレンス:[仕事ですぐに使えるTypeScript](https://future-architect.github.io/typescript-guide/index.html)
+- 言語リファレンス:[仕事ですぐに使えるTypeScript](https://future-architect.github.io/typescript-guide/index.html) ※　使えそう
 - [TypeScriptの特徴とは？JavaScriptとの違いを交えて解説](https://hnavi.co.jp/knowledge/blog/typescript/)
 
 ## HTML/CSS
