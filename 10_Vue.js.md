@@ -7,7 +7,6 @@
 
 - Framework: [Nuxt.js](https://nuxtjs.org/ja/)
 
-
 ## 参考情報
 
 ### 概要資料
