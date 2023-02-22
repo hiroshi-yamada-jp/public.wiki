@@ -33,6 +33,12 @@
 | [API](https://expressjs.com/en/4x/api.html)
 
 ### Vue.js/Nuxt.js: [[10_Vue.js]]
+- Vue.js: [Top](https://vuejs.org/)
+| [Examples](https://vuejs.org/examples)
+- V3日本版: [Vue.js](https://v3.ja.vuejs.org/)
+| [API](https://v3.ja.vuejs.org/api/)
+
+- Nuxt.js: [Top](https://nuxtjs.org/ja/)
 
 ### React/Next.js: [[10_React]]
 - React:[TOP](https://ja.reactjs.org/)
