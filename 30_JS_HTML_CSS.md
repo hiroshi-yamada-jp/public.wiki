@@ -32,7 +32,7 @@
 - Express:[TOP](https://expressjs.com)
 | [API](https://expressjs.com/en/4x/api.html)
 
-### Vue.js:[[30_Vue.js]]
+### Vue.js/Nuxt.js:[[30_Vue.js]]
 
 ### React/Next.js:[[30_React]]
 
