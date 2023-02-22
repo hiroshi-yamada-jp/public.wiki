@@ -5,9 +5,7 @@
 - 総合Index: [[20_Python3]] | [[20_PyCharm]] | [[20_Python環境構築]]
 
 ## 40番台：Other Language
-- Rust : [[40_Rust]] 
-- GO :  [[40_Go]] 
-- PHP: [[40_PHP_Laravel]] ※　Laravelは、少しかじるべきかも
+- 候補 : [[40_Rust]] |  [[40_Go]] | [[40_PHP_Laravel]]
 
 ## 50番台：インフラ系(OS/仮想環境/DB/WebServer)
 - Windows： [[50_WinCLI]] | [[50_WinTool]] 
