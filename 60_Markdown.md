@@ -11,8 +11,8 @@
   - Qiita:[Gitlab：10.3でサポートされたmermaidを使ってシーケンス図を書いてみる](https://qiita.com/k-shimoji/items/27ebf55975838379fa0c)
 
 ### Chart
-- [Mermaid](https://mermaid-js.github.io/mermaid/) |   [[60_MD_mermaid]] 
-- [PlantUML](https://plantuml.com/ja/) |   [[60_PlantUML]] 
+- [Mermaid公式](https://mermaid-js.github.io/mermaid/) |   [[60_MD_mermaid]] 
+- [PlantUML公式](https://plantuml.com/ja/) |   [[60_PlantUML]] 
 
 
 ## 忘れがちな構文
