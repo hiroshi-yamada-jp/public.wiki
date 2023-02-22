@@ -34,7 +34,7 @@
 
 ### Vue.js:[[30_Vue.js]]
 
-### React:[[30_React]]
+### React/Next.js:[[30_React]]
 
 ### TypeScript
 - [TOP](https://www.typescriptlang.org/ja/)
