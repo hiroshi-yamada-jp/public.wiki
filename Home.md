@@ -21,9 +21,9 @@
 
 
 ## 70番台：一般ツール
-- コミュニケーション: [[65_Teams]] | [[65_Slack]] | [[65_Zoom]] 
-- タスク管理: [[66_Trello]] | [[66_Jira]] | [[66_Redmine]]
-- 文書リポジトリ: [[67_Confluence]] | [[67_SharePoint]]
+- コミュニケーション: [[70_Teams]] | [[70_Slack]] | [[70_Zoom]] 
+- タスク管理: [[71_Trello]] | [[71_Jira]] | [[71_Redmine]]
+- 文書リポジトリ: [[67_Confluence]] | [[72_SharePoint]]
 
 # 番号メモ
 | 番号 | 分類 | 備考 | 
@@ -33,4 +33,5 @@
 | 30番台| - |Reserved|
 | 40番台| Other Program Language||
 | 50番台| インフラ系(OS/仮想環境/DB/WebServer) ||
-| 60番台| 開発ツール/一般ツール ||
+| 60番台| 開発ツール ||
+| 70番台| 一般ツール ||
