@@ -25,7 +25,7 @@
 - タスク管理: [[71_Trello]] | [[71_Jira]] | [[71_Redmine]]
 - 文書リポジトリ: [[67_Confluence]] | [[72_SharePoint]]
 
-# 番号メモ
+## 番号メモ
 | 番号 | 分類 | 備考 | 
 |:---|:---|:---|
 | 10番台| JavaScript ||
@@ -35,3 +35,6 @@
 | 50番台| インフラ系(OS/仮想環境/DB/WebServer) ||
 | 60番台| 開発ツール ||
 | 70番台| 一般ツール ||
+
+## Misc
+- Github:[MyStar](https://github.com/stars)
