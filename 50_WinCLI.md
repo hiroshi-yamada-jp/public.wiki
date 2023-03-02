@@ -29,5 +29,7 @@ tree <directory>
 ```
 
 ## POWERSHELL
+- Microsoft:[PowerShell](https://learn.microsoft.com/ja-jp/powershell/)
+| [概要](https://learn.microsoft.com/ja-jp/powershell/scripting/overview)
 
 
