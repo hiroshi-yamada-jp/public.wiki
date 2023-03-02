@@ -15,9 +15,12 @@
 - WebServer: [[57_nginx]] |
 - DB/SQL：[[58_SQL]] |  [[59_MySQL]] | [[59_PostgreSQL]]| [[59_Redis]] | [[59_NoSQL]] 
 
-## 60番台：開発ツール/一般ツール
-- 開発文書Tool：[[60_Markdown]] | [[60_mermaid]] | [[60_PlantUML]] 
-- 開発Tool： [[60_VSCode]] | [[60_Git]] | [[60_SSH]]  | [[60_Curl]] 
+## 60番台：開発ツール
+- 開発文書ツール：[[60_Markdown]] | [[60_mermaid]] | [[60_PlantUML]] 
+- 開発ツール： [[60_VSCode]] | [[60_Git]] | [[60_SSH]]  | [[60_Curl]] 
+
+
+## 70番台：一般ツール
 - コミュニケーション: [[65_Teams]] | [[65_Slack]] | [[65_Zoom]] 
 - タスク管理: [[66_Trello]] | [[66_Jira]] | [[66_Redmine]]
 - 文書リポジトリ: [[67_Confluence]] | [[67_SharePoint]]
