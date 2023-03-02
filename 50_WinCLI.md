@@ -4,6 +4,12 @@
 - Programming Field:[DOS コマンド一覧](https://www.pg-fl.jp/program/dos/doscmd/)
 - 日経クロステック:[管理者必見！ ネットワーク・コマンド集](https://xtech.nikkei.com/it/article/COLUMN/20060224/230618/)
 
+## POWERSHELL
+- Microsoft:[PowerShell](https://learn.microsoft.com/ja-jp/powershell/)
+| [概要](https://learn.microsoft.com/ja-jp/powershell/scripting/overview)
+
+
+## コマンド備忘録
 #### Proxy環境変数の設定
 ```cmd
 set HTTP_PROXY=proxy.xxx.com:8080
@@ -28,8 +34,5 @@ d:            // Dドライブに変更する
 tree <directory>
 ```
 
-## POWERSHELL
-- Microsoft:[PowerShell](https://learn.microsoft.com/ja-jp/powershell/)
-| [概要](https://learn.microsoft.com/ja-jp/powershell/scripting/overview)
 
 
