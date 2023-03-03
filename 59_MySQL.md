@@ -20,8 +20,8 @@
 $ sudo apt update && sudo apt -y install mysql-server
 $ mysql --version
 mysql  Ver 8.0.31-0ubuntu0.20.04.2 for Linux on x86_64 ((Ubuntu))
-# サービスを起動し状態確認
-$ sudo /etc/init.d/mysql start     # start/stop/restartが利用可能
+# サービスを起動し状態確認(sudo /etc/init.d/mysql restartでも可能)
+$ sudo service mysql restart     # start/stop/restart/status等が利用可能
  * Starting MySQL database server mysqld
 $ sudo service mysql status
 # my sqlを起動（パスワードを未設定の場合)
