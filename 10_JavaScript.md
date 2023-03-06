@@ -55,7 +55,6 @@
 
 - 入門編
   - 言語リファレンス:[仕事ですぐに使えるTypeScript](https://future-architect.github.io/typescript-guide/index.html) ※　使えそう
-  - 概要:[TypeScriptの特徴とは？JavaScriptとの違いを交えて解説](https://hnavi.co.jp/knowledge/blog/typescript/)
   - SEplus: [3時間で学ぶTypeScript入門](https://hnavi.co.jp/knowledge/blog/typescript/)
 
 ## HTML/CSS
