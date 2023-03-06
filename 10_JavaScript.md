@@ -25,6 +25,14 @@
 
 ## JavaScript
 
+- 入門書
+  - [フロントエンドのトレンドをざっくり知る](https://www.docswell.com/s/osawata/Z1N275-2022-08-25-231424)
+
+### SandoBox(PlayGround)
+- MDN:[JavaScript-Reference](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference)
+- [Javascript Playground](https://playcode.io/)
+- [Web Maker](https://webmaker.app/app/) : HTMLやCSS、JavaScriptの実行環境
+
 ### Node.js/Express
 - Node.js: [TOP](https://nodejs.org)
 | [Docs](https://nodejs.org/en/docs/)
