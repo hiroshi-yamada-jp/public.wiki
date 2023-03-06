@@ -55,7 +55,7 @@
 
 - 入門編
   - 言語リファレンス:[仕事ですぐに使えるTypeScript](https://future-architect.github.io/typescript-guide/index.html) ※　使えそう
-  - SEplus: [3時間で学ぶTypeScript入門](https://hnavi.co.jp/knowledge/blog/typescript/)
+  - SEplus: [3時間で学ぶTypeScript入門](https://www.seplus.jp/dokushuzemi/blog/2022/04/learn_typescript4type_biginners.html)
 
 ## HTML/CSS
 #### HTMLクイックリファレンス: [TOP](http://www.htmq.com/) 
