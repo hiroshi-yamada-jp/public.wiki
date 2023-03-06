@@ -1,5 +1,6 @@
 ## 10番台：JavaScript/HTML/CSS
-- 総合Index:[[10_JavaScript]] | [[10_JS開発環境]] | [[10_React]] | [[10_Vue.js]] 
+- 総合Index:[[10_JavaScript]] | [[10_JS開発環境]]
+| [[10_React]] | [[10_Vue.js]] | [[10_TypeScript]] 
 
 ## 20番台：Python
 - 総合Index: [[20_Python3]] | [[20_PyCharm]] | [[20_Python環境構築]]
