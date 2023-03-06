@@ -10,7 +10,7 @@
 | [CSS](https://developer.mozilla.org/ja/docs/Web/CSS)
 | [HTTP](https://developer.mozilla.org/ja/docs/Web/HTTP)
 | [HTTP ResponseCode](https://developer.mozilla.org/ja/docs/Web/HTTP/Status)
-- [JavaScript-Reference](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference) ※　直接実行可能で便利
+- [JavaScript-Reference](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference) ※　実行環境付きで便利
 
 #### とほほのWWW入門
 - [Top](https://www.tohoho-web.com/www.htm)
@@ -53,9 +53,10 @@
 | [Playground](https://www.typescriptlang.org/play)
 | [Tools](https://www.typescriptlang.org/tools)
 
-- 参考
+- 入門編
   - 言語リファレンス:[仕事ですぐに使えるTypeScript](https://future-architect.github.io/typescript-guide/index.html) ※　使えそう
   - 概要:[TypeScriptの特徴とは？JavaScriptとの違いを交えて解説](https://hnavi.co.jp/knowledge/blog/typescript/)
+  - SEplus: [3時間で学ぶTypeScript入門](https://hnavi.co.jp/knowledge/blog/typescript/)
 
 ## HTML/CSS
 #### HTMLクイックリファレンス: [TOP](http://www.htmq.com/) 
