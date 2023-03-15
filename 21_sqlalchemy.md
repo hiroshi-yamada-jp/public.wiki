@@ -27,6 +27,6 @@
 - **Ans1.** 可能な場合、CRUDクラスのメソッドはクラス/スタティックメソッドで実装し、オブジェクト化しなくても使えるようにすると楽
 - **Ans2.** CRUDモデルが複数ある場合、継承を使いモデル非依存処理（全項目取得、指定項目削除、指定項目取得など）は、ベースクラスで定義も可能
 
-### Q. FastAPIでSQLAlchemy 2.0対応の記載はどのようにすべきか？
+### Q. FastAPIでSQLAlchemy 2.0(非同期処理)はどのように対応すべきか？
 **Ans.** 未定。参考文献は以下の通り。
 - [FastAPI+SQLAlchemyで非同期WebAPI](https://www.rhoboro.com/2021/06/12/async-fastapi-sqlalchemy.html)
