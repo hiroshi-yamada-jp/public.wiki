@@ -29,4 +29,6 @@
 
 ### Q. FastAPIでSQLAlchemy 2.0(非同期処理)はどのように対応すべきか？
 **Ans.** 未定。参考文献は以下の通り。
+
+- FastAPI公式:[Async SQL (Relational) Databases](https://fastapi.tiangolo.com/advanced/async-sql-databases/)
 - [FastAPI+SQLAlchemyで非同期WebAPI](https://www.rhoboro.com/2021/06/12/async-fastapi-sqlalchemy.html)
