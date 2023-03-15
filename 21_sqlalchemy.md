@@ -15,7 +15,7 @@
 ## FAQ
 
 ### Q. データベースのセッション管理はどのように実装すべきか？
-**Ans.** 一部未定。
+**Ans.** 一部未定
 1. FastAPIと連携する場合：[公式サイト参照](https://fastapi.tiangolo.com/ja/tutorial/sql-databases/)
 2. Flaskと連携する場合：[Flask_sqlalchemy公式サイト参照](https://flask-sqlalchemy.palletsprojects.com/en/latest/)
 3. その他:下記参考資料を参考に用途に応じて決定
@@ -23,8 +23,10 @@
 - [【SQLAlchemy】sessionの作成はどの方法がいいのか？考えてみた](https://lonely-solitary.hateblo.jp/entry/2020/01/22/214434)](https://lonely-solitary.hateblo.jp/entry/2020/01/22/214434)
 - [SQLAlchemyのSession生成方法](https://qiita.com/tosizo/items/86d3c60a4bb70eb1656e)
 
-
 ### Q. CRUDをクラス化する場合の設計ポイントは？
 - **Ans1.** 可能な場合、CRUDクラスのメソッドはクラス/スタティックメソッドで実装し、オブジェクト化しなくても使えるようにすると楽
 - **Ans2.** CRUDモデルが複数ある場合、継承を使いモデル非依存処理（全項目取得、指定項目削除、指定項目取得など）は、ベースクラスで定義も可能
 
+### Q. FastAPIでSQLAlchemy 2.0対応の記載はどのようにすべきか？
+**Ans.** 未定。参考文献は以下の通り。
+- [FastAPI+SQLAlchemyで非同期WebAPI](https://www.rhoboro.com/2021/06/12/async-fastapi-sqlalchemy.html)
