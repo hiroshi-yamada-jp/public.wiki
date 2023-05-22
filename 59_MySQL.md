@@ -20,11 +20,13 @@
 $ sudo apt update && sudo apt -y install mysql-server
 $ mysql --version
 mysql  Ver 8.0.31-0ubuntu0.20.04.2 for Linux on x86_64 ((Ubuntu))
-# サービスを起動し状態確認(sudo /etc/init.d/mysql restartでも可能)
-$ sudo service mysql restart     # start/stop/restart/status等が利用可能
- * Starting MySQL database server mysqld
+# mysqlを起動し状態確認:serviceコマンドが使える場合
+$ sudo service mysql restart      # start/stop/restart/status等が利用可能
 $ sudo service mysql status
-# my sqlを起動（パスワードを未設定の場合)
+# mysqlを起動し状態確認:WSL環境でserviceコマンドが使えない場合
+$ sudo /etc/init.d/mysql restart  # start/stop/restart/status等が利用可能
+$ sudo /etc/init.d/mysql status
+# mysqlを起動（パスワードを未設定の場合)
 $ sudo mysql
 ```
 
@@ -54,6 +56,18 @@ sudo dpkg --configure -a
 ```
 
 ## よく使うコマンド
+
+### サービスの起動・再起動・停止・状態確認
+
+```bash
+$ sudo service mysql restart  or start    　　# サービスの起動・再起動
+$ sudo service mysql status　　　　　　　　　　# サービスの状態確認
+$ sudo service mysql stop　　　　　　　　  　　# サービスの停止
+# WSL環境でserviceコマンドが使えない場合
+$ sudo /etc/init.d/mysql restart  or start    # サービスの起動・再起動
+$ sudo /etc/init.d/mysql status               # サービスの状態確認
+$ sudo /etc/init.d/mysql stop                 # サービスの停止
+```
 
 ### 初期設定:DB作成～ユーザ登録、権限付与、状態確認まで
 
