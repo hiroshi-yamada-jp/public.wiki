@@ -3,7 +3,7 @@
 - UNIX入門:[Linuxコマンド一覧](http://taku.adachi-navi.com/sankou/RedHat/command_linux/~mms/unix/linux_com/index.html)
 - Qiita:[Linux コマンド一覧表](https://qiita.com/savaniased/items/d2c5c699188a0f1623ef)
 - LinuxMaster.JP:[Linuxコマンド一覧](https://www.linuxmaster.jp/linux_skill/2009/12/linux-5.html) ※　広告がうざい
-- [Linux入門](https://webkaru.net/linux/) | [[コマンドリファレンス](https://webkaru.net/linux/command-reference/)
+- [Linux入門](https://webkaru.net/linux/) | [コマンドリファレンス](https://webkaru.net/linux/command-reference/)
 
 ### コマンド備忘録
 - Qiita:[ubuntu rpm,yumコマンド対応表](https://qiita.com/yasu26@github/items/d0713afe15727ac807c1)
