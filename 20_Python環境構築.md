@@ -101,7 +101,7 @@ pip list
 # 初期パッケージを更新
 pip install -U pip setuptools
 # 必要パッケージをインストール
-pip install fastapi[all]
+pip install fastapi
 pip install -r requirements.txt
 # 全パッケージのインストール完了後にfreeze
 pip freeze > requirements.txt
