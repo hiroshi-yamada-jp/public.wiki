@@ -1,5 +1,6 @@
-## 総合
-#### MDN
+## Reference
+
+### MDN
 - [TOP](https://developer.mozilla.org/ja/)
 | [References](https://developer.mozilla.org/ja/docs/orphaned/Web)
 | [Guides](https://developer.mozilla.org/ja/docs/orphaned/Learn)
@@ -12,7 +13,7 @@
 | [HTTP ResponseCode](https://developer.mozilla.org/ja/docs/Web/HTTP/Status)
 - [JavaScript-Reference](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference) ※　実行環境付きで便利
 
-#### とほほのWWW入門
+### とほほのWWW入門
 - [Top](https://www.tohoho-web.com/www.htm)
 | [HTML](https://www.tohoho-web.com/html/index.htm)
 | [Bootstrap 5](https://www.tohoho-web.com/bootstrap5/index.html)
