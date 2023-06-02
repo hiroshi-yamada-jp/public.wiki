@@ -58,9 +58,9 @@ sudo apt update
 # 3.10の実施例(python3.10-venv/python3.10-devも一緒に入れる)
 sudo apt install -y python3.10 python3.10-venv python3.10-dev
 # 4. インストール成功を確認
-python3.10 -V
-type python3.10
-python3.10 -m venv -h
+python3.10 -V　 / python3.10 -m venv -h
+# Install場所の確認
+type python3.10 / which python3.10
 ```
 
 #### 方法2.  方法1が実施できない場合、ソースからmakeする
@@ -81,8 +81,9 @@ $ make -j 12
 # 3. ビルド完了後にインストール
 $ sudo make altinstall
 # 4. インストール成功を確認
-$ python3.x -V
-$ which python3.x
+python3.10 -V　 / python3.10 -m venv -h
+# Install場所の確認
+type python3.10 / which python3.10
 ```
 
 ### Step4. 仮想環境の作成と初期設定
