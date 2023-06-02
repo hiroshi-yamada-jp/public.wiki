@@ -24,14 +24,11 @@
 | [React](https://www.tohoho-web.com/ex/react.html)
 | [TypeScript](https://www.tohoho-web.com/ex/typescript.html)
 
+### 入門書集
+- [フロントエンドのトレンドをざっくり知る](https://www.docswell.com/s/osawata/Z1N275-2022-08-25-231424) :スライド解説
+- [ICS MEDIA](https://ics.media/) :　記事集
+
 ## JavaScript
-
-- 入門書
-  - [フロントエンドのトレンドをざっくり知る](https://www.docswell.com/s/osawata/Z1N275-2022-08-25-231424)
-
-- [ICS MEDIA](https://ics.media/)
-  - [Three.js入門](https://ics.media/tutorial-three/quickstart/)
-
 
 ### SandoBox(PlayGround)
 - MDN:[JavaScript-Reference](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference)
@@ -71,6 +68,7 @@
   - SEplus: [3時間で学ぶTypeScript入門](https://www.seplus.jp/dokushuzemi/blog/2022/04/learn_typescript4type_biginners.html)
 
 ## Js Library
+- ICS MEDIA:[Three.js入門](https://ics.media/tutorial-three/quickstart/)
 
 
 ## HTML/CSS
