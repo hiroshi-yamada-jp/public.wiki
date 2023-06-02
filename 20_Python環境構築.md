@@ -12,9 +12,7 @@ $ cat /etc/os-release   or  cat /etc/lsb-release
 sudo apt update && sudo apt upgrade -y
 sudo apt autoremove -y
 
-# 3. ロケールの確認・更新
-$ locale
-#  WSL2でlocalectlを使えない場合、以下は省略可
+# 3. ロケールの確認・更新(WSL環境ではデフォルトでlocalectlは使えず、通常は設定不要)
 $ localectl
 $ localectl list-locales
 # 日本語ロケールを追加し、更新(日本語環境を使いたい場合のみ実施)
@@ -22,9 +20,8 @@ $ sudo apt install -y language-pack-ja
 $ sudo localectl set-locale LANG=ja_JP.UTF-8
 $ localectl
 
-# 4. タイムゾーンの確認・更新
+# 4. タイムゾーンの確認・更新(WSL環境ではデフォルトでlocalectlは使えず、通常は設定不要)
 $ date
-#  WSL2でlocalectlを使えない場合、以下は省略可
 $ timedatectl
 # タイムゾーンを日本時間(JST)に変更し、再確認
 $ sudo timedatectl set-timezone Asia/Tokyo
