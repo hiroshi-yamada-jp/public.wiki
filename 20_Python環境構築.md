@@ -88,13 +88,15 @@ $ which python3.x
 ```bash
 # 仮想環境を作成
 ## Case1. システムデフォルトのpython3(例3.8)で仮想環境を作る場合
-python3 -m venv py38_env
+python3 -m venv py310_venv
+# デフォルトで使う環境にリンクを張ると便利
+ln -s ~/py310_venv venv
 ## Case2. 追加インストールしたpython(例:3.9)で仮想環境を作る場合
-python3.9 -m venv py39_env
+python3.9 -m venv py39_venv
 
-# 仮想環境に入る: 以下のどちらを実施
-source ./py38_env/bin/activate
-source ./py39_env/bin/activate
+# 仮想環境に入る: 以下のどちらかを実施
+source ./venv/bin/activate
+source ./py39_venv/bin/activate
 # 仮想環境のpythonバージョンを確認
 python -V
 pip list
