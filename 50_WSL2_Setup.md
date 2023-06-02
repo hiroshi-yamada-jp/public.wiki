@@ -13,7 +13,7 @@
 
 ## WSL Install ※公式資料1&2を参照
 
-### Case1. 初回インストールの場合: powershellを管理者モードで`wsl --install`を 実行
+### Case1. 初回インストールの場合: powershellを管理者モードで起動し、`wsl --install`を 実行
 
 ### Case2. Case1でWSLヘルプテキストが表示され、インストールが実行されない場合
 
@@ -28,19 +28,18 @@ dism.exe /online /enable-feature /featurename:VirtualMachinePlatform /all
 wsl --set-default-version 2
 ```
 
-#### Step2. WSLにUbuntu 20.4等をインストール ※2022年9月現在、Ubuntu 22.04 LTSは表示されない
+#### Step2. WSLにUbuntuをインストール
 
 方法1: コマンドによるインストール 
 ```powershell
 # 1. powershellを管理者モードで起動
 # 2. インストール可能なディストリビューション一覧を確認
 > wsl --list --online
-インストールできる有効なディストリビューションの一覧を次に示します。
-'wsl --install -d <Distro>' を使用してインストールします。
 NAME            FRIENDLY NAME
 Ubuntu          Ubuntu
 ....
 Ubuntu-20.04    Ubuntu 20.04 LTS  <-- 今回はこれを実施
+
 # 3. 指定ディストリビューションをインストール
 wsl --install -d Ubuntu 　　　or      wsl --install -d Ubuntu-20.04
 # 4. 完了後、Ubuntuが自動起動されるので、初回はユーザとパスワードを設定する
