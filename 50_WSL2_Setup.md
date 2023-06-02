@@ -77,17 +77,16 @@ sudo apt autoremove -y
 
 ## Tips
 
-### Q. Proxy環境の設定:下記ファイルに設定する
+### Q. Proxy環境の設定
+- Ans. 下記ファイルにProxy環境を設定する
 
-#### /etc/apt/apt.conf: 以下を記載
-
+#### /etc/apt/apt.conf
 ```console
 Acquire::http::proxy "http://<user>:<pwd>@xxx.proxy.com:8080/";
 Acquire::https::proxy "http://<user>:<pwd>@xxx.proxy.com:8080/";
 ```
 
-#### ~/.bashrc or .profile: proxy設定を追加
-
+#### ~/.bashrc or .profile
 ```console
 function proxy_on(){
   # 認証が必要なプロキシ
@@ -105,23 +104,23 @@ function proxy_on(){
 proxy_on
 ```
 
-#### ~/.curlrc: 以下を記載
+#### ~/.curlrc
 ```console
 proxy="http://<user>:<pwd>@xxx.proxy.com:8080/"
 ```
 
-#### ~/.wgetrc: 以下を記載
+#### ~/.wgetrc
 ```console
 http_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 https_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 ftp_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 ```
 
-### 上記手順でインストールエラーが起きた場合
--Ans: [以前のバージョンの WSL の手動インストール手順](https://docs.microsoft.com/ja-jp/windows/wsl/install-manual)
-の手順4を参照。　Linuxカーネル更新プログラムパッケージをダウンロードして実行する
+### Q. 上記手順でインストールエラーが起きた場合
+-Ans: [以前のバージョンのWSLの手動インストール手順](https://docs.microsoft.com/ja-jp/windows/wsl/install-manual)の手順4を参照。
+Linuxカーネル更新プログラムパッケージをダウンロードして実行する
 
-### Ubuntu20.04 LTSをUbuntu 22.04 LTSにOS更新する場合
+### Q. Ubuntu20.04 LTSをUbuntu 22.04 LTSにOS更新する場合
 -Ans:[【WSL2】Ubuntu 20.04.4 LTSを22.04 LTS へアップグレードした](https://zenn.dev/ryuu/articles/upgrade-ubuntu2204-wsl)参照
 
 #### 要点:下記操作の実行で成功
