@@ -59,15 +59,6 @@ cd xxx
 Add-AppxPackage .\Ubuntu2004.appx
 ```
 
-方法2-2:インストーラをダウンロードしてインストール
-
-```powershell
-# 1. Ubuntuのダウンロード：ブラウザで以下のどれかのアドレスにアクセス
-https://aka.ms/wslubuntu2004　# Ubuntu 20.04
-https://aka.ms/wslubuntu2204  # Ubuntu 22.04
-# 2. ダウンロードしたファイルをダブルクリックして実行
-```
-
 ## Ubuntu Setup ※公式資料#3を参照
 1. Ubuntuを起動　※　初回の場合は、ユーザとパスワードを設定
 2. windowsからWSLをアクセス可能にする: エクスプローラで`\\wsl$`を入力
