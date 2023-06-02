@@ -69,10 +69,14 @@
 ## Js Library
 - [【2023年版】JavaScriptのおすすめライブラリ＆フレームワーク40選](https://kinsta.com/jp/blog/javascript-libraries/)
 
-### 描画系
-- ICS MEDIA:[Three.js入門](https://ics.media/tutorial-three/quickstart/)
-- ICS MEDIA:[CreateJS入門(Tween24.js)](https://ics.media/tutorial-createjs/)
-- ICS MEDIA:[Web3D Maniacs](https://ics.media/web3d-maniacs/): WebGL/WebGPU等
+- [Three.js公式](https://threejs.org/) 3Dグラフィックスを描画するクロスブラウザ対応の軽量ライブラリ
+    - [Three.js入門](https://ics.media/tutorial-three/quickstart/)
+- [CreateJS入門=Tween24.js](https://ics.media/tutorial-createjs/)
+- [vis.js公式](https://visjs.org/)
+
+### データ処理・データベース系
+- 公式:[D3.js](https://d3js.org/)
+- 公式:[]()
 
 
 ## HTML/CSS
