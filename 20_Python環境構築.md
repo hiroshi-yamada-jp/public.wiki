@@ -45,9 +45,10 @@ python -m venv -h
 
 ### Step3. 別バージョンのPythonインストール ※　必要な場合のみ実施
 #### 方法1: sudo apt install xxxでインストール 
-- 参考：英:[How to Install Python 3.7 on Ubuntu 20.04 LTS](https://www.linuxcapable.com/how-to-install-python-3-7-on-ubuntu-20-04-lts/)
+- 参考：英:[How To Install Python 3.10 on Ubuntu 22.04|20.04|18.04](https://computingforgeeks.com/how-to-install-python-on-ubuntu-linux-system/)
 
 ```bash
+sudo apt update && sudo apt upgrade -y
 # 1.  Install the prerequisite for adding custom PPAs.
 sudo apt install software-properties-common -y
 # 2.  Add the deadsnakes/ppa to your APT package source.
@@ -70,8 +71,8 @@ python3.10 -m venv -h
 $ sudo apt update
 $ sudo apt install build-essential zlib1g-dev libncurses5-dev libgdbm-dev libnss3-dev libssl-dev libreadline-dev libffi-dev libsqlite3-dev wget libbz2-dev
 
-# 2. pythonソースをgetし、make実行　※　かなり時間がかかる
-$ wget https://www.python.org/ftp/python/3.x.x/Python-3.x.x.tgz
+# 2. pythonソース(3.10.11の例)をgetし、make実行　※　かなり時間がかかる
+$ wget https://www.python.org/ftp/python/3.10.11/Python-3.10.11.tgz
 $ tar -xf Python-3.x.x.tgz
 $ cd Python-3.x.x
 $ ./configure --enable-optimizations
