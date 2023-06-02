@@ -38,7 +38,8 @@ wsl --set-default-version 2
 NAME            FRIENDLY NAME
 Ubuntu          Ubuntu
 ....
-Ubuntu-20.04    Ubuntu 20.04 LTS  <-- 今回はこれを実施
+Ubuntu-20.04    Ubuntu 20.04 LTS
+Ubuntu-22.04    Ubuntu 22.04 LTS
 
 # 3. 指定ディストリビューションをインストール
 wsl --install -d Ubuntu 　　　or      wsl --install -d Ubuntu-20.04
