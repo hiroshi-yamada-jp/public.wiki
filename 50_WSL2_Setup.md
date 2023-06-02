@@ -118,14 +118,14 @@ ftp_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 ```
 
 ## FAQ
-### Q. インストールエラーが起きる場合
+### Q. 上記手順でインストールエラーが起きる
 -Ans: [以前のバージョンの WSL の手動インストール手順](https://docs.microsoft.com/ja-jp/windows/wsl/install-manual)
-の手順4を参照し、Linux カーネル更新プログラム パッケージをダウンロードして実行する
+の手順4を参照。　Linuxカーネル更新プログラムパッケージをダウンロードして実行する
 
 ### Q. Ubuntu20.04 LTSをUbuntu 22.04 LTSにOS更新する場合
--Ans:Zenn:[【WSL2】Ubuntu 20.04.4 LTS を 22.04 LTS へアップグレードした](https://zenn.dev/ryuu/articles/upgrade-ubuntu2204-wsl)を参照
+-Ans:[【WSL2】Ubuntu 20.04.4 LTSを22.04 LTS へアップグレードした](https://zenn.dev/ryuu/articles/upgrade-ubuntu2204-wsl)参照
 
-#### 要点:下記操作で成功
+#### 要点:下記操作の実行で成功
 
 ```bash
 # 事前準備
