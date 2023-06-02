@@ -67,10 +67,11 @@
   - SEplus: [3時間で学ぶTypeScript入門](https://www.seplus.jp/dokushuzemi/blog/2022/04/learn_typescript4type_biginners.html)
 
 ## Js Library
+- [【2023年版】JavaScriptのおすすめライブラリ＆フレームワーク40選](https://kinsta.com/jp/blog/javascript-libraries/)
 
 ### 描画系
 - ICS MEDIA:[Three.js入門](https://ics.media/tutorial-three/quickstart/)
-- ICS MEDIA:[CreateJS入門](https://ics.media/tutorial-createjs/)
+- ICS MEDIA:[CreateJS入門(Tween24.js)](https://ics.media/tutorial-createjs/)
 - ICS MEDIA:[Web3D Maniacs](https://ics.media/web3d-maniacs/): WebGL/WebGPU等
 
 
