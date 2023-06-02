@@ -8,7 +8,6 @@
 - Microsoft:[Linux 用 Windows サブシステム上のデータベースの概要](https://learn.microsoft.com/ja-jp/windows/wsl/tutorials/wsl-database)
 : WSLへの各DBセットアップ方法
 - [MySQL 8.0 初期設定](https://qiita.com/ucan-lab/items/c80fb8a880679fa20162)
-- [Ubuntu 20.04にMySQLをインストールする方法](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-20-04-ja)
 
 ### その他
 - [MySQLの使い方](https://www.javadrive.jp/mysql/)　: Windows利用だが、SQLコマンドの使い方は参考になる
@@ -19,7 +18,7 @@
 ```bash
 $ sudo apt update && sudo apt -y install mysql-server
 $ mysql --version
-mysql  Ver 8.0.31-0ubuntu0.20.04.2 for Linux on x86_64 ((Ubuntu))
+mysql  Ver 8.0.33-0ubuntu0.22.04.2 for Linux on x86_64 ((Ubuntu))
 # mysqlサービスを起動し状態確認
 $ sudo service mysql restart      # WSL環境ではsudo /etc/init.d/mysql restart
 $ sudo service mysql status       # WSL環境ではsudo /etc/init.d/mysql status
