@@ -75,9 +75,9 @@ sudo apt autoremove -y
 ## WSLに各種DBセットアップ
 - 各DB項目を参照
 
-## インストールTips
+## Tips
 
-### WSLのProxy環境の設定
+### Q. Proxy環境の設定:下記ファイルに設定する
 
 #### /etc/apt/apt.conf: 以下を記載
 
@@ -86,7 +86,7 @@ Acquire::http::proxy "http://<user>:<pwd>@xxx.proxy.com:8080/";
 Acquire::https::proxy "http://<user>:<pwd>@xxx.proxy.com:8080/";
 ```
 
-#### ~/.bashrc: proxy設定を追加
+#### ~/.bashrc or .profile: proxy設定を追加
 
 ```console
 function proxy_on(){
@@ -117,12 +117,11 @@ https_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 ftp_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 ```
 
-## FAQ
-### Q. 上記手順でインストールエラーが起きる
+### 上記手順でインストールエラーが起きた場合
 -Ans: [以前のバージョンの WSL の手動インストール手順](https://docs.microsoft.com/ja-jp/windows/wsl/install-manual)
 の手順4を参照。　Linuxカーネル更新プログラムパッケージをダウンロードして実行する
 
-### Q. Ubuntu20.04 LTSをUbuntu 22.04 LTSにOS更新する場合
+### Ubuntu20.04 LTSをUbuntu 22.04 LTSにOS更新する場合
 -Ans:[【WSL2】Ubuntu 20.04.4 LTSを22.04 LTS へアップグレードした](https://zenn.dev/ryuu/articles/upgrade-ubuntu2204-wsl)参照
 
 #### 要点:下記操作の実行で成功
