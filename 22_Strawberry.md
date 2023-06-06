@@ -1,5 +1,5 @@
 ## 参考文献
-- 公式：[FastAPI](https://fastapi.tiangolo.com/ja/)
+- 公式：[Strawberry](https://strawberry.rocks/)
 - gitihub:[[fastapi]](https://github.com/tiangolo/fastapi)
 
 ## Tips
