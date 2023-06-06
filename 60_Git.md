@@ -5,9 +5,13 @@
 
 ## 参考資料
 
+### Git全般
 - [サル先生のGit入門](https://backlog.com/ja/git-tutorial/)
 - [Gitコマンドの使い方を体系的に覚える【一覧あり】](https://kitsune.blog/git-command) : わかりやすい
 - 東京大学:[WSL2-UbuntuでのGitの基本](https://estuarine.jp/2020/10/git/): わかりやすい
+
+### git submodule
+- まくまくGitノート:[Git サブモジュールで別リポジトリの内容を組み込む (git submodule)](https://maku77.github.io/p/dsctaq7/)
 
 ## Git基本コマンド
 
@@ -29,7 +33,7 @@ git config --global http.proxy http://proxy.com:8080
 git config --global https.proxy http://proxy.com:8080
 # SSL認証不要な場合、以下を設定する
 git config --global http.sslVerify false
-# リモートアドレスの設定を行う
+# 必要な場合、リモートアドレスの設定を行う
 git remote add origin https://xxxx/xxx.git
 ```
 
@@ -60,7 +64,6 @@ git diff --cached    # ステージングエリアと直前のコミット（リ
 ```
 
 **リポジトリ操作**
-
 
 - git clone -b <ブランチ名> <リモートURL> ：　リモートリポジトリの内容をローカルリポジトリにclone(コピー)する
 ```
