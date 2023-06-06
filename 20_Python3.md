@@ -36,7 +36,7 @@
 - 機械学習/DeepLean：[[21_Scikitlearn]] | [[21_Kears_TesorFlow]]
 - AutoML：[[21_AutoML]]
 - Web Framework: [[22_FastAPI]] | [[22_Flask]] + [[22_Flask-Restx]] | [[22_Django]] 
-- GraphQL: [[22_Strawberry]] | [[]]
+- GraphQL: [[22_Strawberry]] | 
 
 ## 技術解説・設計ガイド
 - ML/DL: [[25_機械学習]] | [[25_Scikitlearn]]
