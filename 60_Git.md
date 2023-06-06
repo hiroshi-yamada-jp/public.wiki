@@ -5,13 +5,11 @@
 
 ## 参考資料
 
-### Git全般
 - [サル先生のGit入門](https://backlog.com/ja/git-tutorial/)
 - [Gitコマンドの使い方を体系的に覚える【一覧あり】](https://kitsune.blog/git-command) : わかりやすい
 - 東京大学:[WSL2-UbuntuでのGitの基本](https://estuarine.jp/2020/10/git/): わかりやすい
-
-### git submodule
-- まくまくGitノート:[Git サブモジュールで別リポジトリの内容を組み込む (git submodule)](https://maku77.github.io/p/dsctaq7/)
+- まくまくGitノート:[TOP](https://maku77.github.io/git/)
+  - [Git サブモジュールで別リポジトリの内容を組み込む (git submodule)](https://maku77.github.io/p/dsctaq7/): submoduleはこれがわかりやすい
 
 ## Git基本コマンド
 
