@@ -45,7 +45,7 @@ export https_proxy=$PROXY
  pip install -U 'sqlalchemy>=1.4, <2.0' # version1.4以上の2.0未満の最新版をインストール
  pip install requests== # 指定パッケージに対してインストール可能なバージョン一覧の表示
 2. パッケージのアンインストール
- pip uninstall -y requests　　　# パッケージのアンインストール
+ pip uninstall requests　　　# パッケージのアンインストール
 3. パッケージのダウンロード
  pip download -d <download先> <パッケージ名>
 9. パッケージをローカルの指定ディレクトリにインストール
@@ -57,7 +57,7 @@ export https_proxy=$PROXY
 ### pip install -r requirements.txt: パッケージ一式をインストール/アンインストール
 ```
 pip install -r requirements.txt # パッケージ一式をインストール
-pip uninstall -r requirements.txt # パッケージ一式をアンインストール
+pip uninstall --yes -r requirements.txt # パッケージ一式をアンインストール(全てyesで応答)
 pip freeze > requirements.txt  # requirements.txtの作成
 ```
 
