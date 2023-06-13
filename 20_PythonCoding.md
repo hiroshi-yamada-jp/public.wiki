@@ -87,6 +87,8 @@ else:
 : 基本的な使い方を網羅
 - Qiita:[Python 3でのファイルのimportのしかたまとめ](https://qiita.com/karadaharu/items/37403e6e82ae4417d1b3)
 : 自作モジュールのインポート方法を記載
+- Zenn:[Pythonの循環インポートを少し理解する](https://zenn.dev/yupix/articles/604e2b9c294cc6)
+: 'if TYPE_CHECKING'を使って、循環impiortの回避方法が記載されている
 
 ## 変数のスコープ
 **要点** : 参考文献参照
