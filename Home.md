@@ -13,7 +13,7 @@
 - Docker：[[52_Docker]] | [[52_DockerSetup]]  |
 - Cloud/仮想環境：[[53_AWS]] | [[53_Azure]] | [[53_GCP]] 
 - WebServer: [[57_nginx]] |
-- DB/SQL：[[58_SQL]] |  [[59_MySQL]] | [[59_PostgreSQL]]| [[59_Redis]] | [[59_NoSQL]] | [[59_DB_Install]]
+- DB/SQL：[[58_SQL]] |  [[59_MySQL]] | [[59_PostgreSQL]]| [[59_Redis]] | [[59_NoSQL]] 
 
 ## 60番台：開発ツール
 - 開発文書ツール：[[60_Markdown]] | [[60_mermaid]] | [[60_PlantUML]] 
