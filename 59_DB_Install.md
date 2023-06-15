@@ -1,8 +1,7 @@
-## Linux(WSL) 
+## Linux(WSL) 環境でのInstall
+以下に各DBの実施例を記載する
 
-### MySQL
-
-#### Install@Ubuntu20.04/22.04
+### Install MySQL@Ubuntu20.04/22.04
 
 1. パッケージをインストールし、動作確認
 ```bash
@@ -32,7 +31,7 @@ mysql> CREATE DATABASE my_db;
 mysql> SHOW DATABASES;　　# databaseの一覧表示
 ```
 
-### Uninstall @Ubuntu20.04/22.04
+### Uninstall MySQL @Ubuntu20.04/22.04
 
 ```
 sudo rm -rf /etc/mysql
