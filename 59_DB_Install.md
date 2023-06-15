@@ -1,7 +1,6 @@
-## Linux(WSL) 環境でのInstall
-以下に各DBの実施例を記載する
+## Linux(WSL) 環境の各種DB Install方法
 
-### MySQL Install @Ubuntu20.04/22.04
+### MySQL @Ubuntu20.04/22.04
 
 1. パッケージをインストールし、動作確認
 ```bash
