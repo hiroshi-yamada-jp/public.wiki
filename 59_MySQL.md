@@ -12,7 +12,7 @@
 ### その他
 - [MySQLの使い方](https://www.javadrive.jp/mysql/)　: Windows利用だが、SQLコマンドの使い方は参考になる
 
-### Install MySQL @Ubuntu20.04/22.04: Microsoftサイトの手順通りで可能：概要は下記参照
+### Install MySQL @Ubuntu20.04/22.04: Microsoftサイトの手順通りで可能
 
 1. パッケージをインストールし、動作確認
 ```bash
@@ -20,8 +20,8 @@ $ sudo apt update && sudo apt -y install mysql-server
 $ mysql --version
 mysql  Ver 8.0.33-0ubuntu0.22.04.2 for Linux on x86_64 ((Ubuntu))
 # mysqlサービスを起動し状態確認
-$ sudo service mysql restart      # WSL環境ではsudo /etc/init.d/mysql restart
-$ sudo service mysql status       # WSL環境ではsudo /etc/init.d/mysql status
+$ sudo service mysql restart      # sudo /etc/init.d/mysql restart
+$ sudo service mysql status       # sudo /etc/init.d/mysql status
 # mysqlを起動（初回でパスワード未設定の場合)
 $ sudo mysql
 ```
