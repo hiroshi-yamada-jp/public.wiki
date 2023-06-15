@@ -1,14 +1,15 @@
-## 参考
-- 英公式：[PostgreSQL](https://www.postgresql.org/)
+## 公式
+- [PostgreSQL](https://www.postgresql.org/)
 - [日本PostgreSQLユーザ会](https://www.postgresql.jp/)
 | [ダウンロード](https://www.postgresql.jp/download)
 
-## Setup参考
+## 参考
+### 初期設定
 - Microsoft:[Linux 用 Windows サブシステム上のデータベースの概要](https://learn.microsoft.com/ja-jp/windows/wsl/tutorials/wsl-database)
 : WSLへの各DBセットアップ方法
 - [Windows10のWSL(Ubuntu)にPostgreSQLをインストールしたときのメモ](https://qiita.com/syutaro/items/d08c5c7cc24cddf7694c)
 
-### PostgreSQL Ubuntu22.04 Install: 共通情報の手順通りで成功 
+### PostgreSQL Ubuntu22.04 Install: 成功 
 
 ```bash
 sudo apt update && sudo apt install postgresql postgresql-contrib -y
