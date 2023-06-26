@@ -25,6 +25,8 @@
 ### 入門書
 - [フロントエンドのトレンドをざっくり知る](https://www.docswell.com/s/osawata/Z1N275-2022-08-25-231424) :スライド解説
 - [ICS MEDIA](https://ics.media/) :　記事集
+- [JavaScript Primer](https://jsprimer.net/): 構文書籍
+
 
 ### SandoBox(PlayGround)
 - MDN:[JavaScript-Reference](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference)
