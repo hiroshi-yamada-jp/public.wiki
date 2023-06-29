@@ -37,8 +37,7 @@
 ## Framework/RunTime
 
 
-### Deno
-※ Node進化版??( TypeScriptを直接実行可能)
+### Deno ※ Node進化版??( TypeScriptを直接実行可能)
 
 - Deno:[TOP](https://deno.land/)
   - [Manual](https://deno.land/manual)
