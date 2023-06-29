@@ -34,7 +34,7 @@
 - [Web Maker](https://webmaker.app/app/) : HTMLやCSS、JavaScriptの実行環境
 
 
-## Framework/RunTime
+## Framework/実行環境
 
 ### Deno ※ Node.js進化版? (JavaScript/TypeScript実行環境)
 
