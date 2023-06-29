@@ -36,8 +36,7 @@
 
 ## Framework/RunTime
 
-
-### Deno ※ Node進化版??( TypeScript/JavaScript実行環境)
+### Deno ※ Node.js進化版? (JavaScript/TypeScript実行環境)
 
 - Deno:[TOP](https://deno.land/)
   - [Manual](https://deno.land/manual)
