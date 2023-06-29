@@ -41,8 +41,9 @@
 | [Docs](https://nodejs.org/en/docs/)
 
 - Deno:[TOP](https://deno.land/)
--- [Manual](https://deno.land/manual)
+  - [Manual](https://deno.land/manual)
 | [Installation](https://deno.land/manual@v1.34.3/getting_started/installation)
+| [Examples](https://deno.land/manual@v1.34.3/examples)
 
 - Express: [TOP](https://expressjs.com)
 | [API](https://expressjs.com/en/4x/api.html)
