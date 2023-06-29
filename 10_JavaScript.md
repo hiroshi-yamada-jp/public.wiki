@@ -40,7 +40,7 @@
 - Node.js: [TOP](https://nodejs.org)
 | [Docs](https://nodejs.org/en/docs/)
 
-- Deno:[TOP](https://deno.land/)
+- Deno:[TOP](https://deno.land/) ※ Node進化版??( TypeScriptを直接実行可能)
   - [Manual](https://deno.land/manual)
 | [Installation](https://deno.land/manual@v1.34.3/getting_started/installation)
 | [Examples](https://deno.land/manual@v1.34.3/examples)
