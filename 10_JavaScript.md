@@ -44,11 +44,6 @@
 | [Examples](https://deno.land/manual@v1.34.3/examples)
 
 ### Node.js/Express: [[10_Node.js_Express]]
-- Node.js: [TOP](https://nodejs.org)
-| [Docs](https://nodejs.org/en/docs/)
-
-- Express: [TOP](https://expressjs.com)
-| [API](https://expressjs.com/en/4x/api.html)
 
 ### Vue.js/Nuxt.js: [[10_Vue.js]]
 
