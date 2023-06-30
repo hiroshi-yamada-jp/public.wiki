@@ -55,4 +55,3 @@ npm run dev
 
 ## 利用方法
 
-### npm Command: npm -h
