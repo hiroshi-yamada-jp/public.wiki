@@ -3,7 +3,8 @@
 | [Docs](https://nodejs.org/en/docs/)
 
 - Express: [TOP](https://expressjs.com)
-| [API](https://expressjs.com/en/4x/api.html)
+| [Getting started](http://expressjs.com/en/starter/installing.html)
+| [API reference](http://expressjs.com/en/4x/api.html)
 
 ### 参考資料
 - 資料1: Zenn:[JavaScriptとNode.js](https://zenn.dev/wkb/books/node-tutorial/viewer/1)
