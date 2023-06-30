@@ -24,6 +24,18 @@ v18.14.2
 9.5.0
 ```
 
+#### 2. プロジェクトのセットアップ(参考資料参照)
+
+1. プロジェクト用ディレクトリを作成し、初期化
+```console
+> mkdir <dir_name>
+> cd <dir_name>
+# プロジェクトの初期化(package.jsonを作成)
+> npm init --yes
+# Express.jsのインストール
+> npm install express
+```
+
 ## 利用方法
 
 ### npm help
