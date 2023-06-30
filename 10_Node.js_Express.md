@@ -8,7 +8,8 @@
 ### 参考資料
 - 資料1: Zenn:[JavaScriptとNode.js](https://zenn.dev/wkb/books/node-tutorial/viewer/1)
 | [Express.js](https://zenn.dev/wkb/books/node-tutorial/viewer/8)
-- 資料2: SEES: [Vue.jsを使ってできる12のこと｜その他のフレームワークとの比較](https://miraie-group.jp/sees/article/detail/Vue_framework_hikaku)
+- 資料2: Qiita: [Express.js完全入門](https://qiita.com/ryome/items/16659012ed8aa0aa1fac)
+- 資料3: [とほほのNode.js入門](https://www.tohoho-web.com/ex/nodejs.html)
 
 
 ## インストール～プロジェクト作成
