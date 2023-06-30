@@ -43,7 +43,7 @@
 | [Installation](https://deno.land/manual@v1.34.3/getting_started/installation)
 | [Examples](https://deno.land/manual@v1.34.3/examples)
 
-### Node.js/Express
+### Node.js/Express: [[10_Node.js_Express]]
 - Node.js: [TOP](https://nodejs.org)
 | [Docs](https://nodejs.org/en/docs/)
 
@@ -51,21 +51,11 @@
 | [API](https://expressjs.com/en/4x/api.html)
 
 ### Vue.js/Nuxt.js: [[10_Vue.js]]
-- Vue.js: [Top](https://vuejs.org/)
-| [Examples](https://vuejs.org/examples)
-- V3日本版: [Vue.js](https://v3.ja.vuejs.org/)
-| [API](https://v3.ja.vuejs.org/api/)
-
-- Nuxt.js: [Top](https://nuxtjs.org/ja/)
 
 ### React/Next.js: [[10_React]]
-- React:[TOP](https://ja.reactjs.org/)
- | [Docs](https://ja.reactjs.org/docs/getting-started.html)
- | [チュートリアル](https://ja.reactjs.org/tutorial/tutorial.html)
 
-- Next.js:[TOP](https://nextjs.org/)
+### TypeScript: [[10_TypeScript]]
 
-### TypeScript
 - [TOP](https://www.typescriptlang.org/ja/)
 | [Docs](https://www.typescriptlang.org/ja/docs/)
 | [Playground](https://www.typescriptlang.org/play)
