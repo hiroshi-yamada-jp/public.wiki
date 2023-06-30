@@ -43,6 +43,12 @@
 | [Installation](https://deno.land/manual@v1.34.3/getting_started/installation)
 | [Examples](https://deno.land/manual@v1.34.3/examples)
 
+- TypeScript:[TOP](https://www.typescriptlang.org/ja/)
+| [Docs](https://www.typescriptlang.org/ja/docs/)
+| [Playground](https://www.typescriptlang.org/play)
+| [Tools](https://www.typescriptlang.org/tools)
+
+
 ## Framework
 
 ### Express.js (server side): [[10_Express.js]]
@@ -51,16 +57,6 @@
 
 ### React/Next.js: [[10_React]]
 
-### TypeScript: [[10_TypeScript]]
-
-- [TOP](https://www.typescriptlang.org/ja/)
-| [Docs](https://www.typescriptlang.org/ja/docs/)
-| [Playground](https://www.typescriptlang.org/play)
-| [Tools](https://www.typescriptlang.org/tools)
-
-- 入門編
-  - 言語リファレンス:[仕事ですぐに使えるTypeScript](https://future-architect.github.io/typescript-guide/index.html) ※　使えそう
-  - SEplus: [3時間で学ぶTypeScript入門](https://www.seplus.jp/dokushuzemi/blog/2022/04/learn_typescript4type_biginners.html)
 
 ## Js Library
 - [【2023年版】JavaScriptのおすすめライブラリ＆フレームワーク40選](https://kinsta.com/jp/blog/javascript-libraries/)
