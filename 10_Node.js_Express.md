@@ -1,7 +1,4 @@
 ## 公式
-- Node.js: [TOP](https://nodejs.org)
-| [Docs](https://nodejs.org/en/docs/)
-
 - Express: [TOP](https://expressjs.com)
 | [Getting started](http://expressjs.com/en/starter/installing.html): Express初期設定からサンプルアプリ作成の解説
 | [API reference](http://expressjs.com/en/4x/api.html)
