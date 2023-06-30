@@ -8,12 +8,12 @@
 
 ### 参考資料
 - 概要資料
-| 資料1: [Vue.js ライブラリ集](https://mebee.info/page-31427/)
-| 資料2: SEES: [Vue.jsを使ってできる12のこと｜その他のフレームワークとの比較](https://miraie-group.jp/sees/article/detail/Vue_framework_hikaku)
-| 資料3: [2022年の最新標準！ Vue 3の新しい開発体験に触れよう](https://ics.media/entry/220120/)
+  - 資料1: [Vue.js ライブラリ集](https://mebee.info/page-31427/)
+  - 資料2: SEES: [Vue.jsを使ってできる12のこと｜その他のフレームワークとの比較](https://miraie-group.jp/sees/article/detail/Vue_framework_hikaku)
+  - 資料3: [2022年の最新標準！ Vue 3の新しい開発体験に触れよう](https://ics.media/entry/220120/)
 
 - 環境構築
-| 資料10: [Vue.js 3 ハンズオン](https://handson.vuejs-jp.org/) : 開発環境構築のハンズオン
+  - 資料10: [Vue.js 3 ハンズオン](https://handson.vuejs-jp.org/) : 開発環境構築のハンズオン
 
 
 ## インストール～プロジェクト作成: 資料10を参照
