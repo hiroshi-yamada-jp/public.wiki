@@ -30,6 +30,14 @@
 #### GUI 結論：未定
 - 候補: [[21_Streamlit]] | [[21_PyWebIO]] | [[21_PySimpleGUI]]
 
+#### CLI 結論：未定
+- 候補: [21_Typer]](https://typer.tiangolo.com/)
+| [21_Fire](https://github.com/google/python-fire)
+
+- 参考記事
+  - Qiita:[オプション解析モジュール typer を使いこなそう](https://qiita.com/iisaka51/items/18bde4dada0827fbe81e)
+  - Qiita:[Pythonコマンドライン解析ライブラリの比較(argparse, click, fire)](https://qiita.com/ikura1/items/e94d82692a7a101fde53)
+
 ## 便利ライブラリ
 
 #### python-dotenv: .envに記載した秘匿情報の読み込み
