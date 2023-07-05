@@ -23,6 +23,7 @@
 | [React](https://www.tohoho-web.com/ex/react.html)
 | [TypeScript](https://www.tohoho-web.com/ex/typescript.html)
 
+#### 各種
 - [フロントエンドのトレンドをざっくり知る](https://www.docswell.com/s/osawata/Z1N275-2022-08-25-231424) :スライド解説
 - [ICS MEDIA](https://ics.media/) :　記事集
 - [現代の JavaScript チュートリアル](https://ja.javascript.info/): 構文全般
