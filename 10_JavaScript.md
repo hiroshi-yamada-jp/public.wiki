@@ -23,19 +23,14 @@
 | [React](https://www.tohoho-web.com/ex/react.html)
 | [TypeScript](https://www.tohoho-web.com/ex/typescript.html)
 
-#### 入門書
 - [フロントエンドのトレンドをざっくり知る](https://www.docswell.com/s/osawata/Z1N275-2022-08-25-231424) :スライド解説
 - [ICS MEDIA](https://ics.media/) :　記事集
-- [現代の JavaScript チュートリアル](https://ja.javascript.info/)
+- [現代の JavaScript チュートリアル](https://ja.javascript.info/): 構文全般
 - [JavaScript Primer](https://jsprimer.net/): 構文書籍
-
-
-#### PlayGround & Tutrial
-- MDN:[JavaScript-Reference](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference)
-- [Javascript Playground](https://playcode.io/)
+- [Javascript Playground](https://playcode.io/)　
 - [Web Maker](https://webmaker.app/app/) : HTMLやCSS、JavaScriptの実行環境
 
-## 実行環境
+## Js実行環境
 
 - Node.js: [TOP](https://nodejs.org)
 | [Docs](https://nodejs.org/en/docs/)
