@@ -24,12 +24,13 @@
 
 - [現代のJavaScriptチュートリアル](https://ja.javascript.info/): 全般
 - [JavaScript Primer](https://jsprimer.net/): 書籍
-- [Javascript Playground](https://playcode.io/)　
+- 英:[JavaScript Tutorial](https://www.w3schools.com/js/): 実行環境付きチュートリアルで便利
+- 英:[Javascript Playground](https://playcode.io/)　
 
 #### その他
 - [フロントエンドのトレンドをざっくり知る](https://www.docswell.com/s/osawata/Z1N275-2022-08-25-231424) :技術変遷のスライド解説
 - [ICS MEDIA](https://ics.media/) :　記事集
-- [Web Maker](https://webmaker.app/app/) : HTMLやCSS、JavaScriptの実行環境
+- 英:[Web Maker](https://webmaker.app/app/) : HTMLやCSS、JavaScriptの実行環境
 
 
 ## Js実行環境
