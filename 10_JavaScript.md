@@ -24,7 +24,7 @@
 
 - [現代のJavaScriptチュートリアル](https://ja.javascript.info/): 全般
 - [JavaScript Primer](https://jsprimer.net/): 書籍
-- 英:[JavaScript Tutorial](https://www.w3schools.com/js/): 実行環境付きチュートリアルで便利
+- 英:[JavaScript Tutorial](https://www.w3schools.com/js/): 実行環境付きチュートリアルで便利。初心者には最適な環境
 - 英:[Javascript Playground](https://playcode.io/)　
 
 #### その他
