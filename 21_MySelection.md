@@ -30,7 +30,7 @@
 #### GUI 結論：未定
 - 候補: [[21_Streamlit]] | [[21_PyWebIO]] | [[21_PySimpleGUI]]
 
-#### CLI 結論：未定
+#### CLI 結論：未定。とりあえずTyper( Click を利用した拡張モジュール)がよさそう?
 - 候補: [21_Typer](https://typer.tiangolo.com/)
 | [21_Fire](https://github.com/google/python-fire)
 
