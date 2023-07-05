@@ -11,7 +11,7 @@
 | [HTTP ResponseCode](https://developer.mozilla.org/ja/docs/Web/HTTP/Status)
 - [JavaScript-Reference](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference) ※　実行環境付きで便利
 
-### 構文・全般
+### 構文/Tutorial
 - とほほのWWW入門[Top](https://www.tohoho-web.com/www.htm)
 | [HTML](https://www.tohoho-web.com/html/index.htm)
 | [Bootstrap 5](https://www.tohoho-web.com/bootstrap5/index.html)
@@ -23,14 +23,13 @@
 | [TypeScript](https://www.tohoho-web.com/ex/typescript.html)
 
 - [現代の JavaScript チュートリアル](https://ja.javascript.info/): 構文全般
-
+- [JavaScript Primer](https://jsprimer.net/): 構文書籍
+- [Web Maker](https://webmaker.app/app/) : HTMLやCSS、JavaScriptの実行環境
+- [Javascript Playground](https://playcode.io/)　
 
 #### その他
 - [フロントエンドのトレンドをざっくり知る](https://www.docswell.com/s/osawata/Z1N275-2022-08-25-231424) :技術変遷のスライド解説
 - [ICS MEDIA](https://ics.media/) :　記事集
-- [JavaScript Primer](https://jsprimer.net/): 構文書籍
-- [Javascript Playground](https://playcode.io/)　
-- [Web Maker](https://webmaker.app/app/) : HTMLやCSS、JavaScriptの実行環境
 
 ## Js実行環境
 
