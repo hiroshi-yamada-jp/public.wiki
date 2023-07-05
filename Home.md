@@ -1,4 +1,7 @@
-## 10番台：JavaScript/TypeScript/HTML/CSS
+## 0番台：各種言語総合情報
+- 英:[w3schools](https://www.w3schools.com/) : JavaScript/SQL/Python/BOOTSTRAP...等の実行環境付きのTutrial
+
+## 10番台：JavaScript/TypeScript/HTML/CSS/
 - 総合Index:[[10_JavaScript]] 
 
 ## 20番台：Python
