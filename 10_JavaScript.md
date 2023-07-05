@@ -30,7 +30,7 @@
 - [JavaScript Primer](https://jsprimer.net/): 構文書籍
 
 
-### PlayGround & Tutrial
+#### PlayGround & Tutrial
 - MDN:[JavaScript-Reference](https://developer.mozilla.org/ja/docs/Web/JavaScript/Reference)
 - [Javascript Playground](https://playcode.io/)
 - [Web Maker](https://webmaker.app/app/) : HTMLやCSS、JavaScriptの実行環境
