@@ -8,7 +8,7 @@
 - 総合Index: [[20_Python3]] | [[20_PyCharm]] | [[20_Python環境構築]]
 
 ## 40番台：Other Language
-- 候補 : [[40_Rust]] |  [[40_Go]]
+- 候補 : [[40_Rust]] |  [[40_Go]] | [[58_SQL]] |
 
 ## 50番台：インフラ系(OS/仮想環境/DB/WebServer)
 - Windows： [[50_WinCLI]] | [[50_WinTool]] 
@@ -16,7 +16,7 @@
 - Docker：[[52_Docker]] | [[52_DockerSetup]]  |
 - Cloud/仮想環境：[[53_AWS]] | [[53_Azure]] | [[53_GCP]] 
 - WebServer: [[57_nginx]] |
-- DB/SQL：[[58_SQL]] |  [[59_MySQL]] | [[59_PostgreSQL]] | [[59_Redis]] | [[59_MongoDB]] 
+- DB： [[59_MySQL]] | [[59_PostgreSQL]] | [[59_Redis]] | [[59_MongoDB]] 
 
 ## 60番台：開発ツール
 - 開発文書ツール：[[60_Markdown]] | [[60_mermaid]] | [[60_PlantUML]] 
