@@ -29,7 +29,6 @@
 
 ## ライブラリ
 - 一般: [[21_MySelection]]
-- GUI： [[21_Streamlit]] |[[21_PyWebIO]] | [[21_PySimpleGUI]] 
 - DB CRUD： [[21_sqlalchemy]] | [[21_peewee]] 
 - データ分析/グラフ： [[21_Pandas]] | [[21_DataScience]] | [[21_Graph]] 
 - ネットワークグラフ: [[21_pyvis+networkx]]
@@ -38,6 +37,7 @@
 - API Server(OpenAPI): [[22_FastAPI]] | [[22_Flask]] + [[22_Flask-Restx]]
   - GraphQL対応を追加する場合: [[22_Strawberry]] | 
 - Web Server: [[22_Flask]]  | [[22_Django]] 
+- GUI： [[21_Streamlit]] |[[21_PyWebIO]] | [[21_PySimpleGUI]] 
 - CLI: [[21_MySelection]]で選定中
 
 ## 技術解説・設計ガイド
