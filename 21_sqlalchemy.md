@@ -1,5 +1,6 @@
 ## 公式
 - 英：[SQLAlchemy](https://www.sqlalchemy.org/) 
+Note: 2.0 Styleの書き方に今後、情報集約する
 
 ### 一般サイト
 - [pythonのORM：SQLAlchemy の基本的な使い方](https://takuya-1st.hatenablog.jp/entry/2017/03/29/002701)
