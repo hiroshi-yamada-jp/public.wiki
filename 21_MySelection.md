@@ -1,6 +1,6 @@
 ## 選定ライブラリ
 
-- github_vinta:[<awesome-python>](https://github.com/vinta/awesome-python)
+- github_vinta:[awesome-python](https://github.com/vinta/awesome-python)
 : ライブラリ選定において参照すべき情報
 
 #### ロギング　結論:loguru優先
