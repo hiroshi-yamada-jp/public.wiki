@@ -2,7 +2,7 @@
 
 #### ロギング　結論:loguru優先
 - [loguru](https://pypi.org/project/loguru/)
-:ログファイル保存やカラー表示も簡単に設定可能で使いやすい。FastApi/Flaskとの組み合わせも標準より簡単
+:ログファイル保存やカラー表示も簡単で使いやすい。FastApi/Flaskとの組み合わせも標準より簡単
 
 #### DB ORM Crud　結論：sqlalchemy優先
 - 参考:[Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)　: 各ORM情報を掲載
@@ -29,7 +29,7 @@
 - [httpx公式](https://www.python-httpx.org/)
 - [urllib3公式](https://urllib3.readthedocs.io/en/stable/)
 
-#### GUI 結論：未定
+#### GUI 結論：未定。以下が候補
 - 候補: [[21_Streamlit]] | [[21_PyWebIO]] | [[21_PySimpleGUI]]
 
 #### CLI 結論：未定。とりあえずTyper(Clickを利用した拡張)がよさそう?
@@ -40,7 +40,13 @@
   - Qiita:[オプション解析モジュール typer を使いこなそう](https://qiita.com/iisaka51/items/18bde4dada0827fbe81e)
   - Qiita:[Pythonコマンドライン解析ライブラリの比較(argparse, click, fire)](https://qiita.com/ikura1/items/e94d82692a7a101fde53)
 
-## 便利ライブラリ
+#### 非同期処理：
+
+#### Quue処理:
+
+#### マルチスレッド:
+
+## その他便利ライブラリ
 
 #### python-dotenv: .envに記載した秘匿情報の読み込み
 .envに記載した秘匿情報の読み込み可能。github/gitlabに秘匿情報を非公開にできる点が便利。詳細は下記記事を参照
