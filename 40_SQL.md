@@ -1,5 +1,5 @@
 ## SQLリファレンス
-- SPARC SQL ガイド：[SQL構文](http://mogile.web.fc2.com/spark/sql-ref-syntax.html)
+- SPARC SQL ガイド：[SQL構文](http://mogile.web.fc2.com/spark/sql-ref-syntax.html)　総括的な構文
 - [SQL構文](https://rfs.jp/sb/sql#chapter)
 - [SQL 逆引き一覧](https://style.potepan.com/articles/25967.html)
 
