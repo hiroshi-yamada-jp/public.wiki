@@ -1,6 +1,4 @@
 ## SQLリファレンス
-- Qiita: [SQL構文まとめ](https://qiita.com/tatsuya4150/items/69c2c9d318e5b93e6ccd)
-- Qiita: [SQL文の基礎文法をまとめました](https://qiita.com/kaito_program/items/1b42d42e42f9cf868bf8)
 - SPARC SQL ガイド：[SQL構文](http://mogile.web.fc2.com/spark/sql-ref-syntax.html)
 - [SQL構文](https://rfs.jp/sb/sql#chapter) : よさそう
 - [SQL 逆引き一覧](https://style.potepan.com/articles/25967.html)
