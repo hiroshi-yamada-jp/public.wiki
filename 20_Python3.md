@@ -35,9 +35,10 @@
 - ネットワークグラフ: [[21_pyvis+networkx]]
 - 機械学習/DeepLean：[[21_Scikitlearn]] | [[21_Kears_TesorFlow]]　| [[PyToach]]
 - AutoML：[[21_AutoML]]
-- API Server: [[22_FastAPI]] | [[22_Flask]] + [[22_Flask-Restx]]
+- API Server(OpenAPI対応): [[22_FastAPI]] | [[22_Flask]] + [[22_Flask-Restx]]
 - Web Server: [[22_Flask]]  | [[22_Django]] 
 - GraphQL: [[22_Strawberry]] | 
+- CLI: [[21_MySelection]]で選定中
 
 ## 技術解説・設計ガイド
 - ML/DL: [[25_機械学習]] | [[25_Scikitlearn]]
