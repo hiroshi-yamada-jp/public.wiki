@@ -29,16 +29,17 @@
 
 ## ライブラリ
 - 一般: [[21_MySelection]]
+- GUI: [[21_MySelection]]参照
+- CLI: [[21_MySelection]]参照
+- API Server(OpenAPI): [[22_FastAPI]] | [[22_Flask]] + [[22_Flask-Restx]]
+  - GraphQL対応を追加する場合: [[22_Strawberry]] | 
+- Web Server: [[22_Flask]]  | [[22_Django]] 
 - DB CRUD： [[21_sqlalchemy]] | [[21_peewee]] 
 - データ分析/グラフ： [[21_Pandas]] | [[21_DataScience]] | [[21_Graph]] 
 - ネットワークグラフ: [[21_pyvis+networkx]]
 - 機械学習/DeepLean：[[21_Scikitlearn]] | [[21_Kears_TesorFlow]]　| [[PyToach]]
 - AutoML：[[21_AutoML]]
-- API Server(OpenAPI): [[22_FastAPI]] | [[22_Flask]] + [[22_Flask-Restx]]
-  - GraphQL対応を追加する場合: [[22_Strawberry]] | 
-- Web Server: [[22_Flask]]  | [[22_Django]] 
-- GUI: [[21_MySelection]]参照
-- CLI: [[21_MySelection]]参照
+
 
 ## 技術解説・設計ガイド
 - ML/DL: [[25_機械学習]] | [[25_Scikitlearn]]
