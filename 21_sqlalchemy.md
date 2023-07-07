@@ -15,7 +15,7 @@ Note: 2.0 Styleの書き方に今後、情報集約する
 - [PythonでデータベースにSQLAlchemy（2.0）を利用して接続する方法（MySQL）](https://it-wonderland.com/sqlalchemy-basic/)
 : エンジン定義、モデル定義の書き方は参考になる
 - [FastAPIとSQLAlchemy2.0ならもう型ヒントを諦めなくていい](https://sogo.dev/posts/2023/02/fastapi-orm-sqlalchemy)
-: FAstAPI + SqlAlchemy2.0 Styleの数少ない参考文献。コードはファイル分割されておらず、読み解く必要があるが実用的
+: FAstAPI + SqlAlchemy2.0 Styleの参考文献。コードはファイル分割されておらず、読み解く必要があるがかなり実用的
 
 ## FAQ
 
