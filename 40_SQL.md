@@ -1,6 +1,7 @@
 ## SQLリファレンス
 - w3schools: [SQL Tutorial](https://www.w3schools.com/sql/default.asp) ※　実行環境がついたチュートリアルでとてもわかりやすい
 - SPARC SQL ガイド：[SQL構文](http://mogile.web.fc2.com/spark/sql-ref-syntax.html)　総括的な構文
+- Zenn:[サクッと始めるデータベース構築【SQL / NoSQL / newSQL】](https://zenn.dev/umi_mori/books/331c0c9ef9e5f0)
 - [SQL構文](https://rfs.jp/sb/sql#chapter)
 - [SQL 逆引き一覧](https://style.potepan.com/articles/25967.html)
 
