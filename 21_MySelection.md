@@ -1,5 +1,8 @@
 ## 選定ライブラリ
 
+- github_vinta:[awesome-python](https://github.com/vinta/awesome-python)](https://github.com/vinta/awesome-python#database)
+: ライブラリ選定において参照すべき情報
+
 #### ロギング　結論:loguru優先
 - [loguru](https://pypi.org/project/loguru/)
 :ログファイル保存やカラー表示も簡単で使いやすい。FastApi/Flaskとの組み合わせも標準より簡単
