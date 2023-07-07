@@ -11,6 +11,11 @@
 - [SQLAlchemyの使い方](https://www.wakuwakubank.com/posts/277-python-sqlalchemy/)
 : MySQLを使う場合の設定の参考
 
+### SQ+Alchemy 2.0 Styleの書き方が記載された参考文献（※　現在、まともな日本語文献はあまりない）
+- [PythonでデータベースにSQLAlchemy（2.0）を利用して接続する方法（MySQL）](https://it-wonderland.com/sqlalchemy-basic/)
+: エンジン定義、モデル定義の書き方は参考になる
+- [FastAPIとSQLAlchemy2.0ならもう型ヒントを諦めなくていい](https://sogo.dev/posts/2023/02/fastapi-orm-sqlalchemy)
+: FAstAPI + SqlAlchemy2.0 Styleの数少ない参考文献。コードはファイル分割されておらず、読み解く必要があるが実用的
 
 ## FAQ
 
