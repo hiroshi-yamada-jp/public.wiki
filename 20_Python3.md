@@ -28,7 +28,7 @@
 - パッケージ管理・仮想環境：[[20_pip]] | [[20_venv]] | [[20_pipenv]] | [[20_poetry]] | 
 
 ## ライブラリ
-- 一般: [[21_MySelection]]
+- 一般的な処理: [[21_MySelection]]参照
 - GUI: [[21_MySelection]]参照
 - CLI: [[21_MySelection]]参照
 - API Server(OpenAPI): [[22_FastAPI]] | [[22_Flask]] + [[22_Flask-Restx]]
