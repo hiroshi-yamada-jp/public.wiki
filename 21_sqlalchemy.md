@@ -9,8 +9,7 @@ Note: 2.0 Styleの書き方に今後、情報集約する
 : 基本的な使い方がよくまとまっている
 - [Python の O/Rマッパー SQLAlchemy を使ったリレーショナルマッピング基本 4 パターン](https://momijiame.tumblr.com/post/27327972441/)
 : テーブル間のRelationを使う場合に参考になる
-- [SQLAlchemyの使い方](https://www.wakuwakubank.com/posts/277-python-sqlalchemy/)
-: MySQLを使う場合の設定の参考
+
 
 ### SQ+Alchemy 2.0 Styleの書き方が記載された参考文献（※ まともな日本語文献は現在少ない）
 - [PythonでデータベースにSQLAlchemy（2.0）を利用して接続する方法（MySQL）](https://it-wonderland.com/sqlalchemy-basic/)
