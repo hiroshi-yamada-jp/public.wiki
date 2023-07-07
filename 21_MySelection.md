@@ -4,12 +4,12 @@
 - [loguru](https://pypi.org/project/loguru/)
 :ログファイル保存やカラー表示も簡単に設定可能で使いやすい。FastApi/Flaskとの組み合わせも標準より簡単
 
-#### DB ORM Crud　結論：現時点ではsqlalchemy
+#### DB ORM Crud　結論：sqlalchemy優先
 - 参考:[Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)　: 各ORM情報を掲載
 - [[21_sqlalchemy]]: 情報量が多く便利。実装には多少の習熟が必要だがDB依存性を最低限にしたORM実装も可能
 - [[21_peewee]]: シンプルで扱いやすい。sqlalchemyより情報量が少ないのが難点
-- 今後の注目
-  - [sqlmodel](https://sqlmodel.tiangolo.com/): 今後のライブラリと関連情報の進展具合による
+- 代替候補
+  - [sqlmodel](https://sqlmodel.tiangolo.com/): 今後のライブラリ進展具合による
   - [Prisma Client Python](https://prisma-client-py.readthedocs.io/en/stable/): 今後、調査予定
 
 #### APIサーバ　結論：FastAPI優先。用途で使い分ける
@@ -32,7 +32,7 @@
 #### GUI 結論：未定
 - 候補: [[21_Streamlit]] | [[21_PyWebIO]] | [[21_PySimpleGUI]]
 
-#### CLI 結論：未定。とりあえずTyper( Click を利用した拡張モジュール)がよさそう?
+#### CLI 結論：未定。とりあえずTyper(Clickを利用した拡張)がよさそう?
 - 候補: [21_Typer](https://typer.tiangolo.com/)
 | [21_Fire](https://github.com/google/python-fire)
 
