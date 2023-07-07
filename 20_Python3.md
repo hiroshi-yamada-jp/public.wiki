@@ -30,12 +30,13 @@
 ## ライブラリ
 - 一般: [[21_MySelection]]
 - GUI： [[21_Streamlit]] |[[21_PyWebIO]] | [[21_PySimpleGUI]] 
-- DB CRUD： [[21_sqlalchemy]] | [[21_peewee]] 候補: SQLmode |　[Prisma Client Python](https://prisma-client-py.readthedocs.io/en/stable/)
+- DB CRUD： [[21_sqlalchemy]] | [[21_peewee]] 
 - データ分析/グラフ： [[21_Pandas]] | [[21_DataScience]] | [[21_Graph]] 
 - ネットワークグラフ: [[21_pyvis+networkx]]
-- 機械学習/DeepLean：[[21_Scikitlearn]] | [[21_Kears_TesorFlow]]
+- 機械学習/DeepLean：[[21_Scikitlearn]] | [[21_Kears_TesorFlow]]　| [[PyToach]]
 - AutoML：[[21_AutoML]]
-- Web Framework: [[22_FastAPI]] | [[22_Flask]] + [[22_Flask-Restx]] | [[22_Django]] 
+- API Server: [[22_FastAPI]] | [[22_Flask]] + [[22_Flask-Restx]]
+- Web Server: [[22_FastAPI]] | [[22_Flask]]  | [[22_Django]] 
 - GraphQL: [[22_Strawberry]] | 
 
 ## 技術解説・設計ガイド
