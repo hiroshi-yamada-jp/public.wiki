@@ -10,6 +10,8 @@
 | [[日本語翻訳版]](https://www.python.jp/install/anaconda/index.html)
 
 ### 優良な一般サイト
+- 英:[w3schools](https://www.w3schools.com/python/default.asp)
+ : 実行環境付きのチュートリアル
 - [note.nkmk.me](https://note.nkmk.me/python/)
  : 実装時の総合リファレンス
 - [自調自考の旅サイトマップ](https://own-search-and-study.xyz/%E3%82%B5%E3%82%A4%E3%83%88%E3%83%9E%E3%83%83%E3%83%97/)
