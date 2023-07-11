@@ -24,16 +24,22 @@
 
 ### npxコマンドで動作環境Reactを作って実行する場合
 
-1. Step1. node.jsのインストール
-2. Step2. React環境インストール先ディレクトリに移動し、npxコマンドで環境をインストールする
+Step1. node.jsのインストール
+
+Step2. React環境インストール先ディレクトリに移動し、npxコマンドで環境をインストール
 ```bash
 > cd <target_dir>
 > npx create-react-app <xxx>
+```
+
+Step3. 作成ディレクトリに移動し、アプリを起動
+```bash
 > cd <xxx>
 > npm start
 ```
-3. Step3. ブラウザでlocalhost:3000にアクセスし、動作確認
-4. Step4. CRAで作成されたアプリのsrcディレクトリ以下のファイルを更新して、動かしたいアプリを作成する
+
+Step4. ブラウザでlocalhost:3000にアクセスし、動作確認
+して、動かしたいアプリを作成する
 ```bash
 > cd <xxx>/src
 > index.js / App.jsを編集する
