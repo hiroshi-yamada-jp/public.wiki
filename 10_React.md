@@ -39,10 +39,7 @@ Step3. 作成ディレクトリに移動し、アプリを起動
 ```
 
 Step4. ブラウザでlocalhost:3000にアクセスし、動作確認
-して、動かしたいアプリを作成する
-```bash
-> cd <xxx>/src
-> index.js / App.jsを編集する
-```
 
+Step5. srcディレクトリ以下のアプリ(App.js/index.js等)を更新
 
+Step6. Step3からStep4を実行し、変更アプリの動作確認
