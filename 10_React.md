@@ -26,4 +26,14 @@
 下記URLのSetting up a React Environment以下の説を参照
 - w3c_school:[React Getting Started](https://www.w3schools.com/react/react_getstarted.asp)
 
+```bash
+# Step1. 事前にnode.jsをインストールする。
+# Step2. インストール先ディレクトリに移動し、npxコマンドで環境をインストールする
+> cd <target_dir>
+> npx create-react-app <xxx>
+> cd <xxx>
+> npm start
+# Step3. ブラウザでlocalhost:3000にアクセスする
+```
+
 
