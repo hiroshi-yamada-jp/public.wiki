@@ -52,8 +52,8 @@
 ## Framework
 
 - Express.js (server side): [[10_Express.js]]
-- Vue.js/Nuxt.js: [[10_Vue.js]]
 - React/Next.js: [[10_React]]
+- Vue.js/Nuxt.js: [[10_Vue.js]]
 
 
 ## Js Library
