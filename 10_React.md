@@ -1,7 +1,7 @@
 ## 公式
 - React:[TOP](https://ja.reactjs.org/)
- | [Docs](https://ja.reactjs.org/docs/getting-started.html)
- | [チュートリアル](https://ja.reactjs.org/tutorial/tutorial.html)
+ | [APIリファレンス](https://ja.react.dev/reference/react)
+ | [LEARN REACT](https://react.dev/learn)
 
 - Next.js:[TOP](https://nextjs.org/)
 
