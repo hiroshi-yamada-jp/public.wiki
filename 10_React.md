@@ -13,6 +13,7 @@
   - Qiita:[今から始めるReact入門 〜 React の基本](https://qiita.com/TsutomuNakamura/items/72d8cf9f07a5a30be048)
 
 - JSX
+  - [Reactで使用するJSXとは？ | JavaScript構文を徹底解説します](https://high-career.jp/2022/02/28/jsx/)
   - [Reactで使用するJSXの基本をわかりやすく解説](https://kinsta.com/jp/knowledgebase/what-is-jsx/)
 
 ## 利用方法
