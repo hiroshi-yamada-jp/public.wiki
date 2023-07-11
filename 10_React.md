@@ -1,5 +1,5 @@
 ## 公式
-- React:[TOP](https://ja.reactjs.org/)
+- React(v18.x):[TOP](https://ja.reactjs.org/)
  | [APIリファレンス](https://ja.react.dev/reference/react)
  | [LEARN REACT](https://react.dev/learn)
 
