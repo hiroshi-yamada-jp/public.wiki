@@ -23,17 +23,20 @@
 - w3c_school:[React Getting Started](https://www.w3schools.com/react/react_getstarted.asp)
 
 ### npxコマンドで動作環境Reactを作って実行する場合
-下記URLのSetting up a React Environment以下の説を参照
-- w3c_school:[React Getting Started](https://www.w3schools.com/react/react_getstarted.asp)
 
-1. Step1. 事前にnode.jsをインストールする。
-2. Step2. インストール先ディレクトリに移動し、npxコマンドで環境をインストールする
+1. Step1. node.jsのインストール
+2. Step2. React環境インストール先ディレクトリに移動し、npxコマンドで環境をインストールする
 ```bash
 > cd <target_dir>
 > npx create-react-app <xxx>
 > cd <xxx>
 > npm start
 ```
-3. Step3. ブラウザでlocalhost:3000にアクセスする
+3. Step3. ブラウザでlocalhost:3000にアクセスし、動作確認
+4. Step4. CRAで作成されたアプリのsrcディレクトリ以下のファイルを更新して、動かしたいアプリを作成する
+```bash
+> cd <xxx>/src
+> index.js / App.jsを編集する
+```
 
 
