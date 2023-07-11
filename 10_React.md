@@ -14,6 +14,12 @@
 
 ## 利用方法
 
-### CDNを使ってhtmlファイルを作る場合（テスト的用途)
-- []
+### CDNを使ったhtmlファイルの実行（テスト的用途)
+下記URLのReact Directly in HTMLサンプル参照
+- w3c_school:[React Getting Started](https://www.w3schools.com/react/react_getstarted.asp)
+
+### npxコマンドで動作環境Reactを作って実行する場合
+下記URLのSetting up a React Environment以下の説を参照
+- w3c_school:[React Getting Started](https://www.w3schools.com/react/react_getstarted.asp)
+
 
