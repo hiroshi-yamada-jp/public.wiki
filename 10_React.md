@@ -12,6 +12,9 @@
   - [初めてのReact「入門編」導入から基本まで](https://wk-partners.co.jp/homepage/blog/hpseisaku/javascript/react-start/)
   - Qiita:[今から始めるReact入門 〜 React の基本](https://qiita.com/TsutomuNakamura/items/72d8cf9f07a5a30be048)
 
+- JSX
+  - [Reactで使用するJSXの基本をわかりやすく解説](https://kinsta.com/jp/knowledgebase/what-is-jsx/)
+
 ## 利用方法
 
 ### CDNを使ったhtmlファイルの実行（テスト的用途)
