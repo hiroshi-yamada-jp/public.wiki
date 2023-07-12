@@ -39,7 +39,7 @@ export https_proxy=$PROXY
  pip install requests           # 最新版インストール
  pip install -U pip,setuptools  # 最新版の更新インストール(存在しない場合は最新版の新規インストール)
  pip install -I requests # 現在のインストールを無視して再インストール
-1-2. パッケージのインストール(バージョン指定で更新)
+1-2. パッケージのバージョン指定で更新インストール
  pip install -U requests==2.28.2　# 指定バージョンのインストール
  pip install -U  "sqlalchemy<2" # version2未満の最新版をインストール
  pip install -U  "sqlalchemy>=1.4" # version1.4以上の最新版をインストール
