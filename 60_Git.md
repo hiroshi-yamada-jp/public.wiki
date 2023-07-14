@@ -10,15 +10,15 @@
 - 東京大学:[WSL2-UbuntuでのGitの基本](https://estuarine.jp/2020/10/git/): わかりやすい
 - まくまくGitノート:[TOP](https://maku77.github.io/git/)
 
-## Git GUI Tool
+## GUI Tool
 
 ### TortoiseGit
 - 公式:[Top](https://tortoisegit.org/)
 | [Download](https://tortoisegit.org/download/)
-- [TortoiseGit の基礎勉強 〜TortoiseGit によるバージョン管理を使う〜](https://tracpath.com/bootcamp/learning_tortoisegit.html)
+- [TortoiseGitの基礎勉強 〜TortoiseGit によるバージョン管理を使う〜](https://tracpath.com/bootcamp/learning_tortoisegit.html)
 
 ### PyCharm
-基本操作は、GUIで実行可能
+利用方法は省略。基本操作は、GUIで実行可能
 
 ## Gitコマンド
 
