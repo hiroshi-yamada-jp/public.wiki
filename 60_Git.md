@@ -3,12 +3,19 @@
   - [Git を使用する](https://docs.github.com/ja/get-started/using-git)
   - [Git Cheet Sheet](https://training.github.com/downloads/ja/github-git-cheat-sheet/)
 
-## 参考資料
+### 参考資料
 
 - [サル先生のGit入門](https://backlog.com/ja/git-tutorial/)
 - [Gitコマンドの使い方を体系的に覚える【一覧あり】](https://kitsune.blog/git-command) : わかりやすい
 - 東京大学:[WSL2-UbuntuでのGitの基本](https://estuarine.jp/2020/10/git/): わかりやすい
 - まくまくGitノート:[TOP](https://maku77.github.io/git/)
+
+### TortoiseGit参考情報
+
+- 公式:[Top](https://tortoisegit.org/)
+| [Download](https://tortoisegit.org/download/)
+
+- [TortoiseGit の基礎勉強 〜TortoiseGit によるバージョン管理を使う〜](https://tracpath.com/bootcamp/learning_tortoisegit.html)
 
 ## Gitコマンド
 
@@ -100,15 +107,38 @@ git branch -d <branch_name>  # 指定ブランチの削除
 git checkout <branch_name>   # 指定ブランチにチェックアウト
 ```
 
-#### submodule
+#### サブモジュール(git submodule)
 下記資料を参照
 - [Git サブモジュールで別リポジトリの内容を組み込む (git submodule)](https://maku77.github.io/p/dsctaq7/)
 
+** サブモジュールの登録方法 **
 
-## TortoiseGit
+```bash
+$ mkdir sub_module
+$ cd  sub_module/
+# パターン1. 追加したいディレクトリに移動し、サブモジュール追加
+$ git submodule add https://<gitlab-url>/xxx.git <submodule_name>
+# パターン2. 上記でうまくいかない場合、サブモジュールをcloneする方法もある
+$ git clone --recurse-submodules https://<gitlab-url>/xxx.git
+# 追加内容の確認
+$ git submodule status 
+```
 
-### 参考情報
-- 公式:[Top](https://tortoisegit.org/)
-| [Download](https://tortoisegit.org/download/)
+** サブモジュール側のリポジトリの更新内容を取り込む **
 
-- [TortoiseGit の基礎勉強 〜TortoiseGit によるバージョン管理を使う〜](https://tracpath.com/bootcamp/learning_tortoisegit.html)
+```bash
+$ cd sub_module/
+# 全サブモジュールの更新
+$ git submodule update --remote --recursive
+# 特定サブモジュールのみ更新
+$ git submodule update --remote --recursive <submodule_name>
+```
+
+** 追加したサブモジュールの削除（初期化)方法 **
+
+```bash
+$ cd  sub_module/
+$ git submodule deinit -f <submodule_name>
+# 上記コマンドを実行後に対象ファイルを削除する
+$ rm -rd <submodule_name>
+```
