@@ -9,7 +9,6 @@
 - [Gitコマンドの使い方を体系的に覚える【一覧あり】](https://kitsune.blog/git-command) : わかりやすい
 - 東京大学:[WSL2-UbuntuでのGitの基本](https://estuarine.jp/2020/10/git/): わかりやすい
 - まくまくGitノート:[TOP](https://maku77.github.io/git/)
-  - [Git サブモジュールで別リポジトリの内容を組み込む (git submodule)](https://maku77.github.io/p/dsctaq7/): submoduleはこれがわかりやすい
 
 ## Gitコマンド
 
@@ -100,6 +99,11 @@ git branch <branch_name>     # 指定ブランチを作成
 git branch -d <branch_name>  # 指定ブランチの削除
 git checkout <branch_name>   # 指定ブランチにチェックアウト
 ```
+
+#### submodule
+下記資料を参照
+- [Git サブモジュールで別リポジトリの内容を組み込む (git submodule)](https://maku77.github.io/p/dsctaq7/)
+
 
 ## TortoiseGit
 
