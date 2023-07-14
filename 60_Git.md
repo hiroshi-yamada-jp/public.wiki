@@ -11,9 +11,9 @@
 - まくまくGitノート:[TOP](https://maku77.github.io/git/)
   - [Git サブモジュールで別リポジトリの内容を組み込む (git submodule)](https://maku77.github.io/p/dsctaq7/): submoduleはこれがわかりやすい
 
-## Git基本コマンド
+## Gitコマンド
 
-**初期設定**
+#### 初期設定
 
 - 指定ディレクトリの作成とgit初期化
 ```
@@ -35,7 +35,7 @@ git config --global http.sslVerify false
 git remote add origin https://xxxx/xxx.git
 ```
 
-**状態確認**
+#### 状態確認
 
 - git config設定状態の確認と設定解除
 ```
@@ -55,13 +55,13 @@ git log           # コミット履歴を確認する
 git remote -v
 ```
 
-**差分確認**
+#### 差分確認
 ```
 git diff             # 作業ツリーとステージングエリアの差分確認
 git diff --cached    # ステージングエリアと直前のコミット（リポジトリ）の差分
 ```
 
-**リポジトリ操作**
+#### リポジトリ操作
 
 - git clone -b <ブランチ名> <リモートURL> ：　リモートリポジトリの内容をローカルリポジトリにclone(コピー)する
 ```
@@ -85,7 +85,7 @@ git pull origin master  # 現ブランチにリモートブランチの内容を
 git push origin local
 ```
 
-**ブランチ関連**
+#### ブランチ関連
 
 - ブランチ表示
 ```
