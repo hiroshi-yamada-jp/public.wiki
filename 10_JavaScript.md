@@ -19,7 +19,7 @@
 | [JavaScript](https://www.tohoho-web.com/js/index.htm)
 | [Node.js](https://www.tohoho-web.com/ex/nodejs.html)
 | [npm入門](https://www.tohoho-web.com/ex/npm.html)
-| [Vue.js](https://www.tohoho-web.com/ex/vuejs.html)
+  - [Vue.js](https://www.tohoho-web.com/ex/vuejs.html)
 | [React](https://www.tohoho-web.com/ex/react.html)
 | [TypeScript](https://www.tohoho-web.com/ex/typescript.html)
 
