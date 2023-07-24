@@ -40,9 +40,9 @@
 - 公式: [TOP](https://nodejs.org)
 | [Docs](https://nodejs.org/en/docs/)
 
-### Deno
-- 公式:[TOP](https://deno.land/) ※ Node.js進化版? (JavaScript/TypeScript実行環境)
-  - [Manual](https://deno.land/manual)
+### Deno ※ Node.js進化版? (JavaScript/TypeScript実行環境)
+- 公式:[TOP](https://deno.land/) 
+| [Manual](https://deno.land/manual)
 | [Installation](https://deno.land/manual@v1.34.3/getting_started/installation)
 | [Examples](https://deno.land/manual@v1.34.3/examples)
 
