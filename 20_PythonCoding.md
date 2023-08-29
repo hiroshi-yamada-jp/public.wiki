@@ -15,14 +15,17 @@
 - Qiita: [Python命名規則（PEP8より)](https://qiita.com/shiracamus/items/bc3bdfc206b39e0a75b2)
 : 簡潔でわかりやすい
 
-## Type Hint(Typingモジュール）：変数や戻り値の型の記述
-**要点** :  以下のような特殊な型定義も可能　※　バージョンにより進化しているため、注意
+## Type Hint(Typingモジュール）：変数や戻り値の型の記述　※　バージョンにより進化しているため、注意
+
+**要点** 👍
+- 原則としてPython3.10以降では、PY310の書き方を行う。なお、Python3.7以降でも新しいtype hintを有効にする指定を行い、PY310の書き方を行う。
 - Any型：制約のない型を示す特別な型。すなわちどんな型でもOK
 - Optional型: 指定型 or Noneを許容 : val1: Optional[int] = None  Python3.10以後: val1: int | None = None
 - Union 型: 指定型のいずれかを許容: val2: Union[int, float] = 0  Python3.10以後: val2: int | float = 0
-- Tuple / List / Dict / Set / FrozenSet: ※　Python 3.10以降は、組み込み型による指定が可能となり、近い将来に削除される予定
+- Tuple / List / Dict / Set / FrozenSet: ※　Python 3.10以降は、組み込み型による指定が可能となり、近い将来に削除予定
 
 ```python
+from __future__ import annotations  # python3.7 - 3.9で新しいtype hintを有効にする指定。必ず先頭に記述する
 from typing import List, Tuple, Dict
 from typing import Union, Optional, Any
 
@@ -31,16 +34,17 @@ val1: Optional[int] = 1  # int or Noneを許容
 val2: Union[int, None] = 1  # int or Noneを許容、Optional[int] と同じ意味
 val3: Union[int, float, None] = 1.0  # int or float,Noneを許容、Optional[int] と同じ意味
 
-PY310 = PY308 = False
+PY310 = False
+PY308 = False
 if PY310:
-    # Python 3.10以降の記述方法
+    # Python 3.10以降の記述
     l1: list[int] = [1, 2, 3]  # int型のリスト
     l2: list[int | str] = [1, "abc", 3]  # int or str型のリスト
     t1: tuple[int, int, int] = (1, 2, 3)  # int型3つのタプル
     t2: tuple[int, ...] = (1, 2, 3)  # int型が複数あるタプル
     d1: dict[str, int] = {"alice": 1, "bob": 2, "carol": 3}  # str型がkeyでint型をvalueとする辞書
 elif PY308:
-    # Python 3.8の記述方法(その1)
+    # Python 3.8の記述
     l1: List[int] = [1, 2, 3]  # int型のリスト
     l2: List[int or str] = [1, "abc", 3]  # int or str型のリスト
     t1: Tuple[int, int, int] = (1, 2, 3)  # int型3つのタプル
