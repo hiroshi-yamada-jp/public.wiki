@@ -98,6 +98,19 @@ else:
 - [Python: 関数のスコープは3層入れ子構造（ネスト）の具体例で理解しよう](https://snowtree-injune.com/2018/07/28/post-662/)
 - [Pythonのスコープ（グローバル変数とローカル変数）のルール](https://www.headboost.jp/python-scope-global-local-variables/)
 
+## __init__.pyの使い方
+
+**要点** : 参考文献参照
+- ファイルは、空でも機能可能
+- ファイル内で、各モジュールの関数やクラスをインポートする場合、相対インポートで記述する
+```python
+# my_package/__init.py
+from .module_a import FunctionA, ClassA
+from .module_b import FunctionB, ClassB
+```
+
+**参考記事**
+- 参考：[Python__init__.py入門：基本から応用まで分かりやすく解説](https://ya6mablog.com/how-to-use-init-py/)
 
 ## PyDoc
 **要点** : 参考文献参照
