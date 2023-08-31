@@ -39,8 +39,7 @@ Note: 一般サイトの参考例では1.4の旧式スタイルの解説が多�
 - FastAPI公式:[Async SQL (Relational) Databases](https://fastapi.tiangolo.com/advanced/async-sql-databases/)
 - [FastAPI+SQLAlchemyで非同期WebAPI](https://www.rhoboro.com/2021/06/12/async-fastapi-sqlalchemy.html)
 
-### Q. SQLAlchemyを使ったFastAPIサーバをしばらく放置すると再開後のアクセスでエラーが発生する現象の対処
-**Ans.** DB接続設定に`pre_ping=True`パラメータを設定する。詳細は下記参考文献を参照。　
-
+### Q. SQLAlchemyを使ったFastAPIサーバで数日放置後にアクセスエラーが不定期に発生する現象の対処
+**Ans.** DB接続設定に`pre_ping=True`パラメータを設定する。詳細は下記文献を参照。　
 - [SQLAlchemyで'MySQL server has gone away'が発生した時の対処法2つ](https://sogo.dev/posts/2023/01/sqlalchemy-dealing-with-disconnects)
 
