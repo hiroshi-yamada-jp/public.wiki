@@ -48,7 +48,7 @@
 
 ## Tips
 
-### Q. fastAPIのインストール方法
+### Q. インストール方法
 **Ans.** 下記参照
 ```console
 1. 現在の公式サイト記載
@@ -59,20 +59,18 @@ pip install "uvicorn[standard]"
 pip install "fastapi[all]"
 ```
 
-### Q. fastAPIのFileアップロードの実装方法
+### Q. Fileアップロードの実装方法
 **Ans.** 下記記事参照
 - (英)：[How to Save Uploaded Files in FastAPI](https://levelup.gitconnected.com/how-to-save-uploaded-files-in-fastapi-90786851f1d3)
 
-### Q. FastAPI + SQLAlchemyでSQLAlchemy 2.0 Styleはどのように記載すべきか？
+### Q. FastAPI + SQLAlchemyでSQLAlchemy 2.0 Styleを使った実装方法は？
 **Ans.** 未定。参考文献は以下の通り。FastAPI公式文書が更新されるの待つのがよさそう
 - FastAPI公式:[Async SQL (Relational) Databases](https://fastapi.tiangolo.com/advanced/async-sql-databases/)
+- FastAPI公式:[sql-databases](https://fastapi.tiangolo.com/ja/tutorial/sql-databases/)
 - [FastAPI+SQLAlchemyで非同期WebAPI](https://www.rhoboro.com/2021/06/12/async-fastapi-sqlalchemy.html)
 
 ### Q. FastAPI + SQLAlchemyで構築したサーバで一定時間放置後にアクセスすると、DBエラーが発生する現象の対処
 **Ans.** DB接続設定に`pre_ping=True`パラメータを設定する。詳細は下記文献を参照。　
 - [SQLAlchemyで'MySQL server has gone away'が発生した時の対処法2つ](https://sogo.dev/posts/2023/01/sqlalchemy-dealing-with-disconnects)
 
-### Q. FastAPI + SQLAlchemyでデータベースのセッション管理はどのように実装すべきか？
-**Ans.** 一部未定
-1. [公式サイト参照](https://fastapi.tiangolo.com/ja/tutorial/sql-databases/)
 
