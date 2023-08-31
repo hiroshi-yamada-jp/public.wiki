@@ -52,29 +52,27 @@
 **Ans.** 下記参照
 ```console
 1. 現在の公式サイト記載
-pip install fastapi`
+pip install fastapi
 pip install "uvicorn[standard]"
 
 2. 関連パッケージ一式の一括インストール(昔は公式ガイドに記載されていたが、現在は削除)
-pip install fastapi[all]`
+pip install "fastapi[all]"
 ```
 
 ### Q. fastAPIのFileアップロードの実装方法
 **Ans.** 下記記事参照
 - (英)：[How to Save Uploaded Files in FastAPI](https://levelup.gitconnected.com/how-to-save-uploaded-files-in-fastapi-90786851f1d3)
 
-### Q. FastAPIでSQLAlchemy 2.0(非同期処理)はどのように対応すべきか？
+### Q. FastAPI + SQLAlchemyでSQLAlchemy 2.0 Styleはどのように記載すべきか？
 **Ans.** 未定。参考文献は以下の通り。FastAPI公式文書が更新されるの待つのがよさそう
 - FastAPI公式:[Async SQL (Relational) Databases](https://fastapi.tiangolo.com/advanced/async-sql-databases/)
 - [FastAPI+SQLAlchemyで非同期WebAPI](https://www.rhoboro.com/2021/06/12/async-fastapi-sqlalchemy.html)
 
-### Q. SQLAlchemy+FastAPIサーバでしばらく放置後にDBエラーが発生する現象の対処
+### Q. FastAPI + SQLAlchemyで構築したサーバで一定時間放置後にアクセスすると、DBエラーが発生する現象の対処
 **Ans.** DB接続設定に`pre_ping=True`パラメータを設定する。詳細は下記文献を参照。　
 - [SQLAlchemyで'MySQL server has gone away'が発生した時の対処法2つ](https://sogo.dev/posts/2023/01/sqlalchemy-dealing-with-disconnects)
 
-
-### Q. データベースのセッション管理はどのように実装すべきか？
+### Q. FastAPI + SQLAlchemyでデータベースのセッション管理はどのように実装すべきか？
 **Ans.** 一部未定
-1. FastAPIと連携する場合：[公式サイト参照](https://fastapi.tiangolo.com/ja/tutorial/sql-databases/)
-2. Flaskと連携する場合：[Flask_sqlalchemy公式サイト参照](https://flask-sqlalchemy.palletsprojects.com/en/latest/)
-3. その他:下記参考資料を参考に用途に応じて決定
+1. [公式サイト参照](https://fastapi.tiangolo.com/ja/tutorial/sql-databases/)
+
