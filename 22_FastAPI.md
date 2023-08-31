@@ -69,7 +69,7 @@ pip install "fastapi[all]"
 - FastAPI公式:[sql-databases](https://fastapi.tiangolo.com/ja/tutorial/sql-databases/)
 - [FastAPI+SQLAlchemyで非同期WebAPI](https://www.rhoboro.com/2021/06/12/async-fastapi-sqlalchemy.html)
 
-### Q. FastAPI + SQLAlchemyで構築したサーバで一定時間放置後にアクセスすると、DBエラーが発生する現象の対処
+### Q. FastAPI + SQLAlchemyで構築したサーバで一定時間放置後にアクセスすると、MySQLのDBエラーが発生する現象の対処
 **Ans.** DB接続設定に`pre_ping=True`パラメータを設定する。詳細は下記文献を参照。　
 - [SQLAlchemyで'MySQL server has gone away'が発生した時の対処法2つ](https://sogo.dev/posts/2023/01/sqlalchemy-dealing-with-disconnects)
 
