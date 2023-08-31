@@ -20,6 +20,17 @@ Note: 一般サイトの参考例では1.4の旧式スタイルの解説が多�
 
 ## FAQ
 
+### Q. FastAPIでSQLAlchemy 2.0(非同期処理)はどのように対応すべきか？
+**Ans.** 未定。参考文献は以下の通り。FastAPI公式文書が更新されるの待つのがよさそう
+- FastAPI公式:[Async SQL (Relational) Databases](https://fastapi.tiangolo.com/advanced/async-sql-databases/)
+- [FastAPI+SQLAlchemyで非同期WebAPI](https://www.rhoboro.com/2021/06/12/async-fastapi-sqlalchemy.html)
+
+### Q. SQLAlchemy+FastAPIサーバでしばらく放置後にDBエラーが発生する現象の対処
+**Ans.** DB接続設定に`pre_ping=True`パラメータを設定する。詳細は下記文献を参照。　
+- [SQLAlchemyで'MySQL server has gone away'が発生した時の対処法2つ](https://sogo.dev/posts/2023/01/sqlalchemy-dealing-with-disconnects)
+
+
+
 ### Q. データベースのセッション管理はどのように実装すべきか？
 **Ans.** 一部未定
 1. FastAPIと連携する場合：[公式サイト参照](https://fastapi.tiangolo.com/ja/tutorial/sql-databases/)
@@ -32,14 +43,4 @@ Note: 一般サイトの参考例では1.4の旧式スタイルの解説が多�
 ### Q. CRUDをクラス化する場合の設計ポイントは？
 - **Ans1.** 可能な場合、CRUDクラスのメソッドはクラス/スタティックメソッドで実装し、オブジェクト化しなくても使えるようにすると楽
 - **Ans2.** CRUDモデルが複数ある場合、継承を使いモデル非依存処理（全項目取得、指定項目削除、指定項目取得など）は、ベースクラスで定義も可能
-
-### Q. FastAPIでSQLAlchemy 2.0(非同期処理)はどのように対応すべきか？
-**Ans.** 未定。参考文献は以下の通り。
-
-- FastAPI公式:[Async SQL (Relational) Databases](https://fastapi.tiangolo.com/advanced/async-sql-databases/)
-- [FastAPI+SQLAlchemyで非同期WebAPI](https://www.rhoboro.com/2021/06/12/async-fastapi-sqlalchemy.html)
-
-### Q. SQLAlchemy+FastAPIサーバでしばらく放置後にDBエラーが発生する現象の対処
-**Ans.** DB接続設定に`pre_ping=True`パラメータを設定する。詳細は下記文献を参照。　
-- [SQLAlchemyで'MySQL server has gone away'が発生した時の対処法2つ](https://sogo.dev/posts/2023/01/sqlalchemy-dealing-with-disconnects)
 
