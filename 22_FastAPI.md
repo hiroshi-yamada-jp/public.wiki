@@ -48,12 +48,11 @@
 
 ## Tips
 
-### fastAPIのインストール方法
-1. 公式サイトの記載: `pip install fastapi` ; `pip install "uvicorn[standard]"`
+### Q. fastAPIのインストール方法
+**Ans.** 下記参照
+
+1. 公式サイト記載: `pip install fastapi` ; `pip install "uvicorn[standard]"`
 2. 一括インストール(昔は公式ガイドに記載されていたが、現在は削除された): `pip install fastapi[all]`　
-
-
-## FAQ
 
 ### Q. fastAPIのFileアップロードの実装方法
 **Ans.** 下記記事参照
