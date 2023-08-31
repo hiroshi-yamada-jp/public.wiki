@@ -26,9 +26,9 @@
 - OpenAPI (Swagger UI) により、ドキュメント性が非常に高い ※ API設計文書は、ソースにDocstringをきっちり書けばほぼ不要
 - OpenAPI (Swagger UI)が、そのままテストクライアントとなり、動作検証が容易
 - pydantic によりAPIパラメータの厳密な型検証が可能。　このため、パラメータチェックの実装が必要最低限で済む
-- 既存APIサーバ(FastAPI / Flask)もある条件を満たせしていれば、比較的容易にAPI機能統合が可能
-- 非同期型のAPI実装も比較的容易。
-- 認証系のプラグインはFlaskエコシステムのほうが豊富
+- 既存APIサーバ(FastAPI / Flask)もある条件を満たしていれば、比較的容易にAPI機能統合が可能
+- 非同期型のAPI実装も比較的容易（但し、async/awaitの利用は安易に行わないこと)
+- Webサイト構築のプラグインはFlaskエコシステムのほうが豊富
 
 ## 参考記事
 
@@ -49,8 +49,8 @@
 ## Tips
 
 ### fastAPIのインストール方法
-1. 一括インストール: `pip install fastapi[all]`　
-2. 公式サイトの記載: `pip install fastapi` ; `pip install "uvicorn[standard]"`
+1. 公式サイトの記載: `pip install fastapi` ; `pip install "uvicorn[standard]"`
+2. 一括インストール(昔は公式ガイドに記載されていたが、現在は削除された): `pip install fastapi[all]`　
 
 ### fastAPIのFileアップロードの実装方法:下記記事参照
 - (英)：[How to Save Uploaded Files in FastAPI](https://levelup.gitconnected.com/how-to-save-uploaded-files-in-fastapi-90786851f1d3)
