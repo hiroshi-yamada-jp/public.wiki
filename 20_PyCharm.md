@@ -53,6 +53,10 @@ git clone -b <branch_name> https://url/xxx.git　　　# 特定ブランチを�
 2. ファイル > ファイルプロパティ > 行セパレータ　を選択
 3. 変換したい改行コードを選択すると、指定フォルダー（またはファイル）の改行コードが一括変換される
 
+#### Type Hintの追加: 対象コードを選択状態で、Alt Enterを入力　> 型ヒントを追加
+1. 対象コードを選択状態で、Alt Enterを入力
+2. 「型ヒントを追加」　を選択
+
 #### poetry環境をPyCharmで利用する: 下記資料を参照
 - pycharm公式:[poetry 環境を構成する](https://pleiades.io/help/pycharm/poetry.html)
 
