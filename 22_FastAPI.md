@@ -73,4 +73,7 @@ pip install "fastapi[all]"
 **Ans.** DB接続設定に`pre_ping=True`パラメータを設定する。詳細は下記文献を参照。　
 - [SQLAlchemyで'MySQL server has gone away'が発生した時の対処法2つ](https://sogo.dev/posts/2023/01/sqlalchemy-dealing-with-disconnects)
 
+### Q. FastAPI + Pydantic2.xの実装例は？
+**Ans.** 未定。参考文献は以下の通り。FastAPI公式文書が更新されるの待つのがよさそう
+- Zenn:[FastAPIがPydantic v2対応したので、V2移行のポイントを紹介する](https://zenn.dev/tk_resilie/articles/fastapi0100_pydanticv2)
 
