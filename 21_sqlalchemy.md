@@ -20,22 +20,9 @@ Note: 一般サイトの参考例では1.4の旧式スタイルの解説が多�
 
 ## FAQ
 
-### Q. FastAPIでSQLAlchemy 2.0(非同期処理)はどのように対応すべきか？
-**Ans.** 未定。参考文献は以下の通り。FastAPI公式文書が更新されるの待つのがよさそう
-- FastAPI公式:[Async SQL (Relational) Databases](https://fastapi.tiangolo.com/advanced/async-sql-databases/)
-- [FastAPI+SQLAlchemyで非同期WebAPI](https://www.rhoboro.com/2021/06/12/async-fastapi-sqlalchemy.html)
-
-### Q. SQLAlchemy+FastAPIサーバでしばらく放置後にDBエラーが発生する現象の対処
-**Ans.** DB接続設定に`pre_ping=True`パラメータを設定する。詳細は下記文献を参照。　
-- [SQLAlchemyで'MySQL server has gone away'が発生した時の対処法2つ](https://sogo.dev/posts/2023/01/sqlalchemy-dealing-with-disconnects)
-
-
-
 ### Q. データベースのセッション管理はどのように実装すべきか？
 **Ans.** 一部未定
-1. FastAPIと連携する場合：[公式サイト参照](https://fastapi.tiangolo.com/ja/tutorial/sql-databases/)
-2. Flaskと連携する場合：[Flask_sqlalchemy公式サイト参照](https://flask-sqlalchemy.palletsprojects.com/en/latest/)
-3. その他:下記参考資料を参考に用途に応じて決定
+下記参考資料を参考に用途に応じて決定
 
 - [【SQLAlchemy】sessionの作成はどの方法がいいのか？考えてみた](https://lonely-solitary.hateblo.jp/entry/2020/01/22/214434)](https://lonely-solitary.hateblo.jp/entry/2020/01/22/214434)
 - [SQLAlchemyのSession生成方法](https://qiita.com/tosizo/items/86d3c60a4bb70eb1656e)
