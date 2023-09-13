@@ -45,7 +45,7 @@
 
 #### 非同期処理：
 
-#### Quue処理:
+#### Queue処理:
 
 #### マルチスレッド:
 
@@ -58,3 +58,4 @@
 #### python-jsonschema: jsonスキーマファイルによるjsonファイルの検証が可能
 - 公式:[python-jsonschema](https://python-jsonschema.readthedocs.io/en/stable/)
 - 参考：[JSON Schemaのすゝめ](https://qiita.com/g0e/items/9a4f886897fd46f107a8)
+- JSONスキーマの定義方法の解説:[JSON Schema](https://azisava.sakura.ne.jp/programming/0015.html)
