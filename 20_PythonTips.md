@@ -17,9 +17,9 @@ echo '{"key": "value"}' | python -m json.tool
 ### ユーザ定義モジュールのパッケージ化
 - TBD
 
-### pythonを使ってcurlコマンドを整形する
+### pythonを使ってJSON出力を整形する
 ```
-curl localhost:8000/api/run | python -m json.tool
+curl localhost:8000/api/xxx | python -m json.tool
  or 
 echo '{"key": "value"}' | python -m json.tool
 ```
