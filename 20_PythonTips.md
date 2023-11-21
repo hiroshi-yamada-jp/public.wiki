@@ -14,9 +14,15 @@ py -m http.server 8080
 ```
 echo '{"key": "value"}' | python -m json.tool
 ```
-
 ### ユーザ定義モジュールのパッケージ化
 - TBD
+
+### pythonを使ってcurlコマンドを整形する
+```
+curl localhost:8000/api/run | python -m json.tool
+ or 
+echo '{"key": "value"}' | python -m json.tool
+```
 
 ### PythonでWindows実行ファイルを作成する方法 
 - [[pythonスクリプトをexeに変換する（つまづきポイントまとめ）]](https://qiita.com/pocket_kyoto/items/80a1ac0e46819d90737f)
