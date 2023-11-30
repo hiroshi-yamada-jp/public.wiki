@@ -34,6 +34,8 @@
 #### GUI/FrontEnd GUI 結論：用途で使い分ける。以下が候補
 - GUI候補: [PySimpleGUI公式](https://www.pysimplegui.org/en/latest/)
 - FrontEnd GUI候補:[[21_Streamlit]] | [[21_PyWebIO]] | New: [[ReactPy公式](https://reactpy.dev/docs/index.html)]
+- 今後のFrontEnd GUI候補
+  - Zen:[PythonでWebアプリ作れるやつのまとめ(9選)](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
 
 #### CLI 結論：未定。Typer(Clickの拡張)がよさそう
 - [Typer公式](https://typer.tiangolo.com/)
