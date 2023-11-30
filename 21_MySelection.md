@@ -5,7 +5,7 @@
 
 #### ロギング　結論:loguru優先
 - [loguru](https://pypi.org/project/loguru/)
-:ログファイル保存やカラー表示も簡単で使いやすい。FastApi/Flaskとの組み合わせも標準より簡単
+:ログファイル保存やカラー表示も簡単で使いやすい。FastAPI/Flaskとの組み合わせも簡単
 
 #### DB ORM Crud　結論：sqlalchemy優先
 - [[21_sqlalchemy]]: 情報量が多く便利。実装には多少の習熟が必要だがDB依存性を最低限にしたORM実装も可能
