@@ -33,8 +33,8 @@
 - 一般処理: <[[21_MySelection]]>参照
 - GUI(+FrontEnd): <[[21_MySelection]]>参照
 - CLI: <[[21_MySelection]]>参照
-- API/Web Server(OpenAPI): [[21_MySelection]]参照。 個人的おすすめ:[[22_FastAPI]] 
-- DB CRUD：[[21_MySelection]]参照
+- API/Web Server(OpenAPI):  <[[21_MySelection]]>参照。 個人的おすすめ:[[22_FastAPI]] 
+- DB CRUD：<[[21_MySelection]]>参照
 - データ分析/グラフ： [[21_Pandas]] | [[21_DataScience]] | [[21_Graph]] 
 - ネットワークグラフ: [[21_pyvis+networkx]]
 - 機械学習/DeepLean：[[21_Scikitlearn]] | [[21_Kears_TesorFlow]]　| [[PyToach]]
