@@ -18,7 +18,7 @@
 - [[22_FastAPI]]: OpenAPI対応の比較的高速なマイクロFW。非同期処理やGraphQL連携([[22_Strawberry]]等)も容易
 - 代替候補
   - [[22_Flask]]:Flask(+flask-restx+flask-wtf+flask-login等を併用): 小規模かつ認証が必要な場合の代替利用候補
-  - [[22_Django]]: Full StackサポートでORM/セキュリティ機能も対応。プロダクトレベルの本格利用は未実施のため詳細評価はペンディング
+  - [[22_Django]]: Full StackサポートでORM/セキュリティ機能も対応。本格利用は未実施のため評価ペンディング
 
 #### Excel操作　結論：決め手はないが、openpyxl/pandas優先
 - [openpyxl](https://openpyxl.readthedocs.io/en/stable/): xcelテンプレートへのセル単位のデータ読み込み、書き込み他
