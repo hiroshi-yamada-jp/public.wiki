@@ -8,12 +8,11 @@
 :ログファイル保存やカラー表示も簡単で使いやすい。FastApi/Flaskとの組み合わせも標準より簡単
 
 #### DB ORM Crud　結論：sqlalchemy優先
-- 参考:[Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)　: 各ORM情報を掲載
 - [[21_sqlalchemy]]: 情報量が多く便利。実装には多少の習熟が必要だがDB依存性を最低限にしたORM実装も可能
-- [[21_peewee]]: シンプルで扱いやすい。sqlalchemyより情報量が少ない
 - 代替候補
-  - [sqlmodel](https://sqlmodel.tiangolo.com/): 今後のライブラリ進展具合による
-  - [Prisma Client Python](https://prisma-client-py.readthedocs.io/en/stable/): 今後、調査予定
+　- 参考:[Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)　: 各ORM情報を掲載
+  - [[21_peewee]]: シンプルで扱いやすいが、sqlalchemyより情報量が少ない
+  - [sqlmodel](https://sqlmodel.tiangolo.com/): 今後のライブラリの進化具合による
 
 #### Webサーバ　結論：APIサーバの場合、FastAPI優先。　一般Webサーバの場合、サーバー用途で使い分ける
 - [[22_FastAPI]]: OpenAPI対応の比較的高速なマイクロFW。非同期処理やGraphQL連携([[21_sqlalchemy]]等)も容易
