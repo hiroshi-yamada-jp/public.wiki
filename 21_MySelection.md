@@ -15,19 +15,17 @@
   - [sqlmodel](https://sqlmodel.tiangolo.com/): 今後のライブラリ進展具合による
   - [Prisma Client Python](https://prisma-client-py.readthedocs.io/en/stable/): 今後、調査予定
 
-#### APIサーバ　結論：FastAPI優先。
-- [[22_FastAPI]]: APIサーバメインの場合は、これを使う。GraphQLの[[strawberry]]などとも連携が容易
-- [[22_Flask]]:Flask(+flask-restx+flask-wtf+flask-login等を併用): HTML表示中心で高度な認証が必要な場合、こちらを利用したほうが良い場合がある
-
+#### APIサーバ　結論：FastAPIが第一候補
 #### Webサーバ　結論：用途で使い分ける
-- [[22_Flask]]:Flask(flask-wtf+flask-login等を併用): 小規模の場合かつ認証が必要な場合、FastAPIより少し
+- [[22_FastAPI]]: OpenAPI対応の比較的高速なマイクロFW。非同期処理やGraphQL連携([[21_sqlalchemy]]等)も容易
+- [[22_Flask]]:Flask(+flask-restx+flask-wtf+flask-login等を併用): 小規模かつ認証が必要な場合、こちらを利用したほうが良い場合がある
 - Django: Full StackサポートでORM/セキュリティ機能も対応。プロダクトレベルの本格的利用は未実施のため詳細評価はペンディング
 
-#### Excel操作　結論：決め手はないがopenpyxl/pandasを使う
+#### Excel操作　結論：決め手はないがとりあえず、openpyxl/pandasを使う
 - openpyxl: Excel操作（Excelテンプレートへのセル単位のデータ読み込み、書き込み他)
 - [[21_Pandas]]: データ集計、集計結果のエクセルファイルへの書き込みはpandasが簡単
 
-#### HTTP通信　結論：requests優先。今後の代替候補:はurllib3/httpx
+#### HTTP通信　結論：requests優先。今後の代替候補：urllib3/httpx
 - 参考:[PythonでHTTPリクエストを送信する5つの方法](https://www.twilio.com/blog/5-ways-http-requests-python-jp)
 - [requests公式](https://requests.readthedocs.io/en/latest/)
 | [Exception一覧](https://requests.readthedocs.io/en/master/_modules/requests/exceptions/)
