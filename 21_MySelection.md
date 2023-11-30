@@ -9,9 +9,9 @@
 
 #### DB ORM Crud　結論：sqlalchemy優先
 - [[21_sqlalchemy]]: 情報量が多く便利。実装には多少の習熟が必要だがDB依存性を最低限にしたORM実装も可能
+- [[21_peewee]]: シンプルで扱いやすいが、sqlalchemyより情報量が少ない
 - 代替候補
   - [Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)　: 各種ORMライブラリ情報を掲載
-  - [[21_peewee]]: シンプルで扱いやすいが、sqlalchemyより情報量が少ない
   - [sqlmodel公式](https://sqlmodel.tiangolo.com/): 今後のライブラリの進展具合により検討
 
 #### Webサーバ　結論：FastAPI優先。　実際にはサーバー用途で使い分ける
@@ -37,9 +37,9 @@
 - FrontEnd:
   - [[21_Streamlit]]: わりと使いやすい
   - [[21_PyWebIO]]: わりと使いやすいが、日本語情報の評判はあまりみつからない
-  - [[ReactPy公式](https://reactpy.dev/docs/index.html)] : 有望だが現在進行形のため、しばらく様子見したほうがよさそう
 - 今後のFrontEnd GUI候補
   - Zen:[PythonでWebアプリ作れるやつのまとめ(9選)](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
+  - [[ReactPy公式](https://reactpy.dev/docs/index.html)] : 有望だが現在進行形のため、しばらく様子見したほうがよさそう
 
 #### CLI 結論：未定。Typer(Clickの拡張)がよさそう
 - [Typer公式](https://typer.tiangolo.com/)
