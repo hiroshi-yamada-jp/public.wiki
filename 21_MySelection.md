@@ -17,8 +17,11 @@
 
 #### API/Webサーバ　結論：APIサーバはFastAPI優先。Webサーバは用途で使い分ける
 - [[22_FastAPI]]: APIサーバ機能メインの場合は、これを使う 
-- [[22_Flask]]:Flask(+flask-restx+flask-wtf+flask-login等を併用): HTML表示も必要で高度な認証が必要な場合、利用
-- Django: Full Stackの機能サポート。プロダクトレベルの本格的利用は未実施のため評価はペンディング
+- [[22_Flask]]:Flask(+flask-restx+flask-wtf+flask-login等を併用): HTML表示中心で高度な認証が必要な場合、こちらを利用したほうが良い場合がある
+
+#### Webサーバ　結論：用途で使い分ける
+- [[22_Flask]]:Flask(flask-wtf+flask-login等を併用): 小規模の場合かつ認証が必要な場合、FastAPIより少し
+- Django: Full StackサポートでORM/セキュリティ機能も対応。プロダクトレベルの本格的利用は未実施のため詳細評価はペンディング
 
 #### Excel操作　結論：決め手はないがopenpyxl/pandasを使う
 - openpyxl: Excel操作（Excelテンプレートへのセル単位のデータ読み込み、書き込み他)
