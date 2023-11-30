@@ -33,7 +33,7 @@
 
 #### GUI/FrontEnd GUI 結論：用途で使い分ける。以下が候補
 - GUI候補: [PySimpleGUI公式](https://www.pysimplegui.org/en/latest/)
-- FrontEnd GUI候補:[[21_Streamlit]] | [[21_PyWebIO]] | New: [[21_]]
+- FrontEnd GUI候補:[[21_Streamlit]] | [[21_PyWebIO]] | New: [[ReactPy公式](https://reactpy.dev/docs/index.html)]
 
 #### CLI 結論：未定。Typer(Clickの拡張)がよさそう
 - [Typer公式](https://typer.tiangolo.com/)
