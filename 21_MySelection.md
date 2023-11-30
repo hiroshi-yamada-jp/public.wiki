@@ -10,7 +10,7 @@
 #### DB ORM Crud　結論：sqlalchemy優先
 - 参考:[Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)　: 各ORM情報を掲載
 - [[21_sqlalchemy]]: 情報量が多く便利。実装には多少の習熟が必要だがDB依存性を最低限にしたORM実装も可能
-- [[21_peewee]]: シンプルで扱いやすい。sqlalchemyより情報量が少ないのが難点
+- [[21_peewee]]: シンプルで扱いやすい。sqlalchemyより情報量が少ない
 - 代替候補
   - [sqlmodel](https://sqlmodel.tiangolo.com/): 今後のライブラリ進展具合による
   - [Prisma Client Python](https://prisma-client-py.readthedocs.io/en/stable/): 今後、調査予定
@@ -18,7 +18,7 @@
 #### APIサーバ　結論：FastAPI優先。用途で使い分ける
 - [[22_FastAPI]]: APIサーバ機能メインの場合は、これを使う 
 - [[22_Flask]]:Flask(+flask-restx+flask-wtf+flask-login等を併用): HTML表示も必要で高度な認証が必要な場合、利用
-- Django: Full Stackの機能サポート。プロダクトレベルの本格的利用は未実施のためペンディング
+- Django: Full Stackの機能サポート。プロダクトレベルの本格的利用は未実施のため評価はペンディング
 
 #### Excel操作　結論：決め手はないがopenpyxl/pandasを使う
 - openpyxl: Excel操作（Excelテンプレートへのセル単位のデータ読み込み、書き込み他)
@@ -35,7 +35,7 @@
 #### GUI 結論：未定。以下が候補
 - 候補: [[21_Streamlit]] | [[21_PyWebIO]] | [[21_PySimpleGUI]]
 
-#### CLI 結論：未定。とりあえずTyper(Clickを利用した拡張)がよさそう?
+#### CLI 結論：未定。とりあえずTyper(Clickの拡張)がよさそう
 - 候補: [21_Typer](https://typer.tiangolo.com/)
 | [21_Fire](https://github.com/google/python-fire)
 
