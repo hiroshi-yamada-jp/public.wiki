@@ -15,13 +15,13 @@
   - [sqlmodel](https://sqlmodel.tiangolo.com/): 今後のライブラリ進展具合による
   - [Prisma Client Python](https://prisma-client-py.readthedocs.io/en/stable/): 今後、調査予定
 
-#### APIサーバ　結論：FastAPIが第一候補
-#### Webサーバ　結論：用途で使い分ける
+#### APIサーバ　結論：FastAPI優先
+#### Webサーバ　結論：サーバーの用途で使い分ける
 - [[22_FastAPI]]: OpenAPI対応の比較的高速なマイクロFW。非同期処理やGraphQL連携([[21_sqlalchemy]]等)も容易
 - [[22_Flask]]:Flask(+flask-restx+flask-wtf+flask-login等を併用): 小規模かつ認証が必要な場合、こちらを利用したほうが良い場合がある
 - Django: Full StackサポートでORM/セキュリティ機能も対応。プロダクトレベルの本格的利用は未実施のため詳細評価はペンディング
 
-#### Excel操作　結論：決め手はないがとりあえず、openpyxl/pandasを使う
+#### Excel操作　結論：決め手はないが、openpyxl/pandas優先
 - openpyxl: Excel操作（Excelテンプレートへのセル単位のデータ読み込み、書き込み他)
 - [[21_Pandas]]: データ集計、集計結果のエクセルファイルへの書き込みはpandasが簡単
 
@@ -33,12 +33,13 @@
 - [httpx公式](https://www.python-httpx.org/)
 - [urllib3公式](https://urllib3.readthedocs.io/en/stable/)
 
-#### GUI 結論：未定。以下が候補
-- 候補: [[21_Streamlit]] | [[21_PyWebIO]] | [[21_PySimpleGUI]]
+#### GUI/FrontEnd GUI 結論：用途で使い分ける。以下が候補
+- GUI: [[21_PySimpleGUI]]
+- FrontEnd GUI: [[21_Streamlit]] | [[21_PyWebIO]] | New: [[21_]]
 
 #### CLI 結論：未定。Typer(Clickの拡張)がよさそう
-- 候補: [21_Typer](https://typer.tiangolo.com/)
-| [21_Fire](https://github.com/google/python-fire)
+- [21_Typer](https://typer.tiangolo.com/)
+- [21_Fire](https://github.com/google/python-fire)
 
 - 参考記事
   - Qiita:[オプション解析モジュール typer を使いこなそう](https://qiita.com/iisaka51/items/18bde4dada0827fbe81e)
