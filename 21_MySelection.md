@@ -32,8 +32,12 @@
 - [urllib3公式](https://urllib3.readthedocs.io/en/stable/)
 
 #### GUI/FrontEnd GUI 結論：用途で使い分ける。以下が候補
-- GUI候補: [PySimpleGUI公式](https://www.pysimplegui.org/en/latest/)
-- FrontEnd GUI候補:[[21_Streamlit]] | [[21_PyWebIO]] | New: [[ReactPy公式](https://reactpy.dev/docs/index.html)]
+- Desktop GUI
+  - [PySimpleGUI公式](https://www.pysimplegui.org/en/latest/)
+- FrontEnd:
+  - [[21_Streamlit]]: わりと使いやすい
+  - [[21_PyWebIO]]: わりと使いやすいが、日本語情報の評判はあまりみつからない
+  - [[ReactPy公式](https://reactpy.dev/docs/index.html)] : 有望だが現在進行形のため、しばらく様子見したほうがよさそう
 - 今後のFrontEnd GUI候補
   - Zen:[PythonでWebアプリ作れるやつのまとめ(9選)](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
 
