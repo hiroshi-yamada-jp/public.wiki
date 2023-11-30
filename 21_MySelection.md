@@ -15,7 +15,7 @@
   - [sqlmodel](https://sqlmodel.tiangolo.com/): 今後のライブラリ進展具合による
   - [Prisma Client Python](https://prisma-client-py.readthedocs.io/en/stable/): 今後、調査予定
 
-#### APIサーバ　結論：FastAPI優先。用途で使い分ける
+#### API/Webサーバ　結論：APIサーバはFastAPI優先。Webサーバは用途で使い分ける
 - [[22_FastAPI]]: APIサーバ機能メインの場合は、これを使う 
 - [[22_Flask]]:Flask(+flask-restx+flask-wtf+flask-login等を併用): HTML表示も必要で高度な認証が必要な場合、利用
 - Django: Full Stackの機能サポート。プロダクトレベルの本格的利用は未実施のため評価はペンディング
