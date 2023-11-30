@@ -33,7 +33,7 @@
 - 一般処理: <[[21_MySelection]]>参照
 - GUI(+FrontEnd): <[[21_MySelection]]>参照
 - CLI: <[[21_MySelection]]>参照
-- API Server(OpenAPI): [[21_MySelection]]参照。個人的には [[22_FastAPI]] 優先
+- API Server(OpenAPI): [[21_MySelection]]参照。 個人的おすすめ:[[22_FastAPI]] 
 - Web Server: [[22_Flask]]  | [[22_Django]] 
 - DB CRUD：[[21_MySelection]]参照
 - データ分析/グラフ： [[21_Pandas]] | [[21_DataScience]] | [[21_Graph]] 
