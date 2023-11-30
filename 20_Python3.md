@@ -31,7 +31,7 @@
 
 ## ライブラリ
 - 一般的な処理: [[21_MySelection]]参照
-- GUI: [[21_MySelection]]参照
+- GUI(+FrontEnd): [[21_MySelection]]参照
 - CLI: [[21_MySelection]]参照
 - API Server(OpenAPI): [[22_FastAPI]] | [[22_Flask]] + [[22_Flask-Restx]]
   - GraphQL対応を追加する場合: [[22_Strawberry]] | 
