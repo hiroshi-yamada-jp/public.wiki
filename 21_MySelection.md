@@ -4,7 +4,7 @@
 : ライブラリ選定において参照すべき情報
 
 #### ロギング　結論:loguru優先
-- [loguru](https://pypi.org/project/loguru/)
+- [loguru公式](https://pypi.org/project/loguru/)
 :ログファイル保存やカラー表示も簡単で使いやすい。FastAPI/Flaskとの組み合わせも簡単
 
 #### DB ORM Crud　結論：sqlalchemy優先
@@ -12,7 +12,7 @@
 - 代替候補
   - [Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)　: 各ORM情報を掲載
   - [[21_peewee]]: シンプルで扱いやすいが、sqlalchemyより情報量が少ない
-  - [sqlmodel](https://sqlmodel.tiangolo.com/): 今後のライブラリの進化具合による
+  - [sqlmodel公式](https://sqlmodel.tiangolo.com/): 今後のライブラリの進化具合による
 
 #### Webサーバ　結論：FastAPI優先。　実際にはサーバー用途で使い分ける
 - [[22_FastAPI]]: OpenAPI対応の比較的高速なマイクロFW。非同期処理やGraphQL連携([[22_Strawberry]]等)も容易
@@ -20,7 +20,7 @@
 - [[22_Django]]: Full StackサポートでORM/セキュリティ機能も対応。本格利用は未実施のため詳細評価ペンディング
 
 #### Excel操作　結論：決め手はないが、openpyxl/pandas優先
-- [openpyxl](https://openpyxl.readthedocs.io/en/stable/): xcelテンプレートへのセル単位のデータ読み込み、書き込み他
+- [openpyxl公式](https://openpyxl.readthedocs.io/en/stable/): xcelテンプレートへのセル単位のデータ読み込み、書き込み他
 - [[21_Pandas]]: excelデータの一括集計、集計結果のエクセルファイルへの書き込みが簡単
 
 #### HTTP通信　結論：requests優先。今後の代替候補：urllib3/httpx
@@ -36,8 +36,8 @@
 - FrontEnd GUI: [[21_Streamlit]] | [[21_PyWebIO]] | New: [[21_]]
 
 #### CLI 結論：未定。Typer(Clickの拡張)がよさそう
-- [21_Typer](https://typer.tiangolo.com/)
-- [21_Fire](https://github.com/google/python-fire)
+- [Typer公式](https://typer.tiangolo.com/)
+- [Fire公式](https://github.com/google/python-fire)
 
 - 参考記事
   - Qiita:[オプション解析モジュール typer を使いこなそう](https://qiita.com/iisaka51/items/18bde4dada0827fbe81e)
