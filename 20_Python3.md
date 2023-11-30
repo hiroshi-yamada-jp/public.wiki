@@ -36,7 +36,7 @@
 - API Server(OpenAPI): [[22_FastAPI]] | [[22_Flask]] + [[22_Flask-Restx]]
   - GraphQL対応を追加する場合: [[22_Strawberry]] | 
 - Web Server: [[22_Flask]]  | [[22_Django]] 
-- DB CRUD： [[21_sqlalchemy]] | [[21_peewee]] 
+- DB CRUD：[[21_MySelection]]参照
 - データ分析/グラフ： [[21_Pandas]] | [[21_DataScience]] | [[21_Graph]] 
 - ネットワークグラフ: [[21_pyvis+networkx]]
 - 機械学習/DeepLean：[[21_Scikitlearn]] | [[21_Kears_TesorFlow]]　| [[PyToach]]
