@@ -32,8 +32,8 @@
 - [urllib3公式](https://urllib3.readthedocs.io/en/stable/)
 
 #### GUI/FrontEnd GUI 結論：用途で使い分ける。以下が候補
-- GUI: [PySimpleGUI公式](https://www.pysimplegui.org/en/latest/)
-- FrontEnd GUI: [[21_Streamlit]] | [[21_PyWebIO]] | New: [[21_]]
+- GUI候補: [PySimpleGUI公式](https://www.pysimplegui.org/en/latest/)
+- FrontEnd GUI候補:[[21_Streamlit]] | [[21_PyWebIO]] | New: [[21_]]
 
 #### CLI 結論：未定。Typer(Clickの拡張)がよさそう
 - [Typer公式](https://typer.tiangolo.com/)
