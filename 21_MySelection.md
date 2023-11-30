@@ -21,7 +21,7 @@
   - [[22_Django]]: Full StackサポートでORM/セキュリティ機能も対応。プロダクトレベルの本格利用は未実施のため詳細評価はペンディング
 
 #### Excel操作　結論：決め手はないが、openpyxl/pandas優先
-- openpyxl: Excel操作（Excelテンプレートへのセル単位のデータ読み込み、書き込み他)
+- [openpyxl](https://openpyxl.readthedocs.io/en/stable/): xcelテンプレートへのセル単位のデータ読み込み、書き込み他
 - [[21_Pandas]]: データ集計、集計結果のエクセルファイルへの書き込みはpandasが簡単
 
 #### HTTP通信　結論：requests優先。今後の代替候補：urllib3/httpx
