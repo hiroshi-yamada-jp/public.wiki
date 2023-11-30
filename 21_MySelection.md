@@ -15,7 +15,7 @@
   - [sqlmodel](https://sqlmodel.tiangolo.com/): 今後のライブラリの進化具合による
 
 #### Webサーバ　結論：FastAPI優先。　実際にはサーバー用途で使い分ける
-- [[22_FastAPI]]: OpenAPI対応の比較的高速なマイクロFW。非同期処理やGraphQL連携([[21_sqlalchemy]]等)も容易
+- [[22_FastAPI]]: OpenAPI対応の比較的高速なマイクロFW。非同期処理やGraphQL連携([[22_Strawberry]]等)も容易
 - 代替候補
   - [[22_Flask]]:Flask(+flask-restx+flask-wtf+flask-login等を併用): 小規模かつ認証が必要な場合の代替利用候補
   - [[22_Django]]: Full StackサポートでORM/セキュリティ機能も対応。プロダクトレベルの本格利用は未実施のため詳細評価はペンディング
