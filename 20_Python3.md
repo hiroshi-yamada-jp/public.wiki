@@ -27,7 +27,7 @@
 ## 利用方法/Tips
 - 利用方法:[[20_PythonTips]] | [[20_PythonCoding]] 
 - 開発環境: [[20_PyCharm]] | [[20_Python環境構築]] 
-- パッケージ管理・仮想環境：[[20_pip]] | [[20_venv]] | [[20_pipenv]] | [[20_poetry]] | New:[[Rye]](https://rye-up.com/)
+- パッケージ管理・仮想環境：[[20_pip]] | [[20_venv]] | [[20_pipenv]] | [[20_poetry]] | New:[Rye](https://rye-up.com/)
 
 ## ライブラリ
 - 一般処理: <[[21_MySelection]]>参照
