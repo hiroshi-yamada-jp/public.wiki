@@ -30,7 +30,7 @@
 - パッケージ管理・仮想環境：[[20_pip]] | [[20_venv]] | [[20_pipenv]] | [[20_poetry]] | New:[[Rye]]
 
 ## ライブラリ
-- 一般的な処理: [[21_MySelection]]参照
+- 一般処理: <[[21_MySelection]]>参照
 - GUI(+FrontEnd): [[21_MySelection]]参照
 - CLI: [[21_MySelection]]参照
 - API Server(OpenAPI): [[21_MySelection]]参照。個人的には [[22_FastAPI]] 優先
