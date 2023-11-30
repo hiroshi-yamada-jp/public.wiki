@@ -22,7 +22,7 @@
 
 #### Excel操作　結論：決め手はないが、openpyxl/pandas優先
 - [openpyxl](https://openpyxl.readthedocs.io/en/stable/): xcelテンプレートへのセル単位のデータ読み込み、書き込み他
-- [[21_Pandas]]: データ集計、集計結果のエクセルファイルへの書き込みはpandasが簡単
+- [[21_Pandas]]: excelデータの一括集計、集計結果のエクセルファイルへの書き込みが簡単
 
 #### HTTP通信　結論：requests優先。今後の代替候補：urllib3/httpx
 - 参考:[PythonでHTTPリクエストを送信する5つの方法](https://www.twilio.com/blog/5-ways-http-requests-python-jp)
