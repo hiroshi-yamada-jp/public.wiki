@@ -15,9 +15,9 @@
   - [sqlmodel公式](https://sqlmodel.tiangolo.com/): 今後のライブラリの進化具合による
 
 #### Webサーバ　結論：FastAPI優先。　実際にはサーバー用途で使い分ける
-- [[22_FastAPI]]: OpenAPI対応の比較的高速なマイクロFW。非同期処理やGraphQL連携([[22_Strawberry]]等)も容易
-- [[22_Flask]]:Flask(+flask-restx+flask-wtf+flask-login等を併用): 小規模かつ認証が必要な場合の代替候補
-- [[22_Django]]: Full StackサポートでORM/セキュリティ機能も対応。本格利用は未実施のため詳細評価ペンディング
+- [[22_FastAPI]]: ASGIベースの高速なWeb FW。OpenAPI対応、非同期処理やGraphQL連携([[22_Strawberry]]等)も容易。
+- [[22_Flask]]:WSGIベースのWeb FW。Flask固有ライブラリ(flask-wtf+flask-login等）を必要とする場合の代替候補
+- [[22_Django]]: Full StackサポートでORM/セキュリティ機能も充実。本格利用は未実施のため詳細評価ペンディング
 
 #### Excel操作　結論：決め手はないが、openpyxl/pandas優先
 - [openpyxl公式](https://openpyxl.readthedocs.io/en/stable/): xcelテンプレートへのセル単位のデータ読み込み、書き込み他
