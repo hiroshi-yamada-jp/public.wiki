@@ -9,7 +9,7 @@
 - Anaconda Python（英）:[[Top]](https://www.anaconda.com/)
 | [[日本語翻訳版]](https://www.python.jp/install/anaconda/index.html)
 
-### 優良な一般サイト
+### 優良な参考サイト
 - 英:[w3schools](https://www.w3schools.com/python/default.asp)
  : 実行環境付きのチュートリアル
 - [note.nkmk.me](https://note.nkmk.me/python/)
@@ -27,7 +27,7 @@
 ## 利用方法/Tips
 - 利用方法:[[20_PythonTips]] | [[20_PythonCoding]] 
 - 開発環境: [[20_PyCharm]] | [[20_Python環境構築]] 
-- パッケージ管理・仮想環境：[[20_pip]] | [[20_venv]] | [[20_pipenv]] | [[20_poetry]] | 
+- パッケージ管理・仮想環境：[[20_pip]] | [[20_venv]] | [[20_pipenv]] | [[20_poetry]] | New:[[Rye]]
 
 ## ライブラリ
 - 一般的な処理: [[21_MySelection]]参照
