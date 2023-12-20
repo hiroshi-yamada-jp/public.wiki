@@ -35,12 +35,12 @@
 - Desktop GUI
   - [PySimpleGUI公式](https://www.pysimplegui.org/en/latest/)
 - Web GUI:
-  - [[21_Streamlit]]: 比較的使いやすく、公式サイトの情報も充実している
-  - [[21_PyWebIO]]: 比較的使いやすいく、、公式サイトの情報も充実しているが、日本語検索の評判は少ない
+  - [[21_Streamlit]]: 比較的使いやすく、公式サイトの情報も充実している。デバッグ起動がやりずらい
+  - [[21_PyWebIO]]: 比較的使いやすいく、公式サイトの情報も充実しているが、日本語検索の評判は少ない
 - 今後のWeb GUI候補
   - Zen:[PythonでWebアプリ作れるやつのまとめ(11選)](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
-  - [[FastUI]](https://github.com/pydantic/FastUI) : FastAPIと相性がよさそうだが、完成度、ドキュメントが現時点ではいまいち。
-  - [[ReactUI]](https://github.com/reactive-python/reactpy) : FastAPIと相性がよさそうだが、現在進行形。もう少し待ったほうがよさそう。
+  - [[FastUI]](https://github.com/pydantic/FastUI) : FastAPIと相性がよさそう。現時点では完成度、ドキュメントがいまいちで、もう少し待ったほうがよさそう。
+  - [[ReactUI]](https://github.com/reactive-python/reactpy) : FastAPIと連携可能。現在進行形のため、もう少し待ったほうがよさそう。
 
 
 #### CLI 結論：未定。Typer(Clickの拡張)がよさそう
