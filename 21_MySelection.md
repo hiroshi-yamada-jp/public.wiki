@@ -39,7 +39,7 @@
   - [[21_PyWebIO]]: 比較的使いやすいく、公式サイトの情報も充実しているが、日本語検索の評判は少ない
 - 今後のWeb GUI候補
   - Zen:[PythonでWebアプリ作れるやつのまとめ(11選)](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
-  - [[FastUI]](https://github.com/pydantic/FastUI) : FastAPIと相性がよさそう。現時点では完成度、ドキュメントがいまいちで、もう少し待ったほうがよさそう。
+  - [[FastUI]](https://github.com/pydantic/FastUI) : FastAPIと相性がよさそう。完成度、ドキュメントがいまいちで、もう少し待ったほうがよさそう。
   - [[ReactUI]](https://github.com/reactive-python/reactpy) : FastAPIと連携可能。現在進行形のため、もう少し待ったほうがよさそう。
 
 
