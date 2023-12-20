@@ -31,7 +31,7 @@
 
 ## ライブラリ
 - 一般処理: <[[21_MySelection]]>参照
-- GUI(+FrontEnd): <[[21_MySelection]]>参照
+- GUI(Web GUI): <[[21_MySelection]]>参照
 - CLI: <[[21_MySelection]]>参照
 - API/Web Server(OpenAPI):  <[[21_MySelection]]>参照。 個人的推奨:[[22_FastAPI]] 
 - DB CRUD：<[[21_MySelection]]>参照
