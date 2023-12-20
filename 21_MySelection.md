@@ -31,7 +31,7 @@
 - [httpx公式](https://www.python-httpx.org/)
 - [urllib3公式](https://urllib3.readthedocs.io/en/stable/)
 
-#### GUI/Web UI GUI 結論：現在発展中のライブラリが多数あり、未定。当面は、以下が候補
+#### GUI/Web GUI 結論：現在発展中のライブラリが多数あり、未定。当面は、以下が候補
 - Desktop GUI
   - [PySimpleGUI公式](https://www.pysimplegui.org/en/latest/)
 - Web GUI:
@@ -39,7 +39,7 @@
   - [[21_PyWebIO]]: 比較的使いやすいく、、公式サイトの情報も充実しているが、日本語検索の評判は少ない
 - 今後のWeb GUI候補
   - Zen:[PythonでWebアプリ作れるやつのまとめ(11選)](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
-  - [[FastUI]](https://github.com/pydantic/FastUI) : FastAPIのGUIとして相性がよさそう
+  - [[FastUI]](https://github.com/pydantic/FastUI) : FastAPIのGUIとして相性がよさそうだが、現時点では完成度、ドキュメントがいまいち
 
 
 #### CLI 結論：未定。Typer(Clickの拡張)がよさそう
