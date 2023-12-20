@@ -31,15 +31,14 @@
 - [httpx公式](https://www.python-httpx.org/)
 - [urllib3公式](https://urllib3.readthedocs.io/en/stable/)
 
-#### GUI/FrontEnd GUI 結論：用途で使い分ける。以下が候補
+#### GUI/Web UI GUI 結論：現在発展中のライブラリが多数あり、現在未定。現時点では以下が候補
 - Desktop GUI
   - [PySimpleGUI公式](https://www.pysimplegui.org/en/latest/)
 - FrontEnd:
   - [[21_Streamlit]]: わりと使いやすい
-  - [[21_PyWebIO]]: わりと使いやすいが、日本語情報の評判はあまりみつからない
-- 今後のFrontEnd GUI候補
-  - Zen:[PythonでWebアプリ作れるやつのまとめ(9選)](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
-  - [[ReactPy公式](https://reactpy.dev/docs/index.html)] : 有望だが現在進行形のため、しばらく様子見したほうがよさそう
+  - [[21_PyWebIO]]: わりと使いやすいが、日本語検索の評判は少ない
+- 今後のWeb UI GUI候補
+  - Zen:[PythonでWebアプリ作れるやつのまとめ(11選)](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
 
 #### CLI 結論：未定。Typer(Clickの拡張)がよさそう
 - [Typer公式](https://typer.tiangolo.com/)
