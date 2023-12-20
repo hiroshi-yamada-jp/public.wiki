@@ -34,11 +34,13 @@
 #### GUI/Web UI GUI 結論：現在発展中のライブラリが多数あり、未定。当面は、以下が候補
 - Desktop GUI
   - [PySimpleGUI公式](https://www.pysimplegui.org/en/latest/)
-- FrontEnd:
+- Web GUI:
   - [[21_Streamlit]]: 比較的使いやすく、公式サイトの情報も充実している
   - [[21_PyWebIO]]: 比較的使いやすいく、、公式サイトの情報も充実しているが、日本語検索の評判は少ない
-- 今後のWeb UI GUI候補
+- 今後のWeb GUI候補
   - Zen:[PythonでWebアプリ作れるやつのまとめ(11選)](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
+  - [[FastUI]](https://github.com/pydantic/FastUI) : FastAPIのGUIとして相性がよさそう
+
 
 #### CLI 結論：未定。Typer(Clickの拡張)がよさそう
 - [Typer公式](https://typer.tiangolo.com/)
