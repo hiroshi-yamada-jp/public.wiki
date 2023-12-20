@@ -39,8 +39,8 @@
   - [[21_PyWebIO]]: 比較的使いやすいく、、公式サイトの情報も充実しているが、日本語検索の評判は少ない
 - 今後のWeb GUI候補
   - Zen:[PythonでWebアプリ作れるやつのまとめ(11選)](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
-  - [[FastUI]](https://github.com/pydantic/FastUI) : FastAPIと相性がよさそうだが、現時点では完成度、ドキュメントがいまいち。
-  - [[ReactUI]](https://github.com/reactive-python/reactpy) : FastAPIと相性がよさそうだが、現在進行形のライブラリ。もう少し待ったほうがよさそう。
+  - [[FastUI]](https://github.com/pydantic/FastUI) : FastAPIと相性がよさそうだが、完成度、ドキュメントが現時点ではいまいち。
+  - [[ReactUI]](https://github.com/reactive-python/reactpy) : FastAPIと相性がよさそうだが、現在進行形。もう少し待ったほうがよさそう。
 
 
 #### CLI 結論：未定。Typer(Clickの拡張)がよさそう
