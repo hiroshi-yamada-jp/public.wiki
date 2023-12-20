@@ -35,11 +35,12 @@
 - Desktop GUI
   - [PySimpleGUI公式](https://www.pysimplegui.org/en/latest/)
 - Web GUI:
-  - [[21_Streamlit]]: 比較的使いやすく、公式サイトの情報も充実している。デバッグ起動がやりずらい
-  - [[21_PyWebIO]]: 比較的使いやすいく、公式サイトの情報も充実しているが、日本語検索の評判は少ない
+  - [[21_Streamlit]]: 使いやすく、よく使うGUIパーツも揃っており、公式サイト文書も充実。デバッグ起動がやりずらい
+  - [[21_PyWebIO]]: 比較的使いやすいく、FastAPIと連携も可能で一通りのGUIパーツも揃っており、公式サイト文書も充実。日本語検索の評判は少ない
 - 今後のWeb GUI候補
   - Zen:[PythonでWebアプリ作れるやつのまとめ(11選)](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
-  - [[FastUI]](https://github.com/pydantic/FastUI) : FastAPIと相性がよさそう。完成度、ドキュメントがいまいちで、もう少し待ったほうがよさそう。
+  - [[NiceGUI]](https://nicegui.io/documentation) : 公式サイト文書も充実しており、使いやすそうな雰囲気
+  - [[FastUI]](https://github.com/pydantic/FastUI) : FastAPIと連携可能。完成度、ドキュメントがいまいちで、もう少し待ったほうがよさそう。
   - [[ReactUI]](https://github.com/reactive-python/reactpy) : FastAPIと連携可能。現在進行形のため、もう少し待ったほうがよさそう。
 
 
