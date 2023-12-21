@@ -35,17 +35,17 @@
 - Desktop GUI
   - [PySimpleGUI公式](https://www.pysimplegui.org/en/latest/)
 - Web GUI:
-  - [[21_Streamlit]]: 使いやすく GUI要素が揃っており、公式文書も充実。json/datafarme/numpyを直接サポート。デバッグ起動がやりずらい
-  - [[21_PyWebIO]]: 使いやすく、GUIパーツもそこそこ揃っており公式文書も充実。日本語検索の評判は少ない
+  - [[21_Streamlit]]: 公式文書が充実。関数も直感的に使える。json/datafarme/numpyデータもサポート。デバッグ起動がやりずらい
+  - [[21_PyWebIO]]: 公式文書が充実。関数も直感的に使える。日本語検索の評判は少ない
 
 - 今後のWeb GUI候補
   - 参考文献
     - Zen:[PythonでWebアプリ作れるやつのまとめ(11選)](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
     - [[PythonでAI系のデモアプリ開発に便利なライブラリ4選]](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
-  - [[NiceGUI公式]](https://nicegui.io/documentation) : GUI要素が揃っており公式文書や実装サンプルも充実。デモ用GUIが容易に作成できそうと思ったがControl系の使い方が少し難しい
-  - [[Gradio公式]](https://www.gradio.app/) : 公式サイト文書も充実しており、使いやすそうな雰囲気。簡易GUI作成が簡単にできそう。
-  - [[FastUI公式]](https://github.com/pydantic/FastUI) : 完成度、ドキュメントがいまいちで、現在進行形のため当面様子見。
-  - [[ReactUI公式]](https://github.com/reactive-python/reactpy) : ドキュメントがいまいちで、現在進行形のため当面様子見。
+  - [[NiceGUI公式]](https://nicegui.io/documentation) : 公式文書や実装サンプルが充実。Control系関数の使い方が現在不明
+  - [[Gradio公式]](https://www.gradio.app/) : 公式文書も充実しており、使いやすそうな雰囲気。詳細は未評価
+  - [[FastUI公式]](https://github.com/pydantic/FastUI) : 完成度、公式文書がいまいちで、現在進行形のため当面様子見。
+  - [[ReactUI公式]](https://github.com/reactive-python/reactpy) : 公式文書がいまいちで、現在進行形のため当面様子見。
 
 
 #### CLI 結論：未定。Typer(Clickの拡張)がよさそう
