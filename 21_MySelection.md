@@ -35,9 +35,9 @@
 - Desktop GUI
   - [PySimpleGUI公式](https://www.pysimplegui.org/en/latest/)
 - Web GUI:
-  - [[NiceGUI公式]](https://nicegui.io/documentation) : GUIパーツも揃っており、公式文書や実装サンプルも充実。デモ用GUIが簡単に作成できそう（評価中)
-  - [[21_Streamlit]]: 使いやすくGUIパーツも揃っており、公式文書も充実。json/datafarme/numpyを直接サポート。起動方法が特殊でデバッグ起動がやりずらい
-  - [[21_PyWebIO]]: 比較的使いやすく、GUIパーツもまずまず揃っておりFastAPI連携も容易で、公式文書も充実。日本語検索の評判は少ない
+  - [[NiceGUI公式]](https://nicegui.io/documentation) : GUI要素が揃っており公式文書や実装サンプルも充実。デモ用GUIが容易に作成できそう（評価中)
+  - [[21_Streamlit]]: 使いやすく GUI要素が揃っており、公式文書も充実。json/datafarme/numpyを直接サポート。デバッグ起動がやりずらい
+  - [[21_PyWebIO]]: 使いやすく、GUIパーツもそこそこ揃っており公式文書も充実。日本語検索の評判は少ない
 
 - 今後のWeb GUI候補
   - 参考文献
