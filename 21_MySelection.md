@@ -42,8 +42,8 @@
     - Zen:[PythonでWebアプリ作れるやつのまとめ(11選)](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
     - [[PythonでAI系のデモアプリ開発に便利なライブラリ4選]](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
   - [[NiceGUI]](https://nicegui.io/documentation) : 公式サイト文書も充実しており、使いやすそうな雰囲気。簡易GUI作成が簡単にできそう。
-  - [[FastUI]](https://github.com/pydantic/FastUI) : FastAPI連携可能。完成度、ドキュメントがいまいちで、もう少し待ったほうがよさそう。
-  - [[ReactUI]](https://github.com/reactive-python/reactpy) : FastAPI連携可能。現在進行形のため、もう少し待ったほうがよさそう。
+  - [[FastUI]](https://github.com/pydantic/FastUI) : 完成度、ドキュメントがいまいちで、当面様子見。
+  - [[ReactUI]](https://github.com/reactive-python/reactpy) : ドキュメントがいまいちで、当面様子見。
 
 
 #### CLI 結論：未定。Typer(Clickの拡張)がよさそう
