@@ -34,7 +34,7 @@
 #### GUI/Web GUI 結論：現在発展中のライブラリが多数あり、未定。当面は、以下が候補
 - Desktop GUI
   - [PySimpleGUI公式](https://www.pysimplegui.org/en/latest/)
-- Web GUI:
+- Web UI:
   - [[21_Streamlit]]: 公式文書が充実。関数も直感的に使える。json/datafarme/numpyデータもサポート。デバッグ起動がやりずらい
   - [[21_PyWebIO]]: 公式文書が充実。関数も直感的に使える。日本語検索の評判は少ない
 
