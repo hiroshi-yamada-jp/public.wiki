@@ -24,7 +24,7 @@
 - [[21_Pandas]]: excelデータの一括集計、集計結果のエクセルファイルへの書き込みが簡単
 
 #### HTTP通信　結論：requests優先。今後の代替候補：urllib3/httpx
-- 参考:[PythonでHTTPリクエストを送信する5つの方法](https://www.twilio.com/blog/5-ways-http-requests-python-jp)
+- 参考文献:[PythonでHTTPリクエストを送信する5つの方法](https://www.twilio.com/blog/5-ways-http-requests-python-jp)
 - [requests公式](https://requests.readthedocs.io/en/latest/)
 | [Exception一覧](https://requests.readthedocs.io/en/master/_modules/requests/exceptions/)
 | [日本語版](https://requests-docs-ja.readthedocs.io/en/latest/)
