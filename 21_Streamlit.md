@@ -11,6 +11,13 @@
 
 ## Tips
 
-### pycharmからstreamlitアプリを直接実行する
-- [[20_PyCharm]]参照
+#### PyCharm からstreamlitアプリを直接実行　[実行ファイルを選択　> 実行構成の変更]
+1. 実行ファイルを選択　> 実行構成の変更　を選択
+2. インタープリタオプション欄に次の文字列を設定して起動: `-m streamlit run`
+  - 上記設定により、次の実行と同じ意味になる：`python -m streamlit run <file-name>`
+
+### PyCharmを使ってstreamlitアプリをデバッグ起動する
+- 現在不明
+
+
 
