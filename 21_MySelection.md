@@ -35,7 +35,7 @@
 - Desktop GUI
   - [PySimpleGUI公式](https://www.pysimplegui.org/en/latest/)
 - Web UI:
-  - [[21_Gradio]]:　（評価中)公式文書が充実しており、直感的に使えそうな感じ
+  - [[21_Gradio]]:　（評価中)公式文書が充実しており、そこそこ直感的に使える。機能も豊富で、簡単なUIや多少複雑なUIも作れそう。
   - [[21_Streamlit]]: 公式文書が充実しており、直感的に使える。　JSON/Datafram/mumpyデータも直接表示できる
   - [[21_PyWebIO]]: 公式文書が充実しており、直感的に使える。FastAPIとの統合も可能
 
