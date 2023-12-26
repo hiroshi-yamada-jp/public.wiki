@@ -4,9 +4,8 @@
  | [Guide](https://www.gradio.app/guides)
 
 ### 一般サイト
-- datacamp(英):[Python Tutorial: Streamlit](https://www.datacamp.com/community/tutorials/streamlit) 👍 
-- qiita：[Streamlit を用いたデータ分析アプリ制作](https://qiita.com/keisuke-ota/items/a18f158389f1585a9aa0)
-- [Python: Streamlit を使って手早く WebUI 付きのプロトタイプを作る](https://blog.amedama.jp/entry/streamlit-tutorial)
+- [gradio 入門](https://note.com/npaka/n/nb9d4902f8f4d) : 公式サイトに沿った実装結果を順に行っている
+- [【図とサンプルで解説】gradioでWeb UIを作るための基礎](https://resanaplaza.com/2023/08/06/%E3%80%90%E5%9B%B3%E3%81%A8%E3%82%B5%E3%83%B3%E3%83%97%E3%83%AB%E3%81%A7%E8%A7%A3%E8%AA%AC%E3%80%91gradio%E3%81%A7web-ui%E3%82%92%E4%BD%9C%E3%82%8B%E3%81%9F%E3%82%81%E3%81%AE%E5%9F%BA%E7%A4%8E-by-pyth/)
 
 
 ## Tips
