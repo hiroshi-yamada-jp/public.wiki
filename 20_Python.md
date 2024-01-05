@@ -36,7 +36,7 @@
 - API/Web Server(OpenAPI):  <[[21_MySelection]]>参照。 個人的推奨:[[22_FastAPI]] 
 - DB CRUD：<[[21_MySelection]]>参照
 - データ分析/グラフ： [[21_Pandas]] | [[21_DataScience]] | [[21_Graph]] 
-- ネットワークグラフ: [[21_pyvis+networkx]]
+- ネットワークグラフ: [[networkx]](https://networkx.org/) | [[pyvis]](https://pyvis.readthedocs.io/) |
 - 機械学習/DeepLean：[[21_Scikitlearn]] | [[21_Kears_TesorFlow]]　| [[PyToach]]
 - AutoML：[[21_AutoML]]
 
