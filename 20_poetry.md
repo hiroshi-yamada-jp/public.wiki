@@ -57,7 +57,11 @@ Step3. 仮想環境に入り必要パッケージのインストール
 ```bash
 # Pythonパッケージの個別インストール
 $ poetry add flask # flaskの新規追加
-$ poetry update pip # pipの更新
+$ poetry add fastapi[standard]@latest # fastapi最新版の新規追加または最新版への更新
+# 下記コマンドでupdateできるのはpyproject.tomlに記載されているバージョン指定の範囲内までとなるので、最新版に更新する場合は、上記を使う
+$ poetry update flask # flask更新(pyproject.tomlに記載されているバージョン指定の範囲内)
+$ poetry remove flask # flaskパッケージの削除
+$ poetry show # installパッケージの情報一覧
 ```
 
 
