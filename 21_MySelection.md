@@ -43,9 +43,9 @@
   - 参考文献
     - Zen:[PythonでWebアプリ作れるやつのまとめ(11選)](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
     - [[PythonでAI系のデモアプリ開発に便利なライブラリ4選]](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
-  - [[NiceGUI公式]](https://nicegui.io/documentation) : 公式文書や実装サンプルが充実。Control系関数の使い方が現在不明
-  - [[FastUI公式]](https://github.com/pydantic/FastUI) : 完成度、公式文書がいまいちで、現在進行形のため当面様子見。
-  - [[ReactUI公式]](https://github.com/reactive-python/reactpy) : 公式文書がいまいちで、現在進行形のため当面様子見。
+  - [[NiceGUI公式]](https://nicegui.io/documentation) : 公式文書や実装サンプルが充実しており、よさそう。Control系関数の使い方が現在不明
+  - [[FastUI公式]](https://github.com/pydantic/FastUI) : 公式文書のチュートリアルをみても理解困難。現在進行形のため当面様子見。
+  - [[ReactUI公式]](https://github.com/reactive-python/reactpy) : 現在進行形のため当面様子見。ReactをPython風で表現した感じ
 
 
 #### CLI 結論：未定。Typer(Clickの拡張)がよさそう
