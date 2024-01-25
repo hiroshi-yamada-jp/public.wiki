@@ -12,7 +12,7 @@
 - [[21_peewee]]: シンプルで扱いやすいが、sqlalchemyより情報量が少ない
 - 代替候補
   - [Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)　: 各種ORMライブラリ情報を掲載
-  - [sqlmodel公式](https://sqlmodel.tiangolo.com/): 今後のライブラリの進展具合により検討
+  - [sqlmodel公式](https://sqlmodel.tiangolo.com/): FastAPI作者のsqlalchemy/pydanticベースのライブラリ。開発中のため今後の進展具合により検討
 
 #### Web APIサーバ　結論：FastAPI優先。　サーバー用途に応じて以下を使い分ける
 - [[22_FastAPI]]: ASGIベースの高速なWeb FW。OpenAPI対応、非同期処理やGraphQL連携([[22_Strawberry]]等)も容易。
