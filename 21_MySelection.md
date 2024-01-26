@@ -44,8 +44,8 @@
   - 参考文献
     - Zen:[PythonでWebアプリ作れるやつのまとめ(11選)](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
     - [[PythonでAI系のデモアプリ開発に便利なライブラリ4選]](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
-  - [[FastUI公式]](https://github.com/pydantic/FastUI) : 公式文書のチュートリアルをみても理解困難。現在進行形のため当面様子見。
-  - [[ReactUI公式]](https://github.com/reactive-python/reactpy) : 現在進行形のため当面様子見。ReactをPython風で表現した感じ
+  - [[FastUI公式]](https://github.com/pydantic/FastUI) : FastAPIの拡張指定でUIが作れる。公式文書のチュートリアルだけだは応用実装が困難。当面様子見。
+  - [[ReactUI公式]](https://github.com/reactive-python/reactpy) : ReactをPython風で表現した感じ。当面様子見。
 
 
 #### CLI 結論：未定。Typer(Clickの拡張)がよさそう
