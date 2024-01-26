@@ -38,12 +38,12 @@
   - [[21_Gradio]]:公式文書が充実。パターン理解後は直感的に使える。機能も豊富。多少複雑なUIも素早く作れそう
   - [[21_Streamlit]]: 公式文書が充実。直感的に使える。　機能も豊富。簡単UIは素早く作れる
   - [[21_PyWebIO]]: 公式文書が充実。直感的に使える。FastAPI統合も可能
+  - [[NiceGUI公式]](https://nicegui.io/documentation) : 公式文書の実装例は充実。機能は十分だが、一部機能が直感的でなく、使いこなしのための理解が面倒
 
 - 今後のWeb UI代替候補
   - 参考文献
     - Zen:[PythonでWebアプリ作れるやつのまとめ(11選)](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
     - [[PythonでAI系のデモアプリ開発に便利なライブラリ4選]](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
-  - [[NiceGUI公式]](https://nicegui.io/documentation) : 公式文書や実装サンプルが充実しており、よさそう。Control系関数の使い方が現在不明
   - [[FastUI公式]](https://github.com/pydantic/FastUI) : 公式文書のチュートリアルをみても理解困難。現在進行形のため当面様子見。
   - [[ReactUI公式]](https://github.com/reactive-python/reactpy) : 現在進行形のため当面様子見。ReactをPython風で表現した感じ
 
