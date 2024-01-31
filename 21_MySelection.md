@@ -43,7 +43,7 @@
 - 今後のWeb UI代替候補
   - 参考文献
     - Zen:[PythonでWebアプリ作れるやつのまとめ(11選)](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
-    - [[PythonでAI系のデモアプリ開発に便利なライブラリ4選]](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
+    - [[PythonでAI系のデモアプリ開発に便利なライブラリ4選]](https://techblog.a-tm.co.jp/entry/2023/09/12/130516)
   - [[FastUI公式]](https://github.com/pydantic/FastUI) : FastAPIの拡張実装でUIが作れる。公式文書だけでは応用実装が難しい。当面様子見。
   - [[ReactUI公式]](https://github.com/reactive-python/reactpy) : ReactをPython風で表現した感じ。Reactをある程度理解しないと実装が面倒。当面様子見。
 
