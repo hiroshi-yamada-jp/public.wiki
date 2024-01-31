@@ -38,14 +38,14 @@
   - [[21_Gradio]]:公式文書が充実。機能も豊富で実装パターンをつかめば直感的に使える。多少複雑なUIも素早く作れそう
   - [[21_Streamlit]]: 公式文書が充実。機能も豊富で直感的に使える。　簡単UIは素早く作れる
   - [[21_PyWebIO]]: 公式文書が充実。直感的に使える。
-  - [[NiceGUI公式]](https://nicegui.io/documentation) : 公式文書の実装例は充実。機能も豊富だが、一部直感的につかえず使いこなしのための理解が面倒
+  - [[NiceGUI公式]](https://nicegui.io/documentation) : 公式文書の実装例は充実。機能も豊富だが、結果表示が直感的に使えず使いこなしのための理解が面倒
 
 - 今後のWeb UI代替候補
   - 参考文献
     - Zen:[PythonでWebアプリ作れるやつのまとめ(11選)](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
     - [[PythonでAI系のデモアプリ開発に便利なライブラリ4選]](https://techblog.a-tm.co.jp/entry/2023/09/12/130516)
-  - [[FastUI公式]](https://github.com/pydantic/FastUI) : FastAPIの拡張実装でUIが作れる。公式文書だけでは応用実装が難しい。当面様子見。
-  - [[ReactUI公式]](https://github.com/reactive-python/reactpy) : ReactをPython風で表現した感じ。Reactをある程度理解しないと実装が面倒。当面様子見。
+  - [[FastUI公式]](https://github.com/pydantic/FastUI) : FastAPIの拡張実装でUIが作れる。公式文書の利用情報不足。当面様子見。
+  - [[ReactUI公式]](https://github.com/reactive-python/reactpy) : ReactをPython風で表現した感じ。Reactを理解しないと実装が面倒。当面様子見。
 
 
 #### CLI 結論：未定。Typer(Clickの拡張)がよさそう
