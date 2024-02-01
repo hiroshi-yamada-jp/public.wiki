@@ -34,7 +34,7 @@
 #### GUI/Web GUI 結論：現在発展中のライブラリが多数あり、未定。当面は、以下が候補
 - Desktop GUI
   - [PySimpleGUI公式](https://www.pysimplegui.org/en/latest/)
-- Web UI: 見栄えは気にせず動くものを素早く作る場合Gradio　or Streamlit優先。レイアウトや色などを多少カスタマイズしたい場合、niceGUIを検討(JSを使ったほうがよいかも）
+- Web UI: 簡単に実装したい場合Gradio or Streamlit。レイアウトや色等をカスタマイズしたい場合、niceGUIを利用検討(JSがよいかも）
   - [[21_Gradio]]:公式文書がわかりやすく、標準的機能は対応。In/outが明確で、多少複雑なUIも直感的に素早く作れる。
   - [[21_Streamlit]]: 公式文書がわかりやすく、標準的機能は対応。簡単UIは素早く直感的に作れる。Panadas　DFに対応している。UIの値を変更に伴い裏で自動で動くため、複雑なUIには不向きか??　
   - [[21_PyWebIO]]: 公式文書がわかりやすく、直感的に使える。githubのstar数が他と比べて少ないのが懸念
