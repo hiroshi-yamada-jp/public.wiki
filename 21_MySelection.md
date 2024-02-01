@@ -35,10 +35,10 @@
 - Desktop GUI
   - [PySimpleGUI公式](https://www.pysimplegui.org/en/latest/)
 - Web UI: Backendサーバと統合する場合はGradio優先。desktopで動作させる場合はGradio or Streamlit優先
-  - [[21_Gradio]]:公式文書が充実。機能も豊富で実装パターンをつかめば直感的に使え、多少複雑なUIも素早く作れる。
-  - [[21_Streamlit]]: 公式文書が充実。機能も豊富で直感的に使え、簡単UIは素早く作れる。複雑なUIには不向きかも??
-  - [[21_PyWebIO]]: 公式文書が充実。直感的に使える。githubのstar数が他と比べて少ないのが懸念
-  - [[NiceGUI公式]](https://nicegui.io/documentation) : 公式文書の実装例は充実。機能も豊富だが、結果表示が直感的に使えず使いこなしのための理解が面倒
+  - [[21_Gradio]]:公式文書が充実し、機能も豊富。In/outが明確になっており、多少複雑なUIも直感的に素早く作れる。
+  - [[21_Streamlit]]: 公式文書が充実し、機能も豊富。簡単UIは素早く直感的に作れる。UIの値を変更すると裏で自動で動くため、複雑なUIには不向きかも??　
+  - [[21_PyWebIO]]: 公式文書が充実し、直感的に使える。githubのstar数が他と比べて少ないのが懸念
+  - [[NiceGUI公式]](https://nicegui.io/documentation) : 公式文書の実装例は充実し、機能も豊富。JSが見える部分もありある程度細かなレイアウト調整も可能。一方使い勝手が悪い機能もあり、使いこなしが面倒な点が多い。
 
 - 今後のWeb UI代替候補
   - 参考文献
