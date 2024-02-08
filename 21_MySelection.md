@@ -14,7 +14,7 @@
   - [Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)　: 各種ORMライブラリ情報を掲載
   - [sqlmodel公式](https://sqlmodel.tiangolo.com/): FastAPI作者のsqlalchemy/pydanticベースのライブラリ。開発中のため今後の進展具合により検討
 
-#### Web APIサーバ　結論：FastAPI優先。　サーバー用途に応じて以下を使い分ける
+#### Web APIサーバ　結論：FastAPI優先（特にAPI Serverを作る場合)。　サーバー用途に応じて使い分ける
 - [[22_FastAPI]]: ASGI対応の高速Web FW。OpenAPI、非同期処理やGraphQL連携([[22_Strawberry]]等)も対応しており、使い勝手が良い。
 - [[22_Flask]]:WSGI対応のWeb FW。Flask固有ライブラリ(flask-wtf+flask-login等）を必要とする場合には、FastAPIの代替候補
 - [[22_Django]]: Full StackサポートでORM/セキュリティ機能も充実。本格利用は未実施のため詳細評価ペンディング
