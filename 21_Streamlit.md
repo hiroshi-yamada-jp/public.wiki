@@ -16,7 +16,16 @@
   - 上記設定により、次の実行と同じ意味になる：`python -m streamlit run <file-name>`
 
 ### PyCharmを使ってstreamlitアプリをデバッグ起動する
-- 現在不明。
+- 参考: stackoverflow:[[How to run/debug a streamlit application from an IDE](https://stackoverflow.com/questions/60172282/how-to-run-debug-a-streamlit-application-from-an-ide)](https://stackoverflow.com/questions/60172282/how-to-run-debug-a-streamlit-application-from-an-ide)
+上記記事の以下の部分を参照するとうまくできる場合がある。
+```python
+from streamlit.web import bootstrap
+
+real_script = 'main_script.py'
+bootstrap.run(real_script, f'run.py {real_script}', [], {})
+```
+`
+`
 
 
 
