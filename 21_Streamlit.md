@@ -18,13 +18,18 @@
 ### PyCharmを使ってstreamlitアプリをデバッグ起動する
 - 参考: stackoverflow:[How to run/debug a streamlit application from an IDE](https://stackoverflow.com/questions/60172282/how-to-run-debug-a-streamlit-application-from-an-ide)
 
-上記記事の以下の部分を参照するとうまくできる場合がある。
+上記記事の以下の部分を参考にするとdebugger付きでうまく起動可能。
+
 ```python
+# filename: run.py
+
 from streamlit.web import bootstrap
 
-real_script = 'main_script.py'
+real_script = 'main_script.py'  # main_script.pyは起動するstreamlitの実行ファイル名で置き換える
 bootstrap.run(real_script, f'run.py {real_script}', [], {})
 ```
+
+
 
 
 
