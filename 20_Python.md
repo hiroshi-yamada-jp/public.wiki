@@ -2,7 +2,7 @@
 ### PSF Python公式
 - PSF（英):[[Top]](https://www.python.org/)
 - [[Python Japan]](https://www.python.jp)
-｜ [[Python ドキュメント]](https://docs.python.jp/3)
+｜ [[ドキュメント]](https://docs.python.jp/3)
 ｜  [[標準ライブラリ]](https://docs.python.jp/3/library)
 
 ### Anaconda Python公式
