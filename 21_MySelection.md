@@ -25,17 +25,17 @@
 
 #### HTTP通信　結論：requests優先。今後の代替候補：urllib3/httpx
 - 参考文献:[PythonでHTTPリクエストを送信する5つの方法](https://www.twilio.com/ja-jp/blog/5-ways-http-requests-python-jp)
-- [requests公式](https://requests.readthedocs.io/en/latest/)
+- [[requests]](https://requests.readthedocs.io/en/latest/)
 | [Exception一覧](https://requests.readthedocs.io/en/master/_modules/requests/exceptions/)
 | [日本語版](https://requests-docs-ja.readthedocs.io/en/latest/)
   - 参考文献が多く、個人的に使い慣れており、使いやすい
 
-- [httpx公式](https://www.python-httpx.org/)
-- [urllib3公式](https://urllib3.readthedocs.io/en/stable/)
+- [[httpx]](https://www.python-httpx.org/)
+- [[urllib3]](https://urllib3.readthedocs.io/en/stable/)
 
 #### GUI 結論：現在発展中のライブラリが多数あり、未定。当面は、以下が候補
 ##### Desktop GUI
-- [PySimpleGUI公式](https://www.pysimplegui.org/en/latest/)
+- [[PySimpleGUI]](https://www.pysimplegui.org/en/latest/)
 
 ##### Web UI: Gradio or Streamlit優先。先で要件を満たせない場合、他ライブラリ検討
 - [[21_Gradio]]：デザインにこだわらない簡易GUI、画面プロトやテスト用GUIを素早く作る場合、利用
