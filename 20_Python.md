@@ -33,7 +33,7 @@
 - 一般処理: <[[21_MySelection]]>参照
 - GUI(Web GUI): <[[21_MySelection]]>参照
 - CLI: <[[21_MySelection]]>参照
-- API/Web Server(OpenAPI):  <[[21_MySelection]]>参照。 個人的推奨:[[22_FastAPI]] 
+- API/Web Server(OpenAPI):  <[[21_MySelection]]>参照
 - DB CRUD：<[[21_MySelection]]>参照
 - データ分析・集計/グラフ： [[21_Pandas]] | [[21_DataScience]] | [[21_Graph]] | [[Polars]](https://docs.pola.rs/)
 - ネットワークグラフ: [[networkx]](https://networkx.org/) | [[pyvis]](https://pyvis.readthedocs.io/) |
