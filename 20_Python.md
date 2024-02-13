@@ -35,7 +35,7 @@
 - CLI: <[[21_MySelection]]>参照
 - API/Web Server(OpenAPI):  <[[21_MySelection]]>参照。 個人的推奨:[[22_FastAPI]] 
 - DB CRUD：<[[21_MySelection]]>参照
-- データ分析・集計/グラフ： [[21_Pandas]] | [[21_DataScience]] | [[21_Graph]] | [[Polars(https://docs.pola.rs/)]]
+- データ分析・集計/グラフ： [[21_Pandas]] | [[21_DataScience]] | [[21_Graph]] | [[Polars]](https://docs.pola.rs/)
 - ネットワークグラフ: [[networkx]](https://networkx.org/) | [[pyvis]](https://pyvis.readthedocs.io/) |
 - 機械学習/DeepLean：[[21_Scikitlearn]] | [[pytorch]](https://pytorch.org/) | [[keras]](https://keras.io/) | [[tensorflow]](https://www.tensorflow.org/)
 - AutoML：[[21_AutoML]]
