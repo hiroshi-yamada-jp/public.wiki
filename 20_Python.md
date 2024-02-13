@@ -1,9 +1,9 @@
 ## 参考サイト
 ### PSF Python公式
 - PSF（英):[[Top]](https://www.python.org/)
-- [[Python Japan]](https://www.python.jp/index.html)
-｜ [[Python ドキュメント]](https://docs.python.jp/3/index.html)
-｜  [[標準ライブラリ・リファレンス]](https://docs.python.jp/3/library)
+- [[Python Japan]](https://www.python.jp)
+｜ [[Python ドキュメント]](https://docs.python.jp/3)
+｜  [[標準ライブラリ]](https://docs.python.jp/3/library)
 
 ### Anaconda Python公式
 - Anaconda Python（英）:[[Top]](https://www.anaconda.com/)
