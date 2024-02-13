@@ -3,7 +3,7 @@
 - PSF（英):[[Top]](https://www.python.org/)
 - [[Python Japan]](https://www.python.jp/index.html)
 ｜ [[Python ドキュメント]](https://docs.python.jp/3/index.html)
-｜  [[ライブラリリファレンス]](https://docs.python.jp/3/library/index.html)
+｜  [[標準ライブラリ・リファレンス]](https://docs.python.jp/3/library)
 
 ### Anaconda Python公式
 - Anaconda Python（英）:[[Top]](https://www.anaconda.com/)
