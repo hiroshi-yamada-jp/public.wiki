@@ -74,11 +74,10 @@
   - Qiita:[オプション解析モジュール typer を使いこなそう](https://qiita.com/iisaka51/items/18bde4dada0827fbe81e)
   - Qiita:[Pythonコマンドライン解析ライブラリの比較(argparse, click, fire)](https://qiita.com/ikura1/items/e94d82692a7a101fde53)
 
-#### 非同期処理：
+#### ネットワークグラフ：　以下がよさそう
+- [[networkx]](https://networkx.org/) 
+- [[pyvis]](https://pyvis.readthedocs.io/) |
 
-#### Queue処理:
-
-#### マルチスレッド:
 
 ## その他便利ライブラリ
 
