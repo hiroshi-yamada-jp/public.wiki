@@ -9,8 +9,13 @@
 
 #### DB ORM Crud　結論：sqlalchemy優先
 - [[21_sqlalchemy]]: 情報量が多く便利。実装には多少の習熟が必要だがDB依存性を最低限にしたORM実装も可能
-- [[21_peewee]]: シンプルで扱いやすいが、sqlalchemyより情報量が少ない
-- 代替候補
+- peewee(英)：[Top](http://docs.peewee-orm.com/) 
+| [API_Doc](http://docs.peewee-orm.com/en/latest/peewee/api.html)
+| [Fields](http://docs.peewee-orm.com/en/latest/peewee/api.html#fields-api)
+| [Field types table](http://docs.peewee-orm.com/en/latest/peewee/models.html#field-types-table)
+: シンプルで扱いやすいが、sqlalchemyより情報量が少ない
+
+- 参考＆代替候補
   - [Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)　: 各種ORMライブラリ情報を掲載
   - [sqlmodel公式](https://sqlmodel.tiangolo.com/): FastAPI作者のsqlalchemy/pydanticベースのライブラリ。開発中のため今後の進展具合により検討
 
