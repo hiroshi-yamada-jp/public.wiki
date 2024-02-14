@@ -37,10 +37,12 @@
 | [日本語版](https://requests-docs-ja.readthedocs.io/en/latest/)
 : 参考文献も多く、個人的に慣れており、使いやすい
 
-- [[httpx]](https://www.python-httpx.org/)
+- [[httpx]](https://www.python-httpx.org/): HTTP2.0/非同期通信をサポートしているライブラリ
 - [[urllib3]](https://urllib3.readthedocs.io/en/stable/)
 
-- 参考: [PythonでHTTPリクエストを送信する5つの方法](https://www.twilio.com/ja-jp/blog/5-ways-http-requests-python-jp)
+- 参考
+  - [PythonでHTTPリクエストを送信する5つの方法](https://www.twilio.com/ja-jp/blog/5-ways-http-requests-python-jp)
+  - Qiita:[PythonのHTTPクライアントライブラリ調査](https://qiita.com/fukasawah/items/af8b574e727242fd00b4)
 
 #### Desktop GUI: 結論未定: 色々あるがどれも決め手にかける。
 - [[PySimpleGUI]](https://www.pysimplegui.org/en/latest/)
