@@ -13,16 +13,17 @@
 | [API_Doc](http://docs.peewee-orm.com/en/latest/peewee/api.html)
 | [Fields](http://docs.peewee-orm.com/en/latest/peewee/api.html#fields-api)
 | [Field types table](http://docs.peewee-orm.com/en/latest/peewee/models.html#field-types-table)
-: シンプルで扱いやすいが、sqlalchemyより情報量が少ない
+: シンプルで扱いやすいが、sqlalchemyより参考文献が少ない
 
-- 参考＆代替候補
-  - [Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)　: 各種ORMライブラリ情報を掲載
-  - [sqlmodel公式](https://sqlmodel.tiangolo.com/): FastAPI作者のsqlalchemy/pydanticベースのライブラリ。開発中のため今後の進展具合により検討
+- 参考＆代替候補： [Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)　: 各種ORMライブラリ情報を掲載
 
 #### Web APIサーバ　結論：FastAPI優先（特にAPI Serverを作る場合)。　サーバー用途に応じて使い分ける
-- [[22_FastAPI]]: ASGI対応の高速Web FW。OpenAPI、非同期処理や入力情報のバリデーション、GraphQL連携([[22_Strawberry]]等)も対応しており、使い勝手が非常に良い。現時点でVer 1.0がリリースされておらず、今後も破壊的変更がありそうなのが少し懸念される。
-- [[22_Flask]]:WSGI対応のWeb FW。Flask固有ライブラリ(flask-wtf+flask-login等）を必要とする場合には、FastAPIの代替候補
-- [[Django]](https://docs.djangoproject.com/ja): Full StackサポートでORM/セキュリティ機能も充実。本格利用は未実施のため詳細評価ペンディング
+- [[22_FastAPI]]
+: ASGI対応の高速Web FW。OpenAPI、非同期処理や入力情報のバリデーション、GraphQL連携([[22_Strawberry]]等)も対応しており、使い勝手が非常に良い。現時点でVer 1.0がリリースされておらず、今後も破壊的変更がありそうなのが少し懸念される。
+- [[22_Flask]]
+:WSGI対応のWeb FW。Flask固有ライブラリ(flask-wtf+flask-login等）を必要とする場合には、FastAPIの代替候補
+- [[Django]](https://docs.djangoproject.com/ja)
+: Full StackサポートでORM/セキュリティ機能も充実。本格利用は未実施のため詳細評価ペンディング
 
 #### Excel操作　結論：決め手はないが、openpyxl/pandas優先
 - [openpyxl公式](https://openpyxl.readthedocs.io/en/stable/): xcelテンプレートへのセル単位のデータ読み込み、書き込み他
