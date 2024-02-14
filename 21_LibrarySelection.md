@@ -8,7 +8,7 @@
 :ログファイル保存やカラー表示も簡単で使いやすい。FastAPI/Flaskとの組み合わせも簡単
 
 #### DB ORM Crud　結論：sqlalchemy優先
-- [[21_sqlalchemy]]: 情報量が多く便利。実装には多少の習熟が必要だがDB依存性を最低限にしたORM実装も可能
+- [[21_sqlalchemy]]: 情報量が多く機能も豊富。トラブル対応事例も豊富。実装には多少の習熟が必要だがDB依存を最低限にしたORM実装も可能
 - peewee(英)：[Top](http://docs.peewee-orm.com/) 
 | [API_Doc](http://docs.peewee-orm.com/en/latest/peewee/api.html)
 | [Fields](http://docs.peewee-orm.com/en/latest/peewee/api.html#fields-api)
@@ -17,25 +17,25 @@
 
 - 参考＆代替候補： [Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)　: 各種ORMライブラリ情報を掲載
 
-#### Web APIサーバ　結論：FastAPI優先（特にAPI Serverを作る場合)。　サーバー用途に応じて使い分ける
+#### Web APIサーバ　結論：API Serverを作るケースは、FastAPI優先
 - [[22_FastAPI]]
-:　ASGI対応の高速Web FW。OpenAPI、非同期処理や入力情報のバリデーション、GraphQL連携([[22_Strawberry]]等)も対応しており、使い勝手が非常に良い。現時点でVer 1.0がリリースされておらず、今後も破壊的変更がありそうなのが少し懸念。
+:　ASGI対応の高速Web FW。OpenAPI、非同期処理や入力情報のバリデーション、GraphQL連携([[22_Strawberry]]等)も対応しており、使い勝手が良い。現時点でVer 1.0がリリースされておらず、今後も破壊的Ver Upがありそうなのが若干の懸念。
 - [[22_Flask]]
-:　WSGI対応のWeb FW。Flask固有ライブラリ(flask-wtf+flask-login等）を必要とする場合には、FastAPIの代替候補
+:　WSGI対応のWeb FW。Flask固有ライブラリ(flask-wtf+flask-login等）が必須の場合やHTML中心のページを作る場合、FastAPIの代替候補
 - [[Django]](https://docs.djangoproject.com/ja)
-:　Full StackサポートでORM/セキュリティ機能も充実。本格利用は未実施のため詳細評価ペンディング
+:　Full StackサポートでORM/セキュリティ機能も充実。All-in-oneで実装情報も豊富、本格利用は未経験のため詳細評価ペンディング
 
 #### Excel操作　結論：決め手はないが、openpyxl/pandas優先
 - [openpyxl公式](https://openpyxl.readthedocs.io/en/stable/)
-: xcelテンプレートへのセル単位のデータ読み込み、書き込み他
+: Excelテンプレートへのセル単位のデータ読み込み、書き込み他に便利
 - [[21_Pandas]]
-: excelデータの一括集計、集計結果のエクセルファイルへの書き込みが簡単
+: Excelデータの統計処理や集計、集計結果のエクセルファイル/CSVファイルへの一括書き込みが簡単
 
 #### HTTP通信　結論：requests優先。今後の代替候補：urllib3/httpx
 - [[requests]](https://requests.readthedocs.io/en/latest/)
 | [Exception一覧](https://requests.readthedocs.io/en/master/_modules/requests/exceptions/)
 | [日本語版](https://requests-docs-ja.readthedocs.io/en/latest/)
-: 参考文献も多く、個人的に慣れており、使いやすい
+: 参考文献が多く事例も豊富。HTTP 1.1の同期通信の場合、これを利用
 
 - [[httpx]](https://www.python-httpx.org/): HTTP2.0/非同期通信をサポートしているライブラリ
 - [[urllib3]](https://urllib3.readthedocs.io/en/stable/)
@@ -45,11 +45,11 @@
   - 英:[HTTPX vs Requests vs AIOHTTP](https://oxylabs.io/blog/httpx-vs-requests-vs-aiohttp)
   - Qiita:[PythonのHTTPクライアントライブラリ調査](https://qiita.com/fukasawah/items/af8b574e727242fd00b4)
 
-#### Desktop GUI: 結論未定: 色々あるがどれも決め手にかける。
+#### Desktop GUI: 未定: 色々あるがどれも決め手にかける。
 - [[PySimpleGUI]](https://www.pysimplegui.org/en/latest/)
-: Webサーバを使わないデスクトップGUIを作る場合、比較的簡単
+: Webサーバを使わないデスクトップGUIを作る場合、比較的簡単で扱いやすい
 
-#### Web UI: 結論:当面はGradio or Streamlit優先。左記で要件を満たせない場合、JSを使ったほうが良いかも
+#### Web UI: 結論:当面はGradio or Streamlit優先。左記で要件を満たせない場合は、JSを使ったほうが良いかも
 - [[21_Gradio]]
 ：デザイン性を求めないプロトモデルや簡易GUIを素早く実装する場合、使いやすい。FastAPIなどのバックエンドサーバ選択（統合)も可能
   - 学習のしやすさ：公式文書がわかりやすく、In/out/functionの関係を理解すれば直感的に使える。In/outが明確なので、多少複雑なUIもわかりやすく作成可能
@@ -82,8 +82,7 @@
   - [[FastUI公式]](https://github.com/pydantic/FastUI) : FastAPIの拡張実装でUIが作れる。公式文書の利用情報不足。当面様子見。
   - [[ReactUI公式]](https://github.com/reactive-python/reactpy) : ReactをPython風で表現した感じ。Reactを理解しないと実装が面倒。当面様子見。
 
-
-#### CLI: 結論未定: Typer(Clickの拡張)がよさそう
+#### CLI: 結論: Typer(Clickの拡張)がよさそう
 - [Typer公式](https://typer.tiangolo.com/)
 - [Fire公式](https://github.com/google/python-fire)
 
@@ -91,12 +90,12 @@
   - Qiita:[オプション解析モジュール typer を使いこなそう](https://qiita.com/iisaka51/items/18bde4dada0827fbe81e)
   - Qiita:[Pythonコマンドライン解析ライブラリの比較(argparse, click, fire)](https://qiita.com/ikura1/items/e94d82692a7a101fde53)
 
-#### ネットワークグラフ: 結論未定:下記がよさそう
+#### ネットワークグラフ: 結論:現時点では下記がよさそう
 - [[networkx]](https://networkx.org/) 
 - [[pyvis]](https://pyvis.readthedocs.io/) |
 
 
-#### データ分析・集計: 結論: Pnadas or Polars ※ 今後はPolars優先でもよいかも
+#### データ分析・集計: 結論: Pnadas or Polars ※ 今後はPolars優先でよいかも
 - [[21_Pandas]] 
 - [[Polars]](https://docs.pola.rs/)
 : RUST製のデータフレームライブラリ。少し使った感じではPanadasより扱いやすい印象。
