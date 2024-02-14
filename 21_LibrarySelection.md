@@ -39,11 +39,11 @@
 
 - 参考: [PythonでHTTPリクエストを送信する5つの方法](https://www.twilio.com/ja-jp/blog/5-ways-http-requests-python-jp)
 
-#### Desktop GUI: 未定: 色々あるがどれも決め手にかける。
+#### Desktop GUI: 結論未定: 色々あるがどれも決め手にかける。
 - [[PySimpleGUI]](https://www.pysimplegui.org/en/latest/)
 : Webサーバを使わないデスクトップGUIを作る場合、比較的簡単
 
-#### Web UI: 現時点ではGradio or Streamlit優先。左記で要件を満たせない場合、他ライブラリ(JSを使ったほうが良いかも)検討
+#### Web UI: 結論:当面はGradio or Streamlit優先。左記で要件を満たせない場合、JSを使ったほうが良いかも
 - [[21_Gradio]]：デザイン性を求めないプロトモデルや簡易GUIを素早く実装する場合、使いやすい
   - 学習のしやすさ：公式文書がわかりやすく、In/out/functionの関係を理解すれば直感的に使える。In/outが明確なので、多少複雑なUIもわかりやすく作成可能
   - UI見栄え: gr.Interfaceの場合、レイアウト自由度は低い。レイアウトのカスタマイズも可能だが、見栄えの細かなカスタマイズ性は低そう
@@ -72,7 +72,7 @@
   - [[ReactUI公式]](https://github.com/reactive-python/reactpy) : ReactをPython風で表現した感じ。Reactを理解しないと実装が面倒。当面様子見。
 
 
-#### CLI 結論：未定。Typer(Clickの拡張)がよさそう
+#### CLI: 結論未定: Typer(Clickの拡張)がよさそう
 - [Typer公式](https://typer.tiangolo.com/)
 - [Fire公式](https://github.com/google/python-fire)
 
@@ -80,18 +80,18 @@
   - Qiita:[オプション解析モジュール typer を使いこなそう](https://qiita.com/iisaka51/items/18bde4dada0827fbe81e)
   - Qiita:[Pythonコマンドライン解析ライブラリの比較(argparse, click, fire)](https://qiita.com/ikura1/items/e94d82692a7a101fde53)
 
-#### ネットワークグラフ
+#### ネットワークグラフ: 結論未定:下記がよさそう
 - [[networkx]](https://networkx.org/) 
 - [[pyvis]](https://pyvis.readthedocs.io/) |
 
 
-#### データ分析・集計：Pnadas。　今後はplarsもよさそう
+#### データ分析・集計: 結論: Pnadas or Polars ※ 今後はPolars優先でもよいかも
 - [[21_Pandas]] 
 - [[Polars]](https://docs.pola.rs/)
 
 #### データサイエンス：[[21_DataScience]] 参照
 
-#### グラブ：TBD　[[21_Graph]] 参照
+#### グラブ: 結論未定:　[[21_Graph]] 参照
 
 #### 機械学習/DeepLean：2022年時点では以下のどれか
 - [[21_Scikitlearn]]
