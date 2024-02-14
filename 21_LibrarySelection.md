@@ -87,6 +87,13 @@
 - [[pyvis]](https://pyvis.readthedocs.io/) |
 
 
+#### データ分析・集計/グラフ： [[21_Pandas]] | [[21_DataScience]] | [[21_Graph]] | [[Polars]](https://docs.pola.rs/)
+
+#### 機械学習/DeepLean：[[21_Scikitlearn]] | [[pytorch]](https://pytorch.org/) | [[keras]](https://keras.io/) | [[tensorflow]](https://www.tensorflow.org/)
+
+#### AutoML：[[21_AutoML]]参照
+
+
 ## その他便利ライブラリ
 
 #### python-dotenv: .envに記載した秘匿情報の読み込み
