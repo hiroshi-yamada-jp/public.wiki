@@ -96,6 +96,7 @@
 #### データ分析・集計: 結論: Pnadas or Polars ※ 今後はPolars優先でもよいかも
 - [[21_Pandas]] 
 - [[Polars]](https://docs.pola.rs/)
+: RUST製のデータフレームライブラリ。少し使った感じではPanadasより扱いやすい印象。
 
 #### データサイエンス：[[21_DataScience]] 参照
 
@@ -107,7 +108,6 @@
 - [[keras]](https://keras.io/) |  [[tensorflow]](https://www.tensorflow.org/)
 
 #### AutoML：[[21_AutoML]]参照
-
 
 ### その他便利ライブラリ
 
