@@ -1,19 +1,3 @@
-## 総合サイト
-
-### Scipy Lecture Notes
--[[Scipy Lecture Notes]](http://www.turbare.net/transl/scipy-lecture-notes/)
- : 科学計算や統計・グラフ系を網羅したサイト
-  - [[1.3. NumPy: 数値データの作成と処理]](http://www.turbare.net/transl/scipy-lecture-notes/intro/numpy/index.html)
-  - [[1.5. Scipy: 高水準の科学技術計算]](http://www.turbare.net/transl/scipy-lecture-notes/intro/scipy.html)
-  - [[2.2. Numpy の先進的な機能]](http://www.turbare.net/transl/scipy-lecture-notes/advanced/advanced_numpy/index.html)
-  - [[3.2. Sympy : Python での代数計算]](http://www.turbare.net/transl/scipy-lecture-notes/packages/sympy.html)
-  - [[3.5. Mayavi による 3D プロット]](http://www.turbare.net/transl/scipy-lecture-notes/packages/3d_plotting/index.html)
-
-### note.nkmk.me
-- [[Python, SymPyの使い方（因数分解、方程式、微分積分など）]](https://note.nkmk.me/python-sympy-factorization-solve-equation/)
-- [[Python, NumPyで行列の演算（逆行列、行列式、固有値など）]](https://note.nkmk.me/python-numpy-matrix/)
-
-
 ## SciPy
 - 公式(英文）:[[SciPy.org]](https://www.scipy.org/)
 
@@ -22,5 +6,18 @@
 
 ## SymPy：Pythonで記号計算を行うためのライブラリ
 - 公式(英文）:[[SymPy]](https://docs.sympy.org/)
+
+## 参考文献
+
+#### [[Scipy Lecture Notes]](http://www.turbare.net/transl/scipy-lecture-notes/)
+- [[1.3. NumPy: 数値データの作成と処理]](http://www.turbare.net/transl/scipy-lecture-notes/intro/numpy/index.html)
+- [[1.5. Scipy: 高水準の科学技術計算]](http://www.turbare.net/transl/scipy-lecture-notes/intro/scipy.html)
+- [[2.2. Numpy の先進的な機能]](http://www.turbare.net/transl/scipy-lecture-notes/advanced/advanced_numpy/index.html)
+- [[3.2. Sympy : Python での代数計算]](http://www.turbare.net/transl/scipy-lecture-notes/packages/sympy.html)
+- [[3.5. Mayavi による 3D プロット]](http://www.turbare.net/transl/scipy-lecture-notes/packages/3d_plotting/index.html)
+
+#### note.nkmk.me
+- [[Python, SymPyの使い方（因数分解、方程式、微分積分など）]](https://note.nkmk.me/python-sympy-factorization-solve-equation/)
+- [[Python, NumPyで行列の演算（逆行列、行列式、固有値など）]](https://note.nkmk.me/python-numpy-matrix/)
 
 ## Tips
