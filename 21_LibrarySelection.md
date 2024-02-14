@@ -82,19 +82,28 @@
   - Qiita:[オプション解析モジュール typer を使いこなそう](https://qiita.com/iisaka51/items/18bde4dada0827fbe81e)
   - Qiita:[Pythonコマンドライン解析ライブラリの比較(argparse, click, fire)](https://qiita.com/ikura1/items/e94d82692a7a101fde53)
 
-#### ネットワークグラフ：　以下がよさそう
+#### ネットワークグラフ
 - [[networkx]](https://networkx.org/) 
 - [[pyvis]](https://pyvis.readthedocs.io/) |
 
 
-#### データ分析・集計/グラフ： [[21_Pandas]] | [[21_DataScience]] | [[21_Graph]] | [[Polars]](https://docs.pola.rs/)
+#### データ分析・集計：Pnadas。　今後はplarsもよさそう
+- [[21_Pandas]] 
+- [[Polars]](https://docs.pola.rs/)
 
-#### 機械学習/DeepLean：[[21_Scikitlearn]] | [[pytorch]](https://pytorch.org/) | [[keras]](https://keras.io/) | [[tensorflow]](https://www.tensorflow.org/)
+#### データサイエンス：[[21_DataScience]] 参照
+
+#### グラブ：TBD　[[21_Graph]] 参照
+
+#### 機械学習/DeepLean：2022年時点では以下のどれか
+- [[21_Scikitlearn]]
+- [[pytorch]](https://pytorch.org/) 
+- [[keras]](https://keras.io/) |  [[tensorflow]](https://www.tensorflow.org/)
 
 #### AutoML：[[21_AutoML]]参照
 
 
-## その他便利ライブラリ
+### その他便利ライブラリ
 
 #### python-dotenv: .envに記載した秘匿情報の読み込み
 .envに記載した秘匿情報の読み込み可能。github/gitlabに秘匿情報を非公開にできる点が便利。詳細は下記記事を参照
