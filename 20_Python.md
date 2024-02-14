@@ -32,11 +32,6 @@
 ## ライブラリ（個人推奨)
 - <[[21_LibrarySelection]]>参照
 
-- データ分析・集計/グラフ： [[21_Pandas]] | [[21_DataScience]] | [[21_Graph]] | [[Polars]](https://docs.pola.rs/)
-- 機械学習/DeepLean：[[21_Scikitlearn]] | [[pytorch]](https://pytorch.org/) | [[keras]](https://keras.io/) | [[tensorflow]](https://www.tensorflow.org/)
-- AutoML：[[21_AutoML]]
-
-
 ## 技術解説・設計ガイド
 - ML/DL: [[25_機械学習]]  |
 - WSGI Server: [[22_WSGI_ASGI]] |
