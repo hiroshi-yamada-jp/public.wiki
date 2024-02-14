@@ -1,4 +1,4 @@
-## 選定ライブラリ
+## 優良ライブラリ
 
 - github_vinta:[awesome-python](https://github.com/vinta/awesome-python)
 : ライブラリ選定において参照すべき情報
@@ -62,7 +62,7 @@
 
 
 - 今後のWeb UI代替候補
-  - 参考文献
+  - 参考
     - Zen:[PythonでWebアプリ作れるやつのまとめ(11選)](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
     - [[PythonでAI系のデモアプリ開発に便利なライブラリ4選]](https://techblog.a-tm.co.jp/entry/2023/09/12/130516)
   - [[FastUI公式]](https://github.com/pydantic/FastUI) : FastAPIの拡張実装でUIが作れる。公式文書の利用情報不足。当面様子見。
@@ -73,7 +73,7 @@
 - [Typer公式](https://typer.tiangolo.com/)
 - [Fire公式](https://github.com/google/python-fire)
 
-- 参考記事
+- 参考
   - Qiita:[オプション解析モジュール typer を使いこなそう](https://qiita.com/iisaka51/items/18bde4dada0827fbe81e)
   - Qiita:[Pythonコマンドライン解析ライブラリの比較(argparse, click, fire)](https://qiita.com/ikura1/items/e94d82692a7a101fde53)
 
