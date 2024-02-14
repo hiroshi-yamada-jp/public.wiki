@@ -29,7 +29,8 @@
 - 開発環境: [[20_PyCharm]] | [[20_Python環境構築]] 
 - パッケージ管理・仮想環境：[[20_pip]] | [[20_venv]] | [[20_poetry]] | New:[Rye](https://rye-up.com/)
 
-## ライブラリ:[[21_LibrarySelection]]参照
+## ライブラリ（個人推奨)
+- [[21_LibrarySelection]]を参照
 
 - データ分析・集計/グラフ： [[21_Pandas]] | [[21_DataScience]] | [[21_Graph]] | [[Polars]](https://docs.pola.rs/)
 - 機械学習/DeepLean：[[21_Scikitlearn]] | [[pytorch]](https://pytorch.org/) | [[keras]](https://keras.io/) | [[tensorflow]](https://www.tensorflow.org/)
