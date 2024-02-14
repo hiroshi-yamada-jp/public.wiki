@@ -37,15 +37,13 @@
 - [[httpx]](https://www.python-httpx.org/)
 - [[urllib3]](https://urllib3.readthedocs.io/en/stable/)
 
-- 参考
-  - [PythonでHTTPリクエストを送信する5つの方法](https://www.twilio.com/ja-jp/blog/5-ways-http-requests-python-jp)
+- 参考: [PythonでHTTPリクエストを送信する5つの方法](https://www.twilio.com/ja-jp/blog/5-ways-http-requests-python-jp)
 
-#### GUI 結論：現在発展中のライブラリが多数あり、未定。当面は、以下が候補
-##### Desktop GUI
+#### Desktop GUI: 未定: 色々あるがどれも決め手にかける。
 - [[PySimpleGUI]](https://www.pysimplegui.org/en/latest/)
 : Webサーバを使わないデスクトップGUIを作る場合、比較的簡単
 
-##### Web UI: Gradio or Streamlit優先。先で要件を満たせない場合、他ライブラリ検討
+#### Web UI: 現時点ではGradio or Streamlit優先。左記で要件を満たせない場合、他ライブラリ(JSを使ったほうが良いかも)検討
 - [[21_Gradio]]：デザイン性を求めないプロトモデルや簡易GUIを素早く実装する場合、使いやすい
   - 学習のしやすさ：公式文書がわかりやすく、In/out/functionの関係を理解すれば直感的に使える。In/outが明確なので、多少複雑なUIもわかりやすく作成可能
   - UI見栄え: gr.Interfaceの場合、レイアウト自由度は低い。レイアウトのカスタマイズも可能だが、見栄えの細かなカスタマイズ性は低そう
@@ -67,11 +65,9 @@
   - 機能：必要機能は十分。但し、部品ごとのパラメータ統一感がいまいちで、都度調べないと実装しずらい
 - [[21_PyWebIO]]: 公式文書がわかりやすく、直感的に使える。githubのstar数が他と比べて少ないのが懸念
 
-
-- 今後のWeb UI代替候補
-  - 参考
-    - Zen:[PythonでWebアプリ作れるやつのまとめ(11選)](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
-    - [[PythonでAI系のデモアプリ開発に便利なライブラリ4選]](https://techblog.a-tm.co.jp/entry/2023/09/12/130516)
+- 参考・今後の代替候補
+  - Zen:[PythonでWebアプリ作れるやつのまとめ(11選)](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
+  - [[PythonでAI系のデモアプリ開発に便利なライブラリ4選]](https://techblog.a-tm.co.jp/entry/2023/09/12/130516)
   - [[FastUI公式]](https://github.com/pydantic/FastUI) : FastAPIの拡張実装でUIが作れる。公式文書の利用情報不足。当面様子見。
   - [[ReactUI公式]](https://github.com/reactive-python/reactpy) : ReactをPython風で表現した感じ。Reactを理解しないと実装が面倒。当面様子見。
 
