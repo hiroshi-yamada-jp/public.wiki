@@ -9,7 +9,7 @@
 
 ## 参考文献
 
-#### [[Scipy Lecture Notes]](http://www.turbare.net/transl/scipy-lecture-notes/)
+#### Scipy Lecture Notes:[[Top]](http://www.turbare.net/transl/scipy-lecture-notes/): 
 - [[1.3. NumPy: 数値データの作成と処理]](http://www.turbare.net/transl/scipy-lecture-notes/intro/numpy/index.html)
 - [[1.5. Scipy: 高水準の科学技術計算]](http://www.turbare.net/transl/scipy-lecture-notes/intro/scipy.html)
 - [[2.2. Numpy の先進的な機能]](http://www.turbare.net/transl/scipy-lecture-notes/advanced/advanced_numpy/index.html)
