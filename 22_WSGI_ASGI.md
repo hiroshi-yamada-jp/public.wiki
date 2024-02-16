@@ -7,8 +7,7 @@ Pythonにおける、WebサーバとWebアプリケーション/Webアプリケ�
 - ASGI(Asynchronous Server Gateway Interface):
 Pythonにおける、非同期対応のWebサーバとWebアプリケーション/Webアプリケーションフレームワークを接続するための標準インタフェース定義。ASGIはWSGIインタフェース定義の後継仕様。
 
-### WSGI実装サーバー
-- [[gunicorn]](https://gunicorn.org/)
+### 実装例
+- [[gunicorn]](https://gunicorn.org/): WSGI対応サーバー
 
-### ASGI実装サーバー
-- [[uvicorn]](https://www.uvicorn.org/)
+- [[uvicorn]](https://www.uvicorn.org/): ASGI実装サーバー
