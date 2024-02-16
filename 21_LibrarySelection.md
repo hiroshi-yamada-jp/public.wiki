@@ -35,13 +35,15 @@
 - [[21_Pandas]]
 : Excelデータの統計処理や集計、集計結果のエクセルファイル/CSVファイルへの一括書き込みが簡単
 
-#### HTTP通信　結論：requests優先。今後の代替候補：urllib3/httpx
+#### HTTP通信　結論：HTTP1.xの同期通信はrequests優先。非同期通信を使う場合：httpxが候補
 - [[requests]](https://requests.readthedocs.io/en/latest/)
 | [Exception一覧](https://requests.readthedocs.io/en/master/_modules/requests/exceptions/)
 | [日本語版](https://requests-docs-ja.readthedocs.io/en/latest/)
 : 参考文献が多く事例も豊富。HTTP 1.1の同期通信の場合、優先利用
 
 - [[httpx]](https://www.python-httpx.org/): HTTP2.0/非同期&同期通信をサポート。非同期通信を扱う場合、利用候補
+
+##### その他候補
 - [[urllib3]](https://urllib3.readthedocs.io/en/stable/)
 
 - 参考
@@ -70,6 +72,8 @@
   - deploy：プライベートサーバにもデプロイ可能と思われるが、試した経験がないので詳細不明
   - 機能：個人的には必要十分な機能。特にJSON/Panadas DFをそのまま扱え、見栄えよく表示できるのはうれしい。Add Onパッケージも色々ありそう。
   - 特筆ポイント：JSON/Panadas DFをそのままの形で扱え、表示可能。サイドバーを簡単に作れる。
+
+##### その他候補
 
 - [[NiceGUI公式]](https://nicegui.io/documentation)
 : 公式文書の実装例は充実し、機能も豊富。個人的には直感的実装がしずらく、応用的利用を行いたい場合、都度利用方法の調査は必要
