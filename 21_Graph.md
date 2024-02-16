@@ -16,6 +16,8 @@
 
 ### pyvis: ネットワークグラフ用ライブラリ
 - 公式:[[pyvis]](https://pyvis.readthedocs.io/) 
+: [VisJS](https://visjs.github.io/vis-network/examples/)という JavaScript ライブラリのラッパー。
+ネットワークグラフの可視化やhtml出力(JavaScript を含む)もでき、HTML出力結果のインタラクティブな操作も可能
 
 ## Tips
 
