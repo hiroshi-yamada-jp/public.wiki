@@ -23,7 +23,7 @@
 - [[22_Flask]]
 :　WSGI対応のWeb FW。Flask固有ライブラリ(flask-wtf+flask-login等）が必須の場合やHTML中心のページを作る場合、FastAPIの代替候補
 - [[Django]](https://docs.djangoproject.com/ja)
-:　Full StackサポートでORM/セキュリティ機能も充実。All-in-oneで実装情報も豊富、本格利用は未経験のため詳細評価ペンディング
+:　Full All-in-oneサポートでORM/セキュリティ機能も充実し、実装情報も豊富、本格利用は未経験のため詳細評価ペンディング
 
 #### Excel操作　結論：決め手はないが、openpyxl/pandas優先
 - [openpyxl公式](https://openpyxl.readthedocs.io/en/stable/)
