@@ -9,7 +9,7 @@
 #### DB ORM Crud　結論：sqlalchemy優先
 - [[21_sqlalchemy]]: 情報量が多く機能も豊富。トラブル対応事例も豊富。実装には多少の習熟が必要だがDB依存を最低限にしたORM実装も可能
 
-##### その他候補
+##### 参考・代替候補
 - [Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)　: 各種ORMライブラリ情報を掲載
 
 - peewee(英)：[Top](http://docs.peewee-orm.com/) 
@@ -22,7 +22,7 @@
 - [[22_FastAPI]]
 :　ASGI対応の高速Web FW。OpenAPI、非同期処理や入力情報のバリデーション、GraphQL連携([[22_Strawberry]]等)も対応しており、使い勝手が良い。現時点でVer 1.0がリリースされておらず、今後も破壊的Ver Upがありそうなのが若干の懸念。
 
-##### その他候補
+##### 参考・代替候補
 - [[22_Flask]]
 :　WSGI対応のWeb FW。Flask固有ライブラリ(flask-wtf+flask-login等）が必須の場合やHTML中心のページを作る場合、FastAPIの代替候補
 - [[Django]](https://docs.djangoproject.com/ja)
@@ -42,7 +42,7 @@
 
 - [[httpx]](https://www.python-httpx.org/): HTTP2.0/非同期&同期通信をサポート。非同期通信を扱う場合、利用候補
 
-##### その他候補
+##### 参考・代替候補
 - [PythonでHTTPリクエストを送信する5つの方法](https://www.twilio.com/ja-jp/blog/5-ways-http-requests-python-jp)
 - 英:[HTTPX vs Requests vs AIOHTTP](https://oxylabs.io/blog/httpx-vs-requests-vs-aiohttp)
 - Qiita:[PythonのHTTPクライアントライブラリ調査](https://qiita.com/fukasawah/items/af8b574e727242fd00b4)
@@ -98,19 +98,19 @@
 - [[21_PyWebIO]]
 : 公式文書がわかりやすく、直感的に使える。githubのstar数が他と比べて少ないのが懸念
 
-- 参考・今後の代替候補
-  - Zen:[PythonでWebアプリ作れるやつのまとめ(11選)](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
-  - [[PythonでAI系のデモアプリ開発に便利なライブラリ4選]](https://techblog.a-tm.co.jp/entry/2023/09/12/130516)
-  - [[FastUI公式]](https://github.com/pydantic/FastUI) : FastAPIの拡張実装でUIが作れる。公式文書の利用情報不足。当面様子見。
-  - [[ReactUI公式]](https://github.com/reactive-python/reactpy) : ReactをPython風で表現した感じ。Reactを理解しないと実装が面倒。当面様子見。
+##### 参考・代替候補
+- Zen:[PythonでWebアプリ作れるやつのまとめ(11選)](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
+- [PythonでAI系のデモアプリ開発に便利なライブラリ4選](https://techblog.a-tm.co.jp/entry/2023/09/12/130516)
+- [[FastUI公式]](https://github.com/pydantic/FastUI) : FastAPIの拡張実装でUIが作れる。公式文書の利用情報不足。当面様子見。
+- [[ReactUI公式]](https://github.com/reactive-python/reactpy) : ReactをPython風で表現した感じ。Reactを理解しないと実装が面倒。当面様子見。
 
 #### CLI: 結論: Typer(Clickの拡張)がよさそう
-- [Typer公式](https://typer.tiangolo.com/)
-- [Fire公式](https://github.com/google/python-fire)
+- [[Typer公式]](https://typer.tiangolo.com/)
+- [[Fire公式]](https://github.com/google/python-fire)
 
-- 参考
-  - Qiita:[オプション解析モジュール typer を使いこなそう](https://qiita.com/iisaka51/items/18bde4dada0827fbe81e)
-  - Qiita:[Pythonコマンドライン解析ライブラリの比較(argparse, click, fire)](https://qiita.com/ikura1/items/e94d82692a7a101fde53)
+##### 参考・代替候補
+- Qiita:[オプション解析モジュール typer を使いこなそう](https://qiita.com/iisaka51/items/18bde4dada0827fbe81e)
+- Qiita:[Pythonコマンドライン解析ライブラリの比較(argparse, click, fire)](https://qiita.com/ikura1/items/e94d82692a7a101fde53)
 
 ### その他便利ライブラリ
 
