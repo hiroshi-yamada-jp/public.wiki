@@ -18,12 +18,11 @@
 | [Field types table](http://docs.peewee-orm.com/en/latest/peewee/models.html#field-types-table)
 : シンプルで扱いやすいが、sqlalchemyより参考文献が少ない
 
-#### Web APIサーバ　結論：API Serverを作るケースは、FastAPI優先
+#### Web APIサーバ　結論：FastAPI優先
 - [[22_FastAPI]]
 :　ASGI対応の高速Web FW。OpenAPI、非同期処理や入力情報のバリデーション、GraphQL連携([[22_Strawberry]]等)も対応しており、使い勝手が良い。現時点でVer 1.0がリリースされておらず、今後も破壊的Ver Upがありそうなのが若干の懸念。
 
 ##### その他候補
-
 - [[22_Flask]]
 :　WSGI対応のWeb FW。Flask固有ライブラリ(flask-wtf+flask-login等）が必須の場合やHTML中心のページを作る場合、FastAPIの代替候補
 - [[Django]](https://docs.djangoproject.com/ja)
@@ -35,7 +34,7 @@
 - [[21_Pandas]]
 : Excelデータの統計処理や集計、集計結果のエクセルファイル/CSVファイルへの一括書き込みが簡単
 
-#### HTTP通信　結論：HTTP1.xの同期通信はrequests優先。非同期通信を使う場合：httpxが候補
+#### HTTP通信　結論：HTTP1.xの同期通信はrequests優先。非同期通信を使う場合はhttpxが候補
 - [[requests]](https://requests.readthedocs.io/en/latest/)
 | [Exception一覧](https://requests.readthedocs.io/en/master/_modules/requests/exceptions/)
 | [日本語版](https://requests-docs-ja.readthedocs.io/en/latest/)
