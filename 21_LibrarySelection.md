@@ -54,7 +54,7 @@
 #### データ分析・集計: 結論: Pnadas or Polars ※ 今後はPolars優先でよいかも
 - [[21_Pandas]] 
 - [[Polars]](https://docs.pola.rs/)
-: RUST製の高速ライブラリ。少し試した感じではPanadasより複雑なデータ選択・抽出や項目間の演算が書きやすい印象
+: RUST製の高速ライブラリ。少し試した感じではPanadasより複雑なデータ選択・抽出や項目間の演算が統一的ルールで書きやすい印象
 
 ##### 参考・代替候補
 - Qiita:[超高速…だけじゃない！Pandasに代えてPolarsを使いたい理由](https://qiita.com/_jinta/items/fac13f09e8e8a5769b79)
