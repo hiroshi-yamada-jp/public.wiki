@@ -1,13 +1,23 @@
-## Matplotlib：グラフ表示用ライブラリ
-- 公式(英文): [Matplotlib](https://matplotlib.org/)
+## グラフ
+### Matplotlib：グラフ表示用ライブラリ
+- 公式: [Matplotlib](https://matplotlib.org/)
 
-## seaborn：グラフ表示用ライブラリ
-- 公式(英文): [seaborn](https://pypi.python.org/pypi/seaborn)
+### seaborn：グラフ表示用ライブラリ
+- 公式: [seaborn](https://pypi.python.org/pypi/seaborn)
 
-## Mayabi：3次元科学データの可視化とプロット用ライブラリ
-- 公式(英文）: [Mayabi](https://docs.enthought.com/mayavi/mayavi/)
+### Mayabi：3次元科学データの可視化とプロット用ライブラリ
+- 公式: [Mayabi](https://docs.enthought.com/mayavi/mayavi/)
 | [[Example gallery]](https://docs.enthought.com/mayavi/mayavi/auto/examples.html?highlight=sample)
 - 日本語版:[Mayabi](https://mayavi.readthedocs.io/ja/latest/overview.html#)
+
+## ネットワークグラフ
+### networkx
+- 公式:[[networkx]](https://networkx.org/) 
+:
+
+### pyvis
+- 公式:[[pyvis]](https://pyvis.readthedocs.io/) 
+:
 
 ## Tips
 
