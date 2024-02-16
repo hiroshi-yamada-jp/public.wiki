@@ -105,8 +105,8 @@
 - [[ReactUI公式]](https://github.com/reactive-python/reactpy) : ReactをPython風で表現した感じ。Reactを理解しないと実装が面倒。当面様子見。
 
 #### CLI: 結論: Typer(Clickの拡張)がよさそう
-- [[Typer公式]](https://typer.tiangolo.com/)
-- [[Fire公式]](https://github.com/google/python-fire)
+- 公式:[[Typer]](https://typer.tiangolo.com/)
+- 公式:[[Fire]](https://github.com/google/python-fire)
 
 ##### 参考・代替候補
 - Qiita:[オプション解析モジュール typer を使いこなそう](https://qiita.com/iisaka51/items/18bde4dada0827fbe81e)
@@ -115,10 +115,12 @@
 ### その他便利ライブラリ
 
 #### python-dotenv: .envに記載した秘匿情報の読み込み
-.envに記載した秘匿情報の読み込み可能。github/gitlabに秘匿情報を非公開にできる点が便利。詳細は下記記事を参照
-- [.env ファイルで環境変数を設定する (python-dotenv)](https://maku77.github.io/python/env/dotenv.html)
+- 公式:[[python-dotenv]](https://python-jsonschema.readthedocs.io/en/stable/)
+: .envに記載した秘匿情報の読み込み可能。github/gitlabに秘匿情報を非公開にできる点が便利。詳細は下記記事を参照
+- 参考：[.env ファイルで環境変数を設定する (python-dotenv)](https://maku77.github.io/python/env/dotenv.html)
 
-#### python-jsonschema: jsonスキーマファイルによるjsonファイルの検証が可能
-- 公式:[python-jsonschema](https://python-jsonschema.readthedocs.io/en/stable/)
-- 参考：[JSON Schemaのすゝめ](https://qiita.com/g0e/items/9a4f886897fd46f107a8)
-- JSONスキーマ定義方法:[JSON Schema](https://azisava.sakura.ne.jp/programming/0015.html)
+#### python-jsonschema: jsonスキーマファイルによるjsonファイルの検証
+- 公式:[[python-jsonschema]](https://python-jsonschema.readthedocs.io/en/stable/)
+- 参考
+  - [JSON Schemaのすゝめ](https://qiita.com/g0e/items/9a4f886897fd46f107a8)
+  - JSONスキーマ定義方法:[JSON Schema](https://azisava.sakura.ne.jp/programming/0015.html)
