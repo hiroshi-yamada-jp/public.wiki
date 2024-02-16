@@ -115,12 +115,12 @@
 ### その他便利ライブラリ
 
 #### python-dotenv: .envに記載した秘匿情報の読み込み
-- 公式:[[python-dotenv]](https://python-jsonschema.readthedocs.io/en/stable/)
+- 公式:[[python-dotenv]](https://python-jsonschema.readthedocs.io/en/)
 : .envに記載した秘匿情報の読み込み可能。github/gitlabに秘匿情報を非公開にできる点が便利。詳細は下記記事を参照
 - 参考：[.env ファイルで環境変数を設定する (python-dotenv)](https://maku77.github.io/python/env/dotenv.html)
 
 #### python-jsonschema: jsonスキーマファイルによるjsonファイルの検証
-- 公式:[[python-jsonschema]](https://python-jsonschema.readthedocs.io/en/stable/)
+- 公式:[[python-jsonschema]](https://python-jsonschema.readthedocs.io/en/)
 - 参考
   - [JSON Schemaのすゝめ](https://qiita.com/g0e/items/9a4f886897fd46f107a8)
   - JSONスキーマ定義方法:[JSON Schema](https://azisava.sakura.ne.jp/programming/0015.html)
