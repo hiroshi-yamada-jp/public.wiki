@@ -43,12 +43,9 @@
 - [[httpx]](https://www.python-httpx.org/): HTTP2.0/非同期&同期通信をサポート。非同期通信を扱う場合、利用候補
 
 ##### その他候補
-- [[urllib3]](https://urllib3.readthedocs.io/en/stable/)
-
-- 参考
-  - [PythonでHTTPリクエストを送信する5つの方法](https://www.twilio.com/ja-jp/blog/5-ways-http-requests-python-jp)
-  - 英:[HTTPX vs Requests vs AIOHTTP](https://oxylabs.io/blog/httpx-vs-requests-vs-aiohttp)
-  - Qiita:[PythonのHTTPクライアントライブラリ調査](https://qiita.com/fukasawah/items/af8b574e727242fd00b4)
+- [PythonでHTTPリクエストを送信する5つの方法](https://www.twilio.com/ja-jp/blog/5-ways-http-requests-python-jp)
+- 英:[HTTPX vs Requests vs AIOHTTP](https://oxylabs.io/blog/httpx-vs-requests-vs-aiohttp)
+- Qiita:[PythonのHTTPクライアントライブラリ調査](https://qiita.com/fukasawah/items/af8b574e727242fd00b4)
 
 #### Desktop GUI: 未定: 色々あるがどれも決め手にかける。
 - [[PySimpleGUI]](https://www.pysimplegui.org/en/latest/)
