@@ -9,6 +9,17 @@
 - Anaconda Python（英）:[[Top]](https://www.anaconda.com/)
 | [[日本語翻訳版]](https://www.python.jp/install/anaconda/index.html)
 
+## 利用方法/Tips
+- 利用方法:[[20_PythonTips]] | [[20_PythonCoding]] 
+- 開発環境: [[20_PyCharm]] | [[20_Python環境構築]] 
+- パッケージ管理・仮想環境：[[20_pip]] | [[20_venv]] | [[20_poetry]] | New:[Rye](https://rye-up.com/)
+- 個人推奨ライブラリ:<[[21_LibrarySelection]]>参照
+
+### 技術解説・設計ガイド
+- ML/DL: [[25_機械学習]]  |
+- WSGI Server: [[22_WSGI_ASGI]] |
+- RestAPIガイド：[[25_RestAPI_Rule]] 
+
 ### 優良な参考サイト
 - 英:[w3schools](https://www.w3schools.com/python/default.asp)
  : 実行環境付きのチュートリアル
@@ -24,15 +35,3 @@
 - [とほほのWWW入門](http://tohoho-web.com/www.htm) 
  | [Python](http://tohoho-web.com/python/index.html)
 
-## 利用方法/Tips
-- 利用方法:[[20_PythonTips]] | [[20_PythonCoding]] 
-- 開発環境: [[20_PyCharm]] | [[20_Python環境構築]] 
-- パッケージ管理・仮想環境：[[20_pip]] | [[20_venv]] | [[20_poetry]] | New:[Rye](https://rye-up.com/)
-
-## ライブラリ（個人推奨)
-- <[[21_LibrarySelection]]>参照
-
-## 技術解説・設計ガイド
-- ML/DL: [[25_機械学習]]  |
-- WSGI Server: [[22_WSGI_ASGI]] |
-- RestAPIガイド：[[25_RestAPI_Rule]] |
