@@ -3,19 +3,20 @@
 - github_vinta:[awesome-python](https://github.com/vinta/awesome-python)
 : ライブラリ選定において参照すべき情報
 
-#### ロギング　結論:loguru優先
-- [loguru公式](https://pypi.org/project/loguru/)
-:ログファイル保存やカラー表示も簡単で使いやすい。FastAPI/Flaskとの組み合わせも簡単
+### ロギング　結論:loguru優先
+- [loguru公式](https://pypi.org/project/loguru/):ログファイル保存やカラー表示も簡単で使いやすい。FastAPI/Flaskとの組み合わせも簡単
 
 #### DB ORM Crud　結論：sqlalchemy優先
 - [[21_sqlalchemy]]: 情報量が多く機能も豊富。トラブル対応事例も豊富。実装には多少の習熟が必要だがDB依存を最低限にしたORM実装も可能
+
+##### 代替候補
 - peewee(英)：[Top](http://docs.peewee-orm.com/) 
 | [API_Doc](http://docs.peewee-orm.com/en/latest/peewee/api.html)
 | [Fields](http://docs.peewee-orm.com/en/latest/peewee/api.html#fields-api)
 | [Field types table](http://docs.peewee-orm.com/en/latest/peewee/models.html#field-types-table)
 : シンプルで扱いやすいが、sqlalchemyより参考文献が少ない
 
-- 参考＆代替候補： [Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)　: 各種ORMライブラリ情報を掲載
+- [Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)　: 各種ORMライブラリ情報を掲載
 
 #### Web APIサーバ　結論：API Serverを作るケースは、FastAPI優先
 - [[22_FastAPI]]
