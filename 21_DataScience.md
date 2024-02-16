@@ -1,11 +1,11 @@
 ## SciPy
-- 公式(英文）:[[SciPy.org]](https://www.scipy.org/)
+- 公式:[[SciPy.org]](https://www.scipy.org/)
 
 ## NumPy
-- 公式(英文）:[[NumPy]](http://www.numpy.org/)
+- 公式:[[NumPy]](http://www.numpy.org/)
 
 ## SymPy：Pythonで記号計算を行うためのライブラリ
-- 公式(英文）:[[SymPy]](https://docs.sympy.org/)
+- 公式:[[SymPy]](https://docs.sympy.org/)
 
 ## 参考文献
 
