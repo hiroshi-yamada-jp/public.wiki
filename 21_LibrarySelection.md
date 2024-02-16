@@ -56,6 +56,10 @@
 - [[Polars]](https://docs.pola.rs/)
 : RUST製の高速ライブラリ。少し試した感じではPanadasより複雑なデータ選択・抽出や項目間の演算が書きやすい印象
 
+##### 参考・代替候補
+- Qiita:[超高速…だけじゃない！Pandasに代えてPolarsを使いたい理由](https://qiita.com/_jinta/items/fac13f09e8e8a5769b79)
+- Zenn:[Pandas → Polars 早見表](https://zenn.dev/bee2/articles/e8623a603752ff)
+
 #### データサイエンス：[[21_DataScience]] 参照
 
 #### グラブ: 結論未定:　[[21_Graph]] 参照
