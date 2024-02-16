@@ -1,8 +1,8 @@
 ## グラフ
-### Matplotlib：グラフ表示用ライブラリ
+### Matplotlib：各種グラフ表示ライブラリ
 - 公式: [Matplotlib](https://matplotlib.org/)
 
-### seaborn：グラフ表示用ライブラリ
+### seaborn：各種グラフ表示ライブラリ
 - 公式: [seaborn](https://pypi.python.org/pypi/seaborn)
 
 ### Mayabi：3次元科学データの可視化とプロット用ライブラリ
