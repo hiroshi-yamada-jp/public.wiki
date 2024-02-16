@@ -123,4 +123,4 @@
 - 公式:[[python-jsonschema]](https://python-jsonschema.readthedocs.io/en/)
 - 参考
   - [JSON Schemaのすゝめ](https://qiita.com/g0e/items/9a4f886897fd46f107a8)
-  - JSONスキーマ定義方法:[JSON Schema](https://azisava.sakura.ne.jp/programming/0015.html)
+  - [JSON Schema](https://azisava.sakura.ne.jp/programming/0015.html):JSONスキーマ定義方法
