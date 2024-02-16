@@ -47,6 +47,27 @@
 - 英:[HTTPX vs Requests vs AIOHTTP](https://oxylabs.io/blog/httpx-vs-requests-vs-aiohttp)
 - Qiita:[PythonのHTTPクライアントライブラリ調査](https://qiita.com/fukasawah/items/af8b574e727242fd00b4)
 
+#### ネットワークグラフ: 結論:現時点では下記がよさそう
+- [[networkx]](https://networkx.org/) 
+- [[pyvis]](https://pyvis.readthedocs.io/) |
+
+#### データ分析・集計: 結論: Pnadas or Polars ※ 今後はPolars優先でよいかも
+- [[21_Pandas]] 
+- [[Polars]](https://docs.pola.rs/)
+: RUST製の高速ライブラリ。少し試した感じではPanadasより複雑なデータ選択・抽出や項目間の演算が書きやすい印象
+
+#### データサイエンス：[[21_DataScience]] 参照
+
+#### グラブ: 結論未定:　[[21_Graph]] 参照
+
+#### 機械学習/DeepLean：2022年時点では以下のどれか
+- [[21_Scikitlearn]]
+- [[pytorch]](https://pytorch.org/) 
+- [[keras]](https://keras.io/) |  [[tensorflow]](https://www.tensorflow.org/)
+
+#### AutoML：[[21_AutoML]]参照
+
+
 #### Desktop GUI: 未定: 色々あるがどれも決め手にかける。
 - [[PySimpleGUI]](https://www.pysimplegui.org/en/latest/)
 : Webサーバを使わないデスクトップGUIを作る場合、比較的簡単で扱いやすい
@@ -93,27 +114,6 @@
 - 参考
   - Qiita:[オプション解析モジュール typer を使いこなそう](https://qiita.com/iisaka51/items/18bde4dada0827fbe81e)
   - Qiita:[Pythonコマンドライン解析ライブラリの比較(argparse, click, fire)](https://qiita.com/ikura1/items/e94d82692a7a101fde53)
-
-#### ネットワークグラフ: 結論:現時点では下記がよさそう
-- [[networkx]](https://networkx.org/) 
-- [[pyvis]](https://pyvis.readthedocs.io/) |
-
-
-#### データ分析・集計: 結論: Pnadas or Polars ※ 今後はPolars優先でよいかも
-- [[21_Pandas]] 
-- [[Polars]](https://docs.pola.rs/)
-: RUST製の高速ライブラリ。少し試した感じではPanadasより複雑なデータ選択・抽出や項目間の演算が書きやすい印象
-
-#### データサイエンス：[[21_DataScience]] 参照
-
-#### グラブ: 結論未定:　[[21_Graph]] 参照
-
-#### 機械学習/DeepLean：2022年時点では以下のどれか
-- [[21_Scikitlearn]]
-- [[pytorch]](https://pytorch.org/) 
-- [[keras]](https://keras.io/) |  [[tensorflow]](https://www.tensorflow.org/)
-
-#### AutoML：[[21_AutoML]]参照
 
 ### その他便利ライブラリ
 
