@@ -35,9 +35,9 @@
 - [[requests]](https://requests.readthedocs.io/en/latest/)
 | [Exception一覧](https://requests.readthedocs.io/en/master/_modules/requests/exceptions/)
 | [日本語版](https://requests-docs-ja.readthedocs.io/en/latest/)
-: 参考文献が多く事例も豊富。HTTP 1.1の同期通信の場合、これを利用
+: 参考文献が多く事例も豊富。HTTP 1.1の同期通信の場合、優先利用
 
-- [[httpx]](https://www.python-httpx.org/): HTTP2.0/非同期通信をサポートしているライブラリ
+- [[httpx]](https://www.python-httpx.org/): HTTP2.0/非同期&同期通信をサポート。非同期通信を扱う場合、利用候補
 - [[urllib3]](https://urllib3.readthedocs.io/en/stable/)
 
 - 参考
