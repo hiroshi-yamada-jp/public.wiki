@@ -12,7 +12,7 @@
 ## 利用方法/Tips
 - 利用方法:[[20_PythonTips]] | [[20_PythonCoding]] 
 - 開発環境: [[20_PyCharm]] | [[20_Python環境構築]] 
-- パッケージ管理・仮想環境：[[20_pip]] | [[20_venv]] | [[20_poetry]] | New:[Rye](https://rye-up.com/)
+- パッケージ管理・仮想環境：[[20_pip]] | [[20_venv]] | [[20_poetry]] | [[Rye公式]](https://rye-up.com/)
 - 推奨ライブラリ: [[21_LibrarySelection]]
 
 ### 技術解説・設計ガイド
