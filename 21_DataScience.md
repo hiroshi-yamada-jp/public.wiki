@@ -1,7 +1,16 @@
-## SciPy/NumPy/SymPy
-- 公式:[[SciPy.org]](https://www.scipy.org/)
-- 公式:[[NumPy]](http://www.numpy.org/)
-- 公式:[[SymPy]](https://docs.sympy.org/)：Pythonで記号計算を行うためのライブラリ
+## 科学計算・データ分析
+- [[21_Pandas]] :
+- 公式: [[Polars]](https://docs.pola.rs/)
+: Pandas類似のRUST製高速ライブラリ。試した感じではPandasより複雑なデータ選択・抽出や項目間の演算が統一的ルールで書け扱いやすい印象
+
+### 参考
+- Qiita:[超高速…だけじゃない！Pandasに代えてPolarsを使いたい理由](https://qiita.com/_jinta/items/fac13f09e8e8a5769b79)
+- Zenn:[Pandas → Polars 早見表](https://zenn.dev/bee2/articles/e8623a603752ff)
+
+## 科学計算・データサイエンス
+- 公式:[[NumPy]](http://www.numpy.org/)：多次元配列の科学計算やベクトル演算を行うライブラリ
+- 公式:[[SciPy.org]](https://www.scipy.org/):Numpyを基盤とした高水準の科学技術計算ライブラリ
+- 公式:[[SymPy]](https://docs.sympy.org/)：記号計算を行うライブラリ(方程式などが扱える)
 
 ### 参考文献
 
