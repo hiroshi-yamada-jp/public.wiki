@@ -1,13 +1,9 @@
-## SciPy
+## SciPy/NumPy/SymPy
 - 公式:[[SciPy.org]](https://www.scipy.org/)
-
-## NumPy
 - 公式:[[NumPy]](http://www.numpy.org/)
+- 公式:[[SymPy]](https://docs.sympy.org/)：Pythonで記号計算を行うためのライブラリ
 
-## SymPy：Pythonで記号計算を行うためのライブラリ
-- 公式:[[SymPy]](https://docs.sympy.org/)
-
-## 参考文献
+### 参考文献
 
 #### Scipy Lecture Notes:[[Top]](http://www.turbare.net/transl/scipy-lecture-notes/): 
 - [[1.3. NumPy: 数値データの作成と処理]](http://www.turbare.net/transl/scipy-lecture-notes/intro/numpy/index.html)
