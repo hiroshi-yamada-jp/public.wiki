@@ -5,7 +5,7 @@
 - 総合Index:[[10_JavaScript]] 
 
 ## 20番台：Python
-- 総合Index: [[20_Python]] | [[20_PyCharm]] | [[20_Python環境構築]]
+- 総合Index: [[20_Python]] | [[20_PyCharm]] | [[20_Python環境構築]]　| [[21_PythonLibrarySelection]]
 
 ## 40番台：Other Language
 - 候補 : [[40_Rust]] |  [[40_Go]] | [[40_SQL]] |
