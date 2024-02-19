@@ -47,16 +47,7 @@
 - 英:[HTTPX vs Requests vs AIOHTTP](https://oxylabs.io/blog/httpx-vs-requests-vs-aiohttp)
 - Qiita:[PythonのHTTPクライアントライブラリ調査](https://qiita.com/fukasawah/items/af8b574e727242fd00b4)
 
-#### データ分析・集計: 結論: Pnadas or Polars ※ 今後はPolars優先でよいかも
-- [[21_Pandas]] 
-- [[Polars]](https://docs.pola.rs/)
-: RUST製の高速ライブラリ。試した感じではPanadasより複雑なデータ選択・抽出や項目間の演算が統一的ルールで書け扱いやすい印象
-
-##### 参考・代替候補
-- Qiita:[超高速…だけじゃない！Pandasに代えてPolarsを使いたい理由](https://qiita.com/_jinta/items/fac13f09e8e8a5769b79)
-- Zenn:[Pandas → Polars 早見表](https://zenn.dev/bee2/articles/e8623a603752ff)
-
-#### データサイエンス：[[21_DataScience]] 参照
+#### データサイエンス・科学計算(Panadas/polars/Numpy/Scipy等)：[[21_DataScience]] 参照
 
 #### グラフ/ネットワーク図: [[21_Graph]] 参照
 
