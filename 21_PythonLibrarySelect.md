@@ -55,8 +55,7 @@
 - [[21_Scikitlearn]]
 - [[pytorch]](https://pytorch.org/) 
 - [[keras]](https://keras.io/) |  [[tensorflow]](https://www.tensorflow.org/)
-
-#### AutoML：[[21_AutoML]]参照
+- AutoML：[[21_AutoML]]参照
 
 #### Desktop GUI: 未定: 色々あるがどれも決め手にかける。
 - [[PySimpleGUI]](https://www.pysimplegui.org/en/latest/)
