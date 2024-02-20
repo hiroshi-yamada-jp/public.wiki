@@ -34,7 +34,7 @@
 - [[21_Pandas]]
 : Excelデータの統計処理や集計、集計結果のエクセルファイル/CSVファイルへの一括書き込みが簡単
 
-#### HTTP通信　結論：HTTP1.xの同期通信はrequests優先。非同期通信を使う場合はhttpxが候補
+#### HTTP通信　結論：requests優先。非同期通信やHTTP2.0を使う場合、httpxが候補
 - [[requests]](https://requests.readthedocs.io/en/latest/)
 | [Exception一覧](https://requests.readthedocs.io/en/master/_modules/requests/exceptions/)
 | [日本語版](https://requests-docs-ja.readthedocs.io/en/latest/)
