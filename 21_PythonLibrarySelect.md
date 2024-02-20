@@ -47,9 +47,9 @@
 - 英:[HTTPX vs Requests vs AIOHTTP](https://oxylabs.io/blog/httpx-vs-requests-vs-aiohttp)
 - Qiita:[PythonのHTTPクライアントライブラリ調査](https://qiita.com/fukasawah/items/af8b574e727242fd00b4)
 
-#### データサイエンス・科学計算(Panadas/polars/Numpy/Scipy等)：[[21_DataScience]] 参照
-
-#### グラフ/ネットワーク図: [[21_Graph]] 参照
+#### データサイエンス・科学計算・グラフ化
+- 科学計算・データ分析(Panadas/polars/Numpy/Scipy等)：[[21_DataScience]] 参照
+- グラフ/ネットワーク図: [[21_Graph]] 参照
 
 #### 機械学習/DeepLean：2022年時点では以下のどれか
 - [[21_Scikitlearn]]
