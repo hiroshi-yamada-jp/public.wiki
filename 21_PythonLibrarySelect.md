@@ -59,7 +59,7 @@
 
 #### Desktop GUI: 未定: 色々あるがどれも決め手にかける。
 - [[PySimpleGUI]](https://www.pysimplegui.org/en/latest/)
-: Webサーバを使わないデスクトップGUIを作る場合、簡単で扱いやすい
+: Webサーバを使わないデスクトップGUIを作る場合、簡単で扱いやすい: PRO版に移行されたため、今後は使わない
 
 #### Web UI: 結論:当面はGradio or Streamlit優先。左記で要件を満たせない場合は、JSを使ったほうが良いかも
 - [[21_Gradio]]
