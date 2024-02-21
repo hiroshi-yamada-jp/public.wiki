@@ -29,15 +29,15 @@
 :　All-in-one FWでFORM/セキュリティ等も充実、本格利用は未経験のため詳細評価ペンディング
 
 #### Excel操作　結論：決め手はないが、openpyxl/pandas優先
-- [openpyxl公式](https://openpyxl.readthedocs.io/en/stable/)
+- [[openpyxl]](https://openpyxl.readthedocs.io/en/stable/)
 : Excelテンプレートへのセル単位のデータ読み込み、書き込み他に便利
 - [[21_Pandas]]
 : Excelデータの統計処理や集計、集計結果のエクセルファイル/CSVファイルへの一括書き込みが簡単
 
 #### HTTP通信　結論：requests優先。非同期通信やHTTP2.0を使う場合、httpxが候補
 - [[requests]](https://requests.readthedocs.io/en/latest/)
-| [Exception一覧](https://requests.readthedocs.io/en/master/_modules/requests/exceptions/)
-| [日本語版](https://requests-docs-ja.readthedocs.io/en/latest/)
+| [[Exception一覧]](https://requests.readthedocs.io/en/master/_modules/requests/exceptions/)
+| [[日本語版]](https://requests-docs-ja.readthedocs.io/en/latest/)
 : 事例も豊富で参考文献が多く扱いやすい。非同期通信は非サポート
 
 - [[httpx]](https://www.python-httpx.org/): HTTP2.0/非同期&同期通信をサポート
@@ -58,8 +58,8 @@
 - AutoML：[[21_AutoML]]参照
 
 #### Desktop GUI: 未定: 色々あるがどれも決め手にかける。
-- [[PySimpleGUI]](https://www.pysimplegui.org/en/latest/)
-: デスクトップGUIを作る場合、簡単で扱いやすかったが、 PRO版でライセンス制約が表示されるため、今後は使わない
+- [[PySimpleGUI]](https://www.pysimplegui.org/)
+: 以前は簡単で扱いやすかったが、 ライセンス制約が変更されたため、利用には注意が必要
 
 #### Web UI: 結論:当面はGradio or Streamlit優先。左記で要件を満たせない場合は、JSを使ったほうが良いかも
 - [[21_Gradio]]
@@ -79,7 +79,7 @@
   - 特筆ポイント：JSON/Panadas DFをそのままの形で扱え、表示可能。サイドバーを簡単に作れる。
 
 ##### その他候補
-- [[NiceGUI公式]](https://nicegui.io/documentation)
+- [[NiceGUI]](https://nicegui.io/documentation)
 : 公式文書の実装例は充実し、機能も豊富。個人的には直感的実装がしずらく、応用的利用を実装したい場合、都度調査が必要
   - 学習のしやすさ：公式文書の実装例は豊富。利用方法は、上記ライブラリに比べると直感的実装がしずらい（特に実行結果の表示制御)
   - UI見栄え: 標準の見栄えはそれなりだが好みではない。レイアウト自由度は高いが、レイアウト調整のための使い方を調べるのが面倒
