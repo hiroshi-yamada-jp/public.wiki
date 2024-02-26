@@ -48,9 +48,7 @@ python -m venv -h
 # 各種パッケージのインストール確認
 sudo apt update
 # 必要なpython環境(pip/venv等)をインストールしておく
-sudo apt install -y python3-dev  # ubuntu22.xの場合
-# python-is-python3: python3をpythonとして扱う
-sudo apt install -y python-is-python3
+sudo apt install -y python3-dev python-is-python3 #  python-is-python3: python3をpythonとして扱う
 # 動作確認
 python -V　| python3 -V
 pip -V | pip3 -V
