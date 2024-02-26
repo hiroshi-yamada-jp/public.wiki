@@ -82,11 +82,18 @@ sudo apt install [xxx]
 # アップグレード可能な全パッケージの一括更新
 sudo apt update && sudo apt upgrade -y
 # 他パッケージ削除で不要となったパッケージを削除
-sudo apt autoremove
+sudo apt autoremove   # パッケージの更新に伴い必要なくなったパッケージを削除
+sudo apt autoclean    # キャッシュされているが、インストールされていないdebファイル削除
 
 4. パッケージの削除
 sudo apt remove パッケージ名
 sudo apt purge パッケージ名         # パッケージの完全削除
+
+5. システムのアップグレード
+sudo apt update && sudo apt upgrade -y　&& sudo apt full-upgrade　# アップグレード可能な全パッケージの一括更新
+sudo apt autoremove   # パッケージの更新に伴い必要なくなったパッケージを削除
+sudo apt autoclean    # キャッシュされているが、インストールされていないdebファイル削除
+
 ```
 
 ### ユーザ管理
