@@ -34,7 +34,7 @@ $ sudo timedatectl set-timezone Asia/Tokyo
 sudo apt update
 # 必要なpython環境(pip/venv/python-is-python3: python3をpythonとして扱う等)をインストール
 sudo apt install -y python3-pip python3-venv python3-dev  python-is-python3
-# buildに必要な環境のインストール(※　必要な場合に実施)
+# buildに必要な環境のインストール ※ 必要な場合に実施
 sudo apt install build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev tk-dev libffi-dev liblzma-dev libgdbm-dev libdb-dev
 # 動作確認
 python -V　| python3 -V
