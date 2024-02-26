@@ -33,10 +33,8 @@ $ sudo timedatectl set-timezone Asia/Tokyo
 ```bash
 # 各種パッケージのインストール確認
 sudo apt update
-# 必要なpython環境(pip/venv等)をインストールしておく
-sudo apt install -y python3-pip python3-venv python3-dev  # ubuntu20.xの場合
-# python-is-python3: python3をpythonとして扱う
-sudo apt install -y python-is-python3
+# 必要なpython環境(pip/venv等)をインストールしておく python-is-python3: python3をpythonとして扱う
+sudo apt install -y python3-pip python3-venv python3-dev  python-is-python3
 # buildに必要な環境のインストール
 sudo apt install build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev tk-dev libffi-dev liblzma-dev libgdbm-dev libdb-dev
 # 動作確認
