@@ -28,16 +28,31 @@ $ sudo timedatectl set-timezone Asia/Tokyo
 ```
 
 ### Step2. Python環境の構築
+
+#### ubuntu20.xの例
 ```bash
 # 各種パッケージのインストール確認
 sudo apt update
 # 必要なpython環境(pip/venv等)をインストールしておく
 sudo apt install -y python3-pip python3-venv python3-dev  # ubuntu20.xの場合
-sudo apt install -y python3-dev  # ubuntu22.xの場合
 # python-is-python3: python3をpythonとして扱う
 sudo apt install -y python-is-python3
 # buildに必要な環境のインストール
 sudo apt install build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev tk-dev libffi-dev liblzma-dev libgdbm-dev libdb-dev
+# 動作確認
+python -V　| python3 -V
+pip -V | pip3 -V
+python -m venv -h
+```
+
+#### ubuntu22.xの例
+```bash
+# 各種パッケージのインストール確認
+sudo apt update
+# 必要なpython環境(pip/venv等)をインストールしておく
+sudo apt install -y python3-dev  # ubuntu22.xの場合
+# python-is-python3: python3をpythonとして扱う
+sudo apt install -y python-is-python3
 # 動作確認
 python -V　| python3 -V
 pip -V | pip3 -V
