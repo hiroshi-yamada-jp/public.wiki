@@ -32,7 +32,8 @@ $ sudo timedatectl set-timezone Asia/Tokyo
 # 各種パッケージのインストール確認
 sudo apt update
 # 必要なpython環境(pip/venv等)をインストールしておく
-sudo apt install -y python3-pip python3-venv python3-dev
+sudo apt install -y python3-pip python3-venv python3-dev  # ubuntu20.xの場合
+sudo apt install -y python3-dev  # ubuntu22.xの場合
 # python-is-python3: python3をpythonとして扱う
 sudo apt install -y python-is-python3
 # buildに必要な環境のインストール
