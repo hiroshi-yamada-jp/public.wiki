@@ -29,7 +29,6 @@ $ sudo timedatectl set-timezone Asia/Tokyo
 
 ### Step2. Python環境の構築
 
-#### ubuntu20.xの例
 ```bash
 # 各種パッケージのインストール確認
 sudo apt update
@@ -43,17 +42,6 @@ pip -V | pip3 -V
 python -m venv -h
 ```
 
-#### ubuntu22.xの例
-```bash
-# 各種パッケージのインストール確認
-sudo apt update
-# 必要なpython環境(pip/venv等)をインストールしておく
-sudo apt install -y python3-dev python-is-python3 #  python-is-python3: python3をpythonとして扱う
-# 動作確認
-python -V　| python3 -V
-pip -V | pip3 -V
-python -m venv -h
-```
 
 ### Step3. 別バージョンのPythonインストール ※　必要な場合のみ実施
 #### 方法1: sudo apt install xxxでインストール 
