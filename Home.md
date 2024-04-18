@@ -8,13 +8,13 @@
 - 総合Index: [[20_Python]] | [[20_PyCharm]] | [[20_Python環境構築]]　| [[21_PythonLibrarySelect]]
 
 ## 40番台：Other Language
-- 候補 : [[40_Rust]] |  [[40_Go]] | [[40_SQL]] |
+- 候補 : [[40_Rust]] |  [[40_SQL]] |
 
 ## 50番台：インフラ系(OS/仮想環境/DB/WebServer)
 - Windows： [[50_WinCLI]] | [[50_WinTool]] 
 - Linux(Unix)/WSL： [[50_LinuxCLI]] |[[50_ShellScript]] | [[50_WSL2]] | [[50_WSL2_Setup]]
 - Docker：[[52_Docker]] | [[52_DockerSetup]]  |
-- Cloud/仮想環境：[[53_AWS]] | [[53_Azure]] | [[53_GCP]] 
+- Cloud/仮想環境：[[53_AWS]] | [[53_Azure]] 
 - WebServer: [[57_nginx]] |
 - DB： [[59_MySQL]] | [[59_PostgreSQL]] | [[59_Redis]] | [[59_MongoDB]] 
 
@@ -24,7 +24,7 @@
 
 
 ## 70番台：一般ツール
-- コミュニケーション: [[70_Teams]] | [[70_Slack]] | [[70_Zoom]] 
+- コミュニケーション: [[70_Teams]] | [[70_Slack]] 
 - タスク管理: [[71_Trello]] | [[71_Jira]] | [[71_Redmine]]
 - 文書リポジトリ: [[67_Confluence]] | [[72_SharePoint]]
 
