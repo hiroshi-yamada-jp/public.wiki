@@ -1,11 +1,11 @@
 ## 0番台：各種総合情報
 - 英:[w3schools](https://www.w3schools.com/) : JavaScript/SQL/Python/BOOTSTRAP...等の実行環境付きのTutrial
 
-## 10番台：JavaScript/TypeScript/HTML/CSS/
-- 総合Index:[[10_JavaScript]] 
-
 ## 20番台：Python
 - 総合Index: [[20_Python]] | [[20_PyCharm]] | [[20_Python環境構築]]　| [[21_PythonLibrarySelect]]
+
+## 30番台：JavaScript/TypeScript/HTML/CSS/
+- 総合Index:[[30_JavaScript]] 
 
 ## 40番台：Other Language
 - 候補 : [[40_Rust]] |  [[40_SQL]] |
@@ -31,9 +31,9 @@
 ## 番号メモ
 | 番号 | 分類 | 備考 | 
 |:---|:---|:---|
-| 10番台| JavaScript ||
+| 10番台| - |Reserved|
 | 20番台| Python ||
-| 30番台| - |Reserved|
+| 30番台| JavaScript ||
 | 40番台| Other Program Language||
 | 50番台| インフラ系(OS/仮想環境/DB/WebServer) ||
 | 60番台| 開発ツール ||
