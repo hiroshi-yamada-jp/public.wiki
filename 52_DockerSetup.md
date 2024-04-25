@@ -31,7 +31,6 @@ Step3. ターミナルから以下のコマンドを実行し、動作確認
 
 ```
 Step1. docker & docker-composeのインストール
-$ sudo apt update
 $ sudo apt update && sudo apt upgrade -y
 # Ubuntu標準リポジトリを用いてDockerをインストール
 $ sudo apt install -y docker docker-compose
