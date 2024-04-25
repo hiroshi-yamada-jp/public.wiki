@@ -18,7 +18,12 @@ Step3. ターミナルから以下のコマンドを実行し、動作確認
 > docker run hello-world # コンテナアクセスの確認
 ```
 
-## Linux: docker公式版インストール
+## WSL(Ubuntu)にdockerインストール(2024年度版)
+下記資料を参照
+- Zenn:[WSL(Ubuntu)にDocker環境を構築する](https://zenn.dev/thyt_lab/articles/fee07c278fcaa8)
+
+
+## Linux: dockerインストール
 下記資料を参照
 - 公式：[Docker Engine インストール（Ubuntu 向け）](https://matsuand.github.io/docs.docker.jp.onthefly/engine/install/ubuntu/)
 - [Ubuntu 20.04へのDockerのインストールおよび使用方法](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04-ja)
