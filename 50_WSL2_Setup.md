@@ -72,6 +72,9 @@ sudo apt autoremove -y
 ## WSL UbuntuにPyhon環境構築
 - [[20_Python環境構築]]参照
 
+## WSLにdocker環境構築
+- TBD
+
 ## WSLに各種DBセットアップ
 - 各DB項目を参照
 
