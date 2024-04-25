@@ -18,7 +18,7 @@ Step3. ターミナルから以下のコマンドを実行し、動作確認
 > docker run hello-world # コンテナアクセスの確認
 ```
 
-## WSL(Ubuntu)にdockerインストール(2024年度版)
+## WSL(Ubuntu): dockerインストール(2024年度版)
 下記資料を参照
 - Zenn:[WSL(Ubuntu)にDocker環境を構築する](https://zenn.dev/thyt_lab/articles/fee07c278fcaa8)
 
@@ -28,20 +28,3 @@ Step3. ターミナルから以下のコマンドを実行し、動作確認
 - 公式：[Docker Engine インストール（Ubuntu 向け）](https://matsuand.github.io/docs.docker.jp.onthefly/engine/install/ubuntu/)
 - [Ubuntu 20.04へのDockerのインストールおよび使用方法](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04-ja)
 - [Ubuntu 20.04 LTS に Docker をインストールする](https://www.softek.co.jp/SID/support/sidfmvm/guide/install-docker-ubuntu2004.html)
-
-
-## Linux: docker & docker-compose ubuntu repositoryからインストール
-- トライフィールズ:[Ubuntu 20.04にDockerをインストールする手順](https://www.trifields.jp/how-to-install-docker-on-ubuntu-2004-4436)
-: snap/sudo apt/公式サイトの3種類のインストール方法の記載
-
-```
-Step1. docker & docker-composeのインストール
-$ sudo apt update && sudo apt upgrade -y
-# Ubuntu標準リポジトリを用いてDockerをインストール
-$ sudo apt install -y docker docker-compose
-Step2. インストール結果の確認
-$ docker version
-$ docker-compose version
-$ docker run hello-world
-```
-
