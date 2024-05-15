@@ -12,7 +12,6 @@
 docker version          # バージョン情報の表示
 docker system info      # Docker 実行環境の表示
 docker system df        # 各Dockerイメージのディスク利用状況の表示
-docker info             # Docker インストールに関するシステム情報を表示
 ```
 
 ### イメージ管理系
