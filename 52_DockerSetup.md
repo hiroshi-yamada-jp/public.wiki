@@ -21,12 +21,14 @@ Step3. ターミナルから以下のコマンドを実行し、動作確認
 > docker run hello-world # コンテナアクセスの確認
 ```
 
-## WSL(Ubuntu): dockerインストール(2024年度版)
+## Linux
+### WSL(Ubuntu)
 下記資料を参照
-- Zenn:[WSL(Ubuntu)にDocker環境を構築する](https://zenn.dev/thyt_lab/articles/fee07c278fcaa8)
+- 公式：[Docker Engine インストール（Ubuntu 向け）](https://matsuand.github.io/docs.docker.jp.onthefly/engine/install/ubuntu/)
+- 参考:Zenn:[WSL(Ubuntu)にDocker環境を構築する](https://zenn.dev/thyt_lab/articles/fee07c278fcaa8)
 
 
-## Linux: dockerインストール
+### Ubuntu
 下記資料を参照
 - 公式：[Docker Engine インストール（Ubuntu 向け）](https://matsuand.github.io/docs.docker.jp.onthefly/engine/install/ubuntu/)
 - Zenn:[Ubuntu22.04にDockerをインストール](https://zenn.dev/rg687076/articles/ac8c4f7e592e57)
