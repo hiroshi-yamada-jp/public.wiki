@@ -2,32 +2,27 @@
 - [WSL2上のUbuntuで最初にする作業まとめ](https://qiita.com/nab/items/18b5b6092ae0fc31a457)
 
 
-## Ubuntu Setup ※公式資料#3を参照
-1. Ubuntuを起動　※　初回の場合は、ユーザとパスワードを設定
-2. windowsからWSLをアクセス可能にする: エクスプローラで`\\wsl$`を入力
-3. proxy設定: 下記Tips参照　※　必要に応じて実施
-4. パッケージの追加・更新
+## Ubuntu Setup
+1. ubuntu起動
+2. proxy設定: Tips参照　※　必要に応じて実施
+3. パッケージ更新
 ```bash
 sudo apt update && sudo apt upgrade -y
 sudo apt autoremove -y
 ```
 
-## WSL UbuntuにPyhon環境構築
+4. Pyhon環境構築
 - [[20_Python環境構築]]参照
 
-## WSLにdocker環境構築
+5. docker環境構築
 - TBD
 
-## WSLに各種DBセットアップ
+6. 各種DB環境構築
 - 各DB項目を参照
 
 ## Tips
 
-### Q. コンソールでの文字化けの解消
-- Ans: ターミナルのフォントに日本語フォントを設定する(MSゴシックなど)
-
-
-### Q. Proxy環境の設定
+### Q. Linux(Ubuntu)のProxy環境の初期設定方法は ?
 - Ans. 下記ファイルにProxy環境を設定する
 
 #### /etc/apt/apt.conf
@@ -67,14 +62,12 @@ https_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 ftp_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 ```
 
-### Q. 上記手順でインストールエラーが起きた場合
--Ans: [以前のバージョンのWSLの手動インストール手順](https://docs.microsoft.com/ja-jp/windows/wsl/install-manual)の手順4を参照。
-Linuxカーネル更新プログラムパッケージをダウンロードして実行する
+
 
 ### Q. Ubuntu20.04 LTSをUbuntu 22.04 LTSにOS更新する場合
 -Ans:[【WSL2】Ubuntu 20.04.4 LTSを22.04 LTS へアップグレードした](https://zenn.dev/ryuu/articles/upgrade-ubuntu2204-wsl)参照
 
-#### 要点:下記操作の実行で成功
+#### 要点:下記操作で成功
 
 ```bash
 # 事前準備
