@@ -6,8 +6,9 @@
   - [Docker Compose](https://docs.docker.jp/compose/toc.html)
 
 
-## Windows 10 : Docker Desktop インストール
-- [Windows に Docker Desktop をインストール](https://docs.docker.jp/desktop/windows/install.html)
+## Windows
+### Docker Desktop インストール
+- 参考:[Windows に Docker Desktop をインストール](https://docs.docker.jp/desktop/windows/install.html)
 
 ```
 Step1. Docker Desktop Installerを公式サイトからダウンロードして実行
