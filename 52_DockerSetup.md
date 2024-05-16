@@ -19,14 +19,16 @@ Step2. Proxy環境の場合、Docker Desktopを起動してproxyサーバの設�
 Step3. ターミナルから以下のコマンドを実行し、動作確認
 > docker -v   # バージョンの確認
 > docker run hello-world # コンテナアクセスの確認
+```
+## Linux Ubuntu
 参考
 - 公式：[Docker Engine インストール（Ubuntu 向け）](https://matsuand.github.io/docs.docker.jp.onthefly/engine/install/ubuntu/)
 | [Docker Engine インストール（Ubuntu 向け）](https://matsuand.github.io/docs.docker.jp.onthefly/engine/install/ubuntu/)
+
 ### WSL(Ubuntu 22.04/20.04)
 下記資料を参照
 - 公式：[Docker Engine インストール（Ubuntu 向け）](https://matsuand.github.io/docs.docker.jp.onthefly/engine/install/ubuntu/)
 - 参考:Zenn:[WSL(Ubuntu)にDocker環境を構築する](https://zenn.dev/thyt_lab/articles/fee07c278fcaa8)
-
 
 ### Ubuntu(22.04)
 下記資料を参照
