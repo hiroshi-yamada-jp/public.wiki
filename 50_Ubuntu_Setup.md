@@ -9,7 +9,7 @@ sudo apt update && sudo apt upgrade -y
 sudo apt autoremove -y
 ```
 
-4.各種パッケージのInstall
+4.各種パッケージのインストール
 
 > 4-1: Pyhon環境構築: [[20_Python環境構築]]参照
 
