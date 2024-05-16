@@ -12,8 +12,8 @@
 
 ## 50番台：インフラ系(OS/仮想環境/DB/WebServer)
 - Windows： [[50_WinCLI]] | [[50_WinTool]] 
-- Linux(Unix)/WSL： [[50_LinuxCLI]] |[[50_ShellScript]] | [[50_WSL2]] | [[50_WSL2_Setup]]
-- Docker：[[52_Docker]] | [[52_DockerSetup]]  |
+- Linux(Unix)/WSL： [[50_LinuxCLI]] |[[50_ShellScript]] | [[50_WSL2]] | [[50_WSL2_Setup]] | [[50_UbuntuSetup]]
+- Docker：[[52_Docker]] | [[52_DockerSetup]]  | 
 - Cloud/仮想環境：[[53_AWS]] | [[53_Azure]] 
 - WebServer: [[57_nginx]] |
 - DB： [[59_MySQL]] | [[59_PostgreSQL]] | [[59_Redis]] | [[59_MongoDB]] 
