@@ -91,6 +91,7 @@ sudo apt autoremove -y
 ```console
 Acquire::http::proxy "http://<user>:<pwd>@xxx.proxy.com:8080/";
 Acquire::https::proxy "http://<user>:<pwd>@xxx.proxy.com:8080/";
+Acquire::ftp::proxy "http://<user>:<pwd>@xxx.proxy.com:8080/";
 ```
 
 #### ~/.bashrc or .profile
