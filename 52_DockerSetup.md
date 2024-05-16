@@ -23,16 +23,13 @@ Step3. ターミナルから以下のコマンドを実行し、動作確認
 ## Linux Ubuntu
 参考
 - 公式：[Docker Engine インストール（Ubuntu 向け）](https://matsuand.github.io/docs.docker.jp.onthefly/engine/install/ubuntu/)
-| [Docker Engine インストール（Ubuntu 向け）](https://matsuand.github.io/docs.docker.jp.onthefly/engine/install/ubuntu/)
+| [Linux インストール後の作業](https://matsuand.github.io/docs.docker.jp.onthefly/engine/install/linux-postinstall/)
 
 ### WSL(Ubuntu 22.04/20.04)
-下記資料を参照
-- 公式：[Docker Engine インストール（Ubuntu 向け）](https://matsuand.github.io/docs.docker.jp.onthefly/engine/install/ubuntu/)
-- 参考:Zenn:[WSL(Ubuntu)にDocker環境を構築する](https://zenn.dev/thyt_lab/articles/fee07c278fcaa8)
+公式資料を参照
+- 追加参考:Zenn:[WSL(Ubuntu)にDocker環境を構築する](https://zenn.dev/thyt_lab/articles/fee07c278fcaa8)
 
 ### Ubuntu(22.04)
-下記資料を参照
-- 公式：[Docker Engine インストール（Ubuntu 向け）](https://matsuand.github.io/docs.docker.jp.onthefly/engine/install/ubuntu/)
-- Zenn:[Ubuntu22.04にDockerをインストール](https://zenn.dev/rg687076/articles/ac8c4f7e592e57)
-- [Ubuntu 22.04にdockerをインストールする](https://higmasan.com/docker/ubuntu-20-04%E3%81%ABdocker%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%99%E3%82%8B/)
+公式資料を参照
+
 
