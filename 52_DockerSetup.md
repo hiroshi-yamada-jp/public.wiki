@@ -1,7 +1,7 @@
 - 公式(英): [Docker Desktop for Windowsユーザーマニュアル](https://docs.docker.com/docker-for-windows/)
-- Docker ドキュメント日本語化プロジェクト: [Top](https://docs.docker.jp/)
+- Docker ドキュメント: [Top](https://docs.docker.jp/)
 |　[逆引きガイド](https://docs.docker.jp/guide.html)
-|  [DockerDesktop](https://docs.docker.jp/desktop/toc.html)
+|  [Docker Desktop](https://docs.docker.jp/desktop/toc.html)
 |  [Docker Engine](https://docs.docker.jp/engine/toc.html)
 |  [Docker Compose](https://docs.docker.jp/compose/toc.html)
 
