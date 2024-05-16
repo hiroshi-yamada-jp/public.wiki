@@ -20,16 +20,16 @@ Step3. ターミナルから以下のコマンドを実行し、動作確認
 > docker -v   # バージョンの確認
 > docker run hello-world # コンテナアクセスの確認
 ```
-## Linux Ubuntu
+
+## Linux
 参考
 - 公式：[Docker Engine インストール（Ubuntu 向け）](https://matsuand.github.io/docs.docker.jp.onthefly/engine/install/ubuntu/)
 | [Linux インストール後の作業](https://matsuand.github.io/docs.docker.jp.onthefly/engine/install/linux-postinstall/)
 
-### WSL(Ubuntu 22.04/20.04)
-公式資料を参照
-- 追加参考:Zenn:[WSL(Ubuntu)にDocker環境を構築する](https://zenn.dev/thyt_lab/articles/fee07c278fcaa8)
+#### Ubuntu 22.04/20.04 on WSL
+公式資料参照
 
-### Ubuntu(22.04)
-公式資料を参照
+### Ubuntu 22.04
+公式資料参照
 
 
