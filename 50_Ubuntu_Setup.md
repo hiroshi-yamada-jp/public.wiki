@@ -13,7 +13,7 @@ sudo apt autoremove -y
 
 > 4-1: Pyhon環境構築: [[20_Python環境構築]]参照
 
-> 4-2: docker環境構築: TBD
+> 4-2: docker環境構築: [[52_DockerSetup]]参照
 
 > 4-3: 各種DB環境構築: 各DB項目を参照
 
