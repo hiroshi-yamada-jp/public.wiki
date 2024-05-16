@@ -1,24 +1,18 @@
-## 参考資料
-- [WSL2上のUbuntuで最初にする作業まとめ](https://qiita.com/nab/items/18b5b6092ae0fc31a457)
+## Ubuntu初期設定
+- 参考情報:[WSL2上のUbuntuで最初にする作業まとめ](https://qiita.com/nab/items/18b5b6092ae0fc31a457)
 
-
-## Ubuntu Setup
 1. ubuntu起動
-2. proxy設定: Tips参照　※　必要に応じて実施
+2. proxy設定を必要に応じて実施: 設定方法はTips参照
 3. パッケージ更新
 ```bash
 sudo apt update && sudo apt upgrade -y
 sudo apt autoremove -y
 ```
 
-4. Pyhon環境構築
-- [[20_Python環境構築]]参照
-
-5. docker環境構築
-- TBD
-
-6. 各種DB環境構築
-- 各DB項目を参照
+4.各種パッケージのInstall
+4-1: Pyhon環境構築: [[20_Python環境構築]]参照
+4-2: docker環境構築: TBD
+4-3: 各種DB環境構築: 各DB項目を参照
 
 ## Tips
 
