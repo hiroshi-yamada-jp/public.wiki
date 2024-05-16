@@ -1,9 +1,8 @@
 - 公式(英): [Docker Desktop for Windowsユーザーマニュアル](https://docs.docker.com/docker-for-windows/)
-- Docker ドキュメント: [Top](https://docs.docker.jp/)
-|　[逆引きガイド](https://docs.docker.jp/guide.html)
-|  [Docker Desktop](https://docs.docker.jp/desktop/toc.html)
-|  [Docker Engine](https://docs.docker.jp/engine/toc.html)
-|  [Docker Compose](https://docs.docker.jp/compose/toc.html)
+  -　[逆引きガイド](https://docs.docker.jp/guide.html)
+  -　[Docker Desktop](https://docs.docker.jp/desktop/toc.html)
+  -　[Docker Engine](https://docs.docker.jp/engine/toc.html)
+  -　[Docker Compose](https://docs.docker.jp/compose/toc.html)
 
 
 ## Windows 10 : Docker Desktop インストール
