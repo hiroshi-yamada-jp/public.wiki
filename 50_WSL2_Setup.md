@@ -70,21 +70,3 @@ Add-AppxPackage .\Ubuntu2004.appx
 ### Q. 上記手順でインストールエラーが起きた場合
 -Ans: [以前のバージョンのWSLの手動インストール手順](https://docs.microsoft.com/ja-jp/windows/wsl/install-manual)の手順4を参照。
 Linuxカーネル更新プログラムパッケージをダウンロードして実行する
-
-### Q. Ubuntu20.04 LTSをUbuntu 22.04 LTSにOS更新する場合
--Ans:[【WSL2】Ubuntu 20.04.4 LTSを22.04 LTS へアップグレードした](https://zenn.dev/ryuu/articles/upgrade-ubuntu2204-wsl)参照
-
-#### 要点:下記操作の実行で成功
-
-```bash
-# 事前準備
-cat /etc/os-release
-sudo apt update && sudo apt upgrade
-# ディストリビューションのアップグレードを確認するために必要なパッケージをインストール
-sudo apt dist-upgrade && sudo apt install update-manager-core
-# 以下のファイルでPrompt=ltsとなっていることを確認
-sudo cat /etc/update-manager/release-upgrades
-# Upgradeの実行（時間が少しかかる): 途中で実行確認メッセージがでるので、yで実行する
-sudo do-release-upgrade -d
-```
-
