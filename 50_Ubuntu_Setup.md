@@ -62,7 +62,7 @@ ftp_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 
 
 ### Q. Ubuntu20.04 LTSをUbuntu 22.04 LTSにOS更新する場合
--Ans:[【WSL2】Ubuntu 20.04.4 LTSを22.04 LTS へアップグレードした](https://zenn.dev/ryuu/articles/upgrade-ubuntu2204-wsl)参照
+-Ans:[【WSL2】Ubuntu 20.04.4 LTSを22.04 LTS へアップグレードした](https://zenn.dev/ryuu/articles/upgrade-ubuntu2204-wsl)を参照のこと
 
 #### 要点:下記操作で成功
 
