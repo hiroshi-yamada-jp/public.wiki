@@ -57,11 +57,10 @@ cd xxx
 Add-AppxPackage .\Ubuntu2004.appx
 ```
 
-## Ubuntu Setup ※公式資料#3を参照
-1. Ubuntuを起動　※　初回の場合は、ユーザとパスワードを設定
+## Ubuntu 初期設定 ※公式資料#3を参照
+1. Ubuntuを起動　※　初回は、ユーザ名とパスワードを設定
 2. windowsからWSLをアクセス可能にする: エクスプローラで`\\wsl$`を入力
 3. 以後の手順は[[]]参照
-
 
 ## Tips
 
