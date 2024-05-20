@@ -112,3 +112,16 @@ pip freeze > requirements.txt
 # 仮想環境から抜け出す
 deactivate
 ```
+
+## Tips
+
+### Q. WSL環境のPython開発環境を使って開発するには
+Ans1: Pycharm Professional版を使う（community版では利用不可):
+
+### WSLからCドライブへのアクセス:`/mnt/{ドライブ名}`でアクセス
+```bash
+# マウントの確認
+ls -lsa /mnt
+# Cドライブ以下を表示
+ls /mnt/c/
+```
