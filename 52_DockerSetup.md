@@ -49,7 +49,7 @@ sudo groupadd docker
 sudo usermod -aG docker $USER
 
 Step4. Dockerの起動テスト
-docker　-v
+docker -v
 docker run hello-world
 ```
 
