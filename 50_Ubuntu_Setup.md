@@ -66,7 +66,9 @@ https_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 ftp_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 ```
 
-### Docker用のProxy設定
+### Q. Linux(Ubuntu)のDocker用のProxy環境の初期設定方法は ?
+- Ans. 下記ファイルにProxy環境を設定する
+
 #### /etc/systemd/system/docker.service.d/http-proxy.conf
 ```console
 # ディレクトリの確認（なければ作成）
@@ -96,7 +98,7 @@ Environment = 'http_proxy=http://<user>:<pwd>@xxx.proxy.com:8080' 'https_proxy=h
 }
 ```
 
-### Q. Ubuntu20.04 LTSをUbuntu 22.04 LTSにOS更新する場合
+### Q. Ubuntu20.04 LTSをUbuntu 22.04 LTSにOS更新したい場合は?
 -Ans:[【WSL2】Ubuntu 20.04.4 LTSを22.04 LTS へアップグレードした](https://zenn.dev/ryuu/articles/upgrade-ubuntu2204-wsl)を参照のこと
 
 #### 要点:下記操作で成功
