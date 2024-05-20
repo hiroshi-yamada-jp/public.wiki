@@ -19,7 +19,7 @@
 - DB： [[59_MySQL]] | [[59_PostgreSQL]] | [[59_Redis]] | [[59_MongoDB]] 
 
 ## 60番台：開発ツール
-- 開発文書ツール：[[60_Markdown]] | [[60_mermaid]] | [[60_PlantUML]] 
+- 文書ツール：[[60_Markdown]] | [[60_mermaid]] | [[60_PlantUML]] 
 - 開発ツール： [[60_VSCode]] | [[60_Git]] | [[60_SSH]]  | [[60_Curl]] 
 
 
