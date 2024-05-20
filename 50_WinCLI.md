@@ -1,8 +1,12 @@
-## DOSコマンド/Batchファイル
+## DOSコマンド
 - [コマンドプロンプト](https://www.k-tanaka.net/cmd/) ※　便利そう
 - プロエンジニア:[基本コマンドプロンプト25選！逆引きコマンド一覧](https://proengineer.internous.co.jp/content/columnfeature/5007)
 - Programming Field:[DOS コマンド一覧](https://www.pg-fl.jp/program/dos/doscmd/)
 - 日経クロステック:[管理者必見！ ネットワーク・コマンド集](https://xtech.nikkei.com/it/article/COLUMN/20060224/230618/)
+
+## Batchファイル
+- [とほほのバッチ入門](https://www.tohoho-web.com/ex/bat.html)
+- ITトレンド:[バッチファイル(BATファイル)とは？作り方や書き方を初心者向けに解説！](https://it-trend.jp/development_tools/article/32-0040)
 
 ## POWERSHELL
 - Microsoft:[PowerShell](https://learn.microsoft.com/ja-jp/powershell/)
