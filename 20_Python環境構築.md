@@ -116,6 +116,6 @@ deactivate
 ## Tips
 
 ### Q. WSL環境のPython開発環境を使って開発するには
-Ans1: Pycharm Professional版を使って開発する:[[20_PyCharm]]参照
+Ans1: Pycharm Professional版を利用:[[20_PyCharm]]参照
 
-Ans2: VSCodeを使って開発する: Microsoft:[Windows で Web 開発に Python を使用する](https://learn.microsoft.com/ja-jp/windows/python/web-frameworks)参照
+Ans2: VSCodeを利用: Microsoft:[WindowsでWeb開発にPythonを使用する](https://learn.microsoft.com/ja-jp/windows/python/web-frameworks)参照
