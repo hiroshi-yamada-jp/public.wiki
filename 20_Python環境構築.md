@@ -116,12 +116,7 @@ deactivate
 ## Tips
 
 ### Q. WSL環境のPython開発環境を使って開発するには
-Ans1: Pycharm Professional版を使う（community版では利用不可):
+Ans1: Pycharm Professional版を使って開発する:詳細は、[[20_PyCharm]]を参照
 
-### WSLからCドライブへのアクセス:`/mnt/{ドライブ名}`でアクセス
-```bash
-# マウントの確認
-ls -lsa /mnt
-# Cドライブ以下を表示
-ls /mnt/c/
-```
+Ans2: VSCodeを使って開発する: 詳細は下記資料を参考
+- Microsoft:[Windows で Web 開発に Python を使用する](https://learn.microsoft.com/ja-jp/windows/python/web-frameworks)
