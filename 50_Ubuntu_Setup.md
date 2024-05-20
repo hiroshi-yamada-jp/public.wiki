@@ -88,8 +88,8 @@ Environment = 'http_proxy=http://<user>:<pwd>@xxx.proxy.com:8080' 'https_proxy=h
  {
    "default":
    {
-     "httpProxy": "http://user:password@host_address:8888",
-     "httpsProxy": "http://user:password@host_address:8888",
+     "httpProxy": "http://<user>:<pwd>@xxx.proxy.com:8080",
+     "httpsProxy": "http://<user>:<pwd>@xxx.proxy.com:8080",
      "noProxy": "localhost,127.0.0.0/8"
    }
  }
