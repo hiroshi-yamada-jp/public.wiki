@@ -6,13 +6,13 @@
 ### Step1. Ubuntu環境の初期設定
 
 ```bash
-# 1. OSバージョン確認
+# OSバージョン確認
 $ cat /etc/os-release   or  cat /etc/lsb-release
-# 2. 各種パッケージ更新 ※　Proxy設定は、必要に応じて事前実施
+# 各種パッケージ更新 ※　Proxy設定は、必要に応じて事前実施
 sudo apt update && sudo apt upgrade -y
 sudo apt autoremove -y
 
-# 3. ロケールの確認・更新(WSL環境のデフォルトでlocalectlは使えず、通常は設定不要)
+# ロケールの確認・更新(WSL環境のデフォルト設定ではlocalectlは利用できない。通常は設定不要)
 $ localectl
 $ localectl list-locales
 # 日本語ロケールを追加し、更新(日本語環境を使いたい場合のみ実施)
@@ -20,7 +20,7 @@ $ sudo apt install -y language-pack-ja
 $ sudo localectl set-locale LANG=ja_JP.UTF-8
 $ localectl
 
-# 4. タイムゾーンの確認・更新(WSL環境のデフォルトでlocalectlは使えず、通常は設定不要)
+# 4. タイムゾーンの確認・更新(WSL環境のデフォルト設定ではlocalectlは利用できない。通常は設定不要)
 $ date
 $ timedatectl
 # タイムゾーンを日本時間(JST)に変更し、再確認
