@@ -59,7 +59,42 @@ https_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 ftp_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 ```
 
+#### ~/.wgetrc
+```console
+http_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
+https_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
+ftp_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
+```
 
+### Docker用のProxy設定
+#### /etc/systemd/system/docker.service.d/http-proxy.conf
+```console
+# ディレクトリの確認（なければ作成）
+sudo mkdir /etc/systemd/system/docker.service.d
+# ファイルの作成
+cd /etc/systemd/system/docker.service.d/
+sudo nano http-proxy.conf
+(ファイル内容の作成)
+# 作成ファイルの確認
+cat http-proxy.conf
+[Service]
+Environment = 'http_proxy=http://<user>:<pwd>@xxx.proxy.com:8080' 'https_proxy=http://<user>:<pwd>@xxx.proxy.com:8080'
+```
+
+#### ~/.docker/config.json
+```console
+{
+ "proxies":
+ {
+   "default":
+   {
+     "httpProxy": "http://user:password@host_address:8888",
+     "httpsProxy": "http://user:password@host_address:8888",
+     "noProxy": "localhost,127.0.0.0/8"
+   }
+ }
+}
+```
 
 ### Q. Ubuntu20.04 LTSをUbuntu 22.04 LTSにOS更新する場合
 -Ans:[【WSL2】Ubuntu 20.04.4 LTSを22.04 LTS へアップグレードした](https://zenn.dev/ryuu/articles/upgrade-ubuntu2204-wsl)を参照のこと
