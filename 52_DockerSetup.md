@@ -26,10 +26,8 @@ Step3. ターミナルから以下のコマンドを実行し、動作確認
 - 公式：[Docker Engine インストール（Ubuntu 向け）](https://matsuand.github.io/docs.docker.jp.onthefly/engine/install/ubuntu/)
 | [Linux インストール後の作業](https://matsuand.github.io/docs.docker.jp.onthefly/engine/install/linux-postinstall/)
 
-#### Ubuntu 22.04/20.04 on WSL
-詳細は公式資料参照
+#### Ubuntu 22.04/20.04/24.4 (WSL Ubuntuも共通）
 
-### Ubuntu 22.04
 詳細は公式資料参照:以下抜粋
 ```text
 Step1. リポジトリのセットアップ
