@@ -98,7 +98,7 @@ Environment = 'http_proxy=http://<user>:<pwd>@xxx.proxy.com:8080' 'https_proxy=h
 }
 ```
 
-### Q. Ubuntu20.04 LTSをUbuntu 22.04 LTSにOS更新したい場合は?
+### Q. WSLのUbuntu20.04 LTSをUbuntu 22.04 LTSに更新したい場合は?
 -Ans:[【WSL2】Ubuntu 20.04.4 LTSを22.04 LTS へアップグレードした](https://zenn.dev/ryuu/articles/upgrade-ubuntu2204-wsl)を参照のこと
 
 #### 要点:下記操作で成功
