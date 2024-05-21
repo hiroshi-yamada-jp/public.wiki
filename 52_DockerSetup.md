@@ -47,9 +47,11 @@ sudo apt install docker-ce docker-ce-cli containerd.io docker-compose-plugin
 Step3. root ユーザー以外でも Dockerを実行可能に設定する
 sudo groupadd docker
 sudo usermod -aG docker $USER
+# いったんログアウトし、再ログインすることで、設定を反映する
 
-Step4. Dockerの起動テスト
+Step4. ユーザモードでのDocker起動テスト
 docker -v
+docker ps -a
 docker run hello-world
 ```
 
