@@ -116,19 +116,28 @@ sudo do-release-upgrade -d
 ```
 
 ### Q.　Ubuntuで固定IP addressの設定を行うには
--Ans:netplansの設定を行う:[Ubuntu22.04で固定IPの設定やDNSの変更をする (netplan)](https://tex2e.github.io/blog/linux/ubuntu-netplan)を参照
-要点:下記操作で成功
+- Ans:/etc/netplan/00-installer-config.yamlファイルでnetplansを設定:[Ubuntu22.04で固定IPの設定やDNSの変更をする (netplan)](https://tex2e.github.io/blog/linux/ubuntu-netplan)を参照
 
-```bash
-# 事前準備
-cat /etc/os-release
-sudo apt update && sudo apt upgrade
-# ディストリビューションのアップグレードを確認するために必要なパッケージをインストール
-sudo apt dist-upgrade && sudo apt install update-manager-core
-# 以下のファイルでPrompt=ltsとなっていることを確認
-sudo cat /etc/update-manager/release-upgrades
-# Upgradeの実行（時間が少しかかる): 途中で実行確認メッセージがでるので、yで実行する
-sudo do-release-upgrade -d
+```text
+# /etc/netplan/00-installer-config.yamlファイル例
+ # addressesで自分自身の静的IPアドレスを指定
+ # nameserversで接続先DNSサーバの一覧を指定
+ # routesでデフォルトゲートウェイを指定　
+# 以下設定内容例
+network:
+  ethernets:
+    ens160:
+      addresses:
+      - 172.xx.xx.177/24
+      nameservers:
+        addresses:
+          - 172.17.xx.251
+          - 172.17.xx.240
+        search: []
+      routes:
+      - to: default
+        via: 172.17.xx.1
+  version: 2
 ```
 
 
