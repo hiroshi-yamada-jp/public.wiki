@@ -115,7 +115,7 @@ sudo cat /etc/update-manager/release-upgrades
 sudo do-release-upgrade -d
 ```
 
-### Q.　Ubuntuで固定IP addressの設定を行うには
+### Q.　Linuxサーバ(Ubuntu)の固定IP addressの設定方法は？
 - Ans:/etc/netplan/00-installer-config.yamlファイルでnetplansを設定:[Ubuntu22.04で固定IPの設定やDNSの変更をする (netplan)](https://tex2e.github.io/blog/linux/ubuntu-netplan)を参照
 
 ```text
