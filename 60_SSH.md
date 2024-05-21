@@ -8,10 +8,11 @@
 
 ```cmd
 # Step1. 踏み台への接続確認
-> ssh {踏み台サーバのアドレス} -l {踏み台のログインユーザ名}　　# user/password認証の場合
+> ssh {踏み台サーバのアドレス} -l {踏み台サーバのログインユーザ名}　　# user/password認証の場合
 > ssh -i /.ssh/id_rsa {ログインユーザ名}@h{踏み台サーバのアドレス} 　　# RSAキーペア認証の場合
 # Step2. ターゲットホストへの接続確認　※　上記踏み台ログインした状態から実行
-> ssh {サーバのアドレス} -l {サーバのログインユーザ名}　　# user/password認証の場合
+> ssh {target_address} -l {target_login_user}　　# user/password認証の場合
+> ssh {target_address} -l {target_login_user} -p  {target_port}　　# user/password認証で接続先port番号がデフォルト以外の場合
 ```
 
 ```cmd
