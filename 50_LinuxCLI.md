@@ -66,6 +66,7 @@ $ sudo-E pip install xxx
 --------------------------
 ### パッケージ管理: apt xxx
 - 参考:Qiita:[「apt-get」はもう古い？新しい「apt」コマンドを使ったUbuntuのパッケージ管理](https://linuxfan.info/package-management-ubuntu)
+- 参考:Qiita:[aptコマンドチートシート](https://qiita.com/SUZUKI_Masaya/items/1fd9489e631c78e5b007)
 
 ```bash
 1. パッケージ更新確認
@@ -86,9 +87,14 @@ sudo apt autoclean    # キャッシュされているが、インストール�
 
 4. パッケージの削除
 sudo apt remove パッケージ名
-sudo apt purge パッケージ名         # パッケージの完全削除
+sudo apt purge パッケージ名   # パッケージの完全削除
 
-5. システムのアップグレード
+5. パッケージ表示
+dpkg -l　　　　　　　　　     # インストール済みのパッケージ一覧表示
+dpkg -L パッケージ名          # パッケージのインストール先を表示
+apt search パッケージ名       # パッケージを検索(部分一致)
+
+6. システムのアップグレード
 sudo apt update && sudo apt upgrade -y
 sudo apt full-upgrade　# システムのアップグレード
 # 更新後の後処理:パッケージ更新や削除で不要となったパッケージの削除
