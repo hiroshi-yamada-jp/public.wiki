@@ -80,6 +80,7 @@ mysql> show grants for 'username'@'localhost';　　　        # ユーザ権限
 mysql> flush privileges;        # 全ての権限をリロードし、設定を反映する
 mysql> show databases;      # データベースの表示
 mysql> status;   # データベースの状態確認
+mysql> select user, host from mysql.user;   # データベースのユーザ一覧
 ```
 
 ### データベース操作
