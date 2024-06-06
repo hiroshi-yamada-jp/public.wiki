@@ -59,12 +59,6 @@ https_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 ftp_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
 ```
 
-#### ~/.wgetrc
-```console
-http_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
-https_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
-ftp_proxy=http://<user>:<pwd>@xxx.proxy.com:8080/
-```
 
 ### Q. Linux(Ubuntu)のDocker用のProxy環境の初期設定方法は ?
 - Ans. 下記ファイルにProxy環境を設定する
