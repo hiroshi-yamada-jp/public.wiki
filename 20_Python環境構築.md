@@ -42,7 +42,43 @@ pip -V | pip3 -V
 python -m venv -h
 ```
 
-### Step3. 別バージョンのPythonインストール ※　必要な場合のみ実施
+### Step3. 仮想環境の作成と初期設定
+```bash
+# 仮想環境を作成
+## Case1. システムデフォルトのpython3(例3.8)で仮想環境を作る場合
+python3 -m venv py310_venv
+# デフォルトで使う環境にリンクを張ると便利
+ln -s ~/py310_venv venv
+## Case2. 追加インストールしたpython(例:3.9)で仮想環境を作る場合
+python3.9 -m venv py39_venv
+
+# 仮想環境に入る: 以下のどちらかを実施
+source ./venv/bin/activate
+source ./py39_venv/bin/activate
+# 仮想環境のpythonバージョンを確認
+python -V
+pip list
+# 初期パッケージを更新
+pip install -U pip setuptools
+# 必要パッケージをインストール
+pip install fastapi
+pip install -r requirements.txt
+# 全パッケージのインストール完了後にfreeze
+pip freeze > requirements.txt
+# 仮想環境から抜け出す
+deactivate
+```
+
+## Tips
+
+### Q. WSL環境のPython開発環境を使って開発する場合は？
+Ans1: Pycharm Professional版を利用:[[20_PyCharm]]参照
+
+Ans2: VSCodeを利用: Microsoft:[[WindowsでWeb開発にPythonを使用する]](https://learn.microsoft.com/ja-jp/windows/python/web-frameworks)参照
+
+### Q. 別バージョンのPythonインストールしたい場合は？
+Ans: 以下のどちらかの方法でインストールする
+
 #### 方法1: sudo apt install xxxでインストール 
 - 参考：英:[How To Install Python 3.10 on Ubuntu 22.04|20.04|18.04](https://computingforgeeks.com/how-to-install-python-on-ubuntu-linux-system/)
 
@@ -85,36 +121,5 @@ python3.10 -V　 / python3.10 -m venv -h
 type python3.10 / which python3.10
 ```
 
-### Step4. 仮想環境の作成と初期設定
-```bash
-# 仮想環境を作成
-## Case1. システムデフォルトのpython3(例3.8)で仮想環境を作る場合
-python3 -m venv py310_venv
-# デフォルトで使う環境にリンクを張ると便利
-ln -s ~/py310_venv venv
-## Case2. 追加インストールしたpython(例:3.9)で仮想環境を作る場合
-python3.9 -m venv py39_venv
 
-# 仮想環境に入る: 以下のどちらかを実施
-source ./venv/bin/activate
-source ./py39_venv/bin/activate
-# 仮想環境のpythonバージョンを確認
-python -V
-pip list
-# 初期パッケージを更新
-pip install -U pip setuptools
-# 必要パッケージをインストール
-pip install fastapi
-pip install -r requirements.txt
-# 全パッケージのインストール完了後にfreeze
-pip freeze > requirements.txt
-# 仮想環境から抜け出す
-deactivate
-```
 
-## Tips
-
-### Q. WSL環境のPython開発環境を使って開発するには
-Ans1: Pycharm Professional版を利用:[[20_PyCharm]]参照
-
-Ans2: VSCodeを利用: Microsoft:[[WindowsでWeb開発にPythonを使用する]](https://learn.microsoft.com/ja-jp/windows/python/web-frameworks)参照
