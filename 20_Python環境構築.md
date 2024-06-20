@@ -12,7 +12,7 @@ $ cat /etc/os-release   or  cat /etc/lsb-release
 sudo apt update && sudo apt upgrade -y
 sudo apt autoremove -y
 
-# ロケールの確認・更新(WSL環境では設定不要。WSL環境のデフォルト設定ではlocalectlは利用できない場合が多い)
+# ロケールの確認・更新(WSL環境では通常設定不要。デフォルト設定ではlocalectlは利用できない、または正しく設定済の場合が多い)
 $ localectl
 $ localectl list-locales
 # 日本語ロケールを追加し、更新(日本語環境を使いたい場合のみ実施)
@@ -20,7 +20,7 @@ $ sudo apt install -y language-pack-ja
 $ sudo localectl set-locale LANG=ja_JP.UTF-8
 $ localectl
 
-# 4. タイムゾーンの確認・更新(WSL環境では設定不要。WSL環境のデフォルト設定ではtimedatectlは利用できない場合が多い)
+# 4. タイムゾーンの確認・更新(WSL環境では通常設定不要。デフォルト設定ではtimedatectlは利用できない、または正しく設定済の場合が多い)
 $ date
 $ timedatectl
 # タイムゾーンを日本時間(JST)に変更し、再確認
@@ -34,7 +34,7 @@ $ sudo timedatectl set-timezone Asia/Tokyo
 sudo apt update
 # 必要なpython環境(pip/venv/python-is-python3: python3をpythonとして扱う等)をインストール
 sudo apt install -y python3-pip python3-venv python3-dev  python-is-python3
-# 通常インストールは不要。Buildが必要な環境のみインストール
+# 以下は通常の場合、インストール不要。Buildが必要な場合のみ適用
 sudo apt install build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev tk-dev libffi-dev liblzma-dev libgdbm-dev libdb-dev
 # 動作確認
 python -V　| python3 -V
