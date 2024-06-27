@@ -40,7 +40,7 @@ Ubuntu-22.04    Ubuntu 22.04 LTS
 Ubuntu-24.04    Ubuntu 24.04 LTS
 
 # 3. 指定ディストリビューションをインストール
-wsl --install -d Ubuntu-20.04  |  Ubuntu-22.04
+wsl --install -d Ubuntu-24.04  |  Ubuntu-22.04
 
 # 4. 完了後、Ubuntuが自動起動されるので、初回はユーザとパスワードを設定する
 ```
@@ -50,11 +50,10 @@ wsl --install -d Ubuntu-20.04  |  Ubuntu-22.04
 ```powershell
 # 1. powershellを管理者モードで起動
 # 2. Ubuntuのダウンロード:以下のコマンドのどれかを実行
-Invoke-WebRequest -Uri https://aka.ms/wslubuntu2004 -OutFile Ubuntu2004.appx -UseBasicParsing    # Ubuntu 20.04
 Invoke-WebRequest -Uri https://aka.ms/wslubuntu2204 -OutFile Ubuntu2204.appx -UseBasicParsing    # Ubuntu 22.04
 # 3. ダウンロードしたファイルのディレクトリに移動し、インストール実行
 cd xxx
-Add-AppxPackage .\Ubuntu2004.appx
+Add-AppxPackage .\Ubuntu2204.appx
 ```
 
 ## Ubuntu 初期設定 ※公式資料#3を参照
