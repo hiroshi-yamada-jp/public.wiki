@@ -15,7 +15,7 @@ sudo apt autoremove -y
 
 > 4-2: docker環境構築: [[52_DockerSetup]]参照
 
-> 4-3: 各種DB環境構築: 各DB項目を参照
+> 4-3: 各種DB環境構築: 各DB項目を参照:[[59_MySQL]] | [[59_PostgreSQL]] | [[59_Redis]] | [[59_MongoDB]] 
 
 ## Tips
 
