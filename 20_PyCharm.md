@@ -73,6 +73,15 @@ git clone -b <branch_name> https://url/xxx.git　　　# 特定ブランチを�
 2. インタープリタオプション欄に次の文字列を設定して起動: `-m streamlit run`
   - 上記設定により、次の実行と同じ意味になる：`python -m streamlit run <file-name>`
 
+#### PyCharm仮想環境の格納場所: 
+
+```text
+# Windowsの場合：~/.virtualenvs/xxx : xxxが仮想環境名
+# WSL(Ubuntu)の場合：~/.virtualenvs/xxx : xxxが仮想環境名
+cd ~/.virtualenvs/
+ls -l
+```
+
 #### Proxy環境下のPyCharm仮想環境でpipコマンドを実行する
 
 ```bash
