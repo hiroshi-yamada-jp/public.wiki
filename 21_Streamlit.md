@@ -10,10 +10,18 @@
 
 ## Tips
 
-#### PyCharm からstreamlitアプリを直接実行　[実行ファイルを選択　> 実行構成の変更]
+### PyCharm からstreamlitアプリを実行　[実行ファイルを選択　> 実行構成の変更]
 1. 実行ファイルを選択　> 実行構成の変更　を選択
 2. インタープリタオプション欄に次の文字列を設定して起動: `-m streamlit run`
   - 上記設定により、次の実行と同じ意味になる：`python -m streamlit run <file-name>`
+
+### PyCharm からstreamlitアプリをデバッグ付きで実行　[実行ファイルを選択　> 実行構成の変更]
+参考:Qiita:[StreamlitをPyCharmでデバックする](https://qiita.com/ohru131/items/bf4f596060cd6c86cb35)
+1. 実行ファイルを選択　> 実行構成の変更　を選択
+2. script選択欄をmoduleに変更しstreamlitを記入
+3. その下のに`run xxxx.py`を記入(xxx.pyは実行するファイル名)
+4 debug起動する
+
 
 ### PyCharmを使ってstreamlitアプリのデバッグ起動を可能にする方法
 - 参考: stackoverflow:[How to run/debug a streamlit application from an IDE](https://stackoverflow.com/questions/60172282/how-to-run-debug-a-streamlit-application-from-an-ide)
