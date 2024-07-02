@@ -20,7 +20,7 @@
 1. 実行ファイルを選択　> 実行構成の変更　を選択
 2. script選択欄をmoduleに変更しstreamlitを記入
 3. その下のに`run xxxx.py`を記入(xxx.pyは実行するファイル名)
-4 debug起動する
+4. debug起動する
 
 
 ### PyCharmを使ってstreamlitアプリのデバッグ起動を可能にする方法
