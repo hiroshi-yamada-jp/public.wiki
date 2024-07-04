@@ -68,12 +68,7 @@ git clone -b <branch_name> https://url/xxx.git　　　# 特定ブランチを�
 4. pycharmの新規プロジェクトダイアログでpoetry を設定する 
 ```
 
-#### PyCharm からstreamlitアプリを直接実行　[実行ファイルを選択　> 実行構成の変更]
-1. 実行ファイルを選択　> 実行構成の変更　を選択
-2. インタープリタオプション欄に次の文字列を設定して起動: `-m streamlit run`
-  - 上記設定により、次の実行と同じ意味になる：`python -m streamlit run <file-name>`
-
-#### PyCharm仮想環境の格納場所: 
+#### PyCharm仮想環境の格納場所
 
 ```text
 # Windowsの場合：~/.virtualenvs/xxx : xxxが仮想環境名
@@ -101,7 +96,12 @@ venv\Scripts\deactivate.bat
 - 問題の参考:[relative imports of a subfolder package from a non-package script are not recognized by PyCharm](https://youtrack.jetbrains.com/issue/PY-30044)
 - Ans1: 実行するソースのTopディレクトリをソースルートとしてマーキングする（指定フォルダーを選択し、右クリックでディレクトリをマーキング）
 これにより上位からの絶対パス指定のimport文がpycharmでエラー認識されなくなる
-- Ans2: Pychramのワーニングを無視する。
+- Ans2: Pychramのワーニングを無視する
+
+#### PyCharm からstreamlitアプリを直接実行　[実行ファイルを選択　> 実行構成の変更]
+1. 実行ファイルを選択　> 実行構成の変更　を選択
+2. インタープリタオプション欄に次の文字列を設定して起動: `-m streamlit run`
+  - 上記設定により、次の実行と同じ意味になる：`python -m streamlit run <file-name>`
 
 
 ## WSL2環境のPythonインタプリタを使って実行　※ 有償版のみ可能
