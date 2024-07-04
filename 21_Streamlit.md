@@ -10,7 +10,7 @@
 
 ## Tips
 
-### PyCharm を使ってstreamlitアプリを実行　[実行ファイルを選択　> 実行構成の変更]
+### PyCharm を使ってstreamlitアプリを実行
 #### 方法1: (debug実行も可能)
 参考:Qiita:[StreamlitをPyCharmでデバックする](https://qiita.com/ohru131/items/bf4f596060cd6c86cb35)
 1. 実行ファイルを選択　> 実行構成の変更　を選択
