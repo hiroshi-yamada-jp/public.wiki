@@ -24,10 +24,10 @@
   - 上記設定により、次の実行と同じ意味になる：`python -m streamlit run <file-name>`
 
 
-### PyCharmを使ってstreamlitアプリのデバッグ起動を可能にする方法
+#### 方法3: (現在は、実行するとエラーが発生するようになった)
 - 参考: stackoverflow:[How to run/debug a streamlit application from an IDE](https://stackoverflow.com/questions/60172282/how-to-run-debug-a-streamlit-application-from-an-ide)
 
-上記記事を参考に、下記ファイルを作成して、streamlitアプリのメインファイルを起動すると、実行可能（デバッガなしでも実行可能となる）
+下記ファイルを作成して、streamlitアプリのメインファイルを起動する
 
 ```python
 # filename: run.py
