@@ -37,3 +37,11 @@ from streamlit.web import bootstrap
 real_script = 'main_script.py'  # main_script.pyは起動するstreamlitの実行ファイル名で置き換える
 bootstrap.run(real_script, f'run.py {real_script}', [], {})
 ```
+
+### 実装上の注意点
+
+#### パラメータの値を変更すると、メインループの頭から再実行される
+- 複数パラメータをいじる機能を実装する場合はst.formを使って一括変更させると多少、再実行の頻度を減らせるかも
+
+#### 属性名で同じ名前を使いまわすと実行エラーが発生
+
