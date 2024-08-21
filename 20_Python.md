@@ -14,7 +14,7 @@
 - 開発環境: [[20_PyCharm]] | [[20_Python環境構築]] 
 - パッケージ管理・仮想環境：[[20_pip]] | [[20_venv]] | [[20_poetry]] | [[Rye公式]](https://rye-up.com/)
 - 便利ライブラリ: [[21_PythonLibrarySelect]]
-- Python高速化: [[21_Cycthon]] | [[21_Numba]]
+- Python高速化: [[21_Cython&Numba]]
 
 ### 技術解説・設計ガイド
 - ML/DL: [[25_機械学習]]  |
