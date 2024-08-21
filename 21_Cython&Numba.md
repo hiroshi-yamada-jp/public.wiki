@@ -1,6 +1,6 @@
 ## 公式
 - Github: [Cycthon](https://github.com/cython/cython)
-- Pypi: [Numba](https://pypi.org/project/numba/)
+- [Numba](https://numba.readthedocs.io/en/stable/)
 
 ### Cython資料
 
