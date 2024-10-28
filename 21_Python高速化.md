@@ -1,6 +1,7 @@
 ## 公式
 - Github: [Cycthon](https://github.com/cython/cython)
 - [Numba](https://numba.readthedocs.io/en/stable/)
+- [Codon](https://github.com/exaloop/codon)
 
 ### Cython資料
 
