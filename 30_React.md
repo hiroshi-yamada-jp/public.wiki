@@ -8,8 +8,7 @@
 ## 参考
 - 入門・チュートリアル
   - 英:[w3c_school](https://www.w3schools.com/react/default.asp)
-
-  - Qiita:[今から始めるReact入門 〜 React の基本](https://qiita.com/TsutomuNakamura/items/72d8cf9f07a5a30be048)
+  - Qiita  2024年08月18日:[これ1本でReactの基本がマスターできる！初心者チュートリアル！](https://qiita.com/Sicut_study/items/d520f9a858506b81e874)
 
 - JSX
   - [Reactで使用するJSXとは？ | JavaScript構文を徹底解説します](https://high-career.jp/2022/02/28/jsx/)
