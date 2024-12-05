@@ -9,6 +9,7 @@
 - Microsoft:[Linux 用 Windows サブシステム上のデータベースの概要](https://learn.microsoft.com/ja-jp/windows/wsl/tutorials/wsl-database)
 : WSLへの各DBセットアップ方法
 - [MySQL 8.0 初期設定](https://qiita.com/ucan-lab/items/c80fb8a880679fa20162)
+- 英:[Uninstall MySQL](https://linuxbeast.com/blog/how-to-completely-remove-purge-mysql-database-from-ubuntu-22-04/)
 
 ### 利用
 - [MySQLの使い方](https://www.javadrive.jp/mysql/)　: Windows利用だが、SQLコマンドの使い方は参考になる
