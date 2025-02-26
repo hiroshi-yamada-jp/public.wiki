@@ -113,7 +113,7 @@
   - [JSON Schemaのすゝめ](https://qiita.com/g0e/items/9a4f886897fd46f107a8)
   - [JSON Schema](https://azisava.sakura.ne.jp/programming/0015.html):JSONスキーマ定義方法
 
-#### textfile: textfileの読み込み、書き込み、部分書き換え、追加等の便利ライブラリ
+#### textfile: テキストファイルの読み込み、書き込み、部分更新、追加等を簡単に行う便利ライブラリ
 - 公式:[[textfile]](https://pypi.org/project/textfile/)
 
 
