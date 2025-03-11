@@ -1,8 +1,8 @@
 ## 公式
 - [Cycthon](https://cython.org/)  /  Github: [Cycthon](https://github.com/cython/cython)
-  - 利用する場合、Linux環境にしたほうがよさそう(Windows環境は色々、面倒)
+  - 利用する場合、Linux環境がよさそう(Windows環境は色々、面倒)
 - [Numba](https://numba.readthedocs.io/en/stable/)
-  - 利用する場合、Linux環境にしたほうがよさそう(Windows環境だと動かなくなるケースがたまにある)
+  - 利用する場合、Linux環境がよさそう(Windows環境だとたまに動かなくなる)
 - [Codon](https://docs.exaloop.io/codon)  /  Github:[Codon](https://github.com/exaloop/codon)
 
 ### Cython資料
