@@ -16,5 +16,5 @@
 - ★:[【Python初心者必見】numbaで爆速コーディング！5つのテクニックで処理速度を10倍に](https://chocottopro.com/?p=602)
 - [Numba (Python)](https://ikatakos.com/pot/programming/python/packages/numba)
 
-### Codon資料
+### 'Codon'資料
 - ★:Zenn:[あなたのPythonを100倍高速にする技術 / Codon入門](https://zenn.dev/turing_motors/articles/e23973714c3ecf)
