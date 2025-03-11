@@ -8,9 +8,9 @@
 - 総合Index:[[30_JavaScript]] 
 
 ## 40番台：Other Language
-- [[40_SQL]] 
-- 候補 : [[40_Julia]]
-- 候補 : [[40_Rust]] |  [[40_Go]]
+- DB操作: [[40_SQL]] 
+- 候補(AI/データサイエンス系) : [[40_Julia]]
+- 候補(BackEnd/C代替) : [[40_Rust]] |  [[40_Go]]
 
 ## 50番台：インフラ系(OS/仮想環境/DB/WebServer)
 - Windows： [[50_WinCLI]] | [[50_WinTool]] 
