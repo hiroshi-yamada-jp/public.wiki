@@ -1,9 +1,8 @@
 
 ## 参照情報
-- 公式：[PlantUML 概要](https://plantuml.com/ja/)  ※　利用可能なチャート詳細はこちらを参照
+- 公式：[PlantUML](https://plantuml.com/ja/)  ※　利用可能なチャート詳細はこちらを参照
 
-### 参考サイト
-- [PlantUML](https://j-parc.jp/ctrl/documents/articles/PlantUML/plantUML_index.html)
+- 参考: [PlantUML](https://j-parc.jp/ctrl/documents/articles/PlantUML/plantUML_index.html)
 : 比較的わかりやすい
 
 ### シーケンス図
