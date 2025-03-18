@@ -4,6 +4,8 @@
 
 ## 参考文献
 - [PythonでMongoDBを操作する(PyMongo)](https://python-work.com/pymongo/)
+- Qiita:[mongoDBチートシート「基本操作」](https://qiita.com/sho_U/items/83c88bf7d7b8d4607b05)
+- わくわくBank:[MongoDBデータ操作(DB, Collection, Document)](https://www.wakuwakubank.com/posts/784-server-mongodb-introduction/)
 
 ## Install
 
