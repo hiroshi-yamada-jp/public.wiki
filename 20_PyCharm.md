@@ -56,6 +56,16 @@ git clone -b <branch_name> https://url/xxx.git　　　# 特定ブランチを�
 1. 対象コードを選択状態で、Alt Enterを入力
 2. 「型ヒントを追加」　を選択
 
+#### Markdown形式でPlantUML を表示可能にする
+1. ファイル > 設定 > 言語＆フレームワーク > マークダウン　を選択
+2. マークダウン拡張機能ボタンでPlantUMLを有効にする
+3. MDファイルでPlantUML 記法を記載し、プレビューで動作確認する
+
+#### Markdown形式でMermaidを表示可能にする
+1. 　ファイル > 設定 > Plugin　を選択
+2. 「Mermaid」プラグインが有効になっていることを確認
+3.  MDファイルでマーメイド記法を記載し、プレビューで動作確認する
+
 #### poetry環境をPyCharmで利用する: 下記資料を参照
 - pycharm公式:[poetry 環境を構成する](https://pleiades.io/help/pycharm/poetry.html)
 
