@@ -17,7 +17,6 @@ sudo apt update && sudo apt install postgresql postgresql-contrib -y
 psql --version
 # passwordの設定
 sudo passwd postgres
-sudo service postgresql start
 ```
 
 - 関連コマンド
