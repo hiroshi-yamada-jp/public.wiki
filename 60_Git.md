@@ -145,3 +145,8 @@ $ git submodule deinit -f <submodule_name>
 # 上記コマンドを実行後に対象ファイルを削除する
 $ rm -rd <submodule_name>
 ```
+
+## Git Serverを使わないLocal Git:下記資料参照
+下記記事参照。gitサーバ替わりをローカルに作成し、それを使えば一人Gitは可能。
+
+-[ローカル環境にGit環境を構築する方法をわかりやすく解説！](https://it-infomation.com/git-local/)
