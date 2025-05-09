@@ -146,7 +146,9 @@ $ git submodule deinit -f <submodule_name>
 $ rm -rd <submodule_name>
 ```
 
-## Git Serverを使わないLocal Git:下記資料参照
+## Tips
+
+### Git Serverを使わないLocal Gitを行う方法
 下記記事参照。gitサーバ替わりをローカルに作成し、それを使えば一人Gitは可能。
 
 -[ローカル環境にGit環境を構築する方法をわかりやすく解説！](https://it-infomation.com/git-local/)
