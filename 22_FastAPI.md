@@ -40,7 +40,7 @@
  : 一通りの使い方がかいてあり、参考になる
 
 - Qiita:[FastAPIでMongoDBを使用する](https://qiita.com/t-iguchi/items/d01b24fed05db43fd0b8)
-<br>動作結果：未定。　MongoDBと使ったCRUDサンプル。楽そう
+<br>MongoDBと使ったCRUDサンプル。楽そう
 
 - Qiita: [FastAPI 色々なレスポンスまとめ](https://qiita.com/aKuad/items/d213dc1f7075ab2dd69a)
 <br> 動作結果：OK。　FastAPIで各種(Json/HTMLText等)のレスポンスを返す書き方の参考
