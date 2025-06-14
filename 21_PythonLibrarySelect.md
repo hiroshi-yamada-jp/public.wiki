@@ -20,13 +20,14 @@
 
 #### Web APIサーバ　結論：FastAPI優先
 - [[22_FastAPI]]
-:　ASGI対応の高速Web FW。OpenAPI、非同期処理や入力情報のバリデーション、GraphQL連携([[22_Strawberry]]等)も対応しており、使い勝手が良い。現時点でVer 1.0がリリースされておらず、今後も破壊的Ver Upがありそうなのが若干の懸念。
+:　ASGI対応の高速Web FW。OpenAPI、非同期処理や入力情報のバリデーション、GraphQL連携([[22_Strawberry]]等)も対応しており、使い勝手が良い。現時点でVer 1.0がリリースされておらず、破壊的Ver Upがありそうなのが若干の懸念。
 
 ##### 参考・代替候補
 - [[22_Flask]]
-:　WSGI対応のWeb FW。Flask固有ライブラリ(flask-wtf+flask-login等）が必須の場合やHTML中心のページを作る場合、FastAPIの代替候補
+:　WSGI対応のWeb FW。Flask固有ライブラリ(flask-wtf+flask-login等）が必須の場合やHTML中心のページを作る場合の代替候補
+
 - [[Django]](https://docs.djangoproject.com/ja)
-:　All-in-one FWでFORM/セキュリティ等も充実、本格利用は未経験のため詳細評価ペンディング
+:　All-in-one FWでFORM/セキュリティ等も充実、本格利用は未経験のため評価ペンディング。フルスタックで覚えることは少し多いが、便利かも
 
 #### Excel操作　結論：決め手はないが、openpyxl/pandas優先
 - [[openpyxl]](https://openpyxl.readthedocs.io/en/stable/)
