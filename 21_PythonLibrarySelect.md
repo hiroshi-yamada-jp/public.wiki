@@ -61,12 +61,7 @@
 - [[PySimpleGUI]](https://www.pysimplegui.org/)
 : 簡単で扱いやすかったが、 ライセンス条件が変更されたため、利用には注意が必要
 
-#### Web UI: 結論:当面はGradio or Streamlit優先。左記で要件を満たせない場合は、JSを使ったほうが良いかも
-- [[21_Gradio]]
-：デザイン性を重視しないプロトモデルや簡易GUIを素早く実装する場合、使いやすい。gr.Interface利用に特化すれば簡単アプリを爆速で作れる。
-  - 学習のしやすさ：公式文書がわかりやすく、In/out/functionの関係を理解すれば直感的に使える。In/outが明確なので、多少複雑なUIも容易に作成可能
-  - UI見栄え: 見栄えはいまいち。gr.Interface利用時は、レイアウトの自由度は低い。レイアウトのカスタマイズも可能だが、きめ細かなカスタマイズ性は低い
-  - deploy：FastAPIなどのバックエンドサーバと統合可能で、公開サーバ(nginx等)へのデプロイも可能
+#### Web UI: 結論: Streamlit or Gradio優先。左記で要件を満たせない場合は、JSを使うべき
 
 - [[21_Streamlit]]
 : シンプルなGUIやプロトモデル、およびインタラクティブなGUIを作る場合、使いやすい。
@@ -77,10 +72,15 @@
   - deploy：実際に試した経験がないので詳細不明
   - 機能：個人的には必要十分な機能。特にJSON/Panadas DFをそのまま扱え、見栄えよく表示できるのは素晴らしい。Add Onパッケージも色々ありそう。
 
+- [[21_Gradio]]
+：デザイン性を重視しないプロトモデルや簡易GUIを実装する場合、使いやすい。gr.Interface利用に特化すれば簡単アプリを爆速で作れる。
+  - 学習のしやすさ：公式文書がわかりやすく、In/out/functionの関係を理解すれば直感的に使える。In/outが明確なので、多少複雑なUIも容易に作成可能
+  - 見栄え: 見栄えはいまいち。gr.Interface利用時は、レイアウト自由度は低い。レイアウトのカスタマイズも可能だが、きめ細かなカスタマイズ性は低い
+
 ##### その他
 - [[NiceGUI]](https://nicegui.io/documentation)
 : 公式文書の実装例は充実し、機能も豊富。個人的には直感的実装がしずらく、応用的利用を実装したい場合、都度調査が必要
-  - 学習のしやすさ：公式文書の実装例は豊富。利用方法は、上記ライブラリに比べると直感的実装に少し劣る（特に実行結果の表示制御)
+  - 学習のしやすさ：公式文書の実装例は豊富。利用方法は、上記ライブラリに比べると直感的実装少し劣る（特に実行結果の表示制御)
   - UI見栄え: 標準の見栄えはそれなりだが好みではない。レイアウト自由度は高いが、レイアウト調整のための使い方を調べるのが面倒
   - 機能：必要十分な機能。但し、部品ごとのパラメータ統一感がいまいち
 
@@ -89,8 +89,8 @@
 ##### 参考・代替候補
 - Zen:[PythonでWebアプリ作れるやつのまとめ(11選)](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
 - [PythonでAI系のデモアプリ開発に便利なライブラリ4選](https://techblog.a-tm.co.jp/entry/2023/09/12/130516)
-- [[FastUI公式]](https://github.com/pydantic/FastUI) : FastAPIの拡張実装でUIが作れる。公式文書の利用情報不足。当面様子見。
-- [[ReactUI公式]](https://github.com/reactive-python/reactpy) : ReactをPython風で表現した感じ。Reactを理解しないと実装が面倒。当面様子見。
+- [[FastUI公式]](https://github.com/pydantic/FastUI) : FastAPIの拡張実装でUIが作れる。公式文書の利用情報不足。様子見。
+- [[ReactUI公式]](https://github.com/reactive-python/reactpy) : ReactをPython風で表現した感じ。Reactを理解してないと実装が面倒。様子見。
 
 #### CLI: 結論: Typer(Clickの拡張)がよさそう
 - 公式:[[Typer]](https://typer.tiangolo.com/)
