@@ -60,20 +60,27 @@ pip install "fastapi[all]"
 ```
 
 ### Q. Fileアップロードの実装方法
-**Ans.** 下記記事参照
+**Ans.** 下記参照
 - (英)：[How to Save Uploaded Files in FastAPI](https://levelup.gitconnected.com/how-to-save-uploaded-files-in-fastapi-90786851f1d3)
 
-### Q. FastAPI + SQLAlchemyでSQLAlchemy 2.0 Styleを使った実装方法は？
-**Ans.** 未定。参考文献は以下の通り。FastAPI公式文書が更新されるの待つのがよさそう
+### Q. FastAPI + SQLAlchemy 2.0 Styleを使った実装方法は？
+**Ans.** 下記参照。FastAPI公式文書の更新を待つのがよさそう
 - FastAPI公式:[Async SQL (Relational) Databases](https://fastapi.tiangolo.com/advanced/async-sql-databases/)
 - FastAPI公式:[sql-databases](https://fastapi.tiangolo.com/ja/tutorial/sql-databases/)
-- [FastAPI+SQLAlchemyで非同期WebAPI](https://www.rhoboro.com/2021/06/12/async-fastapi-sqlalchemy.html)
+- 一般:[FastAPIとSQLAlchemy2.0ならもう型ヒントを諦めなくていい](https://sogo.dev/posts/2023/02/fastapi-orm-sqlalchemy)
 
-### Q. FastAPI + SQLAlchemyで構築したサーバで一定時間放置後にアクセスすると、MySQLのDBエラーが発生する現象の対処
+### Q. FastAPI + Pydantic2.xの実装例は？
+**Ans.** 下記参照。FastAPI公式文書の更新を待つのがよさそう
+- Zenn:[FastAPIがPydantic v2対応したので、V2移行のポイントを紹介する](https://zenn.dev/tk_resilie/articles/fastapi0100_pydanticv2)
+
+### Q. FastAPI + SQLAlchemyで構築したサーバで一定時間放置後にアクセスすると、MySQLのDBエラーが発生する現象への対処方法
 **Ans.** DB接続設定に`pre_ping=True`パラメータを設定する。詳細は下記文献を参照。　
 - [SQLAlchemyで'MySQL server has gone away'が発生した時の対処法2つ](https://sogo.dev/posts/2023/01/sqlalchemy-dealing-with-disconnects)
 
-### Q. FastAPI + Pydantic2.xの実装例は？
-**Ans.** 未定。参考文献は以下の通り。FastAPI公式文書が更新されるの待つのがよさそう
-- Zenn:[FastAPIがPydantic v2対応したので、V2移行のポイントを紹介する](https://zenn.dev/tk_resilie/articles/fastapi0100_pydanticv2)
-
+### Q. FastAPIで非同期処理を本当に使うべきか?
+**Ans.** 下記参照。
+- FastAPI公式:[並行処理と async / await](https://fastapi.tiangolo.com/ja/async/)
+- Zenn: [FastAPIの非同期処理と並行処理の使い分け](https://zenn.dev/headwaters/articles/c992bba6d245c8)
+- Qiita:[FastAPIで非同期処理を理解する -FastAPIで安直にasyncしてはいけない-](https://qiita.com/ikora128/items/35b02714eee7d44f44d6)
+- [FastAPIでのasync defとdefの使い分け](https://speakerdeck.com/takashi1029/fastapidenoasync-deftodefnoshi-ifen-ke)
+- 
