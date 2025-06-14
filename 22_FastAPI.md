@@ -83,4 +83,7 @@ pip install "fastapi[all]"
 - Zenn: [FastAPIの非同期処理と並行処理の使い分け](https://zenn.dev/headwaters/articles/c992bba6d245c8)
 - Qiita:[FastAPIで非同期処理を理解する -FastAPIで安直にasyncしてはいけない-](https://qiita.com/ikora128/items/35b02714eee7d44f44d6)
 - [FastAPIでのasync defとdefの使い分け](https://speakerdeck.com/takashi1029/fastapidenoasync-deftodefnoshi-ifen-ke)
-- 
+
+### Q. FastAPIのレスポンスモデルの応用的な使い方
+**Ans.** 下記公式文書参照
+- FastAPI公式:[モデル - より詳しく](https://fastapi.tiangolo.com/ja/tutorial/extra-models/)
