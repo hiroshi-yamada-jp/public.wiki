@@ -10,7 +10,12 @@
   | [Field Types](https://pydantic-docs.helpmanual.io/usage/types/) 
 <br>FastAPIの主要コンポーネント。Pythonの型ヒントを利用して動的なデータ型検証/serializationなどに利用
 
-<参考>
+<参考: Pydantic v2対応情報>
+- Zenn:[Pydanticを調べて使ってみる](https://zenn.dev/ikepon/scraps/e0514bfde4386d) @Pydantic v2.11対応
+- Qiita:[Pydantic入門: 型制約付きフィールドからFastAPI連携まで](https://qiita.com/Tadataka_Takahashi/items/1a66ebd3e98702b6ae82) @2025/1/12
+-
+
+<参考:旧>
 - [FastAPIを使っていなくても、Pydanticは便利です](https://attsun1031.github.io/blog/pydantic-intro)
 - Qiita:[pydanticを使って実行時にも型情報が適用されるPythonコードを書く](https://qiita.com/koralle/items/93b094ddb6d3af917702)
 
