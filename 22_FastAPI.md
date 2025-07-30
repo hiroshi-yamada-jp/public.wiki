@@ -8,6 +8,7 @@
 - 公式(英)：[pydantic](https://pydantic-docs.helpmanual.io/)
   | [Models](https://pydantic-docs.helpmanual.io/usage/models/)
   | [Field Types](https://pydantic-docs.helpmanual.io/usage/types/) 
+  | [Validators](https://docs.pydantic.dev/latest/concepts/validators/)
 <br>FastAPIの主要コンポーネント。Pythonの型ヒントを利用して動的なデータ型検証/serializationなどに利用
 
 <参考: Pydantic v2対応版の情報>
