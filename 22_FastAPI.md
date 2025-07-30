@@ -12,6 +12,7 @@
 
 <参考: Pydantic v2対応版の情報>
 - Zenn:[Pydanticを調べて使ってみる](https://zenn.dev/ikepon/scraps/e0514bfde4386d) @Pydantic v2.11対応
+全体的な説明とmodel_validatorの使い方が参考になる
 - Qiita:[Pydantic入門: 型制約付きフィールドからFastAPI連携まで](https://qiita.com/Tadataka_Takahashi/items/1a66ebd3e98702b6ae82) @2025/1/12
 conint/constrやカスタム型のデータ検証例などが記載で役に立つ
 
