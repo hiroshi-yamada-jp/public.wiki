@@ -113,6 +113,14 @@ venv\Scripts\deactivate.bat
 2. インタープリタオプション欄に次の文字列を設定して起動: `-m streamlit run`
   - 上記設定により、次の実行と同じ意味になる：`python -m streamlit run <file-name>`
 
+#### New: PyCharm からstreamlitアプリを直接実行　[実行ファイルを選択　> 実行構成の変更]
+1. 実行ファイルを選択　> 実行構成の変更　を選択し、以下を設定
+```
+script欄: moduleに変更し、　streamlitを設定
+その下の欄: run $FilePath$　を設定
+```
+2. 実行したいファイルを開いて選択した状態で、上記設定を実行する
+- 上記設定により、次の実行と同じ意味になる：`python -m streamlit run <file-name>`
 
 ## WSL2環境のPythonインタプリタを使って実行　※ 有償版のみ可能
 - 参考：公式:[WSLを使用してインタープリターを構成](https://pleiades.io/help/pycharm/using-wsl-as-a-remote-interpreter.html)
