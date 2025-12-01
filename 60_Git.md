@@ -110,6 +110,15 @@ git branch -d <branch_name>  # 指定ブランチの削除
 git checkout <branch_name>   # 指定ブランチにチェックアウト
 ```
 
+#### ローカル環境のリセット
+- ローカルにある内容をリモートの最新状態に上書き（リセット）
+
+```
+git branch                             # 現在のブランチを確認
+git fetch origin                       # リモートの最新情報を取得
+git reset --hard origin/<ブランチ名>    # リモートブランチの状態にローカルを強制的に合わせる
+```
+
 #### サブモジュール(git submodule)
 下記資料を参照
 - [Git サブモジュールで別リポジトリの内容を組み込む (git submodule)](https://maku77.github.io/p/dsctaq7/)
