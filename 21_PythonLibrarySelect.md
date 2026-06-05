@@ -22,7 +22,7 @@
 - [[22_FastAPI]]
 :　ASGI対応の高速Web FW。OpenAPI、非同期処理や入力情報のバリデーション、GraphQL連携([[22_Strawberry]]等)も対応しており、使い勝手が良い。現時点でVer 1.0がリリースされておらず、破壊的Ver Upがありそうなのが若干の懸念。
 
-##### 参考・代替候補
+##### 参考) 代替候補
 - [[22_Flask]]
 :　WSGI対応のWeb FW。Flask固有ライブラリ(flask-wtf+flask-login等）が必須の場合やHTML中心のページを作る場合の代替候補
 
@@ -56,9 +56,9 @@
 - [[21_Scikitlearn]]
 - [[pytorch]](https://pytorch.org/) 
 - [[keras]](https://keras.io/) |  [[tensorflow]](https://www.tensorflow.org/)
-- AutoML：[[21_AutoML]]参照
 
-#### Desktop GUI: 未定: 色々あるがどれも決め手にかける。
+
+#### Desktop GUI: 未定: どれも決め手にかける
 - [[PySimpleGUI]](https://www.pysimplegui.org/)
 : 簡単で扱いやすかったが、 ライセンス条件が変更されたため、利用には注意が必要
 
@@ -78,6 +78,11 @@
   - 学習のしやすさ：公式文書がわかりやすく、In/out/functionの関係を理解すれば直感的に使える。In/outが明確なので、多少複雑なUIも容易に作成可能
   - 見栄え: 見栄えはいまいち。gr.Interface利用時は、レイアウト自由度は低い。レイアウトのカスタマイズも可能だが、きめ細かなカスタマイズ性は低い
 
+- 22. Reflex(旧Pynecone) 公式: https://reflex.dev/
+参考
+- []()
+
+
 ##### その他
 - [[NiceGUI]](https://nicegui.io/documentation)
 : 公式文書の実装例は充実し、機能も豊富。個人的には直感的実装がしずらく、応用的利用を実装したい場合、都度調査が必要
@@ -91,7 +96,7 @@
 - Zen:[PythonでWebアプリ作れるやつのまとめ(11選)](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
 - [PythonでAI系のデモアプリ開発に便利なライブラリ4選](https://techblog.a-tm.co.jp/entry/2023/09/12/130516)
 - [[FastUI公式]](https://github.com/pydantic/FastUI) : FastAPIの拡張実装でUIが作れる。公式文書の利用情報不足。様子見。
-- [[ReactUI公式]](https://github.com/reactive-python/reactpy) : ReactをPython風で表現した感じ。Reactを理解してないと実装が面倒。様子見。
+
 
 #### CLI: 結論: Typer(Clickの拡張)がよさそう
 - 公式:[[Typer]](https://typer.tiangolo.com/)
