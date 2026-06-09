@@ -13,7 +13,7 @@
 - 利用方法:[[20_PythonTips]] | [[20_PythonCoding]] 
 - 開発環境: [[20_PyCharm]] | [[20_Python環境構築]] 
 - パッケージ管理・仮想環境：[[20_pip]] | [[20_venv]] |  [[uv公式]](https://docs.astral.sh/uv/)
-- Formatter/Linter: Ruff + Pyright or Ty ※ 2026年時点でのモダン構成
+- Formatter/Linter: Ruff + Pyright　(or Ty) ※ 2026年時点でのモダン構成
 - 便利ライブラリ: [[21_PythonLibrarySelect]]
 - Python高速化: [[21_Python高速化]]
 
