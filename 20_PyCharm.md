@@ -23,8 +23,11 @@
 #### 改行コード設定: 設定 > エディター> コードスタイル:  一般タブで`改行コード`を設定
 - 複数OS環境ではLinux形式に統一する
 
-#### Docstringの形式設定: 設定 > ツール > Python 統合ツールを選択し、Docstring 形式で`Google`を選択
+#### Docstringの形式: 設定 > Python > ツール > 統合ツールを選択し、Docstring 形式で`Google`を選択
 - 関数定義でDocstringを挿入すると自動で指定形式のひな型を作成してくれる
+
+#### Ruff(Linter/Formatter)の設定: 設定 > Python > ツール > Ruffを選択し、有効化。対象インタプリタを選択
+- Linter/FormatterをモダンなRuffに変更する
 
 #### コマンドターミナルの変更: 設定 > ツール > ターミナル >  シェルパス欄で任意のものに変更
 
