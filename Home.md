@@ -1,5 +1,3 @@
-## 0番台：各種総合情報
-- 英:[w3schools](https://www.w3schools.com/) : JavaScript/SQL/Python/BOOTSTRAP...等の実行環境付きのTutrial
 
 ## 20番台：Python
 - 総合Index: [[20_Python]] | [[20_PyCharm]] | [[20_Python環境構築]]　| [[21_PythonLibrarySelect]]
