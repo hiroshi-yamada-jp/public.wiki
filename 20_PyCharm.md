@@ -69,18 +69,6 @@ git clone -b <branch_name> https://url/xxx.git　　　# 特定ブランチを�
 2. 「Mermaid」プラグインが有効になっていることを確認
 3.  MDファイルでマーメイド記法を記載し、プレビューで動作確認する
 
-#### poetry環境をPyCharmで利用する: 下記資料を参照
-- pycharm公式:[poetry 環境を構成する](https://pleiades.io/help/pycharm/poetry.html)
-
-```
-<要点>
-1. poetryのインストール　(Powershell)
-(Invoke-WebRequest -Uri https://install.python-poetry.org -UseBasicParsing).Content | py -
-2.  poetryのパスを通す(Path変数の追加例)：　C:\Users\xxxx\AppData\Roaming\Python\Scripts\
-3.  poetryの確認：　poetry -V poetry --help
-4. pycharmの新規プロジェクトダイアログでpoetry を設定する 
-```
-
 #### PyCharm仮想環境の格納場所
 
 ```text
@@ -109,7 +97,7 @@ venv\Scripts\deactivate.bat
 - 問題の参考:[relative imports of a subfolder package from a non-package script are not recognized by PyCharm](https://youtrack.jetbrains.com/issue/PY-30044)
 - Ans1: 実行するソースのTopディレクトリをソースルートとしてマーキングする（指定フォルダーを選択し、右クリックでディレクトリをマーキング）
 これにより上位からの絶対パス指定のimport文がpycharmでエラー認識されなくなる
-- Ans2: Pychramのワーニングを無視する
+
 
 #### PyCharm からstreamlitアプリを直接実行　[実行ファイルを選択　> 実行構成の変更]
 1. 実行ファイルを選択　> 実行構成の変更　を選択
@@ -198,4 +186,3 @@ script欄: moduleに変更し、　streamlitを設定
   1. アップロード対象のファイルまたは、ディレクトリを選択し、右クリックする
   2. 次に、デプロイ > アップロード を選択する。
   3. 次に、アップロード先のメニューが表示されるので、アップロード先のサーバを選択する
-
