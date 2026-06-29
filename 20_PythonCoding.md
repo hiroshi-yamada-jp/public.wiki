@@ -149,7 +149,9 @@ from .module_b import FunctionB, ClassB
 ```
 
 # Obsoleted 項目
-### シェバング（shebang）※ スクリプト利用ケースを除き、記述する必然性はあまりない
+### シェバング（shebang）
+※ Linux環境のスクリプトとして利用するケースでは今でも必要だが、それ以外のケースでは記述する必然性はない
+
 **記述例**
 ```python
  #!/usr/bin/env python     # シェバング行
