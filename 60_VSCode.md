@@ -4,47 +4,35 @@
 
 - MS-Product:[[Visual Studio Code]](https://azure.microsoft.com/ja-jp/products/visual-studio-code/)
 
-## 拡張機能
+## よく使う拡張機能
+2026/8/23の最新バージョに併せて必要な拡張機能を更新（最新版で不要となった拡張機能は削除すること）
 
-### よく使う拡張機能
+#### 日本語メニュー表示
+- Japanese Language Pack for Visual Studio Code
 
-2026/8/23に最新版に併せて更新（最新版で不要となった拡張機能は削除する）
+#### Git: 標準で操作可能だが、必要に応じ以下を追加
+-　Git Extension Pack: GitLens/gitigonore等を含む
 
-- 日本語メニュー表示: Japanese Language Pack for Visual Studio Code
+#### リモート開発:拡張が必要
+- リモート開発(WSL): TBD
+- リモート開発(Linux Server): TBD
 
-- Git: 標準版で基本操作可能
-  -　Git Extension Pack: GitLens等を含み、必要に応じ入れてもよい
+#### Markdown(Mermaidを含む) : 標準版で操作可能だが、必要に応じ以下を追加
+- Markdown All in One: 見出し・リスト・目次・表・太字のショートカット。表示には関係しないが、Markdown 作業の定番。
+- Markdown Preview Enhanced : 印刷・PDF、数式や PlantUML も利用可能。標準プレビューと二重になるので、MPE を主にするならプレビューは MPE 側を使う。
 
-- リモート開発:拡張が必要
-  - リモート開発(WSL): TBD
-  - リモート開発(Linux Server): TBD
+#### Python開発：以下の拡張を入れる
+- python(+Pylance/Python Debugger/Python Environment): Python動作環境＆デバッガ一式。
+- Ruff: lint + format + import 整理。Flake8 / Black / isort の代替。Black Formatter や isort、Pylint 拡張は入れないほうが衝突がない。
+- Jupyter:  .ipynb の実行、変数・DataFrame 表示。カーネル用の jupyter パッケージは環境側に入れる。
+- autoDocstring（njpwerner.autodocstring）— docstring 雛形
 
-- Markdown(Mermaidを含む) : 標準版で基本操作可能。以下は必要に応じ入れる
-  - Markdown All in One: 見出し・リスト・目次・表・太字のショートカット。表示には関係しないが、Markdown 作業の定番。
-  - Markdown Preview Enhanced : 印刷・PDF、数式や PlantUML も利用可能。標準プレビューと二重になるので、MPE を主にするならプレビューは MPE 側を使う。
-
-- Python開発：以下の拡張を入れる
-
-### 古い情報
+### 旧情報
 #### [Remote Development](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack):Remote開発一式
 - 参考：[WSL2+Docker+VSCodeの開発環境構築とPythonでWebアプリを試すまで](https://zenn.dev/kcabo/articles/c4f9b7fecc503a)
 
-#### Git拡張プラグイン(Git Lens/Git Graph/Git History等)
-- 参考: [VSCodeでGitソース管理時におすすめのプラグイン3選](https://codelikes.com/vscode-git-plugin/)
-
-
-#### VS Code+WSL2でPythonのvenv環境を構築する
-- 参考:[VS CodeとWSL2でPythonのローカル開発環境](https://snowtree-injune.com/2022/04/30/vscode-sl2-dj020/)
-
-#### YAML to JSON: YAML⇔JSON形式への相互変換
-
 #### [HEX Editor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.hexeditor): バイナリファイル編集
 - 参考: [【VS Code】バイナリエディタプラグイン](https://tonkun-tech.com/vscode-binary-editor/)
-
-#### Python拡張
-- 参考:Qiita:[Python+VSCodeにおすすめの拡張機能](https://qiita.com/momotar47279337/items/73157407ae824751afc4)
-
-#### JavaScript拡張:[[50_VSCode拡張:JavaScript]]
 
 ## Tips
 
