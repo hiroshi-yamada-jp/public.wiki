@@ -6,16 +6,32 @@
 
 ## 拡張機能
 
-#### Japanese Language Pack for Visual Studio Code:日本語化
+### よく使う拡張機能
 
+2026/8/23に最新版に併せて更新（最新版で不要となった拡張機能は削除する）
+
+- 日本語メニュー表示: Japanese Language Pack for Visual Studio Code
+
+- Git: 標準版で基本操作可能
+  -　Git Extension Pack: GitLens等を含み、必要に応じ入れてもよい
+
+- リモート開発:拡張が必要
+  - リモート開発(WSL): TBD
+  - リモート開発(Linux Server): TBD
+
+- Markdown(Mermaidを含む) : 標準版で基本操作可能。以下は必要に応じ入れる
+  - Markdown All in One: 見出し・リスト・目次・表・太字のショートカット。表示には関係しないが、Markdown 作業の定番。
+  - Markdown Preview Enhanced : 印刷・PDF、数式や PlantUML も利用可能。標準プレビューと二重になるので、MPE を主にするならプレビューは MPE 側を使う。
+
+- Python開発：以下の拡張を入れる
+
+### 古い情報
 #### [Remote Development](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack):Remote開発一式
 - 参考：[WSL2+Docker+VSCodeの開発環境構築とPythonでWebアプリを試すまで](https://zenn.dev/kcabo/articles/c4f9b7fecc503a)
 
 #### Git拡張プラグイン(Git Lens/Git Graph/Git History等)
 - 参考: [VSCodeでGitソース管理時におすすめのプラグイン3選](https://codelikes.com/vscode-git-plugin/)
 
-#### [Swagger Viewer](https://marketplace.visualstudio.com/items?itemName=Arjun.swagger-viewer): OpenAPI(Swagger)ファイル表示
-- 参考:Zenn:[VSCodeでSwaggerViewerを導入する](https://zenn.dev/nekoniki/articles/acd946cc349d1e)
 
 #### VS Code+WSL2でPythonのvenv環境を構築する
 - 参考:[VS CodeとWSL2でPythonのローカル開発環境](https://snowtree-injune.com/2022/04/30/vscode-sl2-dj020/)
@@ -25,12 +41,7 @@
 #### [HEX Editor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.hexeditor): バイナリファイル編集
 - 参考: [【VS Code】バイナリエディタプラグイン](https://tonkun-tech.com/vscode-binary-editor/)
 
-#### [Markdown Extension Pack](https://marketplace.visualstudio.com/items?itemName=bat67.markdown-extension-pack):Markdown拡張一式
-
-#### PlantUML:PlantUMLのMarkdown記法サポート
-- [[50_VSCode拡張:PlanUML]]を参照
-
-#### Python拡張　※　個人的にはPyCharmのほうが開発効率が良い
+#### Python拡張
 - 参考:Qiita:[Python+VSCodeにおすすめの拡張機能](https://qiita.com/momotar47279337/items/73157407ae824751afc4)
 
 #### JavaScript拡張:[[50_VSCode拡張:JavaScript]]
