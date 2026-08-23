@@ -10,15 +10,17 @@
 | [[日本語翻訳版]](https://www.python.jp/install/anaconda/index.html)
 
 ## 利用方法/Tips
-- 利用方法:[[20_PythonTips]] | [[20_PythonCoding]] 
-- 開発環境: [[20_PyCharm]] | [[20_Python環境構築]] 
+- 利用方法:[[20_PythonTips]] 
+- コーディング: [[20_PythonCoding]] 
+- IDE: [[20_PyCharm]] ※　cursor/VScodeは別文書参照
+- 開発環境構築: [[20_Python環境構築]] 
 - パッケージ管理・仮想環境：[[20_pip]] | [[20_venv]] |  [[uv公式]](https://docs.astral.sh/uv/)
 - Formatter/Linter: Ruff + Pyright　(or Ty) ※ 2026年時点でのモダン構成
 - 便利ライブラリ: [[21_PythonLibrarySelect]]
 - Python高速化: [[21_Python高速化]]
 
 ### 技術解説・設計ガイド
-- ML/DL: [[25_機械学習]]  |
+- ML/DL: [[25_]]  |
 - WSGI Server: [[22_WSGI_ASGI]] |
 - RestAPIガイド：[[25_RestAPI_Rule]] 
 
