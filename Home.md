@@ -18,7 +18,7 @@
 - DB： [[59_MySQL]] | [[59_PostgreSQL]] | [[59_Redis]] | [[59_MongoDB]] 
 
 ## 60番台：開発ツール
-- IDE： [[60_VSCode]] | [[60_Cursor]] || [[20_PyCharm] 
+- IDE： [[60_VSCode]] | [[60_Cursor]] | [[20_PyCharm] 
 - 記法：[[60_Markdown]] | [[60_mermaid]] | [[60_PlantUML]] 
 - 開発ツール：  [[60_Git]] | [[60_SSH]]  | [[60_Curl]] 
 
