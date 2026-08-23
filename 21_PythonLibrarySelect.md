@@ -3,10 +3,10 @@
 - github_vinta:[awesome-python](https://github.com/vinta/awesome-python)
 : ライブラリ選定において参照すべき情報
 
-#### ロギング　結論:loguru優先
+#### ロギング　結論:loguru優先　(2026年現在)
 - [loguru公式](https://pypi.org/project/loguru/):ログファイル保存やカラー表示も簡単で使いやすい。FastAPI/Flaskとの組み合わせも簡単
 
-#### DB ORM Crud　結論：sqlalchemy優先
+#### DB ORM Crud　結論：sqlalchemy 2.x優先　(2026年現在)　Djangoを使う場合は不要。
 - [[21_sqlalchemy]]: 情報量が多く機能も豊富。トラブル対応事例も豊富。実装には多少の習熟が必要だがDB依存を最低限にしたORM実装も可能
 
 ##### 参考・代替候補
@@ -18,18 +18,21 @@
 | [Field types table](http://docs.peewee-orm.com/en/latest/peewee/models.html#field-types-table)
 : シンプルで扱いやすいが、sqlalchemyより参考文献が少ない
 
-#### Web APIサーバ　結論：FastAPI優先
+- SQLModel: 中身はSQLAlchemy であり、FastAPIと相性がよい。
+
+#### Web APIサーバ　結論：FastAPI優先　/ Djangoを使う場合、不要　(2026年現在)
 - [[22_FastAPI]]
-:　ASGI対応の高速Web FW。OpenAPI、非同期処理や入力情報のバリデーション、GraphQL連携([[22_Strawberry]]等)も対応しており、使い勝手が良い。現時点でVer 1.0がリリースされておらず、破壊的Ver Upがありそうなのが若干の懸念。
+:　ASGI対応の高速Web FW。OpenAPI、非同期処理や入力情報のバリデーション、GraphQL連携([[22_Strawberry]]等)も対応しており、使い勝手が良い。
+現時点でVer 1.0がリリースされておらず、破壊的Ver Upがありそうなのが若干の懸念。
 
 ##### 参考) 代替候補
 - [[22_Flask]]
 :　WSGI対応のWeb FW。Flask固有ライブラリ(flask-wtf+flask-login等）が必須の場合やHTML中心のページを作る場合の代替候補
 
 - [[Django]](https://docs.djangoproject.com/ja)
-:　All-in-one FWでFORM/セキュリティ等も充実、本格利用は未経験のため評価ペンディング。フルスタックで覚えることは少し多いが、便利かも
+:　All-in-one FWでFORM/セキュリティ等も充実、本格利用は未経験のため評価ペンディング。フルスタックで覚えることは少し多いが、便利
 
-#### Excel操作　結論：決め手はないが、openpyxl/pandas優先
+#### Excel操作　結論：openpyxl/pandas優先　(2026年現在)
 - [[openpyxl]](https://openpyxl.readthedocs.io/en/stable/)
 : Excelテンプレートへのセル単位のデータ読み込み、書き込み他に便利
 - [[21_Pandas]]
@@ -56,7 +59,6 @@
 - [[21_Scikitlearn]]
 - [[pytorch]](https://pytorch.org/) 
 - [[keras]](https://keras.io/) |  [[tensorflow]](https://www.tensorflow.org/)
-
 
 #### Desktop GUI: 未定: どれも決め手にかける
 - [[PySimpleGUI]](https://www.pysimplegui.org/)
