@@ -55,16 +55,16 @@
 - 科学計算・データ分析(Panadas/polars/Numpy/Scipy等)：[[21_DataScience]] 参照
 - グラフ/ネットワーク図: [[21_Graph]] 参照
 
-#### 機械学習/DeepLean：2022年時点では以下のどれか
+#### 機械学習/DeepLean
 - [[21_Scikitlearn]]
 - [[pytorch]](https://pytorch.org/) 
 - [[keras]](https://keras.io/) |  [[tensorflow]](https://www.tensorflow.org/)
 
-#### Desktop GUI: 未定: どれも決め手にかける
+#### Desktop GUI: 未定: 決め手にかける
 - [[PySimpleGUI]](https://www.pysimplegui.org/)
 : 簡単で扱いやすかったが、 ライセンス条件が変更されたため、利用には注意が必要
 
-#### Web UI: 結論: Streamlit or Gradio優先。左記で要件を満たせない場合は、JSを使うべき
+#### Web UI: 結論: Streamlit or Gradio優先。要件を満たせない場合、JSを使うべき
 
 - [[21_Streamlit]]
 : シンプルなGUIやプロトモデル、およびインタラクティブなGUIを作る場合、使いやすい。
