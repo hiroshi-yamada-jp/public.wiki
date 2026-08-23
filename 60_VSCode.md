@@ -7,17 +7,17 @@
 ## よく使う拡張機能
 2026/8/23の最新バージョに併せて必要な拡張機能を更新（最新版で不要となった拡張機能は削除すること）
 
-#### 日本語メニュー
+#### 日本語メニュー：　以下を追加
 - Japanese Language Pack for Visual Studio Code
 
-#### Git: 標準で操作可能だが、必要に応じ以下を追加
+#### Git操作: 標準で操作可能。必要に応じ以下を追加
 -　Git Extension Pack: GitLens/gitigonore等を含む
 
-#### リモート開発:拡張が必要
+#### リモート開発: 以下を追加
 - リモート開発(WSL): TBD
 - リモート開発(Linux Server): TBD
 
-#### Markdown(Mermaidを含む) : 標準版で操作可能だが、必要に応じ以下を追加
+#### Markdown(Mermaidを含む) : 標準で操作可能(2026/8現在)。必要に応じ以下を追加
 - Markdown All in One: 見出し・リスト・目次・表・太字のショートカット。表示には関係しないが、Markdown 作業の定番。
 - Markdown Preview Enhanced : 印刷・PDF、数式や PlantUML も利用可能。標準プレビューと二重になるので、MPE を主にするならプレビューは MPE 側を使う。
 
@@ -26,13 +26,6 @@
 - Ruff: lint + format + import 整理。Flake8 / Black / isort の代替。Black Formatter や isort、Pylint 拡張は入れないほうが衝突がない。
 - Jupyter:  .ipynb の実行、変数・DataFrame 表示。カーネル用の jupyter パッケージは環境側に入れる。
 - autoDocstring（njpwerner.autodocstring）— docstring 雛形
-
-### 旧情報
-#### [Remote Development](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack):Remote開発一式
-- 参考：[WSL2+Docker+VSCodeの開発環境構築とPythonでWebアプリを試すまで](https://zenn.dev/kcabo/articles/c4f9b7fecc503a)
-
-#### [HEX Editor](https://marketplace.visualstudio.com/items?itemName=ms-vscode.hexeditor): バイナリファイル編集
-- 参考: [【VS Code】バイナリエディタプラグイン](https://tonkun-tech.com/vscode-binary-editor/)
 
 ## Tips
 
