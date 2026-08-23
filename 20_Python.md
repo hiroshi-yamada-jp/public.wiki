@@ -20,7 +20,7 @@
 - Python高速化: [[21_Python高速化]]
 
 ### 技術解説・設計ガイド
-- ML/DL: [[25_]]  |
+- ML/DL: [[25_機械学習]]  |
 - WSGI Server: [[22_WSGI_ASGI]] |
 - RestAPIガイド：[[25_RestAPI_Rule]] 
 
