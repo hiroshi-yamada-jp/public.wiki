@@ -4,39 +4,35 @@
 : ライブラリ選定において参照すべき情報
 
 #### ロギング　結論:loguru優先　(2026年現在)
-- [loguru公式](https://pypi.org/project/loguru/):ログファイル保存やカラー表示も簡単で使いやすい。FastAPI/Flaskとの組み合わせも簡単
+- [loguru公式](https://pypi.org/project/loguru/):ログファイル保存やカラー表示も簡単かつ使いやすい。FastAPI/Flask等との組み合わせも簡単
 
-#### DB ORM Crud　結論：sqlalchemy 2.x優先　(2026年現在)　Djangoを使う場合は不要。
-- [[21_sqlalchemy]]: 情報量が多く機能も豊富。トラブル対応事例も豊富。実装には多少の習熟が必要だがDB依存を最低限にしたORM実装も可能
+#### DB ORM Crud　結論：sqlalchemy 2.x優先　(2026年現在)　Djangoを使う場合、不要。
+- [[21_sqlalchemy]]: 情報量が多く機能、トラブル対応事例も豊富。多少の習熟が必要だがDB依存を最低限にしたORM実装も可能
 
 ##### 参考・代替候補
-- [Python の ORM](https://www.delftstack.com/ja/howto/python/python-orm/)　: 各種ORMライブラリ情報を掲載
-
 - peewee(英)：[Top](http://docs.peewee-orm.com/) 
 | [API_Doc](http://docs.peewee-orm.com/en/latest/peewee/api.html)
 | [Fields](http://docs.peewee-orm.com/en/latest/peewee/api.html#fields-api)
 | [Field types table](http://docs.peewee-orm.com/en/latest/peewee/models.html#field-types-table)
 : シンプルで扱いやすいが、sqlalchemyより参考文献が少ない
 
-- SQLModel: 中身はSQLAlchemy であり、FastAPIと相性がよい。
+- SQLModel: 中身はSQLAlchemy。FastAPI作者が作ったのでfastAPIと相性がよい。
 
 #### Web APIサーバ　結論：FastAPI優先　/ Djangoを使う場合、不要　(2026年現在)
 - [[22_FastAPI]]
 :　ASGI対応の高速Web FW。OpenAPI、非同期処理や入力情報のバリデーション、GraphQL連携([[22_Strawberry]]等)も対応しており、使い勝手が良い。
-現時点でVer 1.0がリリースされておらず、破壊的Ver Upがありそうなのが若干の懸念。
+
+- 現時点でVer 1.0がリリースされておらず、破壊的Ver Upがありそうなのが若干の懸念。
 
 ##### 参考) 代替候補
-- [[22_Flask]]
-:　WSGI対応のWeb FW。Flask固有ライブラリ(flask-wtf+flask-login等）が必須の場合やHTML中心のページを作る場合の代替候補
+- [[22_Flask]]:　WSGI対応のWeb FW。Flask固有ライブラリ(flask-wtf+flask-login等）が必須の場合やHTML中心のページを作る場合の代替候補
 
 - [[Django]](https://docs.djangoproject.com/ja)
 :　All-in-one FWでFORM/セキュリティ等も充実、本格利用は未経験のため評価ペンディング。フルスタックで覚えることは少し多いが、便利
 
 #### Excel操作　結論：openpyxl/pandas優先　(2026年現在)
-- [[openpyxl]](https://openpyxl.readthedocs.io/en/stable/)
-: Excelテンプレートへのセル単位のデータ読み込み、書き込み他に便利
-- [[21_Pandas]]
-: Excelデータの統計処理や集計、集計結果のエクセルファイル/CSVファイルへの一括書き込みが簡単
+- [[openpyxl]](https://openpyxl.readthedocs.io/en/stable/)　: Excelテンプレートへのセル単位のデータ読み込み、書き込み他に便利
+- [[21_Pandas]]: Excelデータの統計処理や集計、集計結果のエクセルファイル/CSVファイルへの一括書き込みが簡単
 
 #### HTTP通信　結論：requests優先。非同期通信やHTTP2.0を使う場合、httpxが候補
 - [[requests]](https://requests.readthedocs.io/en/latest/)
@@ -48,8 +44,6 @@
 
 ##### 参考・代替候補
 - [PythonでHTTPリクエストを送信する5つの方法](https://www.twilio.com/ja-jp/blog/5-ways-http-requests-python-jp)
-- 英:[HTTPX vs Requests vs AIOHTTP](https://oxylabs.io/blog/httpx-vs-requests-vs-aiohttp)
-- Qiita:[PythonのHTTPクライアントライブラリ調査](https://qiita.com/fukasawah/items/af8b574e727242fd00b4)
 
 #### データサイエンス・科学計算・グラフ化
 - 科学計算・データ分析(Panadas/polars/Numpy/Scipy等)：[[21_DataScience]] 参照
@@ -61,13 +55,11 @@
 - [[keras]](https://keras.io/) |  [[tensorflow]](https://www.tensorflow.org/)
 
 #### Desktop GUI: 未定: 決め手にかける
-- [[PySimpleGUI]](https://www.pysimplegui.org/)
-: 簡単で扱いやすかったが、 ライセンス条件が変更されたため、利用には注意が必要
+- [[PySimpleGUI]](https://www.pysimplegui.org/)　: 簡単で扱いやすいが、 ライセンス条件が変更されたため、注意が必要
 
 #### Web UI: 結論: Streamlit or Gradio優先。要件を満たせない場合、JSを使うべき
 
-- [[21_Streamlit]]
-: シンプルなGUIやプロトモデル、およびインタラクティブなGUIを作る場合、使いやすい。
+- [[21_Streamlit]]: シンプルなGUIやプロトモデル、およびインタラクティブなGUIを作る場合、使いやすい。
   - 学習のしやすさ：　公式文書がわかりやすく、基本的使い方が簡単なため、簡単なUIは直感的に作れる
   - UI見栄え: 標準でそれなりの見栄え。細かなUIカスタマイズは面倒だが、簡易カスタマイズは基本機能で可能
   - 動作制御: メニュー変更時に裏で自動で処理が走るため、インタラクティブなUIは作りやすい。一方、複雑なUIの場合、内部動作の理解が必要
@@ -75,15 +67,9 @@
   - deploy：実際に試した経験がないので詳細不明
   - 機能：個人的には必要十分な機能。特にJSON/Panadas DFをそのまま扱え、見栄えよく表示できるのは素晴らしい。Add Onパッケージも色々ありそう。
 
-- [[21_Gradio]]
-：デザイン性を重視しないプロトモデルや簡易GUIを実装する場合、使いやすい。gr.Interface利用に特化すれば簡単アプリを爆速で作れる。
+- [[21_Gradio]]：デザイン性を重視しないプロトモデルや簡易GUIを実装する場合、使いやすい。gr.Interface利用に特化すれば簡単アプリを爆速で作れる。
   - 学習のしやすさ：公式文書がわかりやすく、In/out/functionの関係を理解すれば直感的に使える。In/outが明確なので、多少複雑なUIも容易に作成可能
   - 見栄え: 見栄えはいまいち。gr.Interface利用時は、レイアウト自由度は低い。レイアウトのカスタマイズも可能だが、きめ細かなカスタマイズ性は低い
-
-- 22. Reflex(旧Pynecone) 公式: https://reflex.dev/
-参考
-- []()
-
 
 ##### その他
 - [[NiceGUI]](https://nicegui.io/documentation)
@@ -94,21 +80,21 @@
 
 - [[21_PyWebIO]]: そこそこ使いやすいが、今後は使わない
 
+- 22. Reflex(旧Pynecone) 公式: https://reflex.dev/
+
+
 ##### 参考・代替候補
 - Zen:[PythonでWebアプリ作れるやつのまとめ(11選)](https://zenn.dev/neka_nat/articles/f2f5b6ebeb049a)
 - [PythonでAI系のデモアプリ開発に便利なライブラリ4選](https://techblog.a-tm.co.jp/entry/2023/09/12/130516)
 - [[FastUI公式]](https://github.com/pydantic/FastUI) : FastAPIの拡張実装でUIが作れる。公式文書の利用情報不足。様子見。
 
 
-#### CLI: 結論: Typer(Clickの拡張)がよさそう
+### その他便利ライブラリ
+
+
+#### CLI: Typer(Clickの拡張)がよさそう
 - 公式:[[Typer]](https://typer.tiangolo.com/)
 - 公式:[[Fire]](https://github.com/google/python-fire)
-
-##### 参考・代替候補
-- Qiita:[オプション解析モジュール typer を使いこなそう](https://qiita.com/iisaka51/items/18bde4dada0827fbe81e)
-- Qiita:[Pythonコマンドライン解析ライブラリの比較(argparse, click, fire)](https://qiita.com/ikura1/items/e94d82692a7a101fde53)
-
-### その他便利ライブラリ
 
 #### python-dotenv: .envに記載した秘匿情報の読み込み
 - 公式:[[python-dotenv]](https://python-jsonschema.readthedocs.io/en/)
